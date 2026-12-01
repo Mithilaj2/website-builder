@@ -1,0 +1,1106 @@
+{
+  "settings": {
+    "site": {
+      "name": "Ganga Nomad Hostel",
+      "tagline": "Backpacker hostel & café · Tapovan",
+      "phone": "+91 135 244 0900",
+      "email": "hello@ganganomad.example",
+      "address": "Badrinath Road, Tapovan\nRishikesh, Uttarakhand 249192",
+      "hours": "Reception: 24 hours",
+      "footer_about": "A social backpacker hostel in Tapovan with dorms, private rooms, a rooftop café facing the Ganga, yoga and rafting trips.",
+      "footer_text": "All rights reserved. Registered guesthouse (demo).",
+      "header_button": {
+        "text": "Book a bed",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Ganga Nomad Hostel, Rishikesh: A social backpacker hostel in Tapovan with dorms, private rooms, a rooftop café facing the Ganga, yoga and rafting trips.",
+      "keywords": "backpacker hostel & café · tapovan, hotel in Rishikesh, book rooms Rishikesh"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Dorms",
+        "slug": "dorms",
+        "description": "Four-, six- and eight-bed dorms.",
+        "image": "theme:images/cat-dorms.svg"
+      },
+      {
+        "name": "Private rooms",
+        "slug": "private",
+        "description": "Private rooms for one or two.",
+        "image": "theme:images/cat-private.svg"
+      },
+      {
+        "name": "Long stays",
+        "slug": "long-stays",
+        "description": "Weekly rates for yoga students.",
+        "image": "theme:images/cat-long-stays.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "6-bed Mixed Dorm",
+        "slug": "six-bed-dorm",
+        "category": "dorms",
+        "location": "Main building",
+        "price": 65000,
+        "price_note": "per bed",
+        "image": "theme:images/room-six-bed-dorm.svg",
+        "gallery": [
+          "theme:images/room-female-dorm.svg",
+          "theme:images/amen-cafe.svg",
+          "theme:images/amen-yoga.svg"
+        ],
+        "attributes": {
+          "guests": 1,
+          "bed": "Bunk bed",
+          "size": 320,
+          "view": "Courtyard view",
+          "breakfast": false,
+          "bathroom": "Shared bathrooms",
+          "amenities": [
+            "Privacy curtains",
+            "Locker",
+            "Reading light",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Comfy bunks with curtains, reading lights and a locker for every bed.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Cheapest"
+      },
+      {
+        "title": "4-bed Female Dorm",
+        "slug": "female-dorm",
+        "category": "dorms",
+        "location": "Main building",
+        "price": 75000,
+        "price_note": "per bed",
+        "image": "theme:images/room-female-dorm.svg",
+        "gallery": [
+          "theme:images/room-six-bed-dorm.svg",
+          "theme:images/amen-yoga.svg",
+          "theme:images/amen-mountains.svg"
+        ],
+        "attributes": {
+          "guests": 1,
+          "bed": "Bunk bed",
+          "size": 260,
+          "view": "River view",
+          "breakfast": false,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Attached bathroom",
+            "Locker",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A four-bed dorm for women, with an attached bathroom and a river view.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Women only"
+      },
+      {
+        "title": "8-bed Mixed Dorm",
+        "slug": "eight-bed-dorm",
+        "category": "dorms",
+        "location": "Annexe",
+        "price": 55000,
+        "price_note": "per bed",
+        "image": "theme:images/room-eight-bed-dorm.svg",
+        "gallery": [
+          "theme:images/room-six-bed-dorm.svg",
+          "theme:images/amen-mountains.svg",
+          "theme:images/amen-bonfire.svg"
+        ],
+        "attributes": {
+          "guests": 1,
+          "bed": "Bunk bed",
+          "size": 400,
+          "view": "Courtyard view",
+          "breakfast": false,
+          "bathroom": "Shared bathrooms",
+          "amenities": [
+            "Locker",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our biggest and friendliest dorm.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Private Double",
+        "slug": "private-double",
+        "category": "private",
+        "location": "Main building",
+        "price": 220000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-private-double.svg",
+        "gallery": [
+          "theme:images/room-private-twin.svg",
+          "theme:images/amen-bonfire.svg",
+          "theme:images/amen-camp.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 180,
+          "view": "Mountain view",
+          "breakfast": true,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Attached bathroom",
+            "Breakfast included",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A private room with a queen bed and a mountain view.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Private Twin",
+        "slug": "private-twin",
+        "category": "private",
+        "location": "Main building",
+        "price": 200000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-private-twin.svg",
+        "gallery": [
+          "theme:images/room-private-double.svg",
+          "theme:images/amen-camp.svg",
+          "theme:images/amen-balcony.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 180,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Attached bathroom",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two single beds and an attached bathroom.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "River View Room",
+        "slug": "river-view-room",
+        "category": "private",
+        "location": "Rooftop",
+        "price": 320000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-river-view-room.svg",
+        "gallery": [
+          "theme:images/room-private-double.svg",
+          "theme:images/amen-balcony.svg",
+          "theme:images/amen-cafe.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 220,
+          "view": "River view",
+          "breakfast": true,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Balcony over the river",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our best room, next to the rooftop café, facing the Ganga.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best view"
+      },
+      {
+        "title": "Yoga Student Monthly Bed",
+        "slug": "monthly-bed",
+        "category": "long-stays",
+        "location": "Annexe",
+        "price": 1200000,
+        "price_note": "per month",
+        "image": "theme:images/room-monthly-bed.svg",
+        "gallery": [
+          "theme:images/amen-cafe.svg",
+          "theme:images/amen-yoga.svg",
+          "theme:images/amen-mountains.svg"
+        ],
+        "attributes": {
+          "guests": 1,
+          "bed": "Bunk bed",
+          "size": 320,
+          "view": "Courtyard view",
+          "breakfast": false,
+          "bathroom": "Shared bathrooms",
+          "amenities": [
+            "Locker",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "All monthly beds are taken until March.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Dorms · private rooms · rooftop café",
+            "heading": "Make friends by the Ganga",
+            "subheading": "Clean dorms and private rooms in Tapovan with a rooftop café, morning yoga, rafting trips and the best sunset view in Rishikesh.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Beds from ₹650"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Free morning yoga"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Lockers and 24-hour reception"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A hostel built by backpackers",
+            "description": "<p>Ganga Nomad opened in 2017, built by a backpacker who wanted the hostel he had always looked for.</p><p>Today guests from 120 countries have shared our rooftop, our chai and the sunset over the Ganga.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "9",
+            "experience_label": "years in Tapovan",
+            "points": [
+              {
+                "text": "Clean, safe dorms"
+              },
+              {
+                "text": "Free morning yoga"
+              },
+              {
+                "text": "Rooftop café"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right room for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Dorms & private rooms",
+            "description": "Beds from ₹550 — book direct for the lowest price.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All rooms & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Things to do",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "image": "theme:images/amen-cafe.svg",
+                "title": "Rooftop café",
+                "description": "Shakshuka, smoothie bowls and chai facing the river.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Free morning yoga",
+                "description": "Every day at 7 am on the rooftop.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-mountains.svg",
+                "title": "River rafting",
+                "description": "16 km and 26 km rafting trips.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-music-note-beamed",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Jam nights",
+                "description": "Guitar circles every Wednesday and Saturday.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-camp.svg",
+                "title": "Waterfall treks",
+                "description": "Day treks to Neer Garh and beyond.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-people",
+                "image": "theme:images/amen-balcony.svg",
+                "title": "Co-working corner",
+                "description": "Fast Wi-Fi and desks for digital nomads.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "64",
+                "suffix": "",
+                "label": "Beds",
+                "icon": ""
+              },
+              {
+                "number": "120",
+                "suffix": "+",
+                "label": "Countries of guests",
+                "icon": ""
+              },
+              {
+                "number": "9",
+                "suffix": "",
+                "label": "Years in Tapovan",
+                "icon": ""
+              },
+              {
+                "number": "9.4",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-cafe.svg",
+                "caption": "The café"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              },
+              {
+                "image": "theme:images/amen-mountains.svg",
+                "caption": "Snow peaks and pine valley"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-camp.svg",
+                "caption": "Camping under the stars"
+              },
+              {
+                "image": "theme:images/amen-balcony.svg",
+                "caption": "Balcony view"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Came for two nights, stayed two weeks. Best hostel in India.",
+                "name": "Lukas from Germany",
+                "role": "Stayed in the 6-bed dorm",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The female dorm was spotless and felt very safe.",
+                "name": "Priyanka",
+                "role": "Stayed in the 4-bed female dorm",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Rooftop sunsets and the jam nights — I made friends for life.",
+                "name": "Arjun Nair",
+                "role": "Stayed in a Private Double",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Hostel Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.4",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Social Hostel",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Plastic-free Stay",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Your bed by the Ganga",
+            "description": "Book direct for the lowest price, free yoga and a welcome chai.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+911352440900"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A social backpacker hostel in Tapovan with dorms, private rooms, a rooftop café facing the Ganga, yoga and rafting trips.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A hostel built by backpackers",
+            "description": "<p>Ganga Nomad opened in 2017, built by a backpacker who wanted the hostel he had always looked for.</p><p>Today guests from 120 countries have shared our rooftop, our chai and the sunset over the Ganga.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "9",
+            "experience_label": "years in Tapovan",
+            "points": [
+              {
+                "text": "Clean, safe dorms"
+              },
+              {
+                "text": "Free morning yoga"
+              },
+              {
+                "text": "Rooftop café"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "title": "Rooftop café",
+                "description": "Shakshuka, smoothie bowls and chai facing the river."
+              },
+              {
+                "icon": "bi-sun",
+                "title": "Free morning yoga",
+                "description": "Every day at 7 am on the rooftop."
+              },
+              {
+                "icon": "bi-water",
+                "title": "River rafting",
+                "description": "16 km and 26 km rafting trips."
+              },
+              {
+                "icon": "bi-music-note-beamed",
+                "title": "Jam nights",
+                "description": "Guitar circles every Wednesday and Saturday."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Aditya Rawat",
+                "role": "Founder",
+                "bio": "Backpacked 40 countries before opening the hostel.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Sana Qureshi",
+                "role": "Hostel manager",
+                "bio": "Knows every guest by name.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Mohit",
+                "role": "Café chef",
+                "bio": "Makes the famous shakshuka.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Devika",
+                "role": "Yoga teacher",
+                "bio": "Leads the 7 am class.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Hostel Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.4",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Social Hostel",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Plastic-free Stay",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Things to do",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "image": "theme:images/amen-cafe.svg",
+                "title": "Rooftop café",
+                "description": "Shakshuka, smoothie bowls and chai facing the river.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Free morning yoga",
+                "description": "Every day at 7 am on the rooftop.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-mountains.svg",
+                "title": "River rafting",
+                "description": "16 km and 26 km rafting trips.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-music-note-beamed",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Jam nights",
+                "description": "Guitar circles every Wednesday and Saturday.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-camp.svg",
+                "title": "Waterfall treks",
+                "description": "Day treks to Neer Garh and beyond.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-people",
+                "image": "theme:images/amen-balcony.svg",
+                "title": "Co-working corner",
+                "description": "Fast Wi-Fi and desks for digital nomads.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-cafe.svg",
+                "caption": "The café"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              },
+              {
+                "image": "theme:images/amen-mountains.svg",
+                "caption": "Snow peaks and pine valley"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-camp.svg",
+                "caption": "Camping under the stars"
+              },
+              {
+                "image": "theme:images/amen-balcony.svg",
+                "caption": "Balcony view"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Your bed by the Ganga",
+            "description": "Book direct for the lowest price, free yoga and a welcome chai.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+911352440900"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Groups & retreats",
+            "subheading": "Bring your group",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Bring your group",
+            "description": "<p>Yoga retreats, college trips and friends’ getaways — book the whole annexe for up to 30 people, with meals from our café.</p>",
+            "image": "theme:images/amen-cafe.svg",
+            "image_2": "",
+            "experience_number": "30",
+            "experience_label": "Guests in the annexe",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your groups & retreats",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Yoga retreat\nCollege trip\nFriends’ getaway\nWorkation",
+            "select2_label": "Guests",
+            "select2_options": "6–10\n10–20\n20–30",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 135 244 0900"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "hello@ganganomad.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reception: 24 hours",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "24 hours"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 135 244 0900",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "Is there an age limit?",
+                "answer": "Dorms are for guests aged 18–45; private rooms have no limit."
+              },
+              {
+                "question": "Do you have lockers?",
+                "answer": "Yes, every bed has a locker — bring a padlock or buy one at reception."
+              },
+              {
+                "question": "Can I work from the hostel?",
+                "answer": "Yes — fast Wi-Fi and a co-working corner."
+              },
+              {
+                "question": "Do you book rafting?",
+                "answer": "Yes, at reception, with certified operators."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

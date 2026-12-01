@@ -1,0 +1,1110 @@
+{
+  "settings": {
+    "site": {
+      "name": "Axis Grand Hotel",
+      "tagline": "Business hotel · Outer Ring Road, Bengaluru",
+      "phone": "+91 80 4900 1100",
+      "email": "reservations@axisgrand.example",
+      "address": "Outer Ring Road, Devarabeesanahalli\nBengaluru, Karnataka 560103",
+      "hours": "Reservations: 24 hours",
+      "footer_about": "A 180-room business hotel on Bengaluru’s Outer Ring Road with a rooftop pool, an all-day diner and eight meeting rooms.",
+      "footer_text": "All rights reserved. Star-classified by the tourism department (demo).",
+      "header_button": {
+        "text": "Book a room",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Axis Grand Hotel, Bengaluru: A 180-room business hotel on Bengaluru’s Outer Ring Road with a rooftop pool, an all-day diner and eight meeting rooms.",
+      "keywords": "business hotel · outer ring road, bengaluru, hotel in Bengaluru, book rooms Bengaluru"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Rooms",
+        "slug": "rooms",
+        "description": "Superior and deluxe rooms with work desks.",
+        "image": "theme:images/cat-rooms.svg"
+      },
+      {
+        "name": "Suites",
+        "slug": "suites",
+        "description": "Executive and presidential suites.",
+        "image": "theme:images/cat-suites.svg"
+      },
+      {
+        "name": "Serviced apartments",
+        "slug": "apartments",
+        "description": "One-bedroom apartments for long stays.",
+        "image": "theme:images/cat-apartments.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Superior Room",
+        "slug": "superior-room",
+        "category": "rooms",
+        "location": "Tower A",
+        "price": 680000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-superior-room.svg",
+        "gallery": [
+          "theme:images/room-deluxe-twin.svg",
+          "theme:images/amen-lobby.svg",
+          "theme:images/amen-pool.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 300,
+          "view": "City view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Ergonomic work desk",
+            "Blackout blinds",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A smart room with an ergonomic desk, blackout blinds and a rain shower.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Deluxe Twin",
+        "slug": "deluxe-twin",
+        "category": "rooms",
+        "location": "Tower A",
+        "price": 740000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-deluxe-twin.svg",
+        "gallery": [
+          "theme:images/room-superior-room.svg",
+          "theme:images/amen-pool.svg",
+          "theme:images/amen-meeting.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 320,
+          "view": "City view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Two work desks",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two beds and two desks — ideal for colleagues travelling together.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Club Room",
+        "slug": "club-room",
+        "category": "rooms",
+        "location": "Club floors",
+        "price": 950000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-club-room.svg",
+        "gallery": [
+          "theme:images/room-superior-room.svg",
+          "theme:images/amen-meeting.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 360,
+          "view": "Pool view",
+          "breakfast": true,
+          "bathroom": "Bathtub",
+          "amenities": [
+            "Club lounge access",
+            "Evening cocktails",
+            "Express check-in",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A high-floor room with club lounge access, evening cocktails and express check-in.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Executive Suite",
+        "slug": "executive-suite",
+        "category": "suites",
+        "location": "Club floors",
+        "price": 1550000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-executive-suite.svg",
+        "gallery": [
+          "theme:images/room-presidential-suite.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 3,
+          "bed": "King bed + sofa bed",
+          "size": 640,
+          "view": "City view",
+          "breakfast": true,
+          "bathroom": "Bathtub and rain shower",
+          "amenities": [
+            "Meeting table for six",
+            "Separate living room",
+            "Club lounge access",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A suite with a separate living room and a meeting table for six.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Presidential Suite",
+        "slug": "presidential-suite",
+        "category": "suites",
+        "location": "Top floor",
+        "price": 4800000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-presidential-suite.svg",
+        "gallery": [
+          "theme:images/room-executive-suite.svg",
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-city.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "King bed",
+          "size": 1500,
+          "view": "City view",
+          "breakfast": true,
+          "bathroom": "Spa bathroom",
+          "amenities": [
+            "Private terrace",
+            "Butler service",
+            "Dining room for eight",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our top-floor suite with a dining room, a study and a private terrace.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Top floor"
+      },
+      {
+        "title": "One-bedroom Apartment",
+        "slug": "apartment",
+        "category": "apartments",
+        "location": "Residences",
+        "price": 890000,
+        "price_note": "per night",
+        "image": "theme:images/room-apartment.svg",
+        "gallery": [
+          "theme:images/amen-city.svg",
+          "theme:images/amen-lobby.svg",
+          "theme:images/amen-pool.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 720,
+          "view": "Garden view",
+          "breakfast": false,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Full kitchen",
+            "Washing machine",
+            "Weekly rates",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A serviced apartment with a kitchen and a washing machine — ideal for stays of a week or more.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Corporate Floor Block",
+        "slug": "corporate-block",
+        "category": "rooms",
+        "location": "Tower B",
+        "price": 620000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-corporate-block.svg",
+        "gallery": [
+          "theme:images/room-superior-room.svg",
+          "theme:images/amen-lobby.svg",
+          "theme:images/amen-pool.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 300,
+          "view": "City view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Work desk",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Tower B is block-booked for a conference this week.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Business hotel · Outer Ring Road",
+            "heading": "Work well. Sleep better.",
+            "subheading": "180 rooms and suites in the heart of Bengaluru’s tech corridor — with a rooftop pool, a 24-hour gym, eight meeting rooms and the fastest Wi-Fi in town.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "10 minutes from 30 tech parks"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "24-hour gym and rooftop pool"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Corporate rates for companies"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Built for the way you work",
+            "description": "<p>Axis Grand opened in 2016 in the middle of Bengaluru’s busiest tech corridor.</p><p>Everything — from the Wi-Fi to the 6 am breakfast — is planned around busy days.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "10",
+            "experience_label": "years on the ORR",
+            "points": [
+              {
+                "text": "10 minutes from 30 tech parks"
+              },
+              {
+                "text": "24-hour gym"
+              },
+              {
+                "text": "Eight meeting rooms"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right room for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Rooms, suites & apartments",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All rooms & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Everything for a productive stay",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-briefcase",
+                "image": "theme:images/amen-meeting.svg",
+                "title": "Meeting rooms",
+                "description": "Eight rooms for 10 to 300 people, with video conferencing.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-pool.svg",
+                "title": "Rooftop pool",
+                "description": "A heated pool on the 18th floor.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-cup-hot",
+                "image": "theme:images/amen-dining.svg",
+                "title": "All-day diner",
+                "description": "Breakfast from 6 am, dinner till midnight.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-heart-pulse",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Gym & spa",
+                "description": "A 24-hour gym and a spa for tired shoulders.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-building",
+                "image": "theme:images/amen-lobby.svg",
+                "title": "Business centre",
+                "description": "Printing, couriers and quiet workstations.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-moon-stars",
+                "image": "theme:images/amen-city.svg",
+                "title": "Sky bar",
+                "description": "Cocktails on the 18th floor.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "180",
+                "suffix": "",
+                "label": "Rooms and suites",
+                "icon": ""
+              },
+              {
+                "number": "8",
+                "suffix": "",
+                "label": "Meeting rooms",
+                "icon": ""
+              },
+              {
+                "number": "300",
+                "suffix": "",
+                "label": "Guests in the ballroom",
+                "icon": ""
+              },
+              {
+                "number": "8.9",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-lobby.svg",
+                "caption": "The lobby"
+              },
+              {
+                "image": "theme:images/amen-pool.svg",
+                "caption": "Swimming pool"
+              },
+              {
+                "image": "theme:images/amen-meeting.svg",
+                "caption": "Meeting room"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-city.svg",
+                "caption": "City skyline at dusk"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Fast Wi-Fi, a proper desk and a great gym. My company now books everyone here.",
+                "name": "Arvind Krishnan",
+                "role": "Business traveller",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "We ran a two-day offsite for 120 people. Flawless.",
+                "name": "Meghna Rao",
+                "role": "HR lead, a software company",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The serviced apartment made a month-long project feel like home.",
+                "name": "Daniel Ortiz",
+                "role": "Stayed four weeks",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Business Hotel Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 8.9",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Meeting Venue",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Green Building certified",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Travelling for work?",
+            "description": "Book direct for free breakfast, flexible cancellation and the best corporate rates.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+918049001100"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A 180-room business hotel on Bengaluru’s Outer Ring Road with a rooftop pool, an all-day diner and eight meeting rooms.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Built for the way you work",
+            "description": "<p>Axis Grand opened in 2016 in the middle of Bengaluru’s busiest tech corridor.</p><p>Everything — from the Wi-Fi to the 6 am breakfast — is planned around busy days.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "10",
+            "experience_label": "years on the ORR",
+            "points": [
+              {
+                "text": "10 minutes from 30 tech parks"
+              },
+              {
+                "text": "24-hour gym"
+              },
+              {
+                "text": "Eight meeting rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Built for business travellers",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-briefcase",
+                "title": "Meeting rooms",
+                "description": "Eight rooms for 10 to 300 people, with video conferencing."
+              },
+              {
+                "icon": "bi-water",
+                "title": "Rooftop pool",
+                "description": "A heated pool on the 18th floor."
+              },
+              {
+                "icon": "bi-cup-hot",
+                "title": "All-day diner",
+                "description": "Breakfast from 6 am, dinner till midnight."
+              },
+              {
+                "icon": "bi-heart-pulse",
+                "title": "Gym & spa",
+                "description": "A 24-hour gym and a spa for tired shoulders."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Vivek Menon",
+                "role": "General manager",
+                "bio": "Twenty years in business hotels.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Sneha Kulkarni",
+                "role": "Director of sales",
+                "bio": "Looks after corporate accounts.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Chef Rajat Bose",
+                "role": "Executive chef",
+                "bio": "Runs the diner and banquets.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Imran Pasha",
+                "role": "Front office manager",
+                "bio": "Keeps check-in under three minutes.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Business Hotel Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 8.9",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Meeting Venue",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Green Building certified",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Everything for a productive stay",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-briefcase",
+                "image": "theme:images/amen-meeting.svg",
+                "title": "Meeting rooms",
+                "description": "Eight rooms for 10 to 300 people, with video conferencing.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-pool.svg",
+                "title": "Rooftop pool",
+                "description": "A heated pool on the 18th floor.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-cup-hot",
+                "image": "theme:images/amen-dining.svg",
+                "title": "All-day diner",
+                "description": "Breakfast from 6 am, dinner till midnight.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-heart-pulse",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Gym & spa",
+                "description": "A 24-hour gym and a spa for tired shoulders.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-building",
+                "image": "theme:images/amen-lobby.svg",
+                "title": "Business centre",
+                "description": "Printing, couriers and quiet workstations.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-moon-stars",
+                "image": "theme:images/amen-city.svg",
+                "title": "Sky bar",
+                "description": "Cocktails on the 18th floor.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-lobby.svg",
+                "caption": "The lobby"
+              },
+              {
+                "image": "theme:images/amen-pool.svg",
+                "caption": "Swimming pool"
+              },
+              {
+                "image": "theme:images/amen-meeting.svg",
+                "caption": "Meeting room"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-city.svg",
+                "caption": "City skyline at dusk"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Travelling for work?",
+            "description": "Book direct for free breakfast, flexible cancellation and the best corporate rates.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+918049001100"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Meetings & events",
+            "subheading": "Meetings that run on time",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Meetings that run on time",
+            "description": "<p>Eight meeting rooms and a 300-seat ballroom with video conferencing, a dedicated event manager and catering from our kitchen.</p>",
+            "image": "theme:images/amen-dining.svg",
+            "image_2": "",
+            "experience_number": "300",
+            "experience_label": "Guests in the ballroom",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your meetings & events",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Conference\nTraining or workshop\nProduct launch\nWedding reception",
+            "select2_label": "Guests",
+            "select2_options": "10–30\n30–100\n100–300",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 80 4900 1100"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "reservations@axisgrand.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: 24 hours",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "24 hours"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 80 4900 1100",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "Do you offer corporate rates?",
+                "answer": "Yes — ask our sales team about company accounts."
+              },
+              {
+                "question": "How far is the airport?",
+                "answer": "About 50 minutes; we offer airport transfers at fixed rates."
+              },
+              {
+                "question": "Is early check-in possible?",
+                "answer": "Subject to availability; guaranteed early check-in can be booked."
+              },
+              {
+                "question": "Is parking available?",
+                "answer": "Free basement parking for in-house guests."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

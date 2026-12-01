@@ -1,0 +1,61 @@
+{
+  "id": "hotel_template_09",
+  "name": "Kayal Houseboats & Resort",
+  "prefix": "kyl",
+  "niche": "houseboat",
+  "seed": 9,
+  "direction": "Calm backwaters: dark navigation, split hero with a stay search, lagoon green and sunset coral on cream, Lora headings, accent-topped classic cards, image tiles and a green band.",
+  "description": "A calm, lush design for houseboats, backwater resorts and lakeside hotels: dark navigation, a split hero with a stay search, stay-type tiles, cards with the rate and a details button, and cruise experiences.",
+  "theme": {
+    "primary": "#1E6B5C",
+    "secondary": "#E8835A",
+    "bg": "#FBF8F0",
+    "text": "#18261F",
+    "heading_font": "lora",
+    "body_font": "open-sans",
+    "radius": "10px",
+    "button_style": "solid"
+  },
+  "variants": {
+    "header": "dark",
+    "hero": "split",
+    "banner": "image",
+    "head": "rule",
+    "card": "top",
+    "listing-card": "classic",
+    "listing_categories": "tiles",
+    "about": "single",
+    "services": "cards",
+    "stats": "band",
+    "process": "timeline",
+    "testimonials": "cards",
+    "cta": "band",
+    "team": "round",
+    "gallery": "masonry",
+    "faq": "split",
+    "logos": "boxed",
+    "opening_hours": "panel",
+    "footer": "columns"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-primary)",
+    "icon": "accent",
+    "track": "-.01em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "rooms_heading": "Houseboats, cottages & villas",
+    "header_button": "Book a cruise",
+    "xp_heading": "Life on the lake"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

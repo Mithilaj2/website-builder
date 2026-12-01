@@ -1,0 +1,64 @@
+{
+  "id": "hotel_template_10",
+  "name": "Glenmist Tea Estate Bungalows",
+  "prefix": "gtb",
+  "niche": "tea",
+  "seed": 10,
+  "direction": "Colonial hill station: info bar header, editorial hero with a suite search, tea green and burgundy on linen, Merriweather headings, hairline photo cards, suite-type cards and a light footer.",
+  "description": "A refined, colonial design for tea-estate bungalows, heritage hill hotels and luxury villas: info bar, an editorial hero with a suite search, bungalow cards, cards with the price on the photo and estate experiences.",
+  "theme": {
+    "primary": "#2F5233",
+    "secondary": "#8C2F39",
+    "bg": "#FAF7F0",
+    "text": "#1F241D",
+    "heading_font": "merriweather",
+    "body_font": "lora",
+    "radius": "4px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "header": "bar",
+    "hero": "editorial",
+    "banner": "solid",
+    "head": "serif",
+    "card": "line",
+    "listing-card": "photo",
+    "listing_categories": "cards",
+    "about": "layered",
+    "services": "rows",
+    "stats": "inline",
+    "process": "line",
+    "testimonials": "featured",
+    "cta": "split",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "center",
+    "logos": "strip",
+    "opening_hours": "panel",
+    "footer": "band"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "light",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-secondary)",
+    "icon": "soft",
+    "heading_weight": 700,
+    "hero_weight": 700,
+    "track": "-.01em",
+    "card": "#FFFFFF",
+    "btn_case": "uppercase",
+    "btn_track": ".08em"
+  },
+  "demo": {
+    "rooms_heading": "Suites & cottages",
+    "header_button": "Reserve a suite",
+    "xp_heading": "Life on a tea estate"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

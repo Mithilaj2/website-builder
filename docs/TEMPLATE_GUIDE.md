@@ -295,6 +295,15 @@ Styling and overrides:
 | Restaurant 09 Skyline Social | `sks` | Dark page, magenta + amber | Sora + Inter | Nightlife rooftop: floating pill navigation, full-bleed hero, tinted dish and cocktail cards. |
 | Restaurant 10 Pind Da Dhaba | `pdd` | Brick + mustard on khaki, light footer | Poppins + DM Sans | Earthy Punjabi: info bar, editorial hero, a menu board with leaders, an hours panel. |
 | Hotel 01 The Lakeview Haveli | `lvh` | Forest green + antique brass on ivory | Cormorant Garamond + Montserrat | Rajasthani arch-topped photo frames everywhere, centred two-row header, diamond ornaments in headings, lake-palace hero with a white stay finder |
+| Hotel 02 Sandbar Beach Resort | `sbr` | Sea teal + coral on sand | Jost + DM Sans | Breezy beach resort: floating pill navigation, full-bleed hero with a stay search, price-on-photo room cards, image room-type tiles. |
+| Hotel 03 Pinecrest Mountain Lodge | `pml` | Pine green + ember orange on cream | Fraunces + Inter | Cosy alpine lodge: dark navigation, colour-panel hero, classic room cards, room-type cards, an hours panel. |
+| Hotel 04 Axis Grand Hotel | `axg` | Dark page, champagne + steel blue | Manrope + Inter | Sleek business hotel: centred masthead, editorial hero, tinted classic cards, image tiles. |
+| Hotel 05 Casa Malabar | `csm` | Indigo + turmeric on lime-washed white | Playfair Display + Lora | Heritage homestay: centred masthead, split hero, hairline photo cards, room-type cards, an hours band. |
+| Hotel 06 Canopy Eco Lodge | `cel` | Moss + cardamom on parchment | DM Serif Display + DM Sans | Earthy eco lodge: info bar, colour-panel hero, shadowed photo cards, image tiles, an hours panel. |
+| Hotel 07 Dune Song Desert Camp | `dsc` | Dark page, saffron + rose | Cormorant Garamond + Jost | Desert nights: floating pill navigation, full-bleed hero with a tent search, photo cards, a saffron band. |
+| Hotel 08 Ganga Nomad Hostel | `gnh` | Electric violet + lime on white | Space Grotesk + Inter | Playful hostel: floating pill navigation, centred hero with a bed search, tinted classic cards, a lime band. |
+| Hotel 09 Kayal Houseboats & Resort | `kyl` | Lagoon green + sunset coral on cream | Lora + Open Sans | Calm backwaters: dark navigation, split hero, accent-topped classic cards, image tiles. |
+| Hotel 10 Glenmist Tea Estate Bungalows | `gtb` | Tea green + burgundy on linen, light footer | Merriweather + Lora | Colonial hill station: info bar, editorial hero with a suite search, hairline photo cards, suite-type cards. |
 | Portfolio 01 Studio Kiln | `skl` | Black + electric blue + acid lime on warm grey paper | Space Grotesk + Inter | Oversized tight headlines, a scrolling ticker of disciplines, hairline rules, two-column project grid with a lime arrow on hover, disciplines as a typographic index, giant email address in the footer, no rounded corners |
 | Services 01 Ledgerline Advisors | `ldg` | Navy + emerald on white with blue-grey and mint bands | Poppins + Open Sans | Split hero with an illustration and a checklist, flat spot illustrations per service, fee and turnaround chips on cards, pricing packages with a highlighted middle plan, numbered step cards |
 | Travel 01 Horizon Trails | `hzt` | Deep ocean + sunset orange on sand | Jost + Plus Jakarta Sans | Generous rounding and pill buttons, centred sunset hero with a capsule trip finder, mosaic destination tiles, duration chips and "From ₹… per person" card footers |
@@ -308,7 +317,7 @@ Styling and overrides:
 | Travel 09 Island Hop Holidays | `ihp` | Turquoise + sunshine on sand | Jost + Plus Jakarta Sans | Sunny and breezy: floating pill navigation, split hero with a holiday search, island cards, a turquoise band. |
 | Travel 10 Campus Trails | `cpt` | Royal blue + school-bus yellow, light footer | Plus Jakarta Sans + Inter | Bright and trustworthy: info bar, colour-panel hero with a tour search, theme cards, cards with the price per student. |
 
-Business, Education, Hospital, E-commerce, Real Estate, Travel and Restaurant 02–10 were generated with the template factory (below); each changes the hero, header, card style, palette and heading typeface.
+Business, Education, Hospital, E-commerce, Real Estate, Travel, Restaurant and Hotel 02–10 were generated with the template factory (below); each changes the hero, header, card style, palette and heading typeface.
 
 ## Template factory (templates 02–10)
 

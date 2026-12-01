@@ -1,0 +1,63 @@
+{
+  "id": "hotel_template_06",
+  "name": "Canopy Eco Lodge",
+  "prefix": "cel",
+  "niche": "eco",
+  "seed": 6,
+  "direction": "Earthy eco lodge: info bar header, colour-panel hero with a stay search, moss and cardamom on parchment, DM Serif headings, shadowed photo cards, image tiles and an hours panel.",
+  "description": "An earthy, natural design for eco lodges, plantation stays, treehouses and nature resorts: info bar, a colour-panel hero with a stay search, stay-type tiles, cards with the price on the photo and nature experiences.",
+  "theme": {
+    "primary": "#3F5E3A",
+    "secondary": "#B8863B",
+    "bg": "#F7F4EA",
+    "text": "#20261C",
+    "heading_font": "dm-serif-display",
+    "body_font": "dm-sans",
+    "radius": "16px",
+    "button_style": "pill"
+  },
+  "variants": {
+    "header": "bar",
+    "hero": "panel",
+    "banner": "image",
+    "head": "serif",
+    "card": "shadow",
+    "listing-card": "photo",
+    "listing_categories": "tiles",
+    "about": "grid",
+    "services": "cards",
+    "stats": "cards",
+    "process": "timeline",
+    "testimonials": "cards",
+    "cta": "box",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "opening_hours": "panel",
+    "footer": "band"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-primary)",
+    "icon": "soft",
+    "icon_radius": "50%",
+    "heading_weight": 400,
+    "hero_weight": 400,
+    "track": "0",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "rooms_heading": "Treehouses, cottages & tents",
+    "header_button": "Book a stay",
+    "xp_heading": "Life on the plantation"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

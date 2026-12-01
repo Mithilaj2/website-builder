@@ -1,0 +1,67 @@
+{
+  "id": "hotel_template_04",
+  "name": "Axis Grand Hotel",
+  "prefix": "axg",
+  "niche": "city",
+  "seed": 4,
+  "mood": "dark",
+  "direction": "Sleek business hotel: dark page, centred masthead, editorial hero with a room search, champagne and steel blue on charcoal, Manrope, tinted classic cards, image tiles.",
+  "description": "A sleek, dark design for business hotels, city hotels and serviced apartments: centred masthead, an editorial hero with a room search, room-type tiles, room cards with the rate and a details button, meetings and events.",
+  "theme": {
+    "primary": "#C9A96E",
+    "secondary": "#5B8DB8",
+    "bg": "#0F1115",
+    "text": "#E8E6E1",
+    "heading_font": "manrope",
+    "body_font": "inter",
+    "radius": "8px",
+    "button_style": "solid"
+  },
+  "variants": {
+    "header": "center",
+    "hero": "editorial",
+    "banner": "light",
+    "head": "rule",
+    "card": "tint",
+    "listing-card": "classic",
+    "listing_categories": "tiles",
+    "about": "grid",
+    "services": "cards",
+    "stats": "cards",
+    "process": "cards",
+    "testimonials": "featured",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "opening_hours": "panel",
+    "footer": "centered"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "link": "var(--wb-primary)",
+    "icon": "tint",
+    "heading_weight": 700,
+    "hero_weight": 700,
+    "track": "-.02em",
+    "band": "var(--wb-secondary)",
+    "on_band": "var(--wb-on-secondary)"
+  },
+  "demo": {
+    "rooms_heading": "Rooms, suites & apartments",
+    "header_button": "Book a room",
+    "xp_heading": "Everything for a productive stay",
+    "features_heading": "Built for business travellers"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

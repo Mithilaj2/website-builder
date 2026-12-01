@@ -1,0 +1,1105 @@
+{
+  "settings": {
+    "site": {
+      "name": "Dune Song Desert Camp",
+      "tagline": "Luxury desert camp · Sam sand dunes",
+      "phone": "+91 2992 252 800",
+      "email": "stay@dunesongcamp.example",
+      "address": "Sam Sand Dunes Road\nJaisalmer, Rajasthan 345001",
+      "hours": "Reservations: every day, 9 am – 9 pm",
+      "footer_about": "A luxury tented camp on the Sam dunes outside Jaisalmer, with Swiss tents, camel safaris, folk music and dinners under the stars.",
+      "footer_text": "All rights reserved. Approved by the state tourism department (demo).",
+      "header_button": {
+        "text": "Book a tent",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Dune Song Desert Camp, Jaisalmer: A luxury tented camp on the Sam dunes outside Jaisalmer, with Swiss tents, camel safaris, folk music and dinners under the stars.",
+      "keywords": "luxury desert camp · sam sand dunes, hotel in Jaisalmer, book tents Jaisalmer"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Swiss tents",
+        "slug": "swiss-tents",
+        "description": "Air-cooled tents with private baths.",
+        "image": "theme:images/cat-swiss-tents.svg"
+      },
+      {
+        "name": "Royal tents",
+        "slug": "royal-tents",
+        "description": "Larger tents with a sit-out facing the dunes.",
+        "image": "theme:images/cat-royal-tents.svg"
+      },
+      {
+        "name": "Mud huts",
+        "slug": "mud-huts",
+        "description": "Traditional round huts, cool in the day.",
+        "image": "theme:images/cat-mud-huts.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Swiss Tent",
+        "slug": "swiss-tent",
+        "category": "swiss-tents",
+        "location": "Camp courtyard",
+        "price": 750000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-swiss-tent.svg",
+        "gallery": [
+          "theme:images/room-twin-swiss-tent.svg",
+          "theme:images/amen-desert.svg",
+          "theme:images/amen-bonfire.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 300,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Private bath",
+          "amenities": [
+            "Air cooler",
+            "Private bath",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "An air-cooled Swiss tent with a private bath, in the camp courtyard.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Twin Swiss Tent",
+        "slug": "twin-swiss-tent",
+        "category": "swiss-tents",
+        "location": "Camp courtyard",
+        "price": 750000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-twin-swiss-tent.svg",
+        "gallery": [
+          "theme:images/room-swiss-tent.svg",
+          "theme:images/amen-bonfire.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 300,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Private bath",
+          "amenities": [
+            "Air cooler",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two beds in a Swiss tent — ideal for friends.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Royal Dune Tent",
+        "slug": "royal-dune-tent",
+        "category": "royal-tents",
+        "location": "Dune front",
+        "price": 1250000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-royal-dune-tent.svg",
+        "gallery": [
+          "theme:images/room-family-royal-tent.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-camp.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 450,
+          "view": "Dune view",
+          "breakfast": true,
+          "bathroom": "Private bath with tub",
+          "amenities": [
+            "Private sit-out",
+            "Bathtub",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A larger tent at the edge of the dunes with a private sit-out for sunsets.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Family Royal Tent",
+        "slug": "family-royal-tent",
+        "category": "royal-tents",
+        "location": "Dune front",
+        "price": 1550000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-family-royal-tent.svg",
+        "gallery": [
+          "theme:images/room-royal-dune-tent.svg",
+          "theme:images/amen-camp.svg",
+          "theme:images/amen-palace.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "King bed + sofa bed",
+          "size": 560,
+          "view": "Dune view",
+          "breakfast": true,
+          "bathroom": "Private bath",
+          "amenities": [
+            "Sofa bed",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A royal tent with space for two children.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Mud Hut",
+        "slug": "mud-hut",
+        "category": "mud-huts",
+        "location": "Village corner",
+        "price": 620000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-mud-hut.svg",
+        "gallery": [
+          "theme:images/amen-palace.svg",
+          "theme:images/amen-lawn.svg",
+          "theme:images/amen-desert.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 260,
+          "view": "Garden view",
+          "breakfast": true,
+          "bathroom": "Private bath",
+          "amenities": [
+            "Thatched roof",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A round mud hut with a thatched roof, cool during the day.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Maharaja Tent",
+        "slug": "maharaja-tent",
+        "category": "royal-tents",
+        "location": "Dune front",
+        "price": 2400000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-maharaja-tent.svg",
+        "gallery": [
+          "theme:images/room-royal-dune-tent.svg",
+          "theme:images/amen-lawn.svg",
+          "theme:images/amen-desert.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 800,
+          "view": "Dune view",
+          "breakfast": true,
+          "bathroom": "Private bath with tub",
+          "amenities": [
+            "Lounge",
+            "Private dune dinner",
+            "Butler",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our grandest tent, with a lounge, a private dinner on the dunes and a butler.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Signature"
+      },
+      {
+        "title": "Desert Festival Tent",
+        "slug": "festival-tent",
+        "category": "swiss-tents",
+        "location": "Camp courtyard",
+        "price": 950000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-festival-tent.svg",
+        "gallery": [
+          "theme:images/room-swiss-tent.svg",
+          "theme:images/amen-desert.svg",
+          "theme:images/amen-bonfire.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 300,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Private bath",
+          "amenities": [
+            "Air cooler",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Sold out for the Desert Festival week in February.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Under the desert sky",
+            "heading": "A night in the Thar you will never forget",
+            "subheading": "Luxury Swiss tents with private baths on the Sam dunes — camel safaris at sunset, Rajasthani folk music by the fire and dinner under a sky full of stars.",
+            "image": "theme:images/hero.svg",
+            "background_image": "theme:images/hero.svg",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Camel safari included"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Folk music every evening"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Pick-up from Jaisalmer"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Thirteen seasons on the dunes",
+            "description": "<p>Dune Song began in 2013 with ten tents and a single camel.</p><p>Today it is a 30-tent camp, run by a family from the village next door, with folk musicians from the desert.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "13",
+            "experience_label": "seasons in the Thar",
+            "points": [
+              {
+                "text": "Camel safari included"
+              },
+              {
+                "text": "Folk music every evening"
+              },
+              {
+                "text": "Free pick-up from Jaisalmer"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right tent for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Tents & huts",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All tents & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Nights in the Thar",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-sunset",
+                "image": "theme:images/amen-desert.svg",
+                "title": "Camel safari",
+                "description": "Ride into the dunes for sunset.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Folk evenings",
+                "description": "Manganiyar musicians and Kalbeliya dancers.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Dinner under the stars",
+                "description": "Dal baati, ker sangri and laal maas.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-stars",
+                "image": "theme:images/amen-camp.svg",
+                "title": "Stargazing",
+                "description": "Telescopes and a guide on clear nights.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-bank",
+                "image": "theme:images/amen-palace.svg",
+                "title": "Jaisalmer fort tour",
+                "description": "The golden fort and havelis with a guide.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-heart",
+                "image": "theme:images/amen-lawn.svg",
+                "title": "Desert weddings",
+                "description": "Weddings on the dunes.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "30",
+                "suffix": "",
+                "label": "Tents and huts",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": " km",
+                "label": "From Jaisalmer",
+                "icon": ""
+              },
+              {
+                "number": "13",
+                "suffix": "",
+                "label": "Seasons on the dunes",
+                "icon": ""
+              },
+              {
+                "number": "9.3",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-desert.svg",
+                "caption": "Desert fort and dunes"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-camp.svg",
+                "caption": "Camping under the stars"
+              },
+              {
+                "image": "theme:images/amen-palace.svg",
+                "caption": "Lake palace"
+              },
+              {
+                "image": "theme:images/amen-lawn.svg",
+                "caption": "Wedding lawn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "The folk music by the fire and a sky full of stars — magical.",
+                "name": "Sanjay & Ritu",
+                "role": "Stayed in a Royal Dune Tent",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The Maharaja tent dinner on the dunes was the best night of our honeymoon.",
+                "name": "Aisha Khan",
+                "role": "Stayed in the Maharaja Tent",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Kids loved the camel ride and the dancers.",
+                "name": "The Mehta family",
+                "role": "Stayed in a Family Royal Tent",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Desert Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.3",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Glamping Camp",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Responsible Desert Tourism",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Spend a night in the Thar",
+            "description": "Book direct for pick-up from Jaisalmer, a camel safari and all meals.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See tents & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+912992252800"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A luxury tented camp on the Sam dunes outside Jaisalmer, with Swiss tents, camel safaris, folk music and dinners under the stars.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Thirteen seasons on the dunes",
+            "description": "<p>Dune Song began in 2013 with ten tents and a single camel.</p><p>Today it is a 30-tent camp, run by a family from the village next door, with folk musicians from the desert.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "13",
+            "experience_label": "seasons in the Thar",
+            "points": [
+              {
+                "text": "Camel safari included"
+              },
+              {
+                "text": "Folk music every evening"
+              },
+              {
+                "text": "Free pick-up from Jaisalmer"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-sunset",
+                "title": "Camel safari",
+                "description": "Ride into the dunes for sunset."
+              },
+              {
+                "icon": "bi-fire",
+                "title": "Folk evenings",
+                "description": "Manganiyar musicians and Kalbeliya dancers."
+              },
+              {
+                "icon": "bi-egg-fried",
+                "title": "Dinner under the stars",
+                "description": "Dal baati, ker sangri and laal maas."
+              },
+              {
+                "icon": "bi-stars",
+                "title": "Stargazing",
+                "description": "Telescopes and a guide on clear nights."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Gaje Singh Bhati",
+                "role": "Founder",
+                "bio": "Grew up in a village near the dunes.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Lalita Bhati",
+                "role": "Camp manager",
+                "bio": "Looks after every guest.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Ustad Sadiq Khan",
+                "role": "Musician",
+                "bio": "Leads our Manganiyar evenings.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Chef Ramesh",
+                "role": "Head cook",
+                "bio": "Rajasthani food over coal fires.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Desert Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.3",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Glamping Camp",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Responsible Desert Tourism",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Nights in the Thar",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-sunset",
+                "image": "theme:images/amen-desert.svg",
+                "title": "Camel safari",
+                "description": "Ride into the dunes for sunset.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Folk evenings",
+                "description": "Manganiyar musicians and Kalbeliya dancers.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Dinner under the stars",
+                "description": "Dal baati, ker sangri and laal maas.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-stars",
+                "image": "theme:images/amen-camp.svg",
+                "title": "Stargazing",
+                "description": "Telescopes and a guide on clear nights.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-bank",
+                "image": "theme:images/amen-palace.svg",
+                "title": "Jaisalmer fort tour",
+                "description": "The golden fort and havelis with a guide.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-heart",
+                "image": "theme:images/amen-lawn.svg",
+                "title": "Desert weddings",
+                "description": "Weddings on the dunes.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-desert.svg",
+                "caption": "Desert fort and dunes"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-camp.svg",
+                "caption": "Camping under the stars"
+              },
+              {
+                "image": "theme:images/amen-palace.svg",
+                "caption": "Lake palace"
+              },
+              {
+                "image": "theme:images/amen-lawn.svg",
+                "caption": "Wedding lawn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Spend a night in the Thar",
+            "description": "Book direct for pick-up from Jaisalmer, a camel safari and all meals.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See tents & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+912992252800"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Desert celebrations",
+            "subheading": "Celebrate under the stars",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Celebrate under the stars",
+            "description": "<p>Weddings, sangeets and anniversaries on the dunes, with folk music, camel processions and dinner under the stars.</p>",
+            "image": "theme:images/amen-lawn.svg",
+            "image_2": "",
+            "experience_number": "200",
+            "experience_label": "Guests on the dunes",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your desert celebrations",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nSangeet\nAnniversary\nCompany retreat",
+            "select2_label": "Guests",
+            "select2_options": "10–50\n50–100\n100–200",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 2992 252 800"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@dunesongcamp.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 9 am – 9 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 9 am – 9 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 2992 252 800",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "When is the camp open?",
+                "answer": "From October to March; the desert is too hot in summer."
+              },
+              {
+                "question": "Are meals included?",
+                "answer": "Yes, dinner and breakfast are included with every tent."
+              },
+              {
+                "question": "Is there electricity?",
+                "answer": "Yes — solar and generator backup, with charging points in every tent."
+              },
+              {
+                "question": "Do you pick us up?",
+                "answer": "Free pick-up from Jaisalmer town or railway station."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

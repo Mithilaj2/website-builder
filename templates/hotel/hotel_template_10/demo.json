@@ -1,0 +1,1104 @@
+{
+  "settings": {
+    "site": {
+      "name": "Glenmist Tea Estate Bungalows",
+      "tagline": "Heritage tea-estate bungalows · Darjeeling",
+      "phone": "+91 354 225 4400",
+      "email": "stay@glenmist.example",
+      "address": "Glenmist Tea Estate, Lebong Cart Road\nDarjeeling, West Bengal 734101",
+      "hours": "Reservations: every day, 9 am – 7 pm",
+      "footer_about": "Colonial planters’ bungalows on a working tea estate in Darjeeling, with views of Kanchenjunga, tea tastings and estate walks.",
+      "footer_text": "All rights reserved. Approved heritage stay (demo).",
+      "header_button": {
+        "text": "Reserve a suite",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Glenmist Tea Estate Bungalows, Darjeeling: Colonial planters’ bungalows on a working tea estate in Darjeeling, with views of Kanchenjunga, tea tastings and estate walks.",
+      "keywords": "heritage tea-estate bungalows · darjeeling, hotel in Darjeeling, book suites Darjeeling"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Manager’s Bungalow",
+        "slug": "managers-bungalow",
+        "description": "The 1882 bungalow with four suites.",
+        "image": "theme:images/cat-managers-bungalow.svg"
+      },
+      {
+        "name": "Assistant’s Bungalow",
+        "slug": "assistants-bungalow",
+        "description": "A cosy bungalow with three suites.",
+        "image": "theme:images/cat-assistants-bungalow.svg"
+      },
+      {
+        "name": "Garden Cottages",
+        "slug": "cottages",
+        "description": "Cottages among the tea bushes.",
+        "image": "theme:images/cat-cottages.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Kanchenjunga Suite",
+        "slug": "kanchenjunga-suite",
+        "category": "managers-bungalow",
+        "location": "Manager’s Bungalow",
+        "price": 1850000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-kanchenjunga-suite.svg",
+        "gallery": [
+          "theme:images/room-planters-suite.svg",
+          "theme:images/amen-tea.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 600,
+          "view": "Kanchenjunga view",
+          "breakfast": true,
+          "bathroom": "Clawfoot bathtub",
+          "amenities": [
+            "Fireplace",
+            "Bay window",
+            "Butler service",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A suite with a bay window facing Kanchenjunga, a fireplace and a clawfoot bath.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Planter’s Suite",
+        "slug": "planters-suite",
+        "category": "managers-bungalow",
+        "location": "Manager’s Bungalow",
+        "price": 1550000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-planters-suite.svg",
+        "gallery": [
+          "theme:images/room-kanchenjunga-suite.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-mountains.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 520,
+          "view": "Tea garden view",
+          "breakfast": true,
+          "bathroom": "Bathtub",
+          "amenities": [
+            "Four-poster bed",
+            "Veranda",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Teak floors, a four-poster bed and a veranda over the tea garden.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Twin Heritage Suite",
+        "slug": "twin-heritage-suite",
+        "category": "managers-bungalow",
+        "location": "Manager’s Bungalow",
+        "price": 1450000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-twin-heritage-suite.svg",
+        "gallery": [
+          "theme:images/room-kanchenjunga-suite.svg",
+          "theme:images/amen-mountains.svg",
+          "theme:images/amen-bonfire.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 480,
+          "view": "Valley view",
+          "breakfast": true,
+          "bathroom": "Bathtub",
+          "amenities": [
+            "Fireplace",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two beds, a fireplace and a view down the valley.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Assistant’s Suite",
+        "slug": "assistants-suite",
+        "category": "assistants-bungalow",
+        "location": "Assistant’s Bungalow",
+        "price": 1250000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-assistants-suite.svg",
+        "gallery": [
+          "theme:images/room-family-bungalow-suite.svg",
+          "theme:images/amen-bonfire.svg",
+          "theme:images/amen-garden.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 420,
+          "view": "Tea garden view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Sun room",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A cosy suite in the smaller bungalow, with a sun room.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Family Bungalow Suite",
+        "slug": "family-bungalow-suite",
+        "category": "assistants-bungalow",
+        "location": "Assistant’s Bungalow",
+        "price": 2150000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-family-bungalow-suite.svg",
+        "gallery": [
+          "theme:images/room-assistants-suite.svg",
+          "theme:images/amen-garden.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "King bed + sofa bed",
+          "size": 780,
+          "view": "Kanchenjunga view",
+          "breakfast": true,
+          "bathroom": "Two bathrooms",
+          "amenities": [
+            "Two bedrooms",
+            "Fireplace",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two bedrooms and a sitting room with a fireplace — perfect for families.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Tea Garden Cottage",
+        "slug": "tea-garden-cottage",
+        "category": "cottages",
+        "location": "Tea garden",
+        "price": 1050000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-tea-garden-cottage.svg",
+        "gallery": [
+          "theme:images/room-first-flush-cottage.svg",
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-tea.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 360,
+          "view": "Tea garden view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Private sit-out",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A cottage among the tea bushes with a private sit-out.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "First-flush Cottage",
+        "slug": "first-flush-cottage",
+        "category": "cottages",
+        "location": "Tea garden",
+        "price": 1150000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-first-flush-cottage.svg",
+        "gallery": [
+          "theme:images/room-tea-garden-cottage.svg",
+          "theme:images/amen-tea.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 380,
+          "view": "Kanchenjunga view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Sit-out",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Fully booked for the first-flush season in March.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "A working tea estate since 1882",
+            "heading": "Tea, mist and Kanchenjunga",
+            "subheading": "Stay in restored planters’ bungalows on a working tea estate — with butlers, fireplaces, tea tastings in the factory and the sunrise over Kanchenjunga.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Views of Kanchenjunga"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Tea tasting included"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "All meals with the stay"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A working tea estate since 1882",
+            "description": "<p>Glenmist has grown Darjeeling tea since 1882. In 2011 the Pradhan family restored the planters’ bungalows for guests.</p><p>Today you can stay where the planters lived, and taste tea where it is made.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "15",
+            "experience_label": "years of hosting",
+            "points": [
+              {
+                "text": "Views of Kanchenjunga"
+              },
+              {
+                "text": "Tea tasting included"
+              },
+              {
+                "text": "All meals with the stay"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right suite for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Suites & cottages",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All suites & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Life on a tea estate",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "image": "theme:images/amen-tea.svg",
+                "title": "Tea tasting",
+                "description": "First, second and autumn flush in the factory.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Planter’s dinners",
+                "description": "Anglo-Indian dinners by the fireplace.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sunrise",
+                "image": "theme:images/amen-mountains.svg",
+                "title": "Sunrise at Tiger Hill",
+                "description": "Sunrise over Kanchenjunga, with breakfast.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Fireside evenings",
+                "description": "Stories of the estate by the fire.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower2",
+                "image": "theme:images/amen-garden.svg",
+                "title": "Estate walks",
+                "description": "Pluckers, the factory and the forest.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Tea spa",
+                "description": "Green-tea scrubs and massages.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "144",
+                "suffix": "",
+                "label": "Years of tea",
+                "icon": ""
+              },
+              {
+                "number": "8",
+                "suffix": "",
+                "label": "Suites and cottages",
+                "icon": ""
+              },
+              {
+                "number": "600",
+                "suffix": " acres",
+                "label": "Tea estate",
+                "icon": ""
+              },
+              {
+                "number": "9.6",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-tea.svg",
+                "caption": "Tea gardens"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-mountains.svg",
+                "caption": "Snow peaks and pine valley"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-garden.svg",
+                "caption": "The gardens"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Opening the curtains to Kanchenjunga at sunrise — nothing compares.",
+                "name": "Ritika & Sameer",
+                "role": "Kanchenjunga Suite",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The tea tasting in the factory taught us more than any book.",
+                "name": "James & Helen Clarke",
+                "role": "Planter’s Suite",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Butlers, fireplaces and the best Darjeeling tea — a step back in time.",
+                "name": "Anjali Bose",
+                "role": "Family Bungalow Suite",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Heritage Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.6",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Tea Experience",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Fair Tea Partner",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "A stay on a tea estate",
+            "description": "Book direct for all meals, a tea tasting and a sunrise trip to Tiger Hill.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See suites & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+913542254400"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "Colonial planters’ bungalows on a working tea estate in Darjeeling, with views of Kanchenjunga, tea tastings and estate walks.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A working tea estate since 1882",
+            "description": "<p>Glenmist has grown Darjeeling tea since 1882. In 2011 the Pradhan family restored the planters’ bungalows for guests.</p><p>Today you can stay where the planters lived, and taste tea where it is made.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "15",
+            "experience_label": "years of hosting",
+            "points": [
+              {
+                "text": "Views of Kanchenjunga"
+              },
+              {
+                "text": "Tea tasting included"
+              },
+              {
+                "text": "All meals with the stay"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "title": "Tea tasting",
+                "description": "First, second and autumn flush in the factory."
+              },
+              {
+                "icon": "bi-egg-fried",
+                "title": "Planter’s dinners",
+                "description": "Anglo-Indian dinners by the fireplace."
+              },
+              {
+                "icon": "bi-sunrise",
+                "title": "Sunrise at Tiger Hill",
+                "description": "Sunrise over Kanchenjunga, with breakfast."
+              },
+              {
+                "icon": "bi-fire",
+                "title": "Fireside evenings",
+                "description": "Stories of the estate by the fire."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Rajiv & Sunita Pradhan",
+                "role": "Owners",
+                "bio": "Third-generation tea planters.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Pasang Sherpa",
+                "role": "Estate manager",
+                "bio": "Runs the factory and the tastings.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Bimal",
+                "role": "Head butler",
+                "bio": "Thirty years in the bungalow.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Chef Roshni",
+                "role": "Head cook",
+                "bio": "Anglo-Indian and Nepali food.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Heritage Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.6",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Tea Experience",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Fair Tea Partner",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Life on a tea estate",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "image": "theme:images/amen-tea.svg",
+                "title": "Tea tasting",
+                "description": "First, second and autumn flush in the factory.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Planter’s dinners",
+                "description": "Anglo-Indian dinners by the fireplace.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sunrise",
+                "image": "theme:images/amen-mountains.svg",
+                "title": "Sunrise at Tiger Hill",
+                "description": "Sunrise over Kanchenjunga, with breakfast.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Fireside evenings",
+                "description": "Stories of the estate by the fire.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower2",
+                "image": "theme:images/amen-garden.svg",
+                "title": "Estate walks",
+                "description": "Pluckers, the factory and the forest.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Tea spa",
+                "description": "Green-tea scrubs and massages.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-tea.svg",
+                "caption": "Tea gardens"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-mountains.svg",
+                "caption": "Snow peaks and pine valley"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-garden.svg",
+                "caption": "The gardens"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "A stay on a tea estate",
+            "description": "Book direct for all meals, a tea tasting and a sunrise trip to Tiger Hill.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See suites & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+913542254400"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Estate celebrations",
+            "subheading": "Celebrate among the tea",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Celebrate among the tea",
+            "description": "<p>Intimate weddings, anniversaries and family gatherings on the bungalow lawn, with Kanchenjunga as your backdrop.</p>",
+            "image": "theme:images/amen-dining.svg",
+            "image_2": "",
+            "experience_number": "60",
+            "experience_label": "Guests on the lawn",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your estate celebrations",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nAnniversary\nFamily gathering\nCompany retreat",
+            "select2_label": "Guests",
+            "select2_options": "10–20\n20–40\n40–60",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 354 225 4400"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@glenmist.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 9 am – 7 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 9 am – 7 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 354 225 4400",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "How do we get to the estate?",
+                "answer": "It is 90 minutes from Bagdogra airport; we arrange cars on request."
+              },
+              {
+                "question": "Are meals included?",
+                "answer": "Yes — all meals and afternoon tea are included."
+              },
+              {
+                "question": "When is the best time to visit?",
+                "answer": "March to May for first flush and October to December for clear mountain views."
+              },
+              {
+                "question": "Is the estate suitable for children?",
+                "answer": "Yes — the Family Bungalow Suite has two bedrooms."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}
