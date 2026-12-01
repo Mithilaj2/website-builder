@@ -1,0 +1,215 @@
+{
+  "id": "portfolio_template_07",
+  "name": "Monsoon Reel Films",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "description": "A cinematic, dark design for film production companies, videographers and studios: a full-bleed film-still hero, films shown as tall tiles with the title on the still, formats as image tiles, crew and process, and a brief form on every film.",
+  "libraries": [
+    "bootstrap",
+    "bootstrap-icons"
+  ],
+  "features": [
+    "contact"
+  ],
+  "optional_features": [
+    "payments"
+  ],
+  "theme": {
+    "defaults": {
+      "primary": "#E8B04B",
+      "secondary": "#D1495B",
+      "bg": "#0E0F12",
+      "text": "#ECE8E1",
+      "heading_font": "space-grotesk",
+      "body_font": "inter",
+      "radius": "6px",
+      "button_style": "sharp",
+      "header_style": "sticky",
+      "footer_style": "dark"
+    },
+    "header_styles": {
+      "sticky": "Sticky",
+      "static": "Scrolls with the page"
+    },
+    "footer_styles": {
+      "dark": "Dark",
+      "light": "Light"
+    }
+  },
+  "section_types": [
+    "hero",
+    "page_banner",
+    "about",
+    "services",
+    "features",
+    "stats",
+    "testimonials",
+    "gallery",
+    "team",
+    "faq",
+    "cta",
+    "contact",
+    "logos",
+    "rich_text",
+    "process",
+    "listings",
+    "listing_categories"
+  ],
+  "page_types": {
+    "home": {
+      "default_sections": [
+        "hero",
+        "listings",
+        "listing_categories",
+        "about",
+        "services",
+        "stats",
+        "testimonials",
+        "logos",
+        "cta"
+      ]
+    },
+    "about": {
+      "default_sections": [
+        "page_banner",
+        "about",
+        "stats",
+        "team",
+        "process"
+      ]
+    },
+    "services": {
+      "default_sections": [
+        "page_banner",
+        "services",
+        "listing_categories",
+        "faq",
+        "cta"
+      ]
+    },
+    "contact": {
+      "default_sections": [
+        "page_banner",
+        "contact"
+      ]
+    },
+    "legal": {
+      "default_sections": [
+        "page_banner",
+        "rich_text"
+      ]
+    },
+    "generic": {
+      "default_sections": [
+        "page_banner",
+        "rich_text",
+        "cta"
+      ]
+    }
+  },
+  "default_pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "type": "home",
+      "is_home": true
+    },
+    {
+      "title": "About",
+      "slug": "about",
+      "type": "about"
+    },
+    {
+      "title": "Services",
+      "slug": "services",
+      "type": "services"
+    },
+    {
+      "title": "Contact",
+      "slug": "contact",
+      "type": "contact"
+    },
+    {
+      "title": "Privacy Policy",
+      "slug": "privacy-policy",
+      "type": "legal",
+      "in_menu": false,
+      "in_footer": true
+    }
+  ],
+  "listings": {
+    "path": "work",
+    "singular": "Film",
+    "plural": "Films",
+    "menu_label": "Work",
+    "icon": "bi-grid-1x2",
+    "category_label": "Format",
+    "location_label": "Client",
+    "location_filter": false,
+    "price_label": "Budget",
+    "price_format": "none",
+    "closed_label": "Archived",
+    "attributes": [
+      {
+        "key": "year",
+        "label": "Year",
+        "type": "text",
+        "card": true,
+        "icon": "bi-calendar3"
+      },
+      {
+        "key": "length",
+        "label": "Length",
+        "type": "select",
+        "options": [
+          "Under 1 minute",
+          "1–3 minutes",
+          "3–10 minutes",
+          "Long form"
+        ],
+        "filter": true,
+        "card": true,
+        "icon": "bi-tag"
+      },
+      {
+        "key": "duration",
+        "label": "Shoot",
+        "type": "text",
+        "icon": "bi-hourglass-split"
+      },
+      {
+        "key": "team",
+        "label": "Crew",
+        "type": "text",
+        "icon": "bi-people"
+      },
+      {
+        "key": "services",
+        "label": "What we did",
+        "type": "list",
+        "icon": "bi-check2"
+      },
+      {
+        "key": "results",
+        "label": "Results",
+        "type": "list",
+        "icon": "bi-stars"
+      }
+    ],
+    "enquiry": {
+      "heading": "Make a film like this",
+      "button": "Send the brief",
+      "date_label": "Release date",
+      "select_label": "Budget",
+      "select_options": [
+        "Under ₹3 lakh",
+        "₹3–10 lakh",
+        "₹10–25 lakh",
+        "₹25 lakh or more",
+        "Not sure yet"
+      ],
+      "message_label": "What is the film about, who is it for and where will it be shown?",
+      "success": "Thank you! Our producer will call you within a day to talk through the brief."
+    }
+  }
+}

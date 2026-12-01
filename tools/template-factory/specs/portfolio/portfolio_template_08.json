@@ -1,0 +1,63 @@
+{
+  "id": "portfolio_template_08",
+  "name": "Brightside Brand Co.",
+  "prefix": "bbc",
+  "niche": "brand",
+  "seed": 8,
+  "direction": "Bold brand agency: dark navigation, editorial hero, cobalt and sunflower on white, Montserrat, projects as image cards with captions, discipline tiles and a sunflower band.",
+  "description": "A bold, confident design for branding, packaging and advertising agencies: an editorial hero, projects as image cards with discipline, industry and year, measurable results on every case study, client logos and a strategy-led process.",
+  "theme": {
+    "primary": "#1F3A93",
+    "secondary": "#FFB627",
+    "bg": "#FFFFFF",
+    "text": "#151826",
+    "heading_font": "montserrat",
+    "body_font": "open-sans",
+    "radius": "10px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "solid",
+    "head": "bar",
+    "card": "top",
+    "about": "layered",
+    "services": "rows",
+    "stats": "band",
+    "process": "cards",
+    "testimonials": "cards",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "header": "dark",
+    "hero": "editorial",
+    "listing-card": "work",
+    "listing_categories": "tiles",
+    "footer": "columns"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-primary)",
+    "icon": "solid",
+    "heading_weight": 800,
+    "hero_weight": 800,
+    "track": "-.03em",
+    "band": "var(--wb-secondary)",
+    "on_band": "var(--wb-on-secondary)",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "work_heading": "Brands we have built",
+    "header_button": "Start a project",
+    "services_heading": "Strategy to shelf",
+    "reviews_heading": "Our clients, in their words"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "portfolio_template_10",
+  "name": "Kumbha Ceramics",
+  "prefix": "kmc",
+  "niche": "ceramics",
+  "seed": 10,
+  "direction": "Quiet ceramic studio: info bar header, colour-panel hero, clay and celadon on paper, Lora headings, works as tall image tiles with titles on the photo, collection tiles, light footer.",
+  "description": "A quiet, crafted design for potters, makers and craft studios: a colour-panel hero, works shown as tall image tiles, collections as tiles, studio visits and classes, and a commission form on every piece.",
+  "theme": {
+    "primary": "#8A5A44",
+    "secondary": "#5E8C7A",
+    "bg": "#F6F2EA",
+    "text": "#2B2420",
+    "heading_font": "lora",
+    "body_font": "manrope",
+    "radius": "6px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "serif",
+    "card": "line",
+    "about": "single",
+    "services": "cards",
+    "stats": "inline",
+    "process": "timeline",
+    "testimonials": "featured",
+    "cta": "split",
+    "team": "round",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "bar",
+    "hero": "panel",
+    "listing-card": "overlay",
+    "listing_categories": "tiles",
+    "footer": "band"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "light",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-secondary)",
+    "icon": "soft",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "track": "0",
+    "btn_case": "uppercase",
+    "btn_track": ".1em",
+    "card": "#FFFFFF",
+    "band": "var(--wb-secondary)",
+    "on_band": "var(--wb-on-secondary)"
+  },
+  "demo": {
+    "work_heading": "From the studio",
+    "header_button": "Commission a set",
+    "services_heading": "What we make",
+    "reviews_heading": "From our tables"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}

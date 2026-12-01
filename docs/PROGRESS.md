@@ -9,7 +9,80 @@
 | 4 Generated site CMS | ✅ Complete | PR #4 | See below. Blog and listing modules arrive with the templates that need them (Phase 7); payment keys screen with Phase 5 |
 | 5 Payment integration | ✅ Built (PR #5) · ⏳ sandbox verification | All 5 gateways built and tested against a local gateway emulator. Each gateway is marked **Verified** only after a real sandbox payment on cPanel (checklist below) |
 | 6 Export & deployment | ✅ Complete, awaiting review | See below. Final check on a real second cPanel account to be run by Channel Softech |
-| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); Restaurant done (PR #18, awaiting review); **Hotel done** (awaiting review); next: the remaining 2 categories (Portfolio, Services) |
+| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); Restaurant done (PR #18, awaiting review); Hotel done (PR #19, awaiting review); **Portfolio done** (awaiting review); next: the last category (Services) |
+
+## Phase 7c, Portfolio: templates 02–10
+
+### Delivered
+- **Two new project cards for the factory**, chosen per template:
+  - `work`: a large image with category, year and client set underneath, and an arrow that appears on hover
+  - `overlay`: a tall image with the title, facts and client over a dark fade
+
+  Neither shows a price. Both are used on the home page, the project index, category pages and the "similar projects" row.
+- **Hero without a search.** A category can now turn off the hero search panel (`HERO_SEARCH = False` in its demo module). Portfolio heroes lead with two buttons instead: see the work, and get in touch.
+- **Original artwork.** New drawings for creative work:
+  - app and website mockups, user flows and design-system sheets
+  - code editors
+  - posters, picture books and murals
+  - packaging (boxes, jars, bags, bottles, cups) and brand boards
+  - film stills
+  - ceramics
+  - architectural floor plans
+
+  Photographs, buildings and interiors reuse the Travel, Real Estate and Hotel drawings. Every project has a cover and two detail images.
+- **Demo practices for nine niches.** Each has:
+  - eight projects (six featured, one archived) in four categories, with year, a filterable field, timeline, team, scope and outcomes
+  - services, process, team, stats, client logos, reviews and FAQ
+  - a brief or date-check form on every project
+- **Nine new Portfolio templates:**
+
+| # | Template | Prefix | Demo practice | Hero / header / project card | Look |
+|---|---|---|---|---|---|
+| 02 | Kesar Frames | `kfr` | Wedding & portrait photography, Jaipur | full-bleed photograph / floating pill / overlay | Deep rose + saffron on ivory, Cormorant Garamond |
+| 03 | Laterite Architects | `ltr` | Architecture practice, Goa | editorial / centred masthead / work | Laterite red + slate on stone, Manrope |
+| 04 | Mitti & Moss Interiors | `mmi` | Interior design studio, Pune | split / info bar / work | Moss + clay on linen, Fraunces |
+| 05 | Neha Rao Design | `nrd` | Independent product designer, Bengaluru | centred spread / floating pill / work | Cobalt + coral on white, Plus Jakarta Sans |
+| 06 | Tara Joseph Illustration | `tji` | Illustrator & muralist, Kochi | colour panel / floating pill / overlay | Tomato + teal on cream, Poppins |
+| 07 | Monsoon Reel Films | `mrf` | Film production, Mumbai | full-bleed film still / centred masthead / overlay | **Dark**, amber + crimson, Space Grotesk |
+| 08 | Brightside Brand Co. | `bbc` | Branding & packaging agency, Ahmedabad | editorial / dark bar / work | Cobalt + sunflower on white, Montserrat |
+| 09 | Byteforge Studio | `byf` | Web & app development, Hyderabad | split / floating pill / work | **Dark**, sky blue + lime, Sora |
+| 10 | Kumbha Ceramics | `kmc` | Studio pottery, Puducherry | colour panel / info bar / overlay | Clay + celadon on paper, Lora, light footer |
+
+- Every template has Home, the project index with one page per project, About (team and process), Services (categories and FAQ), Contact and Privacy.
+- All studios, people, clients and awards are invented.
+- No runtime changes of its own; runtime 1.7.1.
+
+### Tests
+`tests/phase7c_portfolio_test.php` runs **225 end-to-end checks**.
+
+- **Template files:** the same checks as the other listing categories, plus:
+  - every project has a cover and two existing detail images
+  - no prices anywhere
+  - no hero search panel
+
+  Prefixes are compared against all 82 existing templates.
+- **Each of the nine websites:**
+  - variants, hero copy and the two hero buttons
+  - the menu with categories
+  - four categories and six featured projects in the template's card, with category, year, the filterable field and client, and no price
+  - about, services, contact and privacy pages, and the 404 page
+  - the project index with category, field and text filters
+  - the archived project
+  - a project page (gallery, facts, scope, outcomes, no price, similar projects)
+  - a brief stored against the project
+  - a contact enquiry
+- **Export:** a full export of one website.
+
+| Server | 7c Portfolio | 7c Hotel | 7c Restaurant | 7c Travel | 7c Real Estate | 7c E-commerce | 7c Hospital | 7c Education | 7c Business | 7b-3 | 7b-2 | 7b-1 | Shop | 7a | Phase 1 | Phase 2 | Phase 3 | Phase 4 | Phase 5 | Phase 6 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PHP dev server | 225/225 | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| Apache (cPanel-style subfolder) | 225/225 | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+
+All template PHP passes the PHP 8.1 syntax check. Desktop and phone screenshots of the home, project index, project, about, services and contact pages of the nine websites show no horizontal scrolling and no script errors.
+
+### Fixed during this phase
+- **Too many featured projects:** one demo had seven featured projects for a six-card section; it now has six.
+- **No similar projects:** the first project in one demo was alone in its category, so its page had no "similar projects" row; the demo now has two projects in that category.
 
 ## Phase 7c, Hotel: templates 02–10
 
@@ -1157,6 +1230,12 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-01 (Phase 7c, Portfolio)
+Portfolio templates 02–10; work and overlay project cards, a hero without a search, drawings for creative work, nine demo practices; 225-check test; full regression on dev and Apache.
+
+### 2026-12-01 (Runtime 1.7.1)
+Demo events stay upcoming on new websites (Restaurant and Education).
 
 ### 2026-12-01 (Phase 7c, Hotel)
 Hotel templates 02–10; stay search with guests and nightly budgets, room interiors and amenity drawings, nine demo properties; 243-check test; full regression on dev and Apache.

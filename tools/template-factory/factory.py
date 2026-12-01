@@ -140,6 +140,8 @@ def build(spec_path):
                 continue
             base = parts[0] + '.php'
         write(dest, 'partials/' + base, fill(read(f), spec))
+    if not getattr(demo_mod, 'HERO_SEARCH', True):
+        write(dest, 'partials/listing-search.php', '<?php\n/* This template shows no search panel in the hero; visitors browse from the menu instead. */\n')
     for t in section_types:
         comp = VARIANT_SECTIONS.get(t)
         src = os.path.join(LIB, f'sections/{t}.{v[comp]}.php') if comp else os.path.join(LIB, f'sections/{t}.php')

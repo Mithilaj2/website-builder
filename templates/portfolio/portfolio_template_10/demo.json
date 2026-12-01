@@ -1,0 +1,893 @@
+{
+  "settings": {
+    "site": {
+      "name": "Kumbha Ceramics",
+      "tagline": "Studio pottery, Puducherry",
+      "phone": "+91 413 222 9045",
+      "email": "studio@kumbha.example",
+      "address": "9 Rue Dumas\nWhite Town, Puducherry 605001",
+      "hours": "Studio open Thu–Sun, 11 am – 6 pm",
+      "footer_about": "Handmade stoneware and porcelain for homes, restaurants and galleries.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Commission a set",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "linkedin": "https://www.linkedin.com/"
+      }
+    },
+    "seo": {
+      "description": "Kumbha Ceramics, Puducherry: Handmade stoneware and porcelain for homes, restaurants and galleries.",
+      "keywords": "studio pottery, puducherry, portfolio, Puducherry"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Tableware",
+        "slug": "tableware",
+        "description": "Plates, bowls and cups for daily use.",
+        "image": "theme:images/cat-tableware.svg"
+      },
+      {
+        "name": "Vases & vessels",
+        "slug": "vessels",
+        "description": "Pots for flowers, light and quiet corners.",
+        "image": "theme:images/cat-vessels.svg"
+      },
+      {
+        "name": "Sculpture",
+        "slug": "sculpture",
+        "description": "One-off pieces for galleries.",
+        "image": "theme:images/cat-sculpture.svg"
+      },
+      {
+        "name": "Restaurant commissions",
+        "slug": "commissions",
+        "description": "Sets made for a chef’s menu.",
+        "image": "theme:images/cat-commissions.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Monsoon tableware",
+        "slug": "monsoon-tableware",
+        "category": "tableware",
+        "location": "Studio collection",
+        "price": null,
+        "image": "theme:images/work-monsoon-tableware.svg",
+        "gallery": [
+          "theme:images/work-monsoon-tableware-2.svg",
+          "theme:images/work-monsoon-tableware-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "glaze": "Celadon",
+          "duration": "24 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Dinner plates",
+            "Bowls",
+            "Cups",
+            "Serving platter"
+          ],
+          "results": [
+            "Dishwasher safe",
+            "Each piece unique",
+            "Restocked every two months"
+          ]
+        },
+        "short_description": "A sea-green celadon dinner set inspired by rain on the Bay of Bengal.",
+        "description": "<p>Thrown on the wheel and glazed in celadon that pools green in every hollow.</p><h3>In the making</h3><p>Every piece is slightly different, as rain is.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "New"
+      },
+      {
+        "title": "Lantern vessels",
+        "slug": "lantern-vessels",
+        "category": "vessels",
+        "location": "Studio collection",
+        "price": null,
+        "image": "theme:images/work-lantern-vessels.svg",
+        "gallery": [
+          "theme:images/work-lantern-vessels-2.svg",
+          "theme:images/work-lantern-vessels-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "glaze": "Matte white",
+          "duration": "9 pieces",
+          "team": "Porcelain",
+          "services": [
+            "Three vessel sizes",
+            "Pierced patterns",
+            "Tea-light inserts"
+          ],
+          "results": [
+            "Light passes through the porcelain",
+            "Shown at a design fair"
+          ]
+        },
+        "short_description": "Thin porcelain vessels pierced with patterns that glow at night.",
+        "description": "<p>Thrown thin enough to let light through, then pierced by hand with patterns taken from temple jalis.</p><h3>In the making</h3><p>Each lantern takes two days to pierce.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Tide — a gallery series",
+        "slug": "tide-series",
+        "category": "sculpture",
+        "location": "Gallery Mar",
+        "price": null,
+        "image": "theme:images/work-tide-series.svg",
+        "gallery": [
+          "theme:images/work-tide-series-2.svg",
+          "theme:images/work-tide-series-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "glaze": "Wood ash",
+          "duration": "7 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Seven sculptural forms",
+            "Wood-fired"
+          ],
+          "results": [
+            "Solo show at a Chennai gallery",
+            "Two pieces in a private collection"
+          ]
+        },
+        "short_description": "Seven tall forms shaped by the shoreline and fired in a wood kiln.",
+        "description": "<p>The forms are built from coils and shaped by hand, then fired for three days in our wood kiln.</p><h3>In the making</h3><p>The ash settles where the flame passes, leaving each piece marked by the fire.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Kaadu restaurant — tasting menu set",
+        "slug": "kaadu-set",
+        "category": "commissions",
+        "location": "Kaadu Restaurant",
+        "price": null,
+        "image": "theme:images/work-kaadu-set.svg",
+        "gallery": [
+          "theme:images/work-kaadu-set-2.svg",
+          "theme:images/work-kaadu-set-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "glaze": "Raw clay",
+          "duration": "180 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Plates for 12 courses",
+            "Bowls and spoons",
+            "Sharing platters"
+          ],
+          "results": [
+            "Made for a 12-course menu",
+            "Photographed in a food magazine"
+          ]
+        },
+        "short_description": "A 180-piece set made for a forest-to-table tasting menu.",
+        "description": "<p>We worked with the chef for four months, shaping one plate for each course.</p><h3>In the making</h3><p>The raw clay finish echoes the forest floor.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Everyday mugs",
+        "slug": "everyday-mugs",
+        "category": "tableware",
+        "location": "Studio collection",
+        "price": null,
+        "image": "theme:images/work-everyday-mugs.svg",
+        "gallery": [
+          "theme:images/work-everyday-mugs-2.svg",
+          "theme:images/work-everyday-mugs-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "glaze": "Tenmoku",
+          "duration": "30 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Mugs in two sizes",
+            "Comfortable handles"
+          ],
+          "results": [
+            "Our most popular piece",
+            "Restocked monthly"
+          ]
+        },
+        "short_description": "Deep brown tenmoku mugs made for long mornings.",
+        "description": "<p>Handles pulled by hand and shaped to fit a thumb.</p><h3>In the making</h3><p>Restocked in the studio every month.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Bloom vases for a hotel",
+        "slug": "bloom-vases",
+        "category": "vessels",
+        "location": "Villa Shanti Hotel",
+        "price": null,
+        "image": "theme:images/work-bloom-vases.svg",
+        "gallery": [
+          "theme:images/work-bloom-vases-2.svg",
+          "theme:images/work-bloom-vases-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "glaze": "Celadon",
+          "duration": "40 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Bud vases for every room",
+            "Large lobby vessels"
+          ],
+          "results": [
+            "One vase in every room",
+            "Lobby vessels 90 cm tall"
+          ]
+        },
+        "short_description": "Bud vases for forty rooms and two tall vessels for the lobby.",
+        "description": "<p>Small vases for every room, each holding a single flower from the hotel garden.</p><h3>In the making</h3><p>The two lobby vessels are the largest pieces we have ever fired.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Salt-fired teaware",
+        "slug": "salt-teaware",
+        "category": "tableware",
+        "location": "Studio collection",
+        "price": null,
+        "image": "theme:images/work-salt-teaware.svg",
+        "gallery": [
+          "theme:images/work-salt-teaware-2.svg",
+          "theme:images/work-salt-teaware-3.svg"
+        ],
+        "attributes": {
+          "year": "2027",
+          "glaze": "Raw clay",
+          "duration": "16 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Teapots",
+            "Cups",
+            "Trays"
+          ],
+          "results": [
+            "First firing planned for early 2027"
+          ]
+        },
+        "short_description": "A new teaware collection, salt-fired for an orange-peel surface.",
+        "description": "<p>Our first salt firing, planned for early 2027.</p><h3>In the making</h3><p>The teapots are being tested now.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Festival bowls 2021",
+        "slug": "festival-bowls-2021",
+        "category": "commissions",
+        "location": "Auroville Arts Festival",
+        "price": null,
+        "image": "theme:images/work-festival-bowls-2021.svg",
+        "gallery": [
+          "theme:images/work-festival-bowls-2021-2.svg",
+          "theme:images/work-festival-bowls-2021-3.svg"
+        ],
+        "attributes": {
+          "year": "2021",
+          "glaze": "Matte white",
+          "duration": "300 pieces",
+          "team": "Stoneware",
+          "services": [
+            "Bowls for a community meal"
+          ],
+          "results": [
+            "Sold out at the festival"
+          ]
+        },
+        "short_description": "Three hundred bowls for a community meal (all sold).",
+        "description": "<p>Three hundred bowls thrown in six weeks for a festival dinner; guests took their bowls home.</p><h3>In the making</h3><p>The collection is sold out.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Handmade in Puducherry",
+            "heading": "Handmade pots for everyday tables",
+            "subheading": "Wheel-thrown stoneware and porcelain, glazed with ash and earth — for homes, restaurants and galleries.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See the collections",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Commission a set",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-asterisk",
+                "text": "Fired in a wood kiln"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Restaurant commissions"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Studio open Thu–Sun"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Selected work",
+            "heading": "From the studio",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All works",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Works by collection",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "Clay, fire and a lot of patience",
+            "description": "<p>Lakshmi opened the studio in 2010 in an old house in White Town.</p><p>Today four of us make tableware, vessels and gallery pieces, and fire a wood kiln three times a year.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "16",
+            "experience_label": "years at the wheel",
+            "points": [
+              {
+                "text": "Wheel-thrown by hand"
+              },
+              {
+                "text": "Lead-free glazes"
+              },
+              {
+                "text": "Wood-fired pieces"
+              }
+            ],
+            "button": {
+              "text": "More about us",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "What we make",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "title": "Tableware",
+                "description": "Plates, bowls and cups thrown on the wheel for daily use.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-flower1",
+                "title": "Vases & vessels",
+                "description": "Pots for flowers, light and quiet corners.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-shop-window",
+                "title": "Restaurant sets",
+                "description": "Tableware made for a chef’s menu.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-gem",
+                "title": "Gallery work",
+                "description": "One-off sculptural pieces.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-people",
+                "title": "Pottery classes",
+                "description": "Weekend wheel classes in the studio.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-gift",
+                "title": "Corporate gifts",
+                "description": "Small runs of mugs and bowls with your story.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "16",
+                "suffix": "",
+                "label": "years at the wheel",
+                "icon": ""
+              },
+              {
+                "number": "12",
+                "suffix": "",
+                "label": "restaurant commissions",
+                "icon": ""
+              },
+              {
+                "number": "4",
+                "suffix": "",
+                "label": "solo shows",
+                "icon": ""
+              },
+              {
+                "number": "1",
+                "suffix": "",
+                "label": "wood kiln",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Kind words",
+            "heading": "From our tables",
+            "description": "",
+            "items": [
+              {
+                "quote": "Guests ask about the plates before they ask about the food.",
+                "name": "Chef Nikhil Rao",
+                "role": "Kaadu Restaurant",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Every guest room has a little vase from Kumbha. People take photos of them.",
+                "name": "Anne Martin",
+                "role": "Owner, Villa Shanti",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "I drink my coffee from their mug every morning. It is the best part of the day.",
+                "name": "Meera Pillai",
+                "role": "Customer, Chennai",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Some of the people we have worked with",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Kaadu Restaurant",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Villa Shanti Hotel",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Gallery Mar",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Auroville Arts Festival",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Coromandel Café",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Would you like something made for you?",
+            "description": "Tell us about your table, your restaurant or your space.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See works",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About",
+            "subheading": "Handmade stoneware and porcelain for homes, restaurants and galleries.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "Clay, fire and a lot of patience",
+            "description": "<p>Lakshmi opened the studio in 2010 in an old house in White Town.</p><p>Today four of us make tableware, vessels and gallery pieces, and fire a wood kiln three times a year.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "16",
+            "experience_label": "years at the wheel",
+            "points": [
+              {
+                "text": "Wheel-thrown by hand"
+              },
+              {
+                "text": "Lead-free glazes"
+              },
+              {
+                "text": "Wood-fired pieces"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "16",
+                "suffix": "",
+                "label": "years at the wheel",
+                "icon": ""
+              },
+              {
+                "number": "12",
+                "suffix": "",
+                "label": "restaurant commissions",
+                "icon": ""
+              },
+              {
+                "number": "4",
+                "suffix": "",
+                "label": "solo shows",
+                "icon": ""
+              },
+              {
+                "number": "1",
+                "suffix": "",
+                "label": "wood kiln",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "The team",
+            "heading": "The people behind the work",
+            "description": "",
+            "members": [
+              {
+                "name": "Lakshmi Iyer",
+                "role": "Potter & founder",
+                "bio": "Trained in Pondicherry and Japan; opened the studio in 2010.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Jean-Marc Dubois",
+                "role": "Kiln master",
+                "bio": "Fires the wood kiln three times a year.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Divya Subramanian",
+                "role": "Potter",
+                "bio": "Makes most of our tableware.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Arun Kumar",
+                "role": "Studio assistant",
+                "bio": "Mixes glazes and packs every order.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How we work",
+            "heading": "From first hello to finished work",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-chat-dots",
+                "title": "Talk",
+                "description": "We discuss sizes, colours and use."
+              },
+              {
+                "icon": "bi-pencil",
+                "title": "Samples",
+                "description": "Test pieces in two or three glazes."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Making",
+                "description": "Thrown, trimmed, dried and fired twice."
+              },
+              {
+                "icon": "bi-check2-circle",
+                "title": "Delivery",
+                "description": "Packed carefully and shipped anywhere in India."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Services",
+            "subheading": "What we can do for you.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "What we make",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-cup-hot",
+                "title": "Tableware",
+                "description": "Plates, bowls and cups thrown on the wheel for daily use.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-flower1",
+                "title": "Vases & vessels",
+                "description": "Pots for flowers, light and quiet corners.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-shop-window",
+                "title": "Restaurant sets",
+                "description": "Tableware made for a chef’s menu.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-gem",
+                "title": "Gallery work",
+                "description": "One-off sculptural pieces.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-people",
+                "title": "Pottery classes",
+                "description": "Weekend wheel classes in the studio.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-gift",
+                "title": "Corporate gifts",
+                "description": "Small runs of mugs and bowls with your story.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Works by collection",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Good questions",
+            "description": "",
+            "items": [
+              {
+                "question": "Is your tableware food safe?",
+                "answer": "Yes. All our glazes are lead-free and tested for food use."
+              },
+              {
+                "question": "Do you ship?",
+                "answer": "Yes, anywhere in India, carefully packed."
+              },
+              {
+                "question": "How long does a commission take?",
+                "answer": "Usually six to ten weeks, depending on the kiln schedule."
+              },
+              {
+                "question": "Can we visit the studio?",
+                "answer": "Yes — the studio is open Thursday to Sunday, 11 am to 6 pm."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Would you like something made for you?",
+            "description": "Tell us about your table, your restaurant or your space.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See works",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Tell us about your table, your restaurant or your space.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Tell us about your project",
+            "description": "Send a few lines and we will reply within two working days.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you send us only to reply to your enquiry and, if we work together, to run the project. We never sell or share them with third parties for marketing.</p><p>Write to us at any time to have your details deleted.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

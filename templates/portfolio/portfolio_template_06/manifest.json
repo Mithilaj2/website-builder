@@ -1,0 +1,216 @@
+{
+  "id": "portfolio_template_06",
+  "name": "Tara Joseph Illustration",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "description": "A bright, playful design for illustrators, artists and muralists: a colour-panel hero, work shown as tall tiles with the title on the artwork, books, editorial, packaging and murals as separate collections, and a commission form on every piece.",
+  "libraries": [
+    "bootstrap",
+    "bootstrap-icons"
+  ],
+  "features": [
+    "contact"
+  ],
+  "optional_features": [
+    "payments"
+  ],
+  "theme": {
+    "defaults": {
+      "primary": "#E4572E",
+      "secondary": "#17A2A0",
+      "bg": "#FFF9F0",
+      "text": "#2A1F1A",
+      "heading_font": "poppins",
+      "body_font": "dm-sans",
+      "radius": "22px",
+      "button_style": "pill",
+      "header_style": "sticky",
+      "footer_style": "dark"
+    },
+    "header_styles": {
+      "sticky": "Sticky",
+      "static": "Scrolls with the page"
+    },
+    "footer_styles": {
+      "dark": "Dark",
+      "light": "Light"
+    }
+  },
+  "section_types": [
+    "hero",
+    "page_banner",
+    "about",
+    "services",
+    "features",
+    "stats",
+    "testimonials",
+    "gallery",
+    "team",
+    "faq",
+    "cta",
+    "contact",
+    "logos",
+    "rich_text",
+    "process",
+    "listings",
+    "listing_categories"
+  ],
+  "page_types": {
+    "home": {
+      "default_sections": [
+        "hero",
+        "listings",
+        "listing_categories",
+        "about",
+        "services",
+        "stats",
+        "testimonials",
+        "logos",
+        "cta"
+      ]
+    },
+    "about": {
+      "default_sections": [
+        "page_banner",
+        "about",
+        "stats",
+        "team",
+        "process"
+      ]
+    },
+    "services": {
+      "default_sections": [
+        "page_banner",
+        "services",
+        "listing_categories",
+        "faq",
+        "cta"
+      ]
+    },
+    "contact": {
+      "default_sections": [
+        "page_banner",
+        "contact"
+      ]
+    },
+    "legal": {
+      "default_sections": [
+        "page_banner",
+        "rich_text"
+      ]
+    },
+    "generic": {
+      "default_sections": [
+        "page_banner",
+        "rich_text",
+        "cta"
+      ]
+    }
+  },
+  "default_pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "type": "home",
+      "is_home": true
+    },
+    {
+      "title": "About",
+      "slug": "about",
+      "type": "about"
+    },
+    {
+      "title": "Services",
+      "slug": "services",
+      "type": "services"
+    },
+    {
+      "title": "Contact",
+      "slug": "contact",
+      "type": "contact"
+    },
+    {
+      "title": "Privacy Policy",
+      "slug": "privacy-policy",
+      "type": "legal",
+      "in_menu": false,
+      "in_footer": true
+    }
+  ],
+  "listings": {
+    "path": "portfolio",
+    "singular": "Project",
+    "plural": "Projects",
+    "menu_label": "Portfolio",
+    "icon": "bi-grid-1x2",
+    "category_label": "Medium",
+    "location_label": "Client",
+    "location_filter": false,
+    "price_label": "Budget",
+    "price_format": "none",
+    "closed_label": "Archived",
+    "attributes": [
+      {
+        "key": "year",
+        "label": "Year",
+        "type": "text",
+        "card": true,
+        "icon": "bi-calendar3"
+      },
+      {
+        "key": "client_type",
+        "label": "Client type",
+        "type": "select",
+        "options": [
+          "Publisher",
+          "Magazine",
+          "Brand",
+          "NGO",
+          "Festival"
+        ],
+        "filter": true,
+        "card": true,
+        "icon": "bi-tag"
+      },
+      {
+        "key": "duration",
+        "label": "Timeline",
+        "type": "text",
+        "icon": "bi-hourglass-split"
+      },
+      {
+        "key": "team",
+        "label": "Format",
+        "type": "text",
+        "icon": "bi-people"
+      },
+      {
+        "key": "services",
+        "label": "What I made",
+        "type": "list",
+        "icon": "bi-check2"
+      },
+      {
+        "key": "results",
+        "label": "Notes",
+        "type": "list",
+        "icon": "bi-stars"
+      }
+    ],
+    "enquiry": {
+      "heading": "Commission something like this",
+      "button": "Send the brief",
+      "date_label": "Deadline",
+      "select_label": "Usage",
+      "select_options": [
+        "Book or magazine",
+        "Packaging",
+        "Advertising",
+        "Mural",
+        "Personal commission"
+      ],
+      "message_label": "Tell me about the project, the size and where it will be used",
+      "success": "Thank you for the brief! I will reply within three working days with availability and a quote."
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": "portfolio_template_05",
+  "name": "Neha Rao Design",
+  "category": "portfolio",
+  "version": "1.0.0",
+  "description": "A crisp, friendly design for product designers, UX consultants and freelancers: a centred hero with two buttons, case studies with role, timeline and measurable outcomes, work grouped by type, a process timeline and a short “work with me” form on every case study.",
+  "libraries": [
+    "bootstrap",
+    "bootstrap-icons"
+  ],
+  "features": [
+    "contact"
+  ],
+  "optional_features": [
+    "payments"
+  ],
+  "theme": {
+    "defaults": {
+      "primary": "#3B5BDB",
+      "secondary": "#FF7A59",
+      "bg": "#FFFFFF",
+      "text": "#14161F",
+      "heading_font": "plus-jakarta-sans",
+      "body_font": "inter",
+      "radius": "18px",
+      "button_style": "pill",
+      "header_style": "sticky",
+      "footer_style": "dark"
+    },
+    "header_styles": {
+      "sticky": "Sticky",
+      "static": "Scrolls with the page"
+    },
+    "footer_styles": {
+      "dark": "Dark",
+      "light": "Light"
+    }
+  },
+  "section_types": [
+    "hero",
+    "page_banner",
+    "about",
+    "services",
+    "features",
+    "stats",
+    "testimonials",
+    "gallery",
+    "team",
+    "faq",
+    "cta",
+    "contact",
+    "logos",
+    "rich_text",
+    "process",
+    "listings",
+    "listing_categories"
+  ],
+  "page_types": {
+    "home": {
+      "default_sections": [
+        "hero",
+        "listings",
+        "listing_categories",
+        "about",
+        "services",
+        "stats",
+        "testimonials",
+        "logos",
+        "cta"
+      ]
+    },
+    "about": {
+      "default_sections": [
+        "page_banner",
+        "about",
+        "stats",
+        "team",
+        "process"
+      ]
+    },
+    "services": {
+      "default_sections": [
+        "page_banner",
+        "services",
+        "listing_categories",
+        "faq",
+        "cta"
+      ]
+    },
+    "contact": {
+      "default_sections": [
+        "page_banner",
+        "contact"
+      ]
+    },
+    "legal": {
+      "default_sections": [
+        "page_banner",
+        "rich_text"
+      ]
+    },
+    "generic": {
+      "default_sections": [
+        "page_banner",
+        "rich_text",
+        "cta"
+      ]
+    }
+  },
+  "default_pages": [
+    {
+      "title": "Home",
+      "slug": "",
+      "type": "home",
+      "is_home": true
+    },
+    {
+      "title": "About",
+      "slug": "about",
+      "type": "about"
+    },
+    {
+      "title": "Services",
+      "slug": "services",
+      "type": "services"
+    },
+    {
+      "title": "Contact",
+      "slug": "contact",
+      "type": "contact"
+    },
+    {
+      "title": "Privacy Policy",
+      "slug": "privacy-policy",
+      "type": "legal",
+      "in_menu": false,
+      "in_footer": true
+    }
+  ],
+  "listings": {
+    "path": "work",
+    "singular": "Case study",
+    "plural": "Case studies",
+    "menu_label": "Work",
+    "icon": "bi-grid-1x2",
+    "category_label": "Type",
+    "location_label": "Client",
+    "location_filter": false,
+    "price_label": "Budget",
+    "price_format": "none",
+    "closed_label": "Archived",
+    "attributes": [
+      {
+        "key": "year",
+        "label": "Year",
+        "type": "text",
+        "card": true,
+        "icon": "bi-calendar3"
+      },
+      {
+        "key": "industry",
+        "label": "Industry",
+        "type": "select",
+        "options": [
+          "Fintech",
+          "Health",
+          "Education",
+          "Commerce",
+          "SaaS",
+          "Mobility"
+        ],
+        "filter": true,
+        "card": true,
+        "icon": "bi-tag"
+      },
+      {
+        "key": "duration",
+        "label": "Timeline",
+        "type": "text",
+        "icon": "bi-hourglass-split"
+      },
+      {
+        "key": "team",
+        "label": "My role",
+        "type": "text",
+        "icon": "bi-people"
+      },
+      {
+        "key": "services",
+        "label": "What I did",
+        "type": "list",
+        "icon": "bi-check2"
+      },
+      {
+        "key": "results",
+        "label": "Outcomes",
+        "type": "list",
+        "icon": "bi-stars"
+      }
+    ],
+    "enquiry": {
+      "heading": "Work with me on something like this",
+      "button": "Send the details",
+      "date_label": "Ideal start date",
+      "select_label": "Engagement",
+      "select_options": [
+        "Two-week sprint",
+        "1–3 months",
+        "3–6 months",
+        "Ongoing retainer",
+        "Not sure yet"
+      ],
+      "message_label": "What are you building, and where are you stuck?",
+      "success": "Thanks! I read every message myself and will reply within two working days."
+    }
+  }
+}

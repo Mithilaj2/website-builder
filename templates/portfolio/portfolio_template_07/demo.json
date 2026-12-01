@@ -1,0 +1,898 @@
+{
+  "settings": {
+    "site": {
+      "name": "Monsoon Reel Films",
+      "tagline": "Brand films & documentaries, Mumbai",
+      "phone": "+91 22 4012 8860",
+      "email": "hello@monsoonreel.example",
+      "address": "Unit 4, Laxmi Industrial Estate\nAndheri West, Mumbai 400053",
+      "hours": "Mon–Sat, 10 am – 7 pm",
+      "footer_about": "A film production company making brand films, documentaries and music videos with heart.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Start a film",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "linkedin": "https://www.linkedin.com/"
+      }
+    },
+    "seo": {
+      "description": "Monsoon Reel Films, Mumbai: A film production company making brand films, documentaries and music videos with heart.",
+      "keywords": "brand films & documentaries, mumbai, portfolio, Mumbai"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Brand films",
+        "slug": "brand-films",
+        "description": "Stories for brands and companies.",
+        "image": "theme:images/cat-brand-films.svg"
+      },
+      {
+        "name": "Documentaries",
+        "slug": "documentaries",
+        "description": "Real people, real places.",
+        "image": "theme:images/cat-documentaries.svg"
+      },
+      {
+        "name": "Music videos",
+        "slug": "music-videos",
+        "description": "For independent artists and labels.",
+        "image": "theme:images/cat-music-videos.svg"
+      },
+      {
+        "name": "Commercials",
+        "slug": "commercials",
+        "description": "Short films for TV and social media.",
+        "image": "theme:images/cat-commercials.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Threads — the weavers of Paithan",
+        "slug": "threads-paithan",
+        "category": "documentaries",
+        "location": "Loom Trust",
+        "price": null,
+        "image": "theme:images/work-threads-paithan.svg",
+        "gallery": [
+          "theme:images/work-threads-paithan-2.svg",
+          "theme:images/work-threads-paithan-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "length": "Long form",
+          "duration": "12 days",
+          "team": "Crew of 6",
+          "services": [
+            "Research and writing",
+            "Shoot",
+            "Edit, colour and sound",
+            "Festival submissions"
+          ],
+          "results": [
+            "Selected for 4 film festivals",
+            "Screened at a national museum",
+            "Raised funds for a weaving school"
+          ]
+        },
+        "short_description": "A 28-minute documentary about three generations of silk weavers.",
+        "description": "<p>We lived with a weaving family in Paithan for twelve days, filming from first light to the last thread.</p><h3>The approach</h3><p>The film has played at four festivals and helped raise funds for a weaving school.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Festival selection"
+      },
+      {
+        "title": "Swift Bank — “Small Steps”",
+        "slug": "swift-small-steps",
+        "category": "brand-films",
+        "location": "Swift Bank",
+        "price": null,
+        "image": "theme:images/work-swift-small-steps.svg",
+        "gallery": [
+          "theme:images/work-swift-small-steps-2.svg",
+          "theme:images/work-swift-small-steps-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "length": "1–3 minutes",
+          "duration": "3 days",
+          "team": "Crew of 24",
+          "services": [
+            "Concept and script",
+            "Casting",
+            "Shoot in 3 cities",
+            "Edit and grade"
+          ],
+          "results": [
+            "6 million views in two weeks",
+            "Brand recall up 18%",
+            "Award for best brand film"
+          ]
+        },
+        "short_description": "A brand film about a daughter teaching her father to use digital payments.",
+        "description": "<p>A simple story told in three cities, with real families as the cast.</p><h3>The approach</h3><p>The film was released online and in cinemas.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Ruhaan — “Monsoon Letters”",
+        "slug": "monsoon-letters",
+        "category": "music-videos",
+        "location": "Ruhaan",
+        "price": null,
+        "image": "theme:images/work-monsoon-letters.svg",
+        "gallery": [
+          "theme:images/work-monsoon-letters-2.svg",
+          "theme:images/work-monsoon-letters-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "length": "3–10 minutes",
+          "duration": "2 days",
+          "team": "Crew of 12",
+          "services": [
+            "Concept",
+            "Shoot",
+            "Edit and colour"
+          ],
+          "results": [
+            "2 million views in a month",
+            "Playlisted on a major music app"
+          ]
+        },
+        "short_description": "A music video shot in the rain on the Konkan coast.",
+        "description": "<p>We waited for the first heavy rain and drove down the coast with a small crew and a lot of tarpaulin.</p><h3>The approach</h3><p>Every shot is real rain.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "FreshBasket — 15-second spots",
+        "slug": "freshbasket-spots",
+        "category": "commercials",
+        "location": "FreshBasket",
+        "price": null,
+        "image": "theme:images/work-freshbasket-spots.svg",
+        "gallery": [
+          "theme:images/work-freshbasket-spots-2.svg",
+          "theme:images/work-freshbasket-spots-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "length": "Under 1 minute",
+          "duration": "2 days",
+          "team": "Crew of 18",
+          "services": [
+            "Five 15-second films",
+            "Food styling",
+            "Cut-downs for social media"
+          ],
+          "results": [
+            "Orders up 30% during the campaign",
+            "Ran on TV and online"
+          ]
+        },
+        "short_description": "Five quick, funny films about grocery deliveries.",
+        "description": "<p>Five films, five kitchens, one delivery bag. Every spot ends with a small surprise.</p><h3>The approach</h3><p>Cut-downs were made for every social platform.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "High Passes — a cycling documentary",
+        "slug": "high-passes",
+        "category": "documentaries",
+        "location": "Gearhead Cycles",
+        "price": null,
+        "image": "theme:images/work-high-passes.svg",
+        "gallery": [
+          "theme:images/work-high-passes-2.svg",
+          "theme:images/work-high-passes-3.svg"
+        ],
+        "attributes": {
+          "year": "2024",
+          "length": "Long form",
+          "duration": "18 days",
+          "team": "Crew of 5",
+          "services": [
+            "Expedition filming",
+            "Drone and action cameras",
+            "Edit and sound"
+          ],
+          "results": [
+            "Streamed on a cycling channel",
+            "Sponsored by three brands"
+          ]
+        },
+        "short_description": "Five riders, 18 days and the highest roads in Ladakh.",
+        "description": "<p>We followed five riders over the highest passes in Ladakh, filming with a crew of five and two drones.</p><h3>The approach</h3><p>The film was released on a cycling streaming channel.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Arora Hotels — “Arrivals”",
+        "slug": "arora-arrivals",
+        "category": "brand-films",
+        "location": "Arora Hotels",
+        "price": null,
+        "image": "theme:images/work-arora-arrivals.svg",
+        "gallery": [
+          "theme:images/work-arora-arrivals-2.svg",
+          "theme:images/work-arora-arrivals-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "length": "1–3 minutes",
+          "duration": "4 days",
+          "team": "Crew of 20",
+          "services": [
+            "Concept",
+            "Shoot at 4 hotels",
+            "Edit, colour and music"
+          ],
+          "results": [
+            "Used across the hotel website and lobbies",
+            "Bookings from video viewers up 15%"
+          ]
+        },
+        "short_description": "A film about the moment guests arrive, at four hotels.",
+        "description": "<p>Four hotels, one idea: the first five minutes of a stay.</p><h3>The approach</h3><p>Shot over four days with a small, quiet crew.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Coastline — feature documentary",
+        "slug": "coastline-feature",
+        "category": "documentaries",
+        "location": "Self-funded",
+        "price": null,
+        "image": "theme:images/work-coastline-feature.svg",
+        "gallery": [
+          "theme:images/work-coastline-feature-2.svg",
+          "theme:images/work-coastline-feature-3.svg"
+        ],
+        "attributes": {
+          "year": "2027",
+          "length": "Long form",
+          "duration": "6 months",
+          "team": "Crew of 8",
+          "services": [
+            "Research",
+            "Shoot along the western coast"
+          ],
+          "results": [
+            "In production, release planned for 2027"
+          ]
+        },
+        "short_description": "A feature documentary about fishing villages on the western coast.",
+        "description": "<p>We are filming in nine fishing villages from Gujarat to Kerala.</p><h3>The approach</h3><p>Release is planned for late 2027.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Election explainer series",
+        "slug": "explainers-2019",
+        "category": "commercials",
+        "location": "Citizens Media",
+        "price": null,
+        "image": "theme:images/work-explainers-2019.svg",
+        "gallery": [
+          "theme:images/work-explainers-2019-2.svg",
+          "theme:images/work-explainers-2019-3.svg"
+        ],
+        "attributes": {
+          "year": "2019",
+          "length": "1–3 minutes",
+          "duration": "1 week",
+          "team": "Crew of 6",
+          "services": [
+            "Ten animated explainers",
+            "Voice-over in 4 languages"
+          ],
+          "results": [
+            "Archived: no longer online"
+          ]
+        },
+        "short_description": "Ten short explainers on how voting works (no longer online).",
+        "description": "<p>Simple animated films explaining registration and polling for first-time voters.</p><h3>The approach</h3><p>The series is no longer online; this project is kept in our archive.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Brand films · Documentaries · Music videos",
+            "heading": "Films that people watch till the end",
+            "subheading": "We write, shoot and edit brand films, documentaries and music videos — from a single interview to a forty-person shoot.",
+            "image": "theme:images/hero.svg",
+            "background_image": "theme:images/hero.svg",
+            "primary_button": {
+              "text": "Watch our work",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Start a film",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-asterisk",
+                "text": "300+ films"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "In-house edit and colour"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Crews across India"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Showreel",
+            "heading": "Recent films",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All films",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Films by format",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "A small production company with big stories",
+            "description": "<p>Monsoon Reel started in 2012 with one camera and a documentary about Mumbai’s dabbawalas.</p><p>Today we are a team of twelve with an edit suite in Andheri and crews across India.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "14",
+            "experience_label": "years of film-making",
+            "points": [
+              {
+                "text": "Writing first"
+              },
+              {
+                "text": "In-house edit and colour"
+              },
+              {
+                "text": "Crews across India"
+              }
+            ],
+            "button": {
+              "text": "More about us",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "What we make",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-camera-reels",
+                "title": "Brand films",
+                "description": "Stories that make people feel something about your brand.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-globe2",
+                "title": "Documentaries",
+                "description": "Long and short documentaries for brands, trusts and festivals.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-music-note-beamed",
+                "title": "Music videos",
+                "description": "For independent artists and labels.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-tv",
+                "title": "Commercials",
+                "description": "TV and social media spots, with all the cut-downs.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-scissors",
+                "title": "Edit & colour",
+                "description": "In-house editing, colour grading and sound.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-broadcast",
+                "title": "Live & events",
+                "description": "Multi-camera coverage for launches and events.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "300",
+                "suffix": "+",
+                "label": "films made",
+                "icon": ""
+              },
+              {
+                "number": "14",
+                "suffix": "",
+                "label": "years of production",
+                "icon": ""
+              },
+              {
+                "number": "22",
+                "suffix": "",
+                "label": "festival selections",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": "M",
+                "label": "views last year",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Kind words",
+            "heading": "Clients and collaborators",
+            "description": "",
+            "items": [
+              {
+                "quote": "They found the story we did not know we had.",
+                "name": "Meenal Joshi",
+                "role": "Brand head, Swift Bank",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The film made people care about our weavers. Donations followed.",
+                "name": "Ramesh Patil",
+                "role": "Trustee, Loom Trust",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "A small crew that felt like friends by the end of the shoot.",
+                "name": "Ruhaan",
+                "role": "Musician",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Some of the people we have worked with",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Swift Bank",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Loom Trust",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "FreshBasket",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Arora Hotels",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Gearhead Cycles",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Have a story worth filming?",
+            "description": "Send us a short brief — our producer will call you within a day.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See films",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About",
+            "subheading": "A film production company making brand films, documentaries and music videos with heart.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "A small production company with big stories",
+            "description": "<p>Monsoon Reel started in 2012 with one camera and a documentary about Mumbai’s dabbawalas.</p><p>Today we are a team of twelve with an edit suite in Andheri and crews across India.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "14",
+            "experience_label": "years of film-making",
+            "points": [
+              {
+                "text": "Writing first"
+              },
+              {
+                "text": "In-house edit and colour"
+              },
+              {
+                "text": "Crews across India"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "300",
+                "suffix": "+",
+                "label": "films made",
+                "icon": ""
+              },
+              {
+                "number": "14",
+                "suffix": "",
+                "label": "years of production",
+                "icon": ""
+              },
+              {
+                "number": "22",
+                "suffix": "",
+                "label": "festival selections",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": "M",
+                "label": "views last year",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "The team",
+            "heading": "The people behind the work",
+            "description": "",
+            "members": [
+              {
+                "name": "Aditya Kapoor",
+                "role": "Director & founder",
+                "bio": "Started as a documentary cameraman in 2008.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Shreya Menon",
+                "role": "Executive producer",
+                "bio": "Makes sure every film is delivered on time and on budget.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Zubin Irani",
+                "role": "Director of photography",
+                "bio": "Has shot in every state of India.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Nandini Rao",
+                "role": "Editor & colourist",
+                "bio": "Cuts most of our films.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How we work",
+            "heading": "From first hello to finished work",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-chat-dots",
+                "title": "Brief",
+                "description": "We listen and ask questions."
+              },
+              {
+                "icon": "bi-pencil",
+                "title": "Script & plan",
+                "description": "Treatment, script, locations and schedule."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Shoot",
+                "description": "A crew sized to the story."
+              },
+              {
+                "icon": "bi-check2-circle",
+                "title": "Edit",
+                "description": "Edit, colour, sound and every version you need."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Services",
+            "subheading": "What we can do for you.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "What we make",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-camera-reels",
+                "title": "Brand films",
+                "description": "Stories that make people feel something about your brand.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-globe2",
+                "title": "Documentaries",
+                "description": "Long and short documentaries for brands, trusts and festivals.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-music-note-beamed",
+                "title": "Music videos",
+                "description": "For independent artists and labels.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-tv",
+                "title": "Commercials",
+                "description": "TV and social media spots, with all the cut-downs.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-scissors",
+                "title": "Edit & colour",
+                "description": "In-house editing, colour grading and sound.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-broadcast",
+                "title": "Live & events",
+                "description": "Multi-camera coverage for launches and events.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Films by format",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Good questions",
+            "description": "",
+            "items": [
+              {
+                "question": "What does a brand film cost?",
+                "answer": "Most of our brand films cost between ₹5 lakh and ₹25 lakh, depending on the shoot."
+              },
+              {
+                "question": "Do you shoot outside Mumbai?",
+                "answer": "Yes, anywhere in India and abroad."
+              },
+              {
+                "question": "Can you work with our agency?",
+                "answer": "Yes, we often produce films for advertising agencies."
+              },
+              {
+                "question": "Who owns the footage?",
+                "answer": "You own the final film; usage of raw footage is agreed in the contract."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Have a story worth filming?",
+            "description": "Send us a short brief — our producer will call you within a day.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See films",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Send us a short brief — our producer will call you within a day.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Tell us about your project",
+            "description": "Send a few lines and we will reply within two working days.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you send us only to reply to your enquiry and, if we work together, to run the project. We never sell or share them with third parties for marketing.</p><p>Write to us at any time to have your details deleted.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,910 @@
+{
+  "settings": {
+    "site": {
+      "name": "Laterite Architects",
+      "tagline": "Architecture & landscape, Goa",
+      "phone": "+91 832 242 6610",
+      "email": "studio@laterite.example",
+      "address": "2nd floor, 18 Rua de Ourém\nFontainhas, Panaji 403001",
+      "hours": "Mon–Fri, 9:30 am – 6:30 pm",
+      "footer_about": "An architecture practice in Goa designing homes, workplaces and hotels that belong to their climate.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Discuss a site",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "linkedin": "https://www.linkedin.com/"
+      }
+    },
+    "seo": {
+      "description": "Laterite Architects, Panaji: An architecture practice in Goa designing homes, workplaces and hotels that belong to their climate.",
+      "keywords": "architecture & landscape, goa, portfolio, Panaji"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Homes",
+        "slug": "homes",
+        "description": "Houses and villas, from compact plots to estates.",
+        "image": "theme:images/cat-homes.svg"
+      },
+      {
+        "name": "Workplaces",
+        "slug": "workplaces",
+        "description": "Offices and studios with daylight and air.",
+        "image": "theme:images/cat-workplaces.svg"
+      },
+      {
+        "name": "Hospitality",
+        "slug": "hospitality",
+        "description": "Boutique hotels, cafés and retreats.",
+        "image": "theme:images/cat-hospitality.svg"
+      },
+      {
+        "name": "Public & cultural",
+        "slug": "public",
+        "description": "Schools, libraries and community buildings.",
+        "image": "theme:images/cat-public.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Casa Varanda — a courtyard house in Assagao",
+        "slug": "casa-varanda",
+        "category": "homes",
+        "location": "Assagao, Goa",
+        "price": null,
+        "image": "theme:images/work-casa-varanda.svg",
+        "gallery": [
+          "theme:images/work-casa-varanda-2.svg",
+          "theme:images/work-casa-varanda-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "stage": "Completed",
+          "duration": "4,200 sq ft",
+          "team": "2 architects, 1 landscape designer",
+          "services": [
+            "Architecture",
+            "Interiors",
+            "Landscape",
+            "Site supervision"
+          ],
+          "results": [
+            "Laterite walls from a quarry 12 km away",
+            "No air conditioning needed for eight months of the year",
+            "Shortlisted for a national housing award"
+          ]
+        },
+        "short_description": "A family home built around a shaded courtyard and an old mango tree.",
+        "description": "<p>The plot came with a sixty-year-old mango tree, so the house was planned around it. Every room opens onto the courtyard, and deep verandas keep the walls in shade through the summer.</p><h3>The approach</h3><p>Local laterite, lime plaster and clay roof tiles keep the house cool and help it look as if it has always been there.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Award shortlist"
+      },
+      {
+        "title": "Tideline Workspace",
+        "slug": "tideline-workspace",
+        "category": "workplaces",
+        "location": "Porvorim, Goa",
+        "price": null,
+        "image": "theme:images/work-tideline-workspace.svg",
+        "gallery": [
+          "theme:images/work-tideline-workspace-2.svg",
+          "theme:images/work-tideline-workspace-3.svg"
+        ],
+        "attributes": {
+          "year": "2024",
+          "stage": "Completed",
+          "duration": "18,000 sq ft",
+          "team": "4 architects",
+          "services": [
+            "Architecture",
+            "Interiors",
+            "Facade design",
+            "Energy modelling"
+          ],
+          "results": [
+            "Daylight in 90% of the floor area",
+            "Rooftop solar covers 40% of energy use",
+            "Home to 220 people"
+          ]
+        },
+        "short_description": "A naturally lit office for a software company, with shaded terraces on every floor.",
+        "description": "<p>The client wanted an office people would choose over working from home. We pulled the floors apart around a central light well and gave every floor a shaded terrace.</p><h3>The approach</h3><p>Perforated laterite screens filter the afternoon sun while keeping the sea breeze moving.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Salt House — a boutique hotel",
+        "slug": "salt-house",
+        "category": "hospitality",
+        "location": "Morjim, Goa",
+        "price": null,
+        "image": "theme:images/work-salt-house.svg",
+        "gallery": [
+          "theme:images/work-salt-house-2.svg",
+          "theme:images/work-salt-house-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "stage": "Under construction",
+          "duration": "22 keys",
+          "team": "3 architects, 1 interior designer",
+          "services": [
+            "Masterplan",
+            "Architecture",
+            "Interiors",
+            "Landscape"
+          ],
+          "results": [
+            "Twenty-two cottages under existing palms",
+            "Rainwater harvesting for the whole site",
+            "Opening in 2027"
+          ]
+        },
+        "short_description": "Twenty-two cottages among coconut palms, a short walk from the beach.",
+        "description": "<p>Not one palm tree was cut: the cottages sit in the gaps between them, joined by raised timber walkways.</p><h3>The approach</h3><p>The hotel is under construction and opens in late 2027.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Under construction"
+      },
+      {
+        "title": "Riverside Library",
+        "slug": "riverside-library",
+        "category": "public",
+        "location": "Mapusa, Goa",
+        "price": null,
+        "image": "theme:images/work-riverside-library.svg",
+        "gallery": [
+          "theme:images/work-riverside-library-2.svg",
+          "theme:images/work-riverside-library-3.svg"
+        ],
+        "attributes": {
+          "year": "2023",
+          "stage": "Completed",
+          "duration": "9,500 sq ft",
+          "team": "3 architects",
+          "services": [
+            "Architecture",
+            "Furniture design",
+            "Landscape",
+            "Community workshops"
+          ],
+          "results": [
+            "Visited by 400 readers a day",
+            "Built with the local panchayat",
+            "Reading verandas over the river"
+          ]
+        },
+        "short_description": "A public library with reading verandas facing the river.",
+        "description": "<p>We held four community workshops before drawing a single line. What people asked for most was shade and a view, so the reading rooms open onto verandas over the river.</p><h3>The approach</h3><p>The library is run by the panchayat and is open to everyone.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Monsoon Studio",
+        "slug": "monsoon-studio",
+        "category": "workplaces",
+        "location": "Aldona, Goa",
+        "price": null,
+        "image": "theme:images/work-monsoon-studio.svg",
+        "gallery": [
+          "theme:images/work-monsoon-studio-2.svg",
+          "theme:images/work-monsoon-studio-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "stage": "Completed",
+          "duration": "2,800 sq ft",
+          "team": "2 architects",
+          "services": [
+            "Architecture",
+            "Interiors",
+            "Joinery"
+          ],
+          "results": [
+            "Built in 7 months",
+            "Timber from certified forests",
+            "Workshop and gallery in one"
+          ]
+        },
+        "short_description": "A potter’s workshop and gallery under one long sloping roof.",
+        "description": "<p>A single sloping roof covers the workshop, kiln yard and gallery, with a deep overhang for working outside during the monsoon.</p><h3>The approach</h3><p>The gallery wall is a long timber shelf facing the paddy fields.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Fontainhas Townhouse restoration",
+        "slug": "fontainhas-townhouse",
+        "category": "homes",
+        "location": "Panaji, Goa",
+        "price": null,
+        "image": "theme:images/work-fontainhas-townhouse.svg",
+        "gallery": [
+          "theme:images/work-fontainhas-townhouse-2.svg",
+          "theme:images/work-fontainhas-townhouse-3.svg"
+        ],
+        "attributes": {
+          "year": "2024",
+          "stage": "Completed",
+          "duration": "3,100 sq ft",
+          "team": "2 architects, 1 conservation consultant",
+          "services": [
+            "Conservation",
+            "Architecture",
+            "Interiors"
+          ],
+          "results": [
+            "Original oyster-shell windows restored",
+            "Lime plaster throughout",
+            "Heritage conservation award"
+          ]
+        },
+        "short_description": "A careful restoration of a 150-year-old Latin Quarter townhouse.",
+        "description": "<p>The house had been empty for twenty years. We repaired rather than replaced: the oyster-shell windows, the timber floors and the red-oxide floors downstairs.</p><h3>The approach</h3><p>A new kitchen and bathrooms were added inside the old walls without changing the street front.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Cashew Hill Retreat",
+        "slug": "cashew-hill",
+        "category": "hospitality",
+        "location": "Canacona, Goa",
+        "price": null,
+        "image": "theme:images/work-cashew-hill.svg",
+        "gallery": [
+          "theme:images/work-cashew-hill-2.svg",
+          "theme:images/work-cashew-hill-3.svg"
+        ],
+        "attributes": {
+          "year": "2027",
+          "stage": "Design stage",
+          "duration": "12 villas",
+          "team": "3 architects",
+          "services": [
+            "Masterplan",
+            "Architecture",
+            "Landscape"
+          ],
+          "results": [
+            "Villas follow the contour of the hill",
+            "Water collected and reused on site",
+            "Construction starts in 2027"
+          ]
+        },
+        "short_description": "Twelve hillside villas looking over a cashew orchard to the sea.",
+        "description": "<p>The villas step down the hill along its contours so that every one has a view over the orchard and none looks into another.</p><h3>The approach</h3><p>The project is in design and planning approvals.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Harbour Market pavilion",
+        "slug": "harbour-market",
+        "category": "public",
+        "location": "Vasco da Gama, Goa",
+        "price": null,
+        "image": "theme:images/work-harbour-market.svg",
+        "gallery": [
+          "theme:images/work-harbour-market-2.svg",
+          "theme:images/work-harbour-market-3.svg"
+        ],
+        "attributes": {
+          "year": "2019",
+          "stage": "Completed",
+          "duration": "6,000 sq ft",
+          "team": "2 architects",
+          "services": [
+            "Architecture",
+            "Structure coordination"
+          ],
+          "results": [
+            "A shaded market for 60 fish sellers",
+            "Built in 5 months",
+            "Archived: the market has since been redeveloped"
+          ]
+        },
+        "short_description": "An open steel-and-tile pavilion for a fish market (since redeveloped).",
+        "description": "<p>A light steel frame with a clay-tile roof gave the market shade and air without walls.</p><h3>The approach</h3><p>The site has since been redeveloped; this project is kept in our archive.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Architecture · Interiors · Landscape",
+            "heading": "Buildings that belong to their place",
+            "subheading": "We design homes, workplaces and hotels on the western coast — built from local stone, shaded by deep verandas and cooled by the sea breeze.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "View projects",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Discuss a site",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-asterisk",
+                "text": "46 completed buildings"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Council of Architecture registered"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Climate-responsive design"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Selected work",
+            "heading": "Selected projects",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All projects",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Projects by typology",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "The practice",
+            "heading": "A small practice that builds for the climate",
+            "description": "<p>Laterite Architects started in 2009 in a rented room in Fontainhas.</p><p>Today we are fourteen architects, interior and landscape designers, still in the Latin Quarter and still visiting every site ourselves.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "17",
+            "experience_label": "years of building in Goa",
+            "points": [
+              {
+                "text": "Local materials"
+              },
+              {
+                "text": "Shade, light and air"
+              },
+              {
+                "text": "Partners on every site"
+              }
+            ],
+            "button": {
+              "text": "More about us",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "One practice, from site to detail",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-house",
+                "title": "Architecture",
+                "description": "From the first site visit to the last coat of lime: design, drawings, approvals and site supervision.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-lamp",
+                "title": "Interiors",
+                "description": "Furniture, lighting and joinery designed with the building, not after it.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "title": "Landscape",
+                "description": "Gardens that use native plants, collect rain and keep the building cool.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-bricks",
+                "title": "Conservation",
+                "description": "Careful repair and reuse of old Goan houses.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "title": "Climate studies",
+                "description": "Sun, wind and daylight studies before design begins.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-clipboard-check",
+                "title": "Project management",
+                "description": "Tendering, contractor selection and cost control.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "46",
+                "suffix": "",
+                "label": "completed buildings",
+                "icon": ""
+              },
+              {
+                "number": "17",
+                "suffix": "",
+                "label": "years in practice",
+                "icon": ""
+              },
+              {
+                "number": "9",
+                "suffix": "",
+                "label": "design awards",
+                "icon": ""
+              },
+              {
+                "number": "100",
+                "suffix": "%",
+                "label": "projects in Goa & Konkan",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Kind words",
+            "heading": "Clients on working with us",
+            "description": "",
+            "items": [
+              {
+                "quote": "They designed around the mango tree, the breeze and our budget — and the house feels like it was always here.",
+                "name": "Maria Fernandes",
+                "role": "Casa Varanda, Assagao",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our team chooses to come to the office. That says everything.",
+                "name": "Anil Prabhu",
+                "role": "Founder, Tideline Software",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Careful, honest and always on site when it mattered.",
+                "name": "Sunil Gaonkar",
+                "role": "Sarpanch, Mapusa",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Some of the people we have worked with",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Tideline Software",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Salt House Hotels",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Mapusa Panchayat",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Konkan Heritage Trust",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Cashew Hill Estates",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Have a site? Let’s walk it together.",
+            "description": "Send us the location and a few lines about what you would like to build.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See projects",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About",
+            "subheading": "An architecture practice in Goa designing homes, workplaces and hotels that belong to their climate.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "The practice",
+            "heading": "A small practice that builds for the climate",
+            "description": "<p>Laterite Architects started in 2009 in a rented room in Fontainhas.</p><p>Today we are fourteen architects, interior and landscape designers, still in the Latin Quarter and still visiting every site ourselves.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "17",
+            "experience_label": "years of building in Goa",
+            "points": [
+              {
+                "text": "Local materials"
+              },
+              {
+                "text": "Shade, light and air"
+              },
+              {
+                "text": "Partners on every site"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "46",
+                "suffix": "",
+                "label": "completed buildings",
+                "icon": ""
+              },
+              {
+                "number": "17",
+                "suffix": "",
+                "label": "years in practice",
+                "icon": ""
+              },
+              {
+                "number": "9",
+                "suffix": "",
+                "label": "design awards",
+                "icon": ""
+              },
+              {
+                "number": "100",
+                "suffix": "%",
+                "label": "projects in Goa & Konkan",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "The team",
+            "heading": "The people behind the work",
+            "description": "",
+            "members": [
+              {
+                "name": "Rohan D’Souza",
+                "role": "Principal architect",
+                "bio": "Founded the practice in 2009 after a decade in Mumbai and Lisbon.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Ishita Kamat",
+                "role": "Partner, architecture",
+                "bio": "Leads our hospitality and public projects.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Francis Pereira",
+                "role": "Conservation architect",
+                "bio": "Has restored more than twenty Goan houses.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Asha Naik",
+                "role": "Landscape designer",
+                "bio": "Designs gardens with native plants and lots of shade.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How we work",
+            "heading": "From first hello to finished work",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-chat-dots",
+                "title": "Site visit",
+                "description": "We walk the site with you and listen."
+              },
+              {
+                "icon": "bi-pencil",
+                "title": "Concept",
+                "description": "Sketches, models and a clear budget."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Drawings & approvals",
+                "description": "Detailed drawings and every permission you need."
+              },
+              {
+                "icon": "bi-check2-circle",
+                "title": "On site",
+                "description": "Weekly visits until handover."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Services",
+            "subheading": "What we can do for you.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "One practice, from site to detail",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-house",
+                "title": "Architecture",
+                "description": "From the first site visit to the last coat of lime: design, drawings, approvals and site supervision.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-lamp",
+                "title": "Interiors",
+                "description": "Furniture, lighting and joinery designed with the building, not after it.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "title": "Landscape",
+                "description": "Gardens that use native plants, collect rain and keep the building cool.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-bricks",
+                "title": "Conservation",
+                "description": "Careful repair and reuse of old Goan houses.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "title": "Climate studies",
+                "description": "Sun, wind and daylight studies before design begins.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-clipboard-check",
+                "title": "Project management",
+                "description": "Tendering, contractor selection and cost control.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Projects by typology",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Good questions",
+            "description": "",
+            "items": [
+              {
+                "question": "Do you take on small projects?",
+                "answer": "Yes. We design small houses and renovations as carefully as large buildings."
+              },
+              {
+                "question": "How are your fees worked out?",
+                "answer": "Usually as a percentage of the construction cost, agreed in writing before we start."
+              },
+              {
+                "question": "Do you work outside Goa?",
+                "answer": "Mostly on the Konkan coast, from Ratnagiri to Karwar."
+              },
+              {
+                "question": "How long does a house take?",
+                "answer": "Around six months to design and approve, then twelve to eighteen months to build."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Have a site? Let’s walk it together.",
+            "description": "Send us the location and a few lines about what you would like to build.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See projects",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Send us the location and a few lines about what you would like to build.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Tell us about your project",
+            "description": "Send a few lines and we will reply within two working days.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you send us only to reply to your enquiry and, if we work together, to run the project. We never sell or share them with third parties for marketing.</p><p>Write to us at any time to have your details deleted.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

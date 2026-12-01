@@ -1,0 +1,65 @@
+{
+  "id": "portfolio_template_03",
+  "name": "Laterite Architects",
+  "prefix": "ltr",
+  "niche": "arch",
+  "seed": 3,
+  "direction": "Calm architecture practice: centred masthead, editorial hero, laterite red and slate on stone, Manrope, projects as large image cards with captions, typology cards.",
+  "description": "A calm, precise design for architects, landscape architects and planners: a centred masthead, an editorial hero, projects as large image cards with typology, year and stage, floor plans in every project gallery, and a practice page with the team and process.",
+  "theme": {
+    "primary": "#A0522D",
+    "secondary": "#2F4F4F",
+    "bg": "#F4F1EC",
+    "text": "#1E1F1D",
+    "heading_font": "manrope",
+    "body_font": "inter",
+    "radius": "2px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "bar",
+    "card": "line",
+    "about": "layered",
+    "services": "cards",
+    "stats": "inline",
+    "process": "timeline",
+    "testimonials": "cards",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "header": "center",
+    "hero": "editorial",
+    "listing-card": "work",
+    "listing_categories": "cards",
+    "footer": "columns"
+  },
+  "surface": [
+    "services"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "tint",
+    "heading_weight": 700,
+    "hero_weight": 700,
+    "track": "-.03em",
+    "btn_case": "uppercase",
+    "btn_track": ".1em",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "work_heading": "Selected projects",
+    "header_button": "Discuss a site",
+    "services_heading": "One practice, from site to detail",
+    "reviews_heading": "Clients on working with us",
+    "about_eyebrow": "The practice"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}

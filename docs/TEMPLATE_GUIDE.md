@@ -305,6 +305,15 @@ Styling and overrides:
 | Hotel 09 Kayal Houseboats & Resort | `kyl` | Lagoon green + sunset coral on cream | Lora + Open Sans | Calm backwaters: dark navigation, split hero, accent-topped classic cards, image tiles. |
 | Hotel 10 Glenmist Tea Estate Bungalows | `gtb` | Tea green + burgundy on linen, light footer | Merriweather + Lora | Colonial hill station: info bar, editorial hero with a suite search, hairline photo cards, suite-type cards. |
 | Portfolio 01 Studio Kiln | `skl` | Black + electric blue + acid lime on warm grey paper | Space Grotesk + Inter | Oversized tight headlines, a scrolling ticker of disciplines, hairline rules, two-column project grid with a lime arrow on hover, disciplines as a typographic index, giant email address in the footer, no rounded corners |
+| Portfolio 02 Kesar Frames | `kfr` | Deep rose + saffron on ivory | Cormorant Garamond + Jost | Warm wedding photography: floating pill navigation, full-bleed photograph hero, stories as tall tiles with the title on the photo. |
+| Portfolio 03 Laterite Architects | `ltr` | Laterite red + slate on stone | Manrope + Inter | Calm architecture practice: centred masthead, editorial hero, large project images with captions, floor plans in every gallery. |
+| Portfolio 04 Mitti & Moss Interiors | `mmi` | Moss + clay on linen | Fraunces + DM Sans | Warm interior studio: info bar, split hero, project images with captions, space tiles, a clay band. |
+| Portfolio 05 Neha Rao Design | `nrd` | Cobalt + coral on white | Plus Jakarta Sans + Inter | Crisp product designer: floating pill navigation, centred hero, case studies with role, timeline and outcomes. |
+| Portfolio 06 Tara Joseph Illustration | `tji` | Tomato + teal on cream | Poppins + DM Sans | Joyful illustrator: colour-panel hero, work as tall tiles with titles on the art, a teal band. |
+| Portfolio 07 Monsoon Reel Films | `mrf` | Dark page, amber + crimson | Space Grotesk + Inter | Cinematic film company: centred masthead, full-bleed film-still hero, films as tall tiles. |
+| Portfolio 08 Brightside Brand Co. | `bbc` | Cobalt + sunflower on white | Montserrat + Open Sans | Bold brand agency: dark navigation, editorial hero, project images with captions, a sunflower band. |
+| Portfolio 09 Byteforge Studio | `byf` | Dark page, sky blue + lime | Sora + Inter | Technical dev studio: floating pill navigation, split hero with a code editor, projects with stack and results. |
+| Portfolio 10 Kumbha Ceramics | `kmc` | Clay + celadon on paper, light footer | Lora + Manrope | Quiet ceramic studio: info bar, colour-panel hero, works as tall tiles, collection tiles. |
 | Services 01 Ledgerline Advisors | `ldg` | Navy + emerald on white with blue-grey and mint bands | Poppins + Open Sans | Split hero with an illustration and a checklist, flat spot illustrations per service, fee and turnaround chips on cards, pricing packages with a highlighted middle plan, numbered step cards |
 | Travel 01 Horizon Trails | `hzt` | Deep ocean + sunset orange on sand | Jost + Plus Jakarta Sans | Generous rounding and pill buttons, centred sunset hero with a capsule trip finder, mosaic destination tiles, duration chips and "From ₹… per person" card footers |
 | Travel 02 Coral & Co. Honeymoons | `ccm` | Lagoon + coral on blush | DM Serif Display + DM Sans | Romantic and airy: centred masthead, full-bleed hero with a trip search, image destination tiles, cards with the price on the photo. |
@@ -317,7 +326,7 @@ Styling and overrides:
 | Travel 09 Island Hop Holidays | `ihp` | Turquoise + sunshine on sand | Jost + Plus Jakarta Sans | Sunny and breezy: floating pill navigation, split hero with a holiday search, island cards, a turquoise band. |
 | Travel 10 Campus Trails | `cpt` | Royal blue + school-bus yellow, light footer | Plus Jakarta Sans + Inter | Bright and trustworthy: info bar, colour-panel hero with a tour search, theme cards, cards with the price per student. |
 
-Business, Education, Hospital, E-commerce, Real Estate, Travel, Restaurant and Hotel 02–10 were generated with the template factory (below); each changes the hero, header, card style, palette and heading typeface.
+Business, Education, Hospital, E-commerce, Real Estate, Travel, Restaurant, Hotel and Portfolio 02–10 were generated with the template factory (below); each changes the hero, header, card style, palette and heading typeface.
 
 ## Template factory (templates 02–10)
 

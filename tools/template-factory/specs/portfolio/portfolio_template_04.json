@@ -1,0 +1,63 @@
+{
+  "id": "portfolio_template_04",
+  "name": "Mitti & Moss Interiors",
+  "prefix": "mmi",
+  "niche": "interiors",
+  "seed": 4,
+  "direction": "Warm interior studio: info bar header, split hero, moss and clay on linen, Fraunces headings, projects as image cards with captions, space tiles and a clay band.",
+  "description": "A warm, natural design for interior designers, decorators and furniture studios: a split hero, projects as image cards with space, style and year, spaces shown as image tiles, a consultation form on every project and a clay-coloured call to action.",
+  "theme": {
+    "primary": "#56684A",
+    "secondary": "#C27C5A",
+    "bg": "#F7F3EC",
+    "text": "#24271F",
+    "heading_font": "fraunces",
+    "body_font": "dm-sans",
+    "radius": "14px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "serif",
+    "card": "tint",
+    "about": "grid",
+    "services": "cards",
+    "stats": "band",
+    "process": "cards",
+    "testimonials": "cards",
+    "cta": "box",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "bar",
+    "hero": "split",
+    "listing-card": "work",
+    "listing_categories": "tiles",
+    "footer": "band"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-primary)",
+    "icon": "soft",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "track": "-.01em",
+    "band": "var(--wb-secondary)",
+    "on_band": "var(--wb-on-secondary)"
+  },
+  "demo": {
+    "work_heading": "Recent spaces",
+    "header_button": "Book a consultation",
+    "services_heading": "Every room, start to finish",
+    "reviews_heading": "Homes we have made happier"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}
