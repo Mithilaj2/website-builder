@@ -47,7 +47,7 @@
 
 - Every template has eight pages: Home, Rooms (listing index and one page per room), About (hosts and awards), Experiences, Weddings or Events (event enquiry), Contact (reservations hours and FAQ), Privacy and Booking policy.
 - All properties, people and awards are invented.
-- No runtime changes; runtime 1.7.0.
+- No runtime changes of its own; includes runtime 1.7.1 from the Restaurant branch (demo events stay upcoming).
 
 ### Tests
 `tests/phase7c_hotel_test.php` runs **243 end-to-end checks**.
@@ -68,8 +68,8 @@
 
 | Server | 7c Hotel | 7c Restaurant | 7c Travel | 7c Real Estate | 7c E-commerce | 7c Hospital | 7c Education | 7c Business | 7b-3 | 7b-2 | 7b-1 | Shop | 7a | Phase 1 | Phase 2 | Phase 3 | Phase 4 | Phase 5 | Phase 6 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| PHP dev server | 243/243 | 189/189 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
-| Apache (cPanel-style subfolder) | 243/243 | 189/189 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| PHP dev server | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| Apache (cPanel-style subfolder) | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
 
 All template PHP passes the PHP 8.1 syntax check. Desktop and phone screenshots of the home, rooms, room, experiences and weddings pages of the nine websites show no horizontal scrolling and no script errors.
 
