@@ -38,10 +38,10 @@
 
 - Every template has eight pages: Home, Menu, About (chefs and press), Events (hosting options and upcoming events), Reservations (booking form, opening hours, FAQ), Contact, Privacy and Terms.
 - All businesses, people and press names are invented; FSSAI numbers are marked "(demo)".
-- No runtime changes; runtime 1.7.0.
+- **Runtime 1.7.1:** demo events stay upcoming. Demo events are dated when a template is made, and the events section hides past ones. When a new website is created and its earliest demo event has already passed, every demo event now moves forward by the same whole number of years, keeping its order and season. This applies to every template with events (Restaurant and Education).
 
 ### Tests
-`tests/phase7c_restaurant_test.php` runs **189 end-to-end checks**.
+`tests/phase7c_restaurant_test.php` runs **199 end-to-end checks**.
 
 - **Template files:** the same checks as the earlier categories, plus:
   - every dish has a valid diet mark, spice level, price and photo
@@ -60,12 +60,14 @@
   - about, contact and legal pages, and the 404 page
   - a table booking stored with guests, time and date, with the restaurant's own thank-you message
   - a contact enquiry
+  - every demo event is upcoming on a newly created website
+- **Demo event dates:** past dates move forward by whole years, in order; upcoming dates stay; 29 February lands on 28 February.
 - **Export:** a full export of one website.
 
 | Server | 7c Restaurant | 7c Travel | 7c Real Estate | 7c E-commerce | 7c Hospital | 7c Education | 7c Business | 7b-3 | 7b-2 | 7b-1 | Shop | 7a | Phase 1 | Phase 2 | Phase 3 | Phase 4 | Phase 5 | Phase 6 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| PHP dev server | 189/189 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
-| Apache (cPanel-style subfolder) | 189/189 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| PHP dev server | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| Apache (cPanel-style subfolder) | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
 
 All template PHP passes the PHP 8.1 syntax check. Desktop and phone screenshots of the home, menu, about, events, reservations and contact pages of the nine websites show no horizontal scrolling and no script errors.
 
@@ -73,6 +75,7 @@ All template PHP passes the PHP 8.1 syntax check. Desktop and phone screenshots 
 - **Invalid logo images:** demo logo names containing "&" produced invalid SVG files. Text in every generated drawing is now escaped.
 - **Dark date-picker icon:** on dark templates, form date pickers showed a dark icon on a dark field. Dark templates now tell the browser to use its dark form controls.
 - **Phone number not tappable:** the opening-hours phone number was plain text; it is now a tap-to-call link.
+- **Events going stale:** demo events in early December 2026 would have disappeared from new websites within days. New websites now move past demo dates forward (runtime 1.7.1, above).
 
 ## Phase 7c, Travel: templates 02–10
 

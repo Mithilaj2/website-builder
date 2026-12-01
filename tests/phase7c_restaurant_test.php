@@ -112,6 +112,11 @@ foreach (array_keys($expect) as $n) {
     $okReg = $okReg && ($byCode["restaurant_template_$n"]['status'] ?? '') === 'active' && ($byCode["restaurant_template_$n"]['slug'] ?? '') === 'restaurant';
 }
 check('All nine registered and active in the Restaurant category', $okReg, json_encode($byCode));
+require_once $root . '/runtime/core/Seeder.php';
+$shift = SiteRuntime\Seeder::upcoming([['date' => '2026-11-30', 'title' => 'a'], ['date' => '2027-01-12', 'title' => 'b'], ['title' => 'no date']], '2026-12-01');
+$leap = SiteRuntime\Seeder::upcoming([['date' => '2024-02-29']], '2026-12-01');
+check('Past demo event dates move forward by whole years, keeping order; upcoming ones stay; leap days land on 28 Feb', array_column($shift, 'date') === ['2027-11-30', '2028-01-12'] && !isset($shift[2]['date'])
+    && SiteRuntime\Seeder::upcoming([['date' => '2026-12-05']], '2026-12-01')[0]['date'] === '2026-12-05' && $leap[0]['date'] === '2027-02-28', json_encode([$shift, $leap]));
 spl_autoload_register(static function (string $class) use ($root): void {
     if (str_starts_with($class, 'App\\') && is_file($f = $root . '/app/' . str_replace('\\', '/', substr($class, 4)) . '.php')) {
         require $f;
@@ -182,6 +187,8 @@ foreach ($ids as $wid) {
     $evs = $sec('events', 'events')['items'];
     check("$key events page: hosting options and " . count($evs) . " upcoming events in the $events view, in date order", str_contains($ev, "$p-events-$events") && str_contains($ev, htmlspecialchars($evs[0]['title'], ENT_QUOTES)) && str_contains($ev, "$p-services")
         && strpos($ev, htmlspecialchars($evs[0]['title'], ENT_QUOTES)) < strpos($ev, htmlspecialchars($evs[count($evs) - 1]['title'], ENT_QUOTES)));
+    preg_match_all('#class="' . $p . '-event-date" datetime="(\d{4}-\d{2}-\d{2})"#', $ev, $evd);
+    check("$key every demo event is upcoming on a new site (demo dates move forward when they have passed)", count($evd[1]) === count($evs) && min($evd[1]) >= date('Y-m-d'), json_encode($evd[1]));
     $res = $pub->req('GET', 'reservations', [], false)['body'];
     $oh = $sec('reservations', 'opening_hours');
     check("$key reservations: booking form, $hours opening hours with call highlight, FAQ", str_contains($res, 'Table booking') && str_contains($res, "$p-hours-$hours") && str_contains($res, htmlspecialchars($oh['rows'][0]['label'], ENT_QUOTES))
