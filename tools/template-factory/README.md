@@ -148,6 +148,8 @@ background (set `bg`/`text` in `theme` accordingly).
   replaces that select with a guests select, and `price_label: "Rate"` gives nightly budgets (₹5,000–₹50,000).
 - Portfolios: set `HERO_SEARCH = False` in the demo module to leave the search panel out of the hero, use
   `price_format: "none"`, and pick the `work` (caption under the image) or `overlay` (title on the image) `listing-card`.
+- Services: also `HERO_SEARCH = False`; use `price_format: "inr"` with `price_notes`, and pick the `service` (details button)
+  or `tile` (price band) `listing-card`.
 - Food menus: pick `menu: board` (menu board with price leaders) or `menu: cards` (dish cards). Dishes are
   grouped by `course`; `layout: tabs` adds course tabs through the library JS.
 - Demo shops never include payment keys or other secrets; prices are in paise.
@@ -162,6 +164,7 @@ background (set `bg`/`text` in `theme` accordingly).
 | Business | `images/business_images.py` | logistics, IT, agro exports, engineering, HR, solar, construction, legal, agency |
 | Hospital | `images/hospital_images.py` (18 clinical tiles, nine heroes, doctor portraits in white coats) | multi-speciality, dental, eye, children’s, diagnostics, physiotherapy, Ayurveda, maternity, cardiac |
 | Restaurant | `images/restaurant_images.py` (33 top-down dishes, 6 room scenes, table-spread heroes, chef and guest portraits) | café, tiffin, pizzeria, fine dining, pan-Asian, patisserie, seafood, rooftop bar, dhaba |
+| Services | `images/services_images.py` (about seventy small objects — tools, appliances, vehicles, pets, salon and spa furniture, IT kit, party décor, moving boxes — arranged on studio, room, garage, salon, spa or lawn backgrounds; marketing services reuse the Portfolio screens) | digital marketing, cleaning, salon & spa, home repairs, IT support, car care, events, movers, pet care |
 | Portfolio | `images/portfolio_images.py` (app and web mockups, flows, design-system sheets, code editors, posters, books, murals, packaging, brand boards, film stills, ceramics and floor plans; photographs, buildings and interiors reuse the Travel, Real Estate and Hotel drawings) | wedding photography, architecture, interiors, product design, illustration, film, branding, web development, ceramics |
 | Hotel | `images/hotel_images.py` (room interiors in nine styles with a view through the window, amenity scenes, resort exteriors built from the Real Estate and Travel drawings, host and guest portraits, award marks) | beach resort, mountain lodge, business hotel, heritage homestay, eco lodge, desert camp, hostel, houseboats, tea estate |
 | Travel | `images/travel_images.py` (18 scenes — beaches to monasteries — for packages, destinations, galleries and heroes; guide and traveller portraits) | honeymoons, treks, pilgrimages, group tours, safaris, Rajasthan heritage, road trips, islands, school tours |

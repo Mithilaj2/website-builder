@@ -1,0 +1,880 @@
+{
+  "settings": {
+    "site": {
+      "name": "Torque Car Care",
+      "tagline": "Car service, repair & detailing, Kochi",
+      "phone": "+91 484 280 6611",
+      "email": "service@torquecarcare.example",
+      "address": "NH 66 Bypass, Edappally\nKochi, Kerala 682024",
+      "hours": "Mon–Sat, 8 am – 8 pm · Sun 9 am – 1 pm",
+      "footer_about": "A multi-brand car workshop for servicing, repairs, detailing and insurance claims in Kochi.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Book a service",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "Torque Car Care, Kochi: A multi-brand car workshop for servicing, repairs, detailing and insurance claims in Kochi.",
+      "keywords": "car service, repair & detailing, kochi, Kochi"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Servicing",
+        "slug": "servicing",
+        "description": "Periodic and full car service.",
+        "image": "theme:images/cat-servicing.svg"
+      },
+      {
+        "name": "Repairs",
+        "slug": "repairs",
+        "description": "Brakes, AC, batteries and more.",
+        "image": "theme:images/cat-repairs.svg"
+      },
+      {
+        "name": "Detailing",
+        "slug": "detailing",
+        "description": "Wash, polish and ceramic coating.",
+        "image": "theme:images/cat-detailing.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Periodic car service",
+        "slug": "periodic-service",
+        "category": "servicing",
+        "location": "Every car, every 10,000 km",
+        "price": 299900,
+        "price_note": "hatchback",
+        "image": "theme:images/svc-periodic-service.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "4–5 hours",
+          "mode": "At our workshop",
+          "frequency": "Every 10,000 km",
+          "included": [
+            "Engine oil and filter",
+            "Air and AC filter cleaning",
+            "40-point inspection",
+            "Wash and vacuum"
+          ],
+          "notes": [
+            "Free pick-up and drop",
+            "Genuine or OEM parts"
+          ]
+        },
+        "short_description": "The service your car needs every 10,000 km.",
+        "description": "<p>Engine oil, oil filter, air filter cleaning, brake check and a 40-point inspection.</p><p>Your car comes back washed and vacuumed, with a report.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Comprehensive service",
+        "slug": "comprehensive-service",
+        "category": "servicing",
+        "location": "Cars over 40,000 km",
+        "price": 549900,
+        "price_note": "hatchback",
+        "image": "theme:images/svc-comprehensive-service.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "6–8 hours",
+          "mode": "At our workshop",
+          "frequency": "Every year",
+          "included": [
+            "Everything in periodic service",
+            "Spark plugs and coolant",
+            "Brake fluid",
+            "Wheel alignment and balancing"
+          ],
+          "notes": [
+            "Free pick-up and drop"
+          ]
+        },
+        "short_description": "A full yearly service with alignment and balancing.",
+        "description": "<p>Everything in the periodic service, plus spark plugs, coolant, brake fluid and alignment.</p><p>Recommended once a year.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Monsoon check-up",
+        "slug": "monsoon-check",
+        "category": "servicing",
+        "location": "Before the rains",
+        "price": 99900,
+        "price_note": "onwards",
+        "image": "theme:images/svc-monsoon-check.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 hour",
+          "mode": "At your doorstep",
+          "frequency": "Every year",
+          "included": [
+            "Wipers and lights",
+            "Tyre tread check",
+            "Underbody anti-rust spray"
+          ],
+          "notes": [
+            "Available April to June"
+          ]
+        },
+        "short_description": "Get your car ready for Kerala’s rains.",
+        "description": "<p>We check wipers, lights, tyres and brakes and spray the underbody against rust.</p><p>Available April to June, at your doorstep.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Car AC repair & gas refill",
+        "slug": "ac-repair",
+        "category": "repairs",
+        "location": "Weak cooling or bad smell",
+        "price": 199900,
+        "price_note": "onwards",
+        "image": "theme:images/svc-ac-repair.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–3 hours",
+          "mode": "At our workshop",
+          "frequency": "When needed",
+          "included": [
+            "Leak test",
+            "Gas refill",
+            "Cabin filter",
+            "Vent disinfection"
+          ],
+          "notes": [
+            "Compressor work quoted separately"
+          ]
+        },
+        "short_description": "Ice-cold AC again, without the smell.",
+        "description": "<p>We find and fix leaks, refill gas, replace the cabin filter and disinfect the vents.</p><p>Compressor repairs are quoted after inspection.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Brake service",
+        "slug": "brake-service",
+        "category": "repairs",
+        "location": "Squeaking or soft brakes",
+        "price": 149900,
+        "price_note": "onwards",
+        "image": "theme:images/svc-brake-service.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 hours",
+          "mode": "At our workshop",
+          "frequency": "When needed",
+          "included": [
+            "Pad inspection and replacement",
+            "Disc check",
+            "Brake fluid top-up"
+          ],
+          "notes": [
+            "Pads charged separately"
+          ]
+        },
+        "short_description": "Safe, quiet brakes you can rely on.",
+        "description": "<p>We inspect pads and discs, replace what is worn and bleed the brake lines.</p><p>Parts are shown to you before fitting.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Battery replacement",
+        "slug": "battery",
+        "category": "repairs",
+        "location": "Cars that will not start",
+        "price": 450000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-battery.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "30 minutes",
+          "mode": "At your doorstep",
+          "frequency": "When needed",
+          "included": [
+            "Battery health test",
+            "New branded battery",
+            "Old battery buy-back"
+          ],
+          "notes": [
+            "Up to 4 years warranty"
+          ]
+        },
+        "short_description": "A new battery fitted at your door in 30 minutes.",
+        "description": "<p>We test your battery first; if it needs replacing, we fit a branded battery at your home or office.</p><p>Your old battery is bought back.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Ceramic coating",
+        "slug": "ceramic-coating",
+        "category": "detailing",
+        "location": "New cars and fresh paint",
+        "price": 1499900,
+        "price_note": "hatchback",
+        "image": "theme:images/svc-ceramic-coating.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 days",
+          "mode": "At our workshop",
+          "frequency": "When needed",
+          "included": [
+            "Paint correction",
+            "9H ceramic coating",
+            "Alloy and glass coating"
+          ],
+          "notes": [
+            "Lasts up to 3 years with care"
+          ]
+        },
+        "short_description": "Deep gloss and protection for up to three years.",
+        "description": "<p>We correct the paint, then apply a 9H ceramic coating to paint, alloys and glass.</p><p>Water and dirt slide straight off.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "New"
+      },
+      {
+        "title": "Interior deep cleaning",
+        "slug": "interior-cleaning",
+        "category": "detailing",
+        "location": "Stains, smells and pet hair",
+        "price": 249900,
+        "price_note": "hatchback",
+        "image": "theme:images/svc-interior-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "4 hours",
+          "mode": "At our workshop",
+          "frequency": "When needed",
+          "included": [
+            "Seat shampoo",
+            "Roof and carpet cleaning",
+            "Dashboard polish",
+            "Odour treatment"
+          ],
+          "notes": [
+            "Leather seats cleaned and conditioned"
+          ]
+        },
+        "short_description": "A cabin that looks and smells like new.",
+        "description": "<p>Seats, roof and carpets shampooed and extracted, dashboard polished, odours treated.</p><p>Pet hair removed completely.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Doorstep car wash",
+        "slug": "doorstep-wash",
+        "category": "detailing",
+        "location": "Busy car owners",
+        "price": 59900,
+        "price_note": "hatchback",
+        "image": "theme:images/svc-doorstep-wash.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "45 minutes",
+          "mode": "At your doorstep",
+          "frequency": "When needed",
+          "included": [
+            "Foam wash",
+            "Interior vacuum"
+          ],
+          "notes": [
+            "Paused during water restrictions"
+          ]
+        },
+        "short_description": "A foam wash at your door (paused during water restrictions).",
+        "description": "<p>A waterless foam wash and vacuum at home.</p><p>Paused during the current water restrictions.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Multi-brand workshop · Free pick-up & drop",
+            "heading": "Your car, serviced properly, with prices upfront",
+            "subheading": "Periodic service, repairs, AC, detailing and insurance claims for every brand — with free pick-up and drop across Kochi.",
+            "image": "theme:images/hero.svg",
+            "background_image": "theme:images/hero.svg",
+            "primary_button": {
+              "text": "See service prices",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Book a service",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "Genuine parts"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Free pick-up & drop"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "1,000 km / 1-month warranty"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "Popular services",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All services",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Services by type",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why Torque",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-truck",
+                "title": "Free pick-up & drop",
+                "description": "Anywhere in Kochi, on every service."
+              },
+              {
+                "icon": "bi-gear",
+                "title": "Genuine parts",
+                "description": "Genuine or OEM parts, shown to you before fitting."
+              },
+              {
+                "icon": "bi-camera-video",
+                "title": "Video updates",
+                "description": "See what we find, on WhatsApp, before we fix it."
+              },
+              {
+                "icon": "bi-award",
+                "title": "Warranty",
+                "description": "1,000 km or one month on every service."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Book",
+                "description": "Choose a service and a pick-up time."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Inspect",
+                "description": "We inspect and send a video with the estimate."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Approve",
+                "description": "Nothing extra is done without your OK."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Deliver",
+                "description": "Your car comes back washed, with a report."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "22,000",
+                "suffix": "+",
+                "label": "cars serviced",
+                "icon": ""
+              },
+              {
+                "number": "12",
+                "suffix": "",
+                "label": "years in Kochi",
+                "icon": ""
+              },
+              {
+                "number": "30",
+                "suffix": "",
+                "label": "certified mechanics",
+                "icon": ""
+              },
+              {
+                "number": "4.8",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "From our customers",
+            "description": "",
+            "items": [
+              {
+                "quote": "They sent a video of the worn pads before replacing them. Honest people.",
+                "name": "Arun Nair",
+                "role": "Edappally",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Pick-up at 9, car back by 5, washed and smelling new.",
+                "name": "Fathima Rasheed",
+                "role": "Kakkanad",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The ceramic coating still beads water after two monsoons.",
+                "name": "Vivek Thomas",
+                "role": "Panampilly Nagar",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book a service",
+            "heading": "Book a service in a minute",
+            "description": "Choose a time — we will pick up your car and call with an estimate.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Periodic service\nComprehensive service\nAC repair\nBrakes or battery\nDetailing\nInsurance claim",
+            "select2_label": "Pick-up time",
+            "select2_options": "8 – 10 am\n10 am – 12 pm\n2 – 4 pm",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book my service",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-truck",
+                "title": "Free pick-up & drop",
+                "text": "Anywhere in Kochi, on every service."
+              },
+              {
+                "icon": "bi-gear",
+                "title": "Genuine parts",
+                "text": "Genuine or OEM parts, shown to you before fitting."
+              },
+              {
+                "icon": "bi-camera-video",
+                "title": "Video updates",
+                "text": "See what we find, on WhatsApp, before we fix it."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Car due for a service?",
+            "description": "Book online — we will pick it up and call you with an estimate.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a service",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 484 280 6611",
+              "url": "tel:+914842806611"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A multi-brand car workshop for servicing, repairs, detailing and insurance claims in Kochi.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "A workshop that shows you everything",
+            "description": "<p>Torque opened in 2014 with one bay and a promise to show customers every part we replace.</p><p>Today thirty mechanics look after more than two thousand cars a year.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "12",
+            "experience_label": "years in Kochi",
+            "points": [
+              {
+                "text": "Genuine parts"
+              },
+              {
+                "text": "Video updates"
+              },
+              {
+                "text": "Free pick-up & drop"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "22,000",
+                "suffix": "+",
+                "label": "cars serviced",
+                "icon": ""
+              },
+              {
+                "number": "12",
+                "suffix": "",
+                "label": "years in Kochi",
+                "icon": ""
+              },
+              {
+                "number": "30",
+                "suffix": "",
+                "label": "certified mechanics",
+                "icon": ""
+              },
+              {
+                "number": "4.8",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Joseph Mathew",
+                "role": "Founder & master mechanic",
+                "bio": "Twenty years with two big car brands before opening Torque.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Anitha Varghese",
+                "role": "Service advisor",
+                "bio": "Your first call for every booking.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rahul Menon",
+                "role": "Detailing lead",
+                "bio": "Trained in paint correction and coatings.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Shaji Kumar",
+                "role": "AC and electrical specialist",
+                "bio": "Fixes what others cannot find.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Kochi Cabs",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Marine Drive Rentals",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Edappally Motors",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Coastal Logistics",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Periyar Travels",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Labour, oil and filter included. Other parts charged at MRP. GST extra.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Periodic service prices",
+            "description": "Labour, oil and filter included. Other parts charged at MRP. GST extra.",
+            "plans": [
+              {
+                "name": "Hatchback",
+                "price": "₹2,999",
+                "period": "/ service",
+                "features": "Periodic service\nFree pick-up & drop\nWash and vacuum",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Sedan",
+                "price": "₹3,699",
+                "period": "/ service",
+                "features": "Periodic service\nFree pick-up & drop\nWash and vacuum\nTyre rotation",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "SUV",
+                "price": "₹4,499",
+                "period": "/ service",
+                "features": "Periodic service\nFree pick-up & drop\nWash and vacuum\nTyre rotation\nUnderbody check",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "Do you service all brands?",
+                "answer": "Yes, all Indian and most imported brands."
+              },
+              {
+                "question": "Will my warranty stay valid?",
+                "answer": "Yes — we follow manufacturer schedules and use genuine or OEM parts."
+              },
+              {
+                "question": "Do you handle insurance claims?",
+                "answer": "Yes, cashless with most insurers."
+              },
+              {
+                "question": "Is pick-up really free?",
+                "answer": "Yes, anywhere in Kochi."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Car due for a service?",
+            "description": "Book online — we will pick it up and call you with an estimate.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a service",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 484 280 6611",
+              "url": "tel:+914842806611"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Book online — we will pick it up and call you with an estimate.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Mon–Sat, 8 am – 8 pm · Sun 9 am – 1 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book a service",
+            "heading": "Book a service in a minute",
+            "description": "Choose a time — we will pick up your car and call with an estimate.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Periodic service\nComprehensive service\nAC repair\nBrakes or battery\nDetailing\nInsurance claim",
+            "select2_label": "Pick-up time",
+            "select2_options": "8 – 10 am\n10 am – 12 pm\n2 – 4 pm",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book my service",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-truck",
+                "title": "Free pick-up & drop",
+                "text": "Anywhere in Kochi, on every service."
+              },
+              {
+                "icon": "bi-gear",
+                "title": "Genuine parts",
+                "text": "Genuine or OEM parts, shown to you before fitting."
+              },
+              {
+                "icon": "bi-camera-video",
+                "title": "Video updates",
+                "text": "See what we find, on WhatsApp, before we fix it."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Torque Car Care uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to service@torquecarcare.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

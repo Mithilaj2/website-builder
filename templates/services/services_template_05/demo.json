@@ -1,0 +1,879 @@
+{
+  "settings": {
+    "site": {
+      "name": "FixRight Home Repairs",
+      "tagline": "Plumbing, electrical & appliance repair, Hyderabad",
+      "phone": "+91 40 4520 7788",
+      "email": "help@fixright.example",
+      "address": "Plot 12, Road No. 2\nKondapur, Hyderabad 500084",
+      "hours": "Every day, 7 am – 10 pm",
+      "footer_about": "Verified plumbers, electricians, carpenters and AC technicians at your door in Hyderabad, usually within 90 minutes.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Book a technician",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "FixRight Home Repairs, Hyderabad: Verified plumbers, electricians, carpenters and AC technicians at your door in Hyderabad, usually within 90 minutes.",
+      "keywords": "plumbing, electrical & appliance repair, hyderabad, Hyderabad"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Plumbing",
+        "slug": "plumbing",
+        "description": "Leaks, taps, tanks and blockages.",
+        "image": "theme:images/cat-plumbing.svg"
+      },
+      {
+        "name": "Electrical",
+        "slug": "electrical",
+        "description": "Wiring, switches, fans and lights.",
+        "image": "theme:images/cat-electrical.svg"
+      },
+      {
+        "name": "Appliances & AC",
+        "slug": "appliances",
+        "description": "AC service, water purifiers and more.",
+        "image": "theme:images/cat-appliances.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Leak & tap repair",
+        "slug": "leak-repair",
+        "category": "plumbing",
+        "location": "Dripping taps and leaking pipes",
+        "price": 24900,
+        "price_note": "visit + parts",
+        "image": "theme:images/svc-leak-repair.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "30–60 minutes",
+          "mode": "Plumber",
+          "frequency": "One-time",
+          "included": [
+            "Inspection",
+            "Washer or cartridge change",
+            "Pipe joint sealing"
+          ],
+          "notes": [
+            "Parts charged at MRP",
+            "30-day warranty"
+          ]
+        },
+        "short_description": "Stop the drip before it becomes a flood.",
+        "description": "<p>A plumber finds the leak, replaces washers or cartridges and seals joints.</p><p>Parts are charged at printed price, nothing more.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Blocked drain cleaning",
+        "slug": "drain-cleaning",
+        "category": "plumbing",
+        "location": "Slow sinks and blocked toilets",
+        "price": 49900,
+        "price_note": "visit + parts",
+        "image": "theme:images/svc-drain-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 hour",
+          "mode": "Plumber",
+          "frequency": "One-time",
+          "included": [
+            "Machine drain cleaning",
+            "Trap cleaning",
+            "Odour treatment"
+          ],
+          "notes": [
+            "No breaking of tiles in most cases"
+          ]
+        },
+        "short_description": "Clear blocked sinks, drains and toilets with a machine.",
+        "description": "<p>We use a drain machine to clear blockages without breaking tiles.</p><p>An enzyme treatment keeps drains smelling fresh.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Water tank cleaning",
+        "slug": "tank-cleaning",
+        "category": "plumbing",
+        "location": "Overhead and underground tanks",
+        "price": 129900,
+        "price_note": "per tank",
+        "image": "theme:images/svc-tank-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–3 hours",
+          "mode": "Plumber",
+          "frequency": "Yearly plan",
+          "included": [
+            "Draining and sludge removal",
+            "Scrubbing and high-pressure wash",
+            "Anti-bacterial treatment"
+          ],
+          "notes": [
+            "Recommended every 6 months"
+          ]
+        },
+        "short_description": "Clean, safe water from a properly cleaned tank.",
+        "description": "<p>We drain, scrub, pressure-wash and disinfect your tank in six steps.</p><p>Recommended twice a year.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Switch, socket & fan repair",
+        "slug": "switch-fan",
+        "category": "electrical",
+        "location": "Faulty switches, sockets and fans",
+        "price": 19900,
+        "price_note": "per point",
+        "image": "theme:images/svc-switch-fan.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "30 minutes",
+          "mode": "Electrician",
+          "frequency": "One-time",
+          "included": [
+            "Diagnosis",
+            "Switch or socket replacement",
+            "Fan repair or installation"
+          ],
+          "notes": [
+            "Parts charged at MRP"
+          ]
+        },
+        "short_description": "Fix sparking switches and slow fans safely.",
+        "description": "<p>A licensed electrician diagnoses the fault and replaces switches, sockets or fan capacitors.</p><p>Ceiling fan installation is available too.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Inverter & wiring check",
+        "slug": "wiring-check",
+        "category": "electrical",
+        "location": "Older homes and new purchases",
+        "price": 79900,
+        "price_note": "per visit",
+        "image": "theme:images/svc-wiring-check.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 hours",
+          "mode": "Electrician",
+          "frequency": "One-time",
+          "included": [
+            "Earthing test",
+            "MCB and wiring inspection",
+            "Inverter battery check",
+            "Written report"
+          ],
+          "notes": [
+            "Repairs quoted separately"
+          ]
+        },
+        "short_description": "A safety check of your wiring, earthing and inverter.",
+        "description": "<p>We test earthing, inspect the distribution board and check every circuit for overloads.</p><p>You get a written report with what needs attention.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Light & fixture installation",
+        "slug": "light-installation",
+        "category": "electrical",
+        "location": "New lights, chandeliers and geysers",
+        "price": 29900,
+        "price_note": "per unit",
+        "image": "theme:images/svc-light-installation.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "30–90 minutes",
+          "mode": "Electrician",
+          "frequency": "One-time",
+          "included": [
+            "Installation",
+            "Wiring",
+            "Testing"
+          ],
+          "notes": [
+            "Chandeliers above 10 kg need two technicians"
+          ]
+        },
+        "short_description": "Hang lights, chandeliers and geysers properly the first time.",
+        "description": "<p>From a simple tube light to a heavy chandelier or a new geyser, installed safely and tested.</p><p>Bring your own fixtures or ask us to source them.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "AC service",
+        "slug": "ac-service",
+        "category": "appliances",
+        "location": "Split and window ACs",
+        "price": 59900,
+        "price_note": "per unit",
+        "image": "theme:images/svc-ac-service.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "45–60 minutes",
+          "mode": "AC technician",
+          "frequency": "One-time",
+          "included": [
+            "Jet pump cleaning",
+            "Filter and coil cleaning",
+            "Drain pipe check",
+            "Cooling test"
+          ],
+          "notes": [
+            "Gas top-up quoted separately",
+            "Book before summer for faster slots"
+          ]
+        },
+        "short_description": "Cooler air and lower bills with a proper AC service.",
+        "description": "<p>We clean filters, coils and the drain with a jet pump, then test cooling.</p><p>Gas top-up and repairs are quoted after inspection.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Summer special"
+      },
+      {
+        "title": "Water purifier service",
+        "slug": "ro-service",
+        "category": "appliances",
+        "location": "RO and UV purifiers of all brands",
+        "price": 39900,
+        "price_note": "visit + parts",
+        "image": "theme:images/svc-ro-service.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "45 minutes",
+          "mode": "AC technician",
+          "frequency": "Yearly plan",
+          "included": [
+            "Filter check",
+            "Membrane cleaning",
+            "TDS test"
+          ],
+          "notes": [
+            "Filters charged at MRP"
+          ]
+        },
+        "short_description": "Keep your drinking water clean and tasty.",
+        "description": "<p>We test TDS, clean the membrane and replace worn filters for any brand.</p><p>Yearly plans include two free services.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Washing machine repair",
+        "slug": "washing-machine",
+        "category": "appliances",
+        "location": "Front and top loaders",
+        "price": 34900,
+        "price_note": "visit + parts",
+        "image": "theme:images/svc-washing-machine.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 hour",
+          "mode": "AC technician",
+          "frequency": "One-time",
+          "included": [
+            "Diagnosis",
+            "Repair"
+          ],
+          "notes": [
+            "Temporarily unavailable while our technician is on leave"
+          ]
+        },
+        "short_description": "Repairs for front and top loaders (temporarily unavailable).",
+        "description": "<p>Diagnosis and repair for all major brands.</p><p>Temporarily unavailable while our specialist technician is on leave.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "At your door in 90 minutes",
+            "heading": "Something broken? We will fix it today",
+            "subheading": "Plumbers, electricians, carpenters and AC technicians across Hyderabad — upfront prices and a 30-day repair warranty.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See all repairs",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call a technician",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "Upfront prices"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "30-day repair warranty"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Open 7 am – 10 pm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "Most booked repairs",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All repairs",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Repairs by trade",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why FixRight",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-lightning-charge",
+                "title": "Fast",
+                "description": "Most visits within 90 minutes across Hyderabad."
+              },
+              {
+                "icon": "bi-currency-rupee",
+                "title": "Upfront prices",
+                "description": "Visit charges and parts prices agreed before work starts."
+              },
+              {
+                "icon": "bi-patch-check",
+                "title": "Verified technicians",
+                "description": "Background-checked, trained and insured."
+              },
+              {
+                "icon": "bi-shield-check",
+                "title": "30-day warranty",
+                "description": "If the same problem comes back, we fix it free."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Book",
+                "description": "Call, WhatsApp or book online."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Visit",
+                "description": "A technician arrives, usually within 90 minutes."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Quote",
+                "description": "You approve the price before any work starts."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Fix",
+                "description": "Repaired, tested and cleaned up, with a 30-day warranty."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "60,000",
+                "suffix": "+",
+                "label": "repairs done",
+                "icon": ""
+              },
+              {
+                "number": "10",
+                "suffix": "",
+                "label": "years in Hyderabad",
+                "icon": ""
+              },
+              {
+                "number": "85",
+                "suffix": "",
+                "label": "verified technicians",
+                "icon": ""
+              },
+              {
+                "number": "90",
+                "suffix": "min",
+                "label": "average arrival",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "Fixed right, first time",
+            "description": "",
+            "items": [
+              {
+                "quote": "The plumber arrived in an hour on a Sunday and fixed a leak two others could not.",
+                "name": "Swathi K.",
+                "role": "Gachibowli",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Clear price before starting, and they cleaned up afterwards. Rare!",
+                "name": "Abdul Rahman",
+                "role": "Tolichowki",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our AC cools like new. Booked the yearly plan straight away.",
+                "name": "Ravi Teja",
+                "role": "Madhapur",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book a technician",
+            "heading": "Need a repair today?",
+            "description": "Tell us what is broken — a technician will call within 15 minutes.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Plumbing\nElectrical\nAC service or repair\nWater purifier\nCarpentry\nSomething else",
+            "select2_label": "Time slot",
+            "select2_options": "7 – 10 am\n10 am – 1 pm\n1 – 4 pm\n4 – 7 pm\n7 – 10 pm",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book a visit",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-lightning-charge",
+                "title": "Fast",
+                "text": "Most visits within 90 minutes across Hyderabad."
+              },
+              {
+                "icon": "bi-currency-rupee",
+                "title": "Upfront prices",
+                "text": "Visit charges and parts prices agreed before work starts."
+              },
+              {
+                "icon": "bi-patch-check",
+                "title": "Verified technicians",
+                "text": "Background-checked, trained and insured."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Something broken right now?",
+            "description": "Call us or book online — a technician can be with you within 90 minutes.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a technician",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 40 4520 7788",
+              "url": "tel:+914045207788"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "Verified plumbers, electricians, carpenters and AC technicians at your door in Hyderabad, usually within 90 minutes.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "Honest repairs, at honest prices",
+            "description": "<p>FixRight started in 2016 with three technicians and one rule: tell the customer the price before starting.</p><p>Today eighty-five technicians cover all of Hyderabad, seven days a week.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "10",
+            "experience_label": "years of repairs",
+            "points": [
+              {
+                "text": "Upfront prices"
+              },
+              {
+                "text": "Verified technicians"
+              },
+              {
+                "text": "30-day warranty"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "60,000",
+                "suffix": "+",
+                "label": "repairs done",
+                "icon": ""
+              },
+              {
+                "number": "10",
+                "suffix": "",
+                "label": "years in Hyderabad",
+                "icon": ""
+              },
+              {
+                "number": "85",
+                "suffix": "",
+                "label": "verified technicians",
+                "icon": ""
+              },
+              {
+                "number": "90",
+                "suffix": "min",
+                "label": "average arrival",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Venkat Reddy",
+                "role": "Founder",
+                "bio": "An electrician for twelve years before starting FixRight.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Shabana Begum",
+                "role": "Customer care head",
+                "bio": "Makes sure every call is answered.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Prakash Rao",
+                "role": "Head plumber",
+                "bio": "Trains our plumbing team.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Imran Ahmed",
+                "role": "AC lead",
+                "bio": "Has serviced more than 10,000 ACs.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Kondapur Residents Association",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Hitech Co-work",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Banjara Cafés",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Little Champs School",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Lakeview Apartments",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Pay once, and your regular servicing is taken care of. Prices include GST.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Yearly home-care plans",
+            "description": "Pay once, and your regular servicing is taken care of. Prices include GST.",
+            "plans": [
+              {
+                "name": "Basic",
+                "price": "₹999",
+                "period": "/ year",
+                "features": "Two AC services\nPriority booking\n10% off parts",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Home care",
+                "price": "₹2,499",
+                "period": "/ year",
+                "features": "Two AC services\nTwo purifier services\nOne tank cleaning\nNo visit charges",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Complete",
+                "price": "₹4,999",
+                "period": "/ year",
+                "features": "Everything in Home care\nWiring safety check\nTwo plumbing visits\n15% off parts",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "What is the visit charge?",
+                "answer": "From ₹199, adjusted against the repair if you go ahead."
+              },
+              {
+                "question": "Do you bring parts?",
+                "answer": "Yes, common parts are in every van, charged at printed price."
+              },
+              {
+                "question": "Is there a warranty?",
+                "answer": "Yes — 30 days on every repair."
+              },
+              {
+                "question": "Which areas do you cover?",
+                "answer": "All of Hyderabad and Secunderabad."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Something broken right now?",
+            "description": "Call us or book online — a technician can be with you within 90 minutes.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a technician",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 40 4520 7788",
+              "url": "tel:+914045207788"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Call us or book online — a technician can be with you within 90 minutes.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Every day, 7 am – 10 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book a technician",
+            "heading": "Need a repair today?",
+            "description": "Tell us what is broken — a technician will call within 15 minutes.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Plumbing\nElectrical\nAC service or repair\nWater purifier\nCarpentry\nSomething else",
+            "select2_label": "Time slot",
+            "select2_options": "7 – 10 am\n10 am – 1 pm\n1 – 4 pm\n4 – 7 pm\n7 – 10 pm",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book a visit",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-lightning-charge",
+                "title": "Fast",
+                "text": "Most visits within 90 minutes across Hyderabad."
+              },
+              {
+                "icon": "bi-currency-rupee",
+                "title": "Upfront prices",
+                "text": "Visit charges and parts prices agreed before work starts."
+              },
+              {
+                "icon": "bi-patch-check",
+                "title": "Verified technicians",
+                "text": "Background-checked, trained and insured."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>FixRight Home Repairs uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to help@fixright.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "services_template_07",
+  "name": "Torque Car Care",
+  "prefix": "tcc",
+  "niche": "car",
+  "seed": 7,
+  "mood": "dark",
+  "direction": "Garage-tough car care: dark page, floating pill navigation, full-bleed workshop hero, racing yellow and red on graphite, Space Grotesk, services as compact tiles with a price band.",
+  "description": "A tough, dark design for car workshops, detailing studios and bike garages: a full-bleed workshop hero, services as tiles with a starting-price band by car type, service price plans and a pick-up booking form.",
+  "theme": {
+    "primary": "#F5C518",
+    "secondary": "#E63946",
+    "bg": "#121315",
+    "text": "#ECECEC",
+    "heading_font": "space-grotesk",
+    "body_font": "inter",
+    "radius": "6px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "banner": "light",
+    "head": "rule",
+    "card": "tint",
+    "about": "layered",
+    "services": "cards",
+    "stats": "cards",
+    "process": "timeline",
+    "testimonials": "featured",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "header": "pill",
+    "hero": "cover",
+    "listing-card": "tile",
+    "listing_categories": "tiles",
+    "footer": "centered"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "link": "var(--wb-primary)",
+    "icon": "tint",
+    "heading_weight": 700,
+    "hero_weight": 700,
+    "track": "-.02em",
+    "btn_case": "uppercase",
+    "btn_track": ".1em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "hero_bg": true,
+    "header_button": "Book a service",
+    "list_heading": "Popular services",
+    "reviews_heading": "From our customers"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "services_template_08",
+  "name": "Marigold & Co. Events",
+  "prefix": "mgc",
+  "niche": "events",
+  "seed": 8,
+  "direction": "Festive event planners: centred masthead, full-bleed lawn hero, marigold and maroon on ivory, Playfair headings, services as cards with a details button, occasion tiles.",
+  "description": "A festive, warm design for event planners, decorators and wedding companies: a full-bleed hero, services as cards with a details button, guest numbers and starting prices, planning packages and an event enquiry form.",
+  "theme": {
+    "primary": "#8C1C3A",
+    "secondary": "#F2A20C",
+    "bg": "#FDF8F0",
+    "text": "#2B1A1D",
+    "heading_font": "playfair-display",
+    "body_font": "lora",
+    "radius": "10px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "serif",
+    "card": "line",
+    "about": "grid",
+    "services": "cards",
+    "stats": "band",
+    "process": "cards",
+    "testimonials": "featured",
+    "cta": "split",
+    "team": "round",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "center",
+    "hero": "cover",
+    "listing-card": "service",
+    "listing_categories": "tiles",
+    "footer": "band"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-secondary)",
+    "icon": "soft",
+    "heading_weight": 700,
+    "hero_weight": 700,
+    "track": "0",
+    "band": "var(--wb-secondary)",
+    "on_band": "var(--wb-on-secondary)",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "hero_bg": true,
+    "header_button": "Plan my event",
+    "list_heading": "What we plan",
+    "reviews_heading": "From our couples and clients",
+    "cta_button": "Plan my event"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

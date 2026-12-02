@@ -1,0 +1,66 @@
+{
+  "id": "services_template_04",
+  "name": "Velvet Lotus Salon & Spa",
+  "prefix": "vls",
+  "niche": "salon",
+  "seed": 4,
+  "direction": "Elegant salon and spa: centred masthead, editorial hero, plum and blush on cream, Cormorant headings, treatments as compact tiles with a price band, menu cards.",
+  "description": "An elegant, calm design for salons, spas and beauty studios: an editorial hero, treatments as tiles with duration and starting price, memberships, a team of stylists and an appointment form.",
+  "theme": {
+    "primary": "#6E2E5A",
+    "secondary": "#E8B4A0",
+    "bg": "#FBF6F1",
+    "text": "#2C1E26",
+    "heading_font": "cormorant-garamond",
+    "body_font": "jost",
+    "radius": "4px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "serif",
+    "card": "line",
+    "about": "single",
+    "services": "cards",
+    "stats": "inline",
+    "process": "line",
+    "testimonials": "featured",
+    "cta": "split",
+    "team": "round",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "center",
+    "hero": "editorial",
+    "listing-card": "tile",
+    "listing_categories": "cards",
+    "footer": "centered"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "soft",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "track": ".005em",
+    "hero_scale": 1.1,
+    "btn_case": "uppercase",
+    "btn_track": ".14em",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "header_button": "Book an appointment",
+    "list_heading": "Guest favourites",
+    "list_eyebrow": "Treatments",
+    "reviews_heading": "Kind words from our guests",
+    "team_heading": "Our stylists and therapists"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

@@ -1,0 +1,882 @@
+{
+  "settings": {
+    "site": {
+      "name": "SparkleNest Home Services",
+      "tagline": "Home cleaning & pest control, Pune",
+      "phone": "+91 20 6711 4455",
+      "email": "book@sparklenest.example",
+      "address": "Shop 4, Baner Road\nBaner, Pune 411045",
+      "hours": "Every day, 8 am – 8 pm",
+      "footer_about": "Trained, background-checked teams for deep cleaning, sofa and carpet cleaning and pest control in Pune.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Book a cleaning",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "SparkleNest Home Services, Pune: Trained, background-checked teams for deep cleaning, sofa and carpet cleaning and pest control in Pune.",
+      "keywords": "home cleaning & pest control, pune, Pune"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Deep cleaning",
+        "slug": "deep-cleaning",
+        "description": "Whole homes, kitchens and bathrooms.",
+        "image": "theme:images/cat-deep-cleaning.svg"
+      },
+      {
+        "name": "Upholstery & carpets",
+        "slug": "upholstery",
+        "description": "Sofas, mattresses, carpets and curtains.",
+        "image": "theme:images/cat-upholstery.svg"
+      },
+      {
+        "name": "Pest control",
+        "slug": "pest-control",
+        "description": "Cockroaches, termites, bed bugs and more.",
+        "image": "theme:images/cat-pest-control.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Full home deep cleaning",
+        "slug": "home-deep-cleaning",
+        "category": "deep-cleaning",
+        "location": "Move-ins, festivals and once-a-year cleans",
+        "price": 399900,
+        "price_note": "per BHK",
+        "image": "theme:images/svc-home-deep-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "6–8 hours",
+          "mode": "3–4 professionals",
+          "frequency": "One-time",
+          "included": [
+            "Every room, floor to ceiling",
+            "Kitchen degreasing",
+            "Bathroom descaling",
+            "Windows, fans and switchboards"
+          ],
+          "notes": [
+            "Please keep water and electricity on",
+            "Valuables put away"
+          ]
+        },
+        "short_description": "Every corner of your home, cleaned top to bottom in a day.",
+        "description": "<p>A team of three or four cleans every room — fans, lights, windows, cupboards outside, floors and skirting — with machines and safe products.</p><p>Kitchens are degreased and bathrooms descaled until the tiles shine.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Kitchen deep cleaning",
+        "slug": "kitchen-cleaning",
+        "category": "deep-cleaning",
+        "location": "Kitchens with grease build-up",
+        "price": 199900,
+        "price_note": "per visit",
+        "image": "theme:images/svc-kitchen-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–4 hours",
+          "mode": "2 professionals",
+          "frequency": "One-time",
+          "included": [
+            "Chimney and hob degreasing",
+            "Tiles and slab",
+            "Cabinets inside and out",
+            "Sink and fittings"
+          ],
+          "notes": [
+            "Empty the cabinets if you want them cleaned inside"
+          ]
+        },
+        "short_description": "Grease-free tiles, chimney and cabinets in an afternoon.",
+        "description": "<p>Indian kitchens see a lot of tadka. We degrease the chimney, hob, tiles and cabinets with food-safe products.</p><p>Your kitchen is ready to cook in by evening.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Bathroom deep cleaning",
+        "slug": "bathroom-cleaning",
+        "category": "deep-cleaning",
+        "location": "Hard-water stains and mould",
+        "price": 79900,
+        "price_note": "per bathroom",
+        "image": "theme:images/svc-bathroom-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 hours",
+          "mode": "1 professional",
+          "frequency": "One-time",
+          "included": [
+            "Tiles and grout",
+            "Taps and shower descaling",
+            "Toilet and wash basin",
+            "Exhaust fan and mirror"
+          ],
+          "notes": [
+            "Safe for marble when you tell us in advance"
+          ]
+        },
+        "short_description": "Hard-water stains, mould and grime — gone.",
+        "description": "<p>We descale taps and showers, scrub grout and remove mould with products safe for children and pets.</p><p>Book several bathrooms in one visit for a lower price.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Sofa shampooing",
+        "slug": "sofa-shampooing",
+        "category": "upholstery",
+        "location": "Fabric sofas and chairs",
+        "price": 44900,
+        "price_note": "per seat",
+        "image": "theme:images/svc-sofa-shampooing.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 hours",
+          "mode": "1 professional",
+          "frequency": "One-time",
+          "included": [
+            "Vacuuming",
+            "Shampoo and wet extraction",
+            "Stain treatment",
+            "Fast drying"
+          ],
+          "notes": [
+            "Dry in 4–6 hours",
+            "Leather sofas cleaned and conditioned separately"
+          ]
+        },
+        "short_description": "Fresh, stain-free sofas, dry by evening.",
+        "description": "<p>We vacuum, shampoo and extract dirt with a machine, then treat stains seat by seat.</p><p>Most sofas are dry within six hours.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Mattress cleaning",
+        "slug": "mattress-cleaning",
+        "category": "upholstery",
+        "location": "Allergies and dust mites",
+        "price": 89900,
+        "price_note": "per mattress",
+        "image": "theme:images/svc-mattress-cleaning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 hour",
+          "mode": "1 professional",
+          "frequency": "One-time",
+          "included": [
+            "Deep vacuum",
+            "UV treatment",
+            "Stain removal",
+            "Anti-mite spray"
+          ],
+          "notes": [
+            "Keep the bed linen off before we arrive"
+          ]
+        },
+        "short_description": "Sleep on a mattress free of dust mites and stains.",
+        "description": "<p>A deep vacuum with a HEPA filter, UV treatment and stain removal, both sides.</p><p>Ideal for anyone with allergies.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Carpet & curtain cleaning",
+        "slug": "carpet-curtains",
+        "category": "upholstery",
+        "location": "Rugs, carpets and curtains",
+        "price": 2500,
+        "price_note": "per sq ft",
+        "image": "theme:images/svc-carpet-curtains.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "Same day",
+          "mode": "2 professionals",
+          "frequency": "One-time",
+          "included": [
+            "Shampoo and extraction for carpets",
+            "Steam cleaning for curtains",
+            "Stain treatment"
+          ],
+          "notes": [
+            "Silk rugs sent to our workshop"
+          ]
+        },
+        "short_description": "Carpets and curtains cleaned at home, without taking them down.",
+        "description": "<p>We clean carpets on the floor and curtains on the rod with steam and extraction machines.</p><p>Silk and antique rugs go to our workshop.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Cockroach & ant control",
+        "slug": "cockroach-control",
+        "category": "pest-control",
+        "location": "Kitchens and bathrooms",
+        "price": 99900,
+        "price_note": "per BHK",
+        "image": "theme:images/svc-cockroach-control.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 hour",
+          "mode": "1 professional",
+          "frequency": "Quarterly",
+          "included": [
+            "Odourless gel treatment",
+            "Spray in cracks and drains",
+            "Free follow-up visit"
+          ],
+          "notes": [
+            "No need to leave home",
+            "90-day warranty"
+          ]
+        },
+        "short_description": "Odourless gel treatment — no need to empty your kitchen.",
+        "description": "<p>We place odourless gel where cockroaches hide and spray drains and cracks.</p><p>A free follow-up visit comes with a 90-day warranty.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Termite treatment",
+        "slug": "termite-treatment",
+        "category": "pest-control",
+        "location": "Wooden furniture and doors",
+        "price": 499900,
+        "price_note": "per BHK",
+        "image": "theme:images/svc-termite-treatment.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–4 hours",
+          "mode": "2 professionals",
+          "frequency": "One-time",
+          "included": [
+            "Inspection",
+            "Drill-fill-seal treatment",
+            "Wood spray",
+            "1-year warranty"
+          ],
+          "notes": [
+            "Keep furniture away from walls"
+          ]
+        },
+        "short_description": "Protect your furniture and doors for a full year.",
+        "description": "<p>We inspect every room, drill and fill treatment along the walls and spray wooden furniture.</p><p>Backed by a one-year warranty.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Bed bug treatment",
+        "slug": "bed-bugs",
+        "category": "pest-control",
+        "location": "Bedrooms and hostels",
+        "price": 149900,
+        "price_note": "per room",
+        "image": "theme:images/svc-bed-bugs.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 hours",
+          "mode": "2 professionals",
+          "frequency": "One-time",
+          "included": [
+            "Two treatments, 15 days apart"
+          ],
+          "notes": [
+            "Currently unavailable while we change suppliers"
+          ]
+        },
+        "short_description": "Two-visit bed bug treatment (temporarily unavailable).",
+        "description": "<p>Two treatments fifteen days apart to clear eggs as well as bugs.</p><p>This service is temporarily unavailable while we change suppliers.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Trusted in 18,000+ Pune homes",
+            "heading": "A spotless home, without lifting a finger",
+            "subheading": "Deep cleaning, sofa shampooing, kitchen degreasing and safe pest control by trained, background-checked teams.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "Book a cleaning",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "See prices",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "Background-checked staff"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Safe, eco-friendly products"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Re-clean if you are not happy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "Most booked services",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All services",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Services by type",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why SparkleNest",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-shield-check",
+                "title": "Background-checked staff",
+                "description": "Every professional is verified, trained and in uniform."
+              },
+              {
+                "icon": "bi-droplet",
+                "title": "Safe products",
+                "description": "Eco-friendly, child- and pet-safe cleaning products."
+              },
+              {
+                "icon": "bi-arrow-repeat",
+                "title": "Re-clean promise",
+                "description": "Not happy? We come back within 48 hours, free."
+              },
+              {
+                "icon": "bi-receipt",
+                "title": "Fixed prices",
+                "description": "Know the price before we arrive. No surprises."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Book",
+                "description": "Pick a service and a slot online or on WhatsApp."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Confirm",
+                "description": "We call within an hour to confirm the details."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Clean",
+                "description": "A trained team arrives with all the equipment."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Check",
+                "description": "Walk through with the team before they leave."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "18,000",
+                "suffix": "+",
+                "label": "homes cleaned",
+                "icon": ""
+              },
+              {
+                "number": "9",
+                "suffix": "",
+                "label": "years in Pune",
+                "icon": ""
+              },
+              {
+                "number": "120",
+                "suffix": "",
+                "label": "trained professionals",
+                "icon": ""
+              },
+              {
+                "number": "4.8",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "Happy homes across Pune",
+            "description": "",
+            "items": [
+              {
+                "quote": "The team was on time, polite and our kitchen has never looked this clean.",
+                "name": "Anjali Deshmukh",
+                "role": "Baner",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our sofa looks new again. Dry by the evening, as promised.",
+                "name": "Rahul Joshi",
+                "role": "Kothrud",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "No cockroaches since the treatment — and no smell at all.",
+                "name": "Farah Sayed",
+                "role": "Wakad",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book online",
+            "heading": "Book a cleaning in two minutes",
+            "description": "Pick a service and a time — we will call within an hour to confirm.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Full home deep cleaning\nKitchen cleaning\nBathroom cleaning\nSofa or mattress cleaning\nPest control",
+            "select2_label": "Time slot",
+            "select2_options": "8 – 11 am\n11 am – 2 pm\n2 – 5 pm\n5 – 8 pm",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Request a slot",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-shield-check",
+                "title": "Background-checked staff",
+                "text": "Every professional is verified, trained and in uniform."
+              },
+              {
+                "icon": "bi-droplet",
+                "title": "Safe products",
+                "text": "Eco-friendly, child- and pet-safe cleaning products."
+              },
+              {
+                "icon": "bi-arrow-repeat",
+                "title": "Re-clean promise",
+                "text": "Not happy? We come back within 48 hours, free."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Ready for a spotless home?",
+            "description": "Book a slot online — we will confirm within an hour.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See prices",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 20 6711 4455",
+              "url": "tel:+912067114455"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "Trained, background-checked teams for deep cleaning, sofa and carpet cleaning and pest control in Pune.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "Cleaning you can trust",
+            "description": "<p>SparkleNest started in 2017 with two cleaners and one van.</p><p>Today 120 trained professionals clean homes, offices and cafés across Pune every day.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "9",
+            "experience_label": "years in Pune homes",
+            "points": [
+              {
+                "text": "Verified professionals"
+              },
+              {
+                "text": "Safe products"
+              },
+              {
+                "text": "Re-clean promise"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "18,000",
+                "suffix": "+",
+                "label": "homes cleaned",
+                "icon": ""
+              },
+              {
+                "number": "9",
+                "suffix": "",
+                "label": "years in Pune",
+                "icon": ""
+              },
+              {
+                "number": "120",
+                "suffix": "",
+                "label": "trained professionals",
+                "icon": ""
+              },
+              {
+                "number": "4.8",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Sneha Kulkarni",
+                "role": "Founder",
+                "bio": "Started SparkleNest after a frustrating search for a reliable cleaner.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rajesh Pawar",
+                "role": "Operations head",
+                "bio": "Plans 200 visits a day across Pune.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Meena Jadhav",
+                "role": "Training lead",
+                "bio": "Trains every new professional for two weeks.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Amit Shinde",
+                "role": "Pest control lead",
+                "bio": "Licensed pest control operator.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Baner Heights Society",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Kalyani Offices",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Green Leaf Café",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Little Steps Preschool",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Westend Residency",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Save with a regular plan. Prices include GST and all materials.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Deep cleaning plans",
+            "description": "Save with a regular plan. Prices include GST and all materials.",
+            "plans": [
+              {
+                "name": "One-time",
+                "price": "₹3,999",
+                "period": "/ BHK",
+                "features": "Full home deep cleaning\nKitchen and bathrooms\nRe-clean promise",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Quarterly",
+                "price": "₹3,399",
+                "period": "/ BHK per visit",
+                "features": "4 deep cleans a year\nFree sofa vacuuming\nPriority slots\nRe-clean promise",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Monthly",
+                "price": "₹2,999",
+                "period": "/ BHK per visit",
+                "features": "12 deep cleans a year\nFree pest check every quarter\nSame team every time\nRe-clean promise",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "Do I need to provide anything?",
+                "answer": "Only water and electricity. We bring all equipment and products."
+              },
+              {
+                "question": "Are the products safe for children and pets?",
+                "answer": "Yes, we use eco-friendly products that are safe once dry."
+              },
+              {
+                "question": "What if I am not happy?",
+                "answer": "Tell us within 48 hours and we will re-clean for free."
+              },
+              {
+                "question": "Do you work on Sundays?",
+                "answer": "Yes, every day from 8 am to 8 pm."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Ready for a spotless home?",
+            "description": "Book a slot online — we will confirm within an hour.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See prices",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 20 6711 4455",
+              "url": "tel:+912067114455"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Book a slot online — we will confirm within an hour.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Every day, 8 am – 8 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book online",
+            "heading": "Book a cleaning in two minutes",
+            "description": "Pick a service and a time — we will call within an hour to confirm.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Full home deep cleaning\nKitchen cleaning\nBathroom cleaning\nSofa or mattress cleaning\nPest control",
+            "select2_label": "Time slot",
+            "select2_options": "8 – 11 am\n11 am – 2 pm\n2 – 5 pm\n5 – 8 pm",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Request a slot",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-shield-check",
+                "title": "Background-checked staff",
+                "text": "Every professional is verified, trained and in uniform."
+              },
+              {
+                "icon": "bi-droplet",
+                "title": "Safe products",
+                "text": "Eco-friendly, child- and pet-safe cleaning products."
+              },
+              {
+                "icon": "bi-arrow-repeat",
+                "title": "Re-clean promise",
+                "text": "Not happy? We come back within 48 hours, free."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>SparkleNest Home Services uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to book@sparklenest.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

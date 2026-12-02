@@ -1,0 +1,881 @@
+{
+  "settings": {
+    "site": {
+      "name": "Marigold & Co. Events",
+      "tagline": "Weddings, parties & corporate events, Jaipur",
+      "phone": "+91 141 401 5577",
+      "email": "plan@marigoldco.example",
+      "address": "17 Sardar Patel Marg\nC-Scheme, Jaipur 302001",
+      "hours": "Mon–Sat, 10 am – 7 pm",
+      "footer_about": "Event planners and decorators for weddings, celebrations and corporate events across Rajasthan.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Plan my event",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "Marigold & Co. Events, Jaipur: Event planners and decorators for weddings, celebrations and corporate events across Rajasthan.",
+      "keywords": "weddings, parties & corporate events, jaipur, Jaipur"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Weddings",
+        "slug": "weddings",
+        "description": "From roka to reception.",
+        "image": "theme:images/cat-weddings.svg"
+      },
+      {
+        "name": "Celebrations",
+        "slug": "celebrations",
+        "description": "Birthdays, anniversaries and baby showers.",
+        "image": "theme:images/cat-celebrations.svg"
+      },
+      {
+        "name": "Corporate",
+        "slug": "corporate",
+        "description": "Conferences, offsites and launches.",
+        "image": "theme:images/cat-corporate.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Full wedding planning",
+        "slug": "wedding-planning",
+        "category": "weddings",
+        "location": "Couples who want it all handled",
+        "price": 50000000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-wedding-planning.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "6–12 months",
+          "mode": "200–500",
+          "frequency": "Full planning",
+          "included": [
+            "Venue and vendor shortlists",
+            "Budget and timeline",
+            "Décor design",
+            "Guest hospitality",
+            "On-the-day team of 20"
+          ],
+          "notes": [
+            "Fee is separate from vendor costs"
+          ]
+        },
+        "short_description": "Every function, every vendor, every detail — handled.",
+        "description": "<p>From the first venue visit to the last guest leaving, one planner and a team of twenty look after everything.</p><p>You get a budget, a timeline and weekly updates.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Wedding décor",
+        "slug": "wedding-decor",
+        "category": "weddings",
+        "location": "Couples with a planner or family organiser",
+        "price": 25000000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-wedding-decor.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–6 months",
+          "mode": "200–500",
+          "frequency": "Décor only",
+          "included": [
+            "Mandap and stage",
+            "Floral design",
+            "Lighting",
+            "Entrance and photo spots"
+          ],
+          "notes": [
+            "Fresh flowers sourced locally"
+          ]
+        },
+        "short_description": "Mandaps, stages and florals designed around your story.",
+        "description": "<p>Our in-house décor team designs and builds mandaps, stages, entrances and photo spots.</p><p>Fresh flowers come from growers near Jaipur.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Mehendi & sangeet",
+        "slug": "mehendi-sangeet",
+        "category": "weddings",
+        "location": "Pre-wedding functions",
+        "price": 15000000,
+        "price_note": "per event",
+        "image": "theme:images/svc-mehendi-sangeet.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–4 months",
+          "mode": "50–200",
+          "frequency": "Full planning",
+          "included": [
+            "Theme and décor",
+            "Seating and lounges",
+            "DJ and choreographer",
+            "Food counters"
+          ],
+          "notes": [
+            "Can be combined with full planning"
+          ]
+        },
+        "short_description": "Colourful, musical pre-wedding functions.",
+        "description": "<p>Low seating, swings, marigolds and music — planned and run by our team.</p><p>We can bring in choreographers for family performances.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Birthday & anniversary parties",
+        "slug": "birthday-parties",
+        "category": "celebrations",
+        "location": "Milestone birthdays and anniversaries",
+        "price": 6000000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-birthday-parties.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–6 weeks",
+          "mode": "50–200",
+          "frequency": "Full planning",
+          "included": [
+            "Theme and décor",
+            "Cake and catering",
+            "Entertainment",
+            "On-the-day coordination"
+          ],
+          "notes": [
+            "Home, garden or venue"
+          ]
+        },
+        "short_description": "Milestone celebrations, planned with care.",
+        "description": "<p>Fiftieth birthdays, silver jubilees and everything in between, at home or at a venue.</p><p>We handle décor, food, entertainment and the timeline.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Baby showers & naming ceremonies",
+        "slug": "baby-shower",
+        "category": "celebrations",
+        "location": "Families",
+        "price": 3500000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-baby-shower.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–4 weeks",
+          "mode": "Up to 50",
+          "frequency": "Décor only",
+          "included": [
+            "Pastel décor",
+            "Photo backdrop",
+            "Games and favours"
+          ],
+          "notes": [
+            "Traditional or modern themes"
+          ]
+        },
+        "short_description": "Gentle, joyful décor for the newest family member.",
+        "description": "<p>Soft colours, flowers and a photo backdrop, with games and small favours for guests.</p><p>Traditional godh bharai or modern themes.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Surprise proposals",
+        "slug": "proposals",
+        "category": "celebrations",
+        "location": "Couples",
+        "price": 2500000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-proposals.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 weeks",
+          "mode": "Up to 50",
+          "frequency": "Full planning",
+          "included": [
+            "Venue and set-up",
+            "Flowers and candles",
+            "Photographer"
+          ],
+          "notes": [
+            "Rooftop and palace venues available"
+          ]
+        },
+        "short_description": "A proposal they will never forget.",
+        "description": "<p>Rooftops, palace terraces or a garden full of candles — planned in secret.</p><p>A photographer captures the moment.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Conferences & offsites",
+        "slug": "conferences",
+        "category": "corporate",
+        "location": "Companies and associations",
+        "price": 20000000,
+        "price_note": "per day",
+        "image": "theme:images/svc-conferences.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–4 months",
+          "mode": "200–500",
+          "frequency": "Full planning",
+          "included": [
+            "Venue and stay",
+            "Stage, AV and LED walls",
+            "Registrations",
+            "Team activities"
+          ],
+          "notes": [
+            "Pan-Rajasthan venues"
+          ]
+        },
+        "short_description": "Conferences and offsites that run on time.",
+        "description": "<p>Venues, stays, stage, AV, registrations and team activities, all with one point of contact.</p><p>Our crew runs the show minute by minute.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Corporate"
+      },
+      {
+        "title": "Product launches",
+        "slug": "product-launches",
+        "category": "corporate",
+        "location": "Brands and dealerships",
+        "price": 30000000,
+        "price_note": "per event",
+        "image": "theme:images/svc-product-launches.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 months",
+          "mode": "50–200",
+          "frequency": "Full planning",
+          "included": [
+            "Concept and stage design",
+            "Press and influencer guest list",
+            "Live streaming"
+          ],
+          "notes": [
+            "Approvals and permits handled"
+          ]
+        },
+        "short_description": "Launch events with a moment people share.",
+        "description": "<p>From the reveal to the press photos, designed around one memorable moment.</p><p>We handle permits, AV and live streaming.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Annual day & awards nights",
+        "slug": "awards-night",
+        "category": "corporate",
+        "location": "Companies",
+        "price": 18000000,
+        "price_note": "per event",
+        "image": "theme:images/svc-awards-night.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 months",
+          "mode": "200–500",
+          "frequency": "Full planning",
+          "included": [
+            "Stage and awards",
+            "Entertainment"
+          ],
+          "notes": [
+            "Fully booked until April 2027"
+          ]
+        },
+        "short_description": "Annual days and awards nights (fully booked until April 2027).",
+        "description": "<p>A stage, awards and entertainment for your whole team.</p><p>We are fully booked until April 2027.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Weddings · Celebrations · Corporate events",
+            "heading": "Celebrations people talk about for years",
+            "subheading": "Planning, décor and on-the-day management for weddings, parties and corporate events across Rajasthan.",
+            "image": "theme:images/hero.svg",
+            "background_image": "theme:images/hero.svg",
+            "primary_button": {
+              "text": "Explore services",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Plan my event",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "600+ events planned"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "In-house décor team"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "One planner, start to finish"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "What we plan",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All services",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Services by occasion",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why Marigold",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-person-heart",
+                "title": "One planner",
+                "description": "The same planner from the first call to the last dance."
+              },
+              {
+                "icon": "bi-flower2",
+                "title": "In-house décor",
+                "description": "Our own designers, carpenters and florists."
+              },
+              {
+                "icon": "bi-wallet2",
+                "title": "Clear budgets",
+                "description": "Transparent costs, with vendor quotes shared."
+              },
+              {
+                "icon": "bi-people",
+                "title": "On-the-day crew",
+                "description": "A trained crew of up to forty people."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Meet",
+                "description": "Tell us about your event over chai."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Plan",
+                "description": "Budget, vendors, décor and a timeline."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Design",
+                "description": "Mood boards and a walk-through at the venue."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Celebrate",
+                "description": "We run the day so you can enjoy it."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "600",
+                "suffix": "+",
+                "label": "events planned",
+                "icon": ""
+              },
+              {
+                "number": "15",
+                "suffix": "",
+                "label": "years in Jaipur",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": "",
+                "label": "crew on the day",
+                "icon": ""
+              },
+              {
+                "number": "120",
+                "suffix": "",
+                "label": "venues we work with",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "From our couples and clients",
+            "description": "",
+            "items": [
+              {
+                "quote": "We did not lift a finger for five days of functions. Every guest was looked after.",
+                "name": "Priyanka & Aditya",
+                "role": "Wedding, Udaipur",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our offsite for 300 people ran to the minute.",
+                "name": "Sanjay Mehta",
+                "role": "HR head, Brightline Software",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Mum cried happy tears at her surprise 60th. Perfect in every way.",
+                "name": "Neha Agarwal",
+                "role": "Birthday party, Jaipur",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Free consultation",
+            "heading": "Tell us about your event",
+            "description": "Share a few details and a planner will call you within a day.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nBirthday or anniversary\nBaby shower\nCorporate event\nSomething else",
+            "select2_label": "Guests",
+            "select2_options": "Up to 50\n50–200\n200–500\n500+",
+            "date_label": "Event date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book a consultation",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-person-heart",
+                "title": "One planner",
+                "text": "The same planner from the first call to the last dance."
+              },
+              {
+                "icon": "bi-flower2",
+                "title": "In-house décor",
+                "text": "Our own designers, carpenters and florists."
+              },
+              {
+                "icon": "bi-wallet2",
+                "title": "Clear budgets",
+                "text": "Transparent costs, with vendor quotes shared."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Planning something special?",
+            "description": "Tell us your date — we will tell you within a day if we are free.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Plan my event",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 141 401 5577",
+              "url": "tel:+911414015577"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "Event planners and decorators for weddings, celebrations and corporate events across Rajasthan.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "We have been planning celebrations since 2011",
+            "description": "<p>Marigold & Co. started with one wedding in a family haveli.</p><p>Today our planners, designers and crew run more than sixty events a year across Rajasthan.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "15",
+            "experience_label": "years of celebrations",
+            "points": [
+              {
+                "text": "One planner"
+              },
+              {
+                "text": "In-house décor"
+              },
+              {
+                "text": "Clear budgets"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "600",
+                "suffix": "+",
+                "label": "events planned",
+                "icon": ""
+              },
+              {
+                "number": "15",
+                "suffix": "",
+                "label": "years in Jaipur",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": "",
+                "label": "crew on the day",
+                "icon": ""
+              },
+              {
+                "number": "120",
+                "suffix": "",
+                "label": "venues we work with",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Radhika Shekhawat",
+                "role": "Founder & lead planner",
+                "bio": "Planned her first wedding — her sister’s — in 2011.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Kunal Bhatia",
+                "role": "Décor head",
+                "bio": "Designs every mandap and stage.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Simran Kaur",
+                "role": "Corporate events lead",
+                "bio": "Runs conferences for up to 1,500 people.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Mohit Sharma",
+                "role": "Operations head",
+                "bio": "Leads the on-the-day crew.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Brightline Software",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Rajputana Palace Hotel",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Desert Bloom Resorts",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Pink City Motors",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Amber Weddings",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Planning fees only — vendor, venue and décor costs are separate and shared openly.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Planning packages",
+            "description": "Planning fees only — vendor, venue and décor costs are separate and shared openly.",
+            "plans": [
+              {
+                "name": "On the day",
+                "price": "₹75,000",
+                "period": "/ event",
+                "features": "Planner from one month before\nOn-the-day crew of 10\nVendor coordination",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Partial planning",
+                "price": "₹2,00,000",
+                "period": "/ event",
+                "features": "Planner from three months before\nVendor shortlists\nDécor design\nCrew of 20",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Full planning",
+                "price": "₹5,00,000",
+                "period": "/ event",
+                "features": "Planner from day one\nAll vendors and budgets\nDécor, hospitality and logistics\nCrew of up to 40",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "How early should we book?",
+                "answer": "Six to twelve months for weddings; four to eight weeks for parties."
+              },
+              {
+                "question": "Do you work outside Jaipur?",
+                "answer": "Yes, across Rajasthan and for destination weddings in India."
+              },
+              {
+                "question": "Can we choose our own vendors?",
+                "answer": "Yes — we work with your vendors or recommend ours."
+              },
+              {
+                "question": "How do your fees work?",
+                "answer": "A fixed planning fee; vendor costs are paid at actual."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Planning something special?",
+            "description": "Tell us your date — we will tell you within a day if we are free.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Plan my event",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 141 401 5577",
+              "url": "tel:+911414015577"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Tell us your date — we will tell you within a day if we are free.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Mon–Sat, 10 am – 7 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Free consultation",
+            "heading": "Tell us about your event",
+            "description": "Share a few details and a planner will call you within a day.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nBirthday or anniversary\nBaby shower\nCorporate event\nSomething else",
+            "select2_label": "Guests",
+            "select2_options": "Up to 50\n50–200\n200–500\n500+",
+            "date_label": "Event date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book a consultation",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-person-heart",
+                "title": "One planner",
+                "text": "The same planner from the first call to the last dance."
+              },
+              {
+                "icon": "bi-flower2",
+                "title": "In-house décor",
+                "text": "Our own designers, carpenters and florists."
+              },
+              {
+                "icon": "bi-wallet2",
+                "title": "Clear budgets",
+                "text": "Transparent costs, with vendor quotes shared."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Marigold & Co. Events uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to plan@marigoldco.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

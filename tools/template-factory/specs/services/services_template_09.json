@@ -1,0 +1,63 @@
+{
+  "id": "services_template_09",
+  "name": "SafeShift Packers & Movers",
+  "prefix": "ssm",
+  "niche": "movers",
+  "seed": 9,
+  "direction": "Dependable movers: floating pill navigation, colour-panel hero, safety orange and navy on white, Manrope, services as cards with a details button, prices by home size, move-type cards.",
+  "description": "A dependable, clear design for packers and movers, logistics and storage companies: a colour-panel hero, services as cards with a details button, vehicle, distance and starting price, local moving prices and a free-survey booking form.",
+  "theme": {
+    "primary": "#1D3557",
+    "secondary": "#F77F00",
+    "bg": "#F7F8FA",
+    "text": "#141C26",
+    "heading_font": "manrope",
+    "body_font": "inter",
+    "radius": "12px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "bar",
+    "card": "shadow",
+    "about": "layered",
+    "services": "rows",
+    "stats": "inline",
+    "process": "line",
+    "testimonials": "cards",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "header": "pill",
+    "hero": "panel",
+    "listing-card": "service",
+    "listing_categories": "cards",
+    "footer": "columns"
+  },
+  "surface": [
+    "services"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-secondary)",
+    "icon": "tint",
+    "heading_weight": 800,
+    "hero_weight": 800,
+    "track": "-.03em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "header_button": "Free survey",
+    "list_heading": "Moving services",
+    "reviews_heading": "Moved with care",
+    "cta_button": "Book a free survey"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

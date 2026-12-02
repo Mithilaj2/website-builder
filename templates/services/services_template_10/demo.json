@@ -1,0 +1,879 @@
+{
+  "settings": {
+    "site": {
+      "name": "Happy Tails Pet Care",
+      "tagline": "Grooming, boarding & training, Gurugram",
+      "phone": "+91 124 488 6600",
+      "email": "woof@happytails.example",
+      "address": "Plot 45, Sector 47\nGurugram, Haryana 122018",
+      "hours": "Every day, 8 am – 8 pm",
+      "footer_about": "Grooming, boarding, day care and training for dogs and cats in Gurugram.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Book a visit",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "Happy Tails Pet Care, Gurugram: Grooming, boarding, day care and training for dogs and cats in Gurugram.",
+      "keywords": "grooming, boarding & training, gurugram, Gurugram"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Grooming",
+        "slug": "grooming",
+        "description": "Baths, haircuts and spa days.",
+        "image": "theme:images/cat-grooming.svg"
+      },
+      {
+        "name": "Boarding & day care",
+        "slug": "boarding",
+        "description": "Cage-free stays and play days.",
+        "image": "theme:images/cat-boarding.svg"
+      },
+      {
+        "name": "Training",
+        "slug": "training",
+        "description": "Puppy classes and behaviour help.",
+        "image": "theme:images/cat-training.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Full grooming session",
+        "slug": "full-grooming",
+        "category": "grooming",
+        "location": "Dogs of every size",
+        "price": 149900,
+        "price_note": "per session",
+        "image": "theme:images/svc-full-grooming.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 hours",
+          "mode": "Dogs",
+          "frequency": "Single session",
+          "included": [
+            "Bath with gentle shampoo",
+            "Breed haircut",
+            "Nail trim and ear cleaning",
+            "Blow-dry and brush"
+          ],
+          "notes": [
+            "Price depends on size and coat",
+            "Vaccination record needed"
+          ]
+        },
+        "short_description": "A bath, haircut and pamper session for your dog.",
+        "description": "<p>Gentle shampoo, a haircut that suits the breed, nails, ears and a fluffy blow-dry.</p><p>Our certified groomers take their time with nervous dogs.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Cat grooming",
+        "slug": "cat-grooming",
+        "category": "grooming",
+        "location": "Cats, especially long-haired",
+        "price": 129900,
+        "price_note": "per session",
+        "image": "theme:images/svc-cat-grooming.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "90 minutes",
+          "mode": "Cats",
+          "frequency": "Single session",
+          "included": [
+            "Quiet, dog-free room",
+            "Brush-out and de-matting",
+            "Nail trim",
+            "Sanitary trim"
+          ],
+          "notes": [
+            "Bath only if your cat is comfortable"
+          ]
+        },
+        "short_description": "Calm grooming in a quiet, dog-free room.",
+        "description": "<p>Cats are groomed in a separate, quiet room by groomers trained in low-stress handling.</p><p>We bath only if your cat is happy with it.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Home grooming visit",
+        "slug": "home-grooming",
+        "category": "grooming",
+        "location": "Anxious pets and busy owners",
+        "price": 199900,
+        "price_note": "per session",
+        "image": "theme:images/svc-home-grooming.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 hours",
+          "mode": "Dogs and cats",
+          "frequency": "Single session",
+          "included": [
+            "Groomer and kit at your home",
+            "Bath, trim and nails"
+          ],
+          "notes": [
+            "Needs a bathroom or balcony with water"
+          ]
+        },
+        "short_description": "Grooming at home, for pets who do not like travelling.",
+        "description": "<p>A groomer brings everything to your home — ideal for anxious or elderly pets.</p><p>We clean up afterwards.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Cage-free boarding",
+        "slug": "boarding",
+        "category": "boarding",
+        "location": "Holidays and work trips",
+        "price": 120000,
+        "price_note": "per night",
+        "image": "theme:images/svc-boarding.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "Any length",
+          "mode": "Dogs",
+          "frequency": "Single session",
+          "included": [
+            "Cage-free rooms",
+            "Three play sessions a day",
+            "Home-style meals",
+            "Daily photo updates"
+          ],
+          "notes": [
+            "Vaccinations and tick treatment required",
+            "Free trial day first"
+          ]
+        },
+        "short_description": "A holiday home for your dog while you are away.",
+        "description": "<p>Dogs sleep in cage-free rooms, play three times a day and get daily photo updates sent to you.</p><p>A free trial day helps them settle in.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Cage-free"
+      },
+      {
+        "title": "Day care",
+        "slug": "day-care",
+        "category": "boarding",
+        "location": "Working pet parents",
+        "price": 70000,
+        "price_note": "per day",
+        "image": "theme:images/svc-day-care.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "8 am – 8 pm",
+          "mode": "Dogs",
+          "frequency": "Monthly",
+          "included": [
+            "Supervised group play",
+            "Nap time",
+            "Live camera access"
+          ],
+          "notes": [
+            "Monthly passes save 20%"
+          ]
+        },
+        "short_description": "A busy, happy day of play while you work.",
+        "description": "<p>Supervised play in small groups by size and energy, with nap time in between.</p><p>Watch them on our live cameras.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Cat boarding",
+        "slug": "cat-boarding",
+        "category": "boarding",
+        "location": "Cats while you travel",
+        "price": 80000,
+        "price_note": "per night",
+        "image": "theme:images/svc-cat-boarding.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "Any length",
+          "mode": "Cats",
+          "frequency": "Single session",
+          "included": [
+            "Private cat condo",
+            "Daily play and brushing",
+            "Photo updates"
+          ],
+          "notes": [
+            "Bring their favourite food"
+          ]
+        },
+        "short_description": "Quiet private condos for cats.",
+        "description": "<p>Each cat has a private condo with shelves and a window, away from dogs.</p><p>Daily play, brushing and photo updates.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Puppy training course",
+        "slug": "puppy-training",
+        "category": "training",
+        "location": "Puppies 3–6 months",
+        "price": 800000,
+        "price_note": "per course",
+        "image": "theme:images/svc-puppy-training.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "6 weeks",
+          "mode": "Dogs",
+          "frequency": "Package",
+          "included": [
+            "Six weekly classes",
+            "Toilet and crate training",
+            "Sit, stay, come",
+            "Socialisation"
+          ],
+          "notes": [
+            "Positive reinforcement only"
+          ]
+        },
+        "short_description": "A happy start: manners, toilet training and confidence.",
+        "description": "<p>Six weekly classes for puppies and their humans, using only positive reinforcement.</p><p>Toilet training, basic commands and lots of socialising.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Behaviour consultation",
+        "slug": "behaviour",
+        "category": "training",
+        "location": "Barking, pulling or anxiety",
+        "price": 250000,
+        "price_note": "per session",
+        "image": "theme:images/svc-behaviour.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "90 minutes",
+          "mode": "Dogs",
+          "frequency": "Single session",
+          "included": [
+            "Home visit",
+            "Behaviour plan",
+            "Follow-up call"
+          ],
+          "notes": [
+            "Certified behaviourist"
+          ]
+        },
+        "short_description": "Help with barking, pulling, fear or aggression.",
+        "description": "<p>A certified behaviourist visits your home, watches your dog and writes a simple plan.</p><p>A follow-up call two weeks later.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Agility classes",
+        "slug": "agility",
+        "category": "training",
+        "location": "Energetic dogs",
+        "price": 600000,
+        "price_note": "per course",
+        "image": "theme:images/svc-agility.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "8 weeks",
+          "mode": "Dogs",
+          "frequency": "Package",
+          "included": [
+            "Weekly agility class"
+          ],
+          "notes": [
+            "Paused while our agility field is resurfaced"
+          ]
+        },
+        "short_description": "Jumps, tunnels and weaving (paused while the field is resurfaced).",
+        "description": "<p>Weekly agility classes for confident, energetic dogs.</p><p>Paused while our agility field is resurfaced.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Grooming · Boarding · Day care · Training",
+            "heading": "Happy pets, happy humans",
+            "subheading": "Gentle grooming, cage-free boarding, day care and positive-reinforcement training for dogs and cats in Gurugram.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See our services",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Book a visit",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "Cage-free boarding"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Certified groomers"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Live camera updates"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "Most loved services",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All services",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Services by service",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why Happy",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-house-heart",
+                "title": "Cage-free",
+                "description": "Dogs stay in rooms, not cages."
+              },
+              {
+                "icon": "bi-camera-video",
+                "title": "Live cameras",
+                "description": "Watch your pet any time on your phone."
+              },
+              {
+                "icon": "bi-award",
+                "title": "Certified staff",
+                "description": "Groomers and trainers with recognised certificates."
+              },
+              {
+                "icon": "bi-heart-pulse",
+                "title": "Vet on call",
+                "description": "A partner vet on call around the clock."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Meet & greet",
+                "description": "A free visit for you and your pet."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Trial",
+                "description": "A short trial session or day."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Book",
+                "description": "Choose dates, sessions or a package."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Updates",
+                "description": "Photos and videos while they are with us."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "9,000",
+                "suffix": "+",
+                "label": "pets cared for",
+                "icon": ""
+              },
+              {
+                "number": "8",
+                "suffix": "",
+                "label": "years in Gurugram",
+                "icon": ""
+              },
+              {
+                "number": "20,000",
+                "suffix": "",
+                "label": "sq ft of play space",
+                "icon": ""
+              },
+              {
+                "number": "4.9",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "Wagging tails, happy owners",
+            "description": "",
+            "items": [
+              {
+                "quote": "Bruno comes home tired and happy every day. The live camera is my favourite app.",
+                "name": "Shreya Kapoor",
+                "role": "Day care",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "First time Coco has enjoyed a grooming. They were so patient.",
+                "name": "Arjun Malik",
+                "role": "Full grooming",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Ten days of boarding and daily photos — we could actually enjoy our holiday.",
+                "name": "Nisha Gupta",
+                "role": "Boarding",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book a visit",
+            "heading": "Book a session or a meet-and-greet",
+            "description": "Tell us about your pet and pick a day — we will call to confirm.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Grooming\nBoarding\nDay care\nTraining\nMeet and greet",
+            "select2_label": "Pet size",
+            "select2_options": "Small (under 10 kg)\nMedium (10–25 kg)\nLarge (over 25 kg)\nCat",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Request a booking",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-house-heart",
+                "title": "Cage-free",
+                "text": "Dogs stay in rooms, not cages."
+              },
+              {
+                "icon": "bi-camera-video",
+                "title": "Live cameras",
+                "text": "Watch your pet any time on your phone."
+              },
+              {
+                "icon": "bi-award",
+                "title": "Certified staff",
+                "text": "Groomers and trainers with recognised certificates."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Going away soon?",
+            "description": "Book a free meet-and-greet and a trial day for your pet.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a visit",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 124 488 6600",
+              "url": "tel:+911244886600"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "Grooming, boarding, day care and training for dogs and cats in Gurugram.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "Run by pet people, for pet people",
+            "description": "<p>Happy Tails started in 2018 in a house with a big garden in Sector 47.</p><p>Today our team of twenty-five looks after more than a hundred pets every day.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "8",
+            "experience_label": "years of happy tails",
+            "points": [
+              {
+                "text": "Cage-free"
+              },
+              {
+                "text": "Live cameras"
+              },
+              {
+                "text": "Vet on call"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "9,000",
+                "suffix": "+",
+                "label": "pets cared for",
+                "icon": ""
+              },
+              {
+                "number": "8",
+                "suffix": "",
+                "label": "years in Gurugram",
+                "icon": ""
+              },
+              {
+                "number": "20,000",
+                "suffix": "",
+                "label": "sq ft of play space",
+                "icon": ""
+              },
+              {
+                "number": "4.9",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Ananya Bhalla",
+                "role": "Founder",
+                "bio": "Left a corporate job to look after dogs full time.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rohit Yadav",
+                "role": "Head groomer",
+                "bio": "Certified groomer with ten years of experience.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Dr. Kavya Sood",
+                "role": "Partner vet",
+                "bio": "On call around the clock.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Vikram Singh",
+                "role": "Lead trainer",
+                "bio": "Certified in positive-reinforcement training.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Paws & Claws Vet Clinic",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Gurugram Kennel Club",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Sector 47 RWA",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Bark Bakery",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Golf Course Road Residences",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Save on the care your pet gets every week. Prices include GST.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Packages & memberships",
+            "description": "Save on the care your pet gets every week. Prices include GST.",
+            "plans": [
+              {
+                "name": "Day care 10",
+                "price": "₹6,000",
+                "period": "/ 10 days",
+                "features": "Ten day-care visits\nLive camera access\nValid for 2 months",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Day care monthly",
+                "price": "₹11,000",
+                "period": "/ month",
+                "features": "Unlimited weekday day care\nOne free bath a month\nLive camera access",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Groom club",
+                "price": "₹4,000",
+                "period": "/ 3 months",
+                "features": "Three full grooms\nPriority slots\nFree nail trims between visits",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "What vaccinations are needed?",
+                "answer": "Up-to-date core vaccinations and tick and flea treatment."
+              },
+              {
+                "question": "Do you board cats and dogs together?",
+                "answer": "No — cats stay in a separate, quiet area."
+              },
+              {
+                "question": "Can I visit before booking?",
+                "answer": "Yes, come for a free meet-and-greet any day."
+              },
+              {
+                "question": "What if my pet falls ill?",
+                "answer": "Our partner vet is on call 24×7 and we will call you immediately."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Going away soon?",
+            "description": "Book a free meet-and-greet and a trial day for your pet.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a visit",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 124 488 6600",
+              "url": "tel:+911244886600"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Book a free meet-and-greet and a trial day for your pet.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Every day, 8 am – 8 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Book a visit",
+            "heading": "Book a session or a meet-and-greet",
+            "description": "Tell us about your pet and pick a day — we will call to confirm.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Service",
+            "select1_options": "Grooming\nBoarding\nDay care\nTraining\nMeet and greet",
+            "select2_label": "Pet size",
+            "select2_options": "Small (under 10 kg)\nMedium (10–25 kg)\nLarge (over 25 kg)\nCat",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Request a booking",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-house-heart",
+                "title": "Cage-free",
+                "text": "Dogs stay in rooms, not cages."
+              },
+              {
+                "icon": "bi-camera-video",
+                "title": "Live cameras",
+                "text": "Watch your pet any time on your phone."
+              },
+              {
+                "icon": "bi-award",
+                "title": "Certified staff",
+                "text": "Groomers and trainers with recognised certificates."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Happy Tails Pet Care uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to woof@happytails.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

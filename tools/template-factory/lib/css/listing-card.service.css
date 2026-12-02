@@ -1,0 +1,13 @@
+.{{p}}-listing-service { overflow: hidden; padding: 0; height: 100%; }
+.{{p}}-listing-service .{{p}}-listing-img { aspect-ratio: 4 / 3; border-radius: 0; }
+.{{p}}-listing-service .{{p}}-listing-body { padding: 1.1rem 1.2rem 1.2rem; }
+.{{p}}-listing-for { display: flex; gap: .45rem; align-items: flex-start; margin: .15rem 0 0; font-size: .9rem; color: var(--{{p}}-muted); }
+.{{p}}-listing-for i { color: var(--{{p}}-hl); margin-top: .1rem; }
+.{{p}}-listing-chips { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: .6rem 0 0; padding: 0; }
+.{{p}}-listing-chips li { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .65rem; border-radius: 999px; background: var(--{{p}}-surface); font-size: .8rem; font-weight: 600; }
+.{{p}}-listing-chips i { color: var(--{{p}}-hl); }
+.{{p}}-listing-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem .75rem; margin-top: auto; padding-top: 1rem; }
+.{{p}}-listing-amount small { color: var(--{{p}}-muted); font-size: .8rem; }
+.{{p}}-listing-amount strong { font-family: var(--wb-heading-font); font-size: 1.3rem; color: var(--{{p}}-hero-ink); }
+.{{p}}-listing .{{p}}-listing-book { display: inline-flex; align-items: center; gap: .4rem; padding: .5rem 1rem; border-radius: var(--wb-btn-radius, 8px); background: var(--{{p}}-accent); color: var(--{{p}}-on-accent); font-weight: 700; font-size: .9rem; text-decoration: none; transition: background .2s ease; }
+.{{p}}-listing .{{p}}-listing-book:hover { background: var(--{{p}}-accent-hover); color: var(--{{p}}-on-accent-hover); }
