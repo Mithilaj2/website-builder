@@ -8,8 +8,8 @@
 | 3 Website generator | ✅ Complete | PR #3 |
 | 4 Generated site CMS | ✅ Complete | PR #4 | See below. Blog and listing modules arrive with the templates that need them (Phase 7); payment keys screen with Phase 5 |
 | 5 Payment integration | ✅ Built (PR #5) · ⏳ sandbox verification | All 5 gateways built and tested against a local gateway emulator. Each gateway is marked **Verified** only after a real sandbox payment on cPanel (checklist below) |
-| 6 Export & deployment | ✅ Complete, awaiting review | See below. Final check on a real second cPanel account to be run by Channel Softech |
-| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); Restaurant done (PR #18, awaiting review); Hotel done (PR #19, awaiting review); Portfolio done (PR #20, awaiting review); **Services done** (awaiting review). All 10 categories now have 10 templates each. |
+| 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
+| 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
 ## Phase 7c, Services: templates 02–10
 
@@ -1308,6 +1308,9 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-02 (Phase 7 complete)
+PRs #13–#21 merged into main. Every category now has 10 templates.
 
 ### 2026-12-02 (Phase 7c, Services)
 Services templates 02–10; service and tile cards, about seventy new drawings, nine demo businesses with pricing and booking forms; 234-check test; full regression on dev and Apache. Phase 7c is complete: all 10 categories have 10 templates.
