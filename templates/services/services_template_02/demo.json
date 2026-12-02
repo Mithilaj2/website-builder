@@ -1,0 +1,888 @@
+{
+  "settings": {
+    "site": {
+      "name": "Spark Digital",
+      "tagline": "Digital marketing for small businesses, Bengaluru",
+      "phone": "+91 80 4719 2280",
+      "email": "hello@sparkdigital.example",
+      "address": "3rd floor, 80 Feet Road\nKoramangala, Bengaluru 560034",
+      "hours": "Mon–Fri, 10 am – 7 pm",
+      "footer_about": "A digital marketing agency helping small businesses get found, get leads and grow online.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Free audit",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "Spark Digital, Bengaluru: A digital marketing agency helping small businesses get found, get leads and grow online.",
+      "keywords": "digital marketing for small businesses, bengaluru, Bengaluru"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Get found",
+        "slug": "get-found",
+        "description": "Search, maps and your website.",
+        "image": "theme:images/cat-get-found.svg"
+      },
+      {
+        "name": "Get leads",
+        "slug": "get-leads",
+        "description": "Ads that bring enquiries.",
+        "image": "theme:images/cat-get-leads.svg"
+      },
+      {
+        "name": "Build your brand",
+        "slug": "brand",
+        "description": "Social media and content.",
+        "image": "theme:images/cat-brand.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Local SEO & Google Business Profile",
+        "slug": "local-seo",
+        "category": "get-found",
+        "location": "Shops, clinics and restaurants",
+        "price": 999900,
+        "price_note": "per month",
+        "image": "theme:images/svc-local-seo.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "6–8 weeks",
+          "mode": "Fully managed",
+          "frequency": "Monthly",
+          "included": [
+            "Google Business Profile set-up and posts",
+            "Local keyword research",
+            "Review replies",
+            "Monthly ranking report"
+          ],
+          "notes": [
+            "No lock-in after 3 months",
+            "Results vary by competition"
+          ]
+        },
+        "short_description": "Show up when people nearby search for what you sell.",
+        "description": "<p>Most local customers find a business on Google Maps. We set up and look after your profile, add photos and posts every week and help you collect reviews.</p><p>Every month you get a simple report: calls, directions and website visits from Google.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most popular"
+      },
+      {
+        "title": "Website design & care",
+        "slug": "website-care",
+        "category": "get-found",
+        "location": "Businesses without a good website",
+        "price": 3499900,
+        "price_note": "one-time",
+        "image": "theme:images/svc-website-care.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–4 weeks",
+          "mode": "Fully managed",
+          "frequency": "One-time",
+          "included": [
+            "Up to 8 pages",
+            "Mobile-friendly design",
+            "Contact and WhatsApp buttons",
+            "One year of hosting and updates"
+          ],
+          "notes": [
+            "Content help included",
+            "You own the website"
+          ]
+        },
+        "short_description": "A fast, simple website that turns visitors into enquiries.",
+        "description": "<p>We write, design and build a website that loads fast on any phone and makes it easy to call, message or book.</p><p>Hosting, backups and small updates are included for the first year.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "SEO for growing websites",
+        "slug": "seo",
+        "category": "get-found",
+        "location": "Online stores and service companies",
+        "price": 2499900,
+        "price_note": "per month",
+        "image": "theme:images/svc-seo.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–6 months",
+          "mode": "Fully managed",
+          "frequency": "Monthly",
+          "included": [
+            "Technical SEO audit",
+            "Four articles a month",
+            "On-page improvements",
+            "Backlink outreach"
+          ],
+          "notes": [
+            "Minimum 6 months recommended",
+            "Monthly strategy call"
+          ]
+        },
+        "short_description": "Climb Google for the searches that bring buyers, not just visitors.",
+        "description": "<p>We fix what slows your site down, write useful articles your customers search for and earn links from trusted websites.</p><p>Progress is tracked against the keywords that bring sales.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Google Ads management",
+        "slug": "google-ads",
+        "category": "get-leads",
+        "location": "Businesses that want enquiries this month",
+        "price": 1499900,
+        "price_note": "per month",
+        "image": "theme:images/svc-google-ads.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 weeks",
+          "mode": "Fully managed",
+          "frequency": "Monthly",
+          "included": [
+            "Campaign set-up",
+            "Keyword and negative keyword lists",
+            "Call and form tracking",
+            "Weekly optimisation"
+          ],
+          "notes": [
+            "Ad spend paid directly to Google",
+            "Cancel any month"
+          ]
+        },
+        "short_description": "Search ads that bring calls and forms, tracked to the rupee.",
+        "description": "<p>We set up search campaigns around what your customers type when they are ready to buy, and track every call and form.</p><p>You see exactly what each enquiry costs.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Meta (Facebook & Instagram) ads",
+        "slug": "meta-ads",
+        "category": "get-leads",
+        "location": "Restaurants, salons and online stores",
+        "price": 1299900,
+        "price_note": "per month",
+        "image": "theme:images/svc-meta-ads.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–3 weeks",
+          "mode": "Fully managed",
+          "frequency": "Monthly",
+          "included": [
+            "Audience research",
+            "Ad design and copy",
+            "Lead forms or shop campaigns",
+            "Weekly reporting"
+          ],
+          "notes": [
+            "Ad spend paid directly to Meta",
+            "Includes 8 ad designs a month"
+          ]
+        },
+        "short_description": "Ads on Instagram and Facebook that reach the right people nearby.",
+        "description": "<p>We design scroll-stopping ads, test them on small budgets and spend more on what works.</p><p>Lead forms send enquiries straight to your WhatsApp.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "WhatsApp marketing set-up",
+        "slug": "whatsapp-marketing",
+        "category": "get-leads",
+        "location": "Shops and service businesses with repeat customers",
+        "price": 799900,
+        "price_note": "one-time",
+        "image": "theme:images/svc-whatsapp-marketing.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 week",
+          "mode": "Done with you",
+          "frequency": "One-time",
+          "included": [
+            "WhatsApp Business API set-up",
+            "Catalogue and quick replies",
+            "Broadcast templates",
+            "Team training"
+          ],
+          "notes": [
+            "Message charges billed by the provider"
+          ]
+        },
+        "short_description": "Reach your customers where they already chat.",
+        "description": "<p>We set up WhatsApp Business properly — catalogue, greeting, quick replies and approved broadcast templates.</p><p>Your team learns how to send offers without being spammy.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Social media management",
+        "slug": "social-media",
+        "category": "brand",
+        "location": "Brands that want to post consistently",
+        "price": 1999900,
+        "price_note": "per month",
+        "image": "theme:images/svc-social-media.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 month",
+          "mode": "Fully managed",
+          "frequency": "Monthly",
+          "included": [
+            "12 posts and 8 reels a month",
+            "Content calendar",
+            "Captions and hashtags",
+            "Community replies"
+          ],
+          "notes": [
+            "One shoot day a month in Bengaluru"
+          ]
+        },
+        "short_description": "Regular, on-brand posts and reels, planned a month ahead.",
+        "description": "<p>We plan a month of content around your products and offers, shoot it in one day and post it for you.</p><p>You approve everything before it goes live.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Brand photo & video shoot",
+        "slug": "brand-shoot",
+        "category": "brand",
+        "location": "New launches and refreshed brands",
+        "price": 2999900,
+        "price_note": "per campaign",
+        "image": "theme:images/svc-brand-shoot.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 weeks",
+          "mode": "Fully managed",
+          "frequency": "Per campaign",
+          "included": [
+            "Half-day shoot",
+            "40 edited photos",
+            "6 short videos",
+            "Usage on web and social"
+          ],
+          "notes": [
+            "Travel outside Bengaluru extra"
+          ]
+        },
+        "short_description": "Photos and short videos that make your business look its best.",
+        "description": "<p>A half-day shoot at your shop, clinic or office, planned around the content you need for the next three months.</p><p>Edited photos and short videos arrive within a week.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Influencer campaigns",
+        "slug": "influencers",
+        "category": "brand",
+        "location": "Consumer brands",
+        "price": 4999900,
+        "price_note": "per campaign",
+        "image": "theme:images/svc-influencers.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "4–6 weeks",
+          "mode": "Fully managed",
+          "frequency": "Per campaign",
+          "included": [
+            "Creator shortlist",
+            "Briefs and contracts",
+            "Campaign tracking"
+          ],
+          "notes": [
+            "Paused while we rebuild our creator network"
+          ]
+        },
+        "short_description": "Campaigns with local creators (currently paused).",
+        "description": "<p>We match brands with creators whose audiences actually buy.</p><p>This service is paused while we rebuild our creator network.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "400+ small businesses helped",
+            "heading": "More customers from the internet, without the jargon",
+            "subheading": "Search, social media, ads and websites for small and growing businesses — with a monthly report you can actually read.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See our services",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Get a free audit",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "No long lock-in contracts"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Monthly plain-English reports"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Dedicated account manager"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "Most popular services",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All services",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Services by goal",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why Spark",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-graph-up-arrow",
+                "title": "Results you can see",
+                "description": "Every report starts with calls, enquiries and sales — not likes."
+              },
+              {
+                "icon": "bi-person-check",
+                "title": "One account manager",
+                "description": "The same person every month, on WhatsApp and email."
+              },
+              {
+                "icon": "bi-unlock",
+                "title": "No lock-in",
+                "description": "Most services are month-to-month after the first three months."
+              },
+              {
+                "icon": "bi-translate",
+                "title": "Plain English",
+                "description": "No jargon. If we cannot explain it simply, we should not be doing it."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Free audit",
+                "description": "We look at your website, Google profile and social media."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Plan",
+                "description": "A simple plan with goals, budget and timelines."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Launch",
+                "description": "We set everything up within two weeks."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Report & improve",
+                "description": "A monthly report and a call about what to do next."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "400",
+                "suffix": "+",
+                "label": "businesses helped",
+                "icon": ""
+              },
+              {
+                "number": "11",
+                "suffix": "",
+                "label": "years in digital marketing",
+                "icon": ""
+              },
+              {
+                "number": "3.2",
+                "suffix": "×",
+                "label": "average increase in enquiries",
+                "icon": ""
+              },
+              {
+                "number": "92",
+                "suffix": "%",
+                "label": "clients stay after year one",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "Businesses we have helped grow",
+            "description": "",
+            "items": [
+              {
+                "quote": "Our phone started ringing the month they fixed our Google profile. Simple as that.",
+                "name": "Dr. Priya Nair",
+                "role": "Smile Dental Studio",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Clear reports, honest advice and no long contract. Exactly what a small business needs.",
+                "name": "Manoj Gowda",
+                "role": "Owner, Gowda Furniture",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Online orders doubled after the new ads. They explain everything in plain English.",
+                "name": "Fatima Khan",
+                "role": "Founder, Saffron Bakes",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Free audit",
+            "heading": "Get a free 20-minute marketing audit",
+            "description": "We will look at your website and Google profile and tell you three things to fix first.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "What do you need?",
+            "select1_options": "More calls and enquiries\nA new website\nSocial media help\nAds\nNot sure yet",
+            "select2_label": "Preferred time",
+            "select2_options": "Morning\nAfternoon\nEvening",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book my free audit",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-graph-up-arrow",
+                "title": "Results you can see",
+                "text": "Every report starts with calls, enquiries and sales — not likes."
+              },
+              {
+                "icon": "bi-person-check",
+                "title": "One account manager",
+                "text": "The same person every month, on WhatsApp and email."
+              },
+              {
+                "icon": "bi-unlock",
+                "title": "No lock-in",
+                "text": "Most services are month-to-month after the first three months."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Want more customers next month?",
+            "description": "Get a free audit of your website and Google profile — no obligation.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get my free audit",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 80 4719 2280",
+              "url": "tel:+918047192280"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A digital marketing agency helping small businesses get found, get leads and grow online.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "A small agency for small businesses",
+            "description": "<p>Spark Digital started in 2015 to give small businesses the kind of marketing big brands get, without the big-agency price.</p><p>Today we are twenty-two people in Koramangala, working with more than four hundred businesses across India.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "11",
+            "experience_label": "years of digital marketing",
+            "points": [
+              {
+                "text": "No lock-in"
+              },
+              {
+                "text": "Plain-English reports"
+              },
+              {
+                "text": "One account manager"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "400",
+                "suffix": "+",
+                "label": "businesses helped",
+                "icon": ""
+              },
+              {
+                "number": "11",
+                "suffix": "",
+                "label": "years in digital marketing",
+                "icon": ""
+              },
+              {
+                "number": "3.2",
+                "suffix": "×",
+                "label": "average increase in enquiries",
+                "icon": ""
+              },
+              {
+                "number": "92",
+                "suffix": "%",
+                "label": "clients stay after year one",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Karthik Shenoy",
+                "role": "Founder",
+                "bio": "Ran digital marketing for a retail chain before starting Spark in 2015.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Divya Hegde",
+                "role": "Head of performance",
+                "bio": "Manages more than ₹2 crore of ad spend a year.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rohan Pai",
+                "role": "SEO lead",
+                "bio": "Has ranked local businesses in 40 cities.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Ayesha Siddiqui",
+                "role": "Social media lead",
+                "bio": "Plans and shoots content for 30 brands.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Smile Dental Studio",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Gowda Furniture",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Saffron Bakes",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Urban Pedal Cycles",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Neem Tree School",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Pick a package or mix services. GST extra; ad spend is paid directly to Google or Meta.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Monthly marketing packages",
+            "description": "Pick a package or mix services. GST extra; ad spend is paid directly to Google or Meta.",
+            "plans": [
+              {
+                "name": "Starter",
+                "price": "₹14,999",
+                "period": "/ month",
+                "features": "Google Business Profile\nLocal SEO\n8 social posts a month\nMonthly report",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Growth",
+                "price": "₹29,999",
+                "period": "/ month",
+                "features": "Everything in Starter\nGoogle Ads management\n12 posts and 8 reels a month\nFortnightly call",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Scale",
+                "price": "₹59,999",
+                "period": "/ month",
+                "features": "Everything in Growth\nMeta ads management\nSEO with 4 articles a month\nQuarterly brand shoot",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "How soon will I see results?",
+                "answer": "Ads bring enquiries within days; SEO and Google profile work take six to twelve weeks."
+              },
+              {
+                "question": "Is there a long contract?",
+                "answer": "No. After the first three months, most services are month to month."
+              },
+              {
+                "question": "Who pays for the ads?",
+                "answer": "You pay Google or Meta directly; our fee is separate and fixed."
+              },
+              {
+                "question": "Do you work outside Bengaluru?",
+                "answer": "Yes, with businesses across India."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Want more customers next month?",
+            "description": "Get a free audit of your website and Google profile — no obligation.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get my free audit",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 80 4719 2280",
+              "url": "tel:+918047192280"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Get a free audit of your website and Google profile — no obligation.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Mon–Fri, 10 am – 7 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Free audit",
+            "heading": "Get a free 20-minute marketing audit",
+            "description": "We will look at your website and Google profile and tell you three things to fix first.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "What do you need?",
+            "select1_options": "More calls and enquiries\nA new website\nSocial media help\nAds\nNot sure yet",
+            "select2_label": "Preferred time",
+            "select2_options": "Morning\nAfternoon\nEvening",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book my free audit",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-graph-up-arrow",
+                "title": "Results you can see",
+                "text": "Every report starts with calls, enquiries and sales — not likes."
+              },
+              {
+                "icon": "bi-person-check",
+                "title": "One account manager",
+                "text": "The same person every month, on WhatsApp and email."
+              },
+              {
+                "icon": "bi-unlock",
+                "title": "No lock-in",
+                "text": "Most services are month-to-month after the first three months."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Spark Digital uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to hello@sparkdigital.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

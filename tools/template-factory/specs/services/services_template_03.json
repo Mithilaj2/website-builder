@@ -1,0 +1,65 @@
+{
+  "id": "services_template_03",
+  "name": "SparkleNest Home Services",
+  "prefix": "snh",
+  "niche": "cleaning",
+  "seed": 3,
+  "direction": "Fresh cleaning service: info bar with phone, colour-panel hero, teal and sunshine on white, Poppins, services as compact tiles with a price band, type tiles.",
+  "description": "A fresh, trustworthy design for cleaning, pest control and home-care companies: a colour-panel hero, services as compact tiles with a starting-price band, a time-slot booking form, regular-cleaning plans and a re-clean promise.",
+  "theme": {
+    "primary": "#0F8B8D",
+    "secondary": "#F6C344",
+    "bg": "#FFFFFF",
+    "text": "#15302F",
+    "heading_font": "poppins",
+    "body_font": "dm-sans",
+    "radius": "18px",
+    "button_style": "pill"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "pill",
+    "card": "top",
+    "about": "grid",
+    "services": "cards",
+    "stats": "band",
+    "process": "cards",
+    "testimonials": "cards",
+    "cta": "split",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "bar",
+    "hero": "panel",
+    "listing-card": "tile",
+    "listing_categories": "tiles",
+    "footer": "band"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "solid",
+    "icon_radius": "50%",
+    "heading_weight": 700,
+    "hero_weight": 800,
+    "track": "-.02em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "header_button": "Book a cleaning",
+    "list_heading": "Most booked services",
+    "reviews_heading": "Happy homes across Pune"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

@@ -1,0 +1,880 @@
+{
+  "settings": {
+    "site": {
+      "name": "CoreShield IT Services",
+      "tagline": "IT support for small offices, Noida",
+      "phone": "+91 120 471 8800",
+      "email": "support@coreshield.example",
+      "address": "Tower B, 7th floor, Sector 62\nNoida, Uttar Pradesh 201309",
+      "hours": "Mon–Sat, 9 am – 7 pm · 24×7 for plans",
+      "footer_about": "IT support, networks, cloud and security for small and mid-sized offices in Delhi NCR.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Free IT check",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "CoreShield IT Services, Noida: IT support, networks, cloud and security for small and mid-sized offices in Delhi NCR.",
+      "keywords": "it support for small offices, noida, Noida"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Support",
+        "slug": "support",
+        "description": "Helpdesk and on-site support.",
+        "image": "theme:images/cat-support.svg"
+      },
+      {
+        "name": "Cloud & email",
+        "slug": "cloud",
+        "description": "Microsoft 365, Google Workspace and backups.",
+        "image": "theme:images/cat-cloud.svg"
+      },
+      {
+        "name": "Security & networks",
+        "slug": "security",
+        "description": "Firewalls, Wi-Fi and CCTV.",
+        "image": "theme:images/cat-security.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Managed IT support",
+        "slug": "managed-support",
+        "category": "support",
+        "location": "Offices without an IT team",
+        "price": 149900,
+        "price_note": "per user / month",
+        "image": "theme:images/svc-managed-support.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 week",
+          "mode": "Remote and on site",
+          "frequency": "Monthly",
+          "included": [
+            "Unlimited helpdesk",
+            "Patch and antivirus management",
+            "On-site visits in NCR",
+            "Monthly health report"
+          ],
+          "notes": [
+            "15-minute response on working days",
+            "Minimum 5 users"
+          ]
+        },
+        "short_description": "Your outsourced IT department, for a fixed monthly fee.",
+        "description": "<p>Your team calls, emails or chats with our helpdesk for anything IT. We keep every computer patched and protected.</p><p>Engineers visit your office whenever something needs hands.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most popular"
+      },
+      {
+        "title": "On-site engineer visits",
+        "slug": "onsite-visits",
+        "category": "support",
+        "location": "Offices with occasional IT needs",
+        "price": 150000,
+        "price_note": "per visit",
+        "image": "theme:images/svc-onsite-visits.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "Same or next day",
+          "mode": "On site",
+          "frequency": "One-time",
+          "included": [
+            "Diagnosis and repair",
+            "Printer and peripheral set-up",
+            "Written visit report"
+          ],
+          "notes": [
+            "Delhi NCR only"
+          ]
+        },
+        "short_description": "An engineer at your office when you need one.",
+        "description": "<p>Pay per visit for repairs, set-ups and moves.</p><p>Most visits are same or next day.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Office IT set-up",
+        "slug": "office-setup",
+        "category": "support",
+        "location": "New offices and moves",
+        "price": 2500000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-office-setup.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 weeks",
+          "mode": "On site",
+          "frequency": "One-time",
+          "included": [
+            "Network design",
+            "Cabling and Wi-Fi",
+            "Laptops and printers",
+            "Accounts and email"
+          ],
+          "notes": [
+            "Hardware at cost plus 5%"
+          ]
+        },
+        "short_description": "Everything a new office needs, working on day one.",
+        "description": "<p>We plan the network, run cabling, set up Wi-Fi, laptops and printers and create every account.</p><p>Your team logs in on day one and everything works.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Microsoft 365 set-up & migration",
+        "slug": "m365-migration",
+        "category": "cloud",
+        "location": "Teams moving from old email",
+        "price": 800000,
+        "price_note": "one-time",
+        "image": "theme:images/svc-m365-migration.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 weeks",
+          "mode": "Remote",
+          "frequency": "One-time",
+          "included": [
+            "Licences at partner prices",
+            "Email and file migration",
+            "Security defaults",
+            "Staff training"
+          ],
+          "notes": [
+            "Weekend cut-over available"
+          ]
+        },
+        "short_description": "Move your email and files to Microsoft 365 without losing a thing.",
+        "description": "<p>We move mailboxes, calendars and files from your old provider, switch on security defaults and train your team.</p><p>Cut-over happens over a weekend.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Cloud backup",
+        "slug": "cloud-backup",
+        "category": "cloud",
+        "location": "Every business with important files",
+        "price": 49900,
+        "price_note": "per device / month",
+        "image": "theme:images/svc-cloud-backup.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 day",
+          "mode": "Remote",
+          "frequency": "Monthly",
+          "included": [
+            "Daily encrypted backups",
+            "Ransomware protection",
+            "Quarterly restore test"
+          ],
+          "notes": [
+            "Data stored in India"
+          ]
+        },
+        "short_description": "Encrypted daily backups, tested every quarter.",
+        "description": "<p>Laptops, servers and Microsoft 365 backed up every day to encrypted storage in India.</p><p>We test a restore every quarter, so you know it works.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Google Workspace administration",
+        "slug": "workspace-admin",
+        "category": "cloud",
+        "location": "Teams on Google Workspace",
+        "price": 300000,
+        "price_note": "per month",
+        "image": "theme:images/svc-workspace-admin.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1 week",
+          "mode": "Remote",
+          "frequency": "Monthly",
+          "included": [
+            "User and device management",
+            "Shared drives and permissions",
+            "Security alerts"
+          ],
+          "notes": [
+            "Up to 50 users"
+          ]
+        },
+        "short_description": "Users, drives and security on Google Workspace, handled.",
+        "description": "<p>We add and remove users, tidy shared drives and watch security alerts.</p><p>Your team just gets on with work.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Firewall & cybersecurity",
+        "slug": "cybersecurity",
+        "category": "security",
+        "location": "Offices handling customer data",
+        "price": 450000,
+        "price_note": "per month",
+        "image": "theme:images/svc-cybersecurity.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "1–2 weeks",
+          "mode": "Remote and on site",
+          "frequency": "Monthly",
+          "included": [
+            "Managed firewall",
+            "Endpoint protection",
+            "Phishing training",
+            "Monthly security report"
+          ],
+          "notes": [
+            "Firewall hardware sold or rented"
+          ]
+        },
+        "short_description": "Protect your office from ransomware and phishing.",
+        "description": "<p>A managed firewall, endpoint protection on every device and phishing training for your team.</p><p>A monthly report shows what was blocked.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Office Wi-Fi & networking",
+        "slug": "wifi-networking",
+        "category": "security",
+        "location": "Offices with patchy Wi-Fi",
+        "price": 1500000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-wifi-networking.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3–5 days",
+          "mode": "On site",
+          "frequency": "One-time",
+          "included": [
+            "Wi-Fi survey",
+            "Business access points",
+            "Guest network",
+            "Cabling and labelling"
+          ],
+          "notes": [
+            "Hardware at cost plus 5%"
+          ]
+        },
+        "short_description": "Fast, reliable Wi-Fi in every corner of the office.",
+        "description": "<p>We survey your office, place business access points where they are needed and set up a separate guest network.</p><p>Cables are labelled and documented.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "CCTV installation",
+        "slug": "cctv",
+        "category": "security",
+        "location": "Offices and warehouses",
+        "price": 1800000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-cctv.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2–3 days",
+          "mode": "On site",
+          "frequency": "One-time",
+          "included": [
+            "Cameras and recorder",
+            "Mobile viewing"
+          ],
+          "notes": [
+            "Not available — we now refer CCTV work to a partner"
+          ]
+        },
+        "short_description": "Camera installation (now referred to a partner).",
+        "description": "<p>HD cameras with mobile viewing.</p><p>We now refer CCTV work to a trusted partner.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "IT support for offices of 5 to 500",
+            "heading": "IT that just works, so your team can too",
+            "subheading": "Helpdesk, networks, Microsoft 365, backups and cybersecurity for offices across Delhi NCR — for a fixed monthly fee.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See our services",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Get a free IT check",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "15-minute response on plans"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Fixed monthly pricing"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Engineers on site in NCR"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Popular",
+            "heading": "Core services",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All services",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Services by area",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why CoreShield",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-stopwatch",
+                "title": "15-minute response",
+                "description": "On every working day for plan customers."
+              },
+              {
+                "icon": "bi-cash-coin",
+                "title": "Fixed monthly fees",
+                "description": "No surprise invoices for helpdesk calls."
+              },
+              {
+                "icon": "bi-geo-alt",
+                "title": "Engineers in NCR",
+                "description": "On site in Noida, Delhi and Gurugram."
+              },
+              {
+                "icon": "bi-file-earmark-lock",
+                "title": "Documented",
+                "description": "Every password, device and licence recorded and handed to you."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Free IT check",
+                "description": "We review your devices, network and accounts."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Proposal",
+                "description": "A fixed monthly price and a clear scope."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Onboarding",
+                "description": "We document everything and fix urgent issues first."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Ongoing care",
+                "description": "Helpdesk, monitoring and a monthly report."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "180",
+                "suffix": "+",
+                "label": "offices supported",
+                "icon": ""
+              },
+              {
+                "number": "14",
+                "suffix": "",
+                "label": "years in NCR",
+                "icon": ""
+              },
+              {
+                "number": "6,500",
+                "suffix": "",
+                "label": "devices managed",
+                "icon": ""
+              },
+              {
+                "number": "15",
+                "suffix": "min",
+                "label": "response time",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "What our clients say",
+            "description": "",
+            "items": [
+              {
+                "quote": "We have not thought about IT in two years. That is the best compliment I can give.",
+                "name": "Rakesh Agarwal",
+                "role": "Director, Agarwal Exports",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The Microsoft 365 move happened over a weekend. Monday morning, everything just worked.",
+                "name": "Shalini Mehra",
+                "role": "Office manager, Mehra & Co.",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Their firewall stopped a ransomware email that would have cost us lakhs.",
+                "name": "Vikas Jain",
+                "role": "Partner, Jain Associates",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Free IT check",
+            "heading": "Book a free IT health check",
+            "description": "An engineer reviews your devices, network and security and sends a short report.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Office size",
+            "select1_options": "1–10 people\n11–50 people\n51–200 people\n200+ people",
+            "select2_label": "Preferred time",
+            "select2_options": "Morning\nAfternoon",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book my free check",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-stopwatch",
+                "title": "15-minute response",
+                "text": "On every working day for plan customers."
+              },
+              {
+                "icon": "bi-cash-coin",
+                "title": "Fixed monthly fees",
+                "text": "No surprise invoices for helpdesk calls."
+              },
+              {
+                "icon": "bi-geo-alt",
+                "title": "Engineers in NCR",
+                "text": "On site in Noida, Delhi and Gurugram."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Tired of IT problems?",
+            "description": "Book a free IT health check and get a short report within a week.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a free IT check",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 120 471 8800",
+              "url": "tel:+911204718800"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "IT support, networks, cloud and security for small and mid-sized offices in Delhi NCR.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "Engineers who answer the phone",
+            "description": "<p>CoreShield started in 2012 in a small office in Sector 18.</p><p>Today forty engineers look after more than 180 offices across Delhi NCR.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "14",
+            "experience_label": "years of IT support",
+            "points": [
+              {
+                "text": "15-minute response"
+              },
+              {
+                "text": "Fixed monthly fees"
+              },
+              {
+                "text": "Everything documented"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "180",
+                "suffix": "+",
+                "label": "offices supported",
+                "icon": ""
+              },
+              {
+                "number": "14",
+                "suffix": "",
+                "label": "years in NCR",
+                "icon": ""
+              },
+              {
+                "number": "6,500",
+                "suffix": "",
+                "label": "devices managed",
+                "icon": ""
+              },
+              {
+                "number": "15",
+                "suffix": "min",
+                "label": "response time",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "The people you will meet",
+            "description": "",
+            "members": [
+              {
+                "name": "Amit Khanna",
+                "role": "Founder & CEO",
+                "bio": "Ran IT for a large hospital group before starting CoreShield.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Neha Verma",
+                "role": "Head of service",
+                "bio": "Runs our helpdesk and engineers.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Saurabh Gupta",
+                "role": "Security lead",
+                "bio": "Certified security professional.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Pooja Malhotra",
+                "role": "Cloud lead",
+                "bio": "Has migrated more than 200 offices to the cloud.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Agarwal Exports",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Mehra & Co.",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Jain Associates",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Sunrise Diagnostics",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Greenfield School",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Per user, per month. Minimum five users. GST extra.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Managed IT plans",
+            "description": "Per user, per month. Minimum five users. GST extra.",
+            "plans": [
+              {
+                "name": "Essential",
+                "price": "₹999",
+                "period": "/ user / month",
+                "features": "Remote helpdesk\nPatch management\nAntivirus\nMonthly report",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Business",
+                "price": "₹1,499",
+                "period": "/ user / month",
+                "features": "Everything in Essential\nOn-site visits\nCloud backup\nMicrosoft 365 admin",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Secure",
+                "price": "₹2,199",
+                "period": "/ user / month",
+                "features": "Everything in Business\nManaged firewall\nPhishing training\nQuarterly security review",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "Do you support Apple Macs?",
+                "answer": "Yes — Windows, Mac and Linux."
+              },
+              {
+                "question": "Is there a lock-in?",
+                "answer": "Plans run for twelve months, then month to month."
+              },
+              {
+                "question": "Can you work with our existing IT person?",
+                "answer": "Yes, we often support in-house IT staff."
+              },
+              {
+                "question": "Where is our data stored?",
+                "answer": "Backups are stored in data centres in India."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Tired of IT problems?",
+            "description": "Book a free IT health check and get a short report within a week.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book a free IT check",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 120 471 8800",
+              "url": "tel:+911204718800"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Book a free IT health check and get a short report within a week.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Mon–Sat, 9 am – 7 pm · 24×7 for plans.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Free IT check",
+            "heading": "Book a free IT health check",
+            "description": "An engineer reviews your devices, network and security and sends a short report.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Office size",
+            "select1_options": "1–10 people\n11–50 people\n51–200 people\n200+ people",
+            "select2_label": "Preferred time",
+            "select2_options": "Morning\nAfternoon",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Book my free check",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-stopwatch",
+                "title": "15-minute response",
+                "text": "On every working day for plan customers."
+              },
+              {
+                "icon": "bi-cash-coin",
+                "title": "Fixed monthly fees",
+                "text": "No surprise invoices for helpdesk calls."
+              },
+              {
+                "icon": "bi-geo-alt",
+                "title": "Engineers in NCR",
+                "text": "On site in Noida, Delhi and Gurugram."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>CoreShield IT Services uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to support@coreshield.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

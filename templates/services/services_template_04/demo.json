@@ -1,0 +1,887 @@
+{
+  "settings": {
+    "site": {
+      "name": "Velvet Lotus Salon & Spa",
+      "tagline": "Hair, skin and spa, Chennai",
+      "phone": "+91 44 4596 3300",
+      "email": "hello@velvetlotus.example",
+      "address": "24 Khader Nawaz Khan Road\nNungambakkam, Chennai 600006",
+      "hours": "Every day, 10 am – 9 pm",
+      "footer_about": "A calm salon and spa for hair, skin, nails and massage in the heart of Chennai.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Book an appointment",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/"
+      }
+    },
+    "seo": {
+      "description": "Velvet Lotus Salon & Spa, Chennai: A calm salon and spa for hair, skin, nails and massage in the heart of Chennai.",
+      "keywords": "hair, skin and spa, chennai, Chennai"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Hair",
+        "slug": "hair",
+        "description": "Cuts, colour and treatments.",
+        "image": "theme:images/cat-hair.svg"
+      },
+      {
+        "name": "Skin & nails",
+        "slug": "skin-nails",
+        "description": "Facials, clean-ups, manicures and pedicures.",
+        "image": "theme:images/cat-skin-nails.svg"
+      },
+      {
+        "name": "Spa",
+        "slug": "spa",
+        "description": "Massages and body treatments.",
+        "image": "theme:images/cat-spa.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Haircut & styling",
+        "slug": "haircut",
+        "category": "hair",
+        "location": "Everyone",
+        "price": 90000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-haircut.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "45 minutes",
+          "mode": "Senior stylist",
+          "frequency": "Single session",
+          "included": [
+            "Consultation",
+            "Hair wash and conditioning",
+            "Cut and blow-dry"
+          ],
+          "notes": [
+            "Kids’ cuts from ₹500",
+            "Book a senior stylist for complex cuts"
+          ]
+        },
+        "short_description": "A cut that suits your face, your hair and your mornings.",
+        "description": "<p>Every cut starts with a conversation about how you wear your hair day to day.</p><p>We finish with a blow-dry and a few tips for styling at home.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Popular"
+      },
+      {
+        "title": "Global hair colour",
+        "slug": "hair-colour",
+        "category": "hair",
+        "location": "Grey coverage and new looks",
+        "price": 350000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-hair-colour.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "2 hours",
+          "mode": "Senior stylist",
+          "frequency": "Single session",
+          "included": [
+            "Patch test",
+            "Ammonia-free colour",
+            "Colour-protect wash",
+            "Blow-dry"
+          ],
+          "notes": [
+            "Patch test 48 hours before",
+            "Price depends on hair length"
+          ]
+        },
+        "short_description": "Rich, even colour with ammonia-free products.",
+        "description": "<p>We patch-test, match the shade to your skin tone and use ammonia-free colour that is kind to your hair.</p><p>Price depends on length and density.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Keratin smoothening",
+        "slug": "keratin",
+        "category": "hair",
+        "location": "Frizzy, unmanageable hair",
+        "price": 650000,
+        "price_note": "onwards",
+        "image": "theme:images/svc-keratin.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3 hours",
+          "mode": "Senior stylist",
+          "frequency": "Single session",
+          "included": [
+            "Keratin treatment",
+            "Sulphate-free aftercare kit",
+            "Blow-dry"
+          ],
+          "notes": [
+            "Do not wash for 72 hours",
+            "Lasts 3–4 months"
+          ]
+        },
+        "short_description": "Smooth, frizz-free hair for three to four months.",
+        "description": "<p>A formaldehyde-free keratin treatment that smooths frizz without making hair flat.</p><p>You go home with a sulphate-free aftercare kit.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Signature facial",
+        "slug": "signature-facial",
+        "category": "skin-nails",
+        "location": "Dull or tired skin",
+        "price": 280000,
+        "price_note": "per session",
+        "image": "theme:images/svc-signature-facial.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "75 minutes",
+          "mode": "Therapist",
+          "frequency": "Single session",
+          "included": [
+            "Skin analysis",
+            "Cleanse, exfoliate and extract",
+            "Massage and mask",
+            "Sunscreen"
+          ],
+          "notes": [
+            "Not suitable during active acne treatment"
+          ]
+        },
+        "short_description": "A deep-cleansing facial that leaves skin calm and glowing.",
+        "description": "<p>Your therapist analyses your skin and chooses products to match.</p><p>The facial ends with a long face and shoulder massage.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Manicure & pedicure",
+        "slug": "mani-pedi",
+        "category": "skin-nails",
+        "location": "Hands and feet that need love",
+        "price": 160000,
+        "price_note": "per session",
+        "image": "theme:images/svc-mani-pedi.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "90 minutes",
+          "mode": "Therapist",
+          "frequency": "Single session",
+          "included": [
+            "Soak and scrub",
+            "Cuticle care",
+            "Massage",
+            "Polish of your choice"
+          ],
+          "notes": [
+            "Gel polish ₹600 extra",
+            "Single-use kits"
+          ]
+        },
+        "short_description": "Soft hands, happy feet and a polish that lasts.",
+        "description": "<p>A relaxing soak, scrub and massage for hands and feet, with single-use files and buffers.</p><p>Choose classic or gel polish.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Bridal makeup",
+        "slug": "bridal-makeup",
+        "category": "skin-nails",
+        "location": "Brides and wedding guests",
+        "price": 1800000,
+        "price_note": "per package",
+        "image": "theme:images/svc-bridal-makeup.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3 hours",
+          "mode": "Senior stylist",
+          "frequency": "Package",
+          "included": [
+            "Trial session",
+            "HD makeup",
+            "Hairstyling and draping",
+            "Touch-up kit"
+          ],
+          "notes": [
+            "Book at least 2 months ahead",
+            "Travel to venue extra"
+          ]
+        },
+        "short_description": "Makeup and hair for your big day, with a trial beforehand.",
+        "description": "<p>We start with a trial a few weeks before the wedding to get the look exactly right.</p><p>On the day, we do makeup, hair and saree draping, at the salon or your venue.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Bridal"
+      },
+      {
+        "title": "Deep tissue massage",
+        "slug": "deep-tissue",
+        "category": "spa",
+        "location": "Tight shoulders and back pain",
+        "price": 320000,
+        "price_note": "per session",
+        "image": "theme:images/svc-deep-tissue.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "60 minutes",
+          "mode": "Therapist",
+          "frequency": "Single session",
+          "included": [
+            "Consultation",
+            "Full-body massage",
+            "Hot towel",
+            "Herbal tea"
+          ],
+          "notes": [
+            "Tell us about any injuries",
+            "90-minute option available"
+          ]
+        },
+        "short_description": "Firm pressure to release stubborn knots.",
+        "description": "<p>Slow, firm strokes that work deep into tight muscles — ideal if you sit at a desk all day.</p><p>Finished with a hot towel and herbal tea.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Aromatherapy massage",
+        "slug": "aromatherapy",
+        "category": "spa",
+        "location": "Stress and poor sleep",
+        "price": 290000,
+        "price_note": "per session",
+        "image": "theme:images/svc-aromatherapy.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "60 minutes",
+          "mode": "Therapist",
+          "frequency": "Single session",
+          "included": [
+            "Choice of oils",
+            "Full-body massage",
+            "Herbal tea"
+          ],
+          "notes": [
+            "Pregnancy massage available on request"
+          ]
+        },
+        "short_description": "A gentle massage with warm essential oils.",
+        "description": "<p>Choose from lavender, eucalyptus or lemongrass oils for a slow, relaxing massage.</p><p>Many guests fall asleep — that is the point.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Couples spa day",
+        "slug": "couples-spa",
+        "category": "spa",
+        "location": "Couples and friends",
+        "price": 950000,
+        "price_note": "per package",
+        "image": "theme:images/svc-couples-spa.svg",
+        "gallery": [],
+        "attributes": {
+          "duration": "3 hours",
+          "mode": "Therapist",
+          "frequency": "Package",
+          "included": [
+            "Two massages",
+            "Two facials",
+            "Lunch"
+          ],
+          "notes": [
+            "Paused while our couples suite is renovated"
+          ]
+        },
+        "short_description": "Massages, facials and lunch for two (paused during renovation).",
+        "description": "<p>A half-day package for two in our couples suite.</p><p>Paused while the suite is renovated.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Hair · Skin · Nails · Spa",
+            "heading": "Take an hour for yourself",
+            "subheading": "Haircuts, colour, facials, manicures and massages in a calm space in Nungambakkam — with stylists who listen.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "Browse treatments",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Book an appointment",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-check-circle",
+                "text": "Senior stylists"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Hygienic, single-use kits"
+              },
+              {
+                "icon": "bi-check-circle",
+                "text": "Bridal packages"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Treatments",
+            "heading": "Guest favourites",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All treatments",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Treatments by menu",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why Velvet",
+            "heading": "Why customers choose us",
+            "description": "",
+            "image": "theme:images/about-2.svg",
+            "items": [
+              {
+                "icon": "bi-stars",
+                "title": "Senior stylists",
+                "description": "Every stylist has at least five years of experience."
+              },
+              {
+                "icon": "bi-box-seam",
+                "title": "Single-use kits",
+                "description": "Fresh files, buffers and towels for every guest."
+              },
+              {
+                "icon": "bi-flower1",
+                "title": "Gentle products",
+                "description": "Ammonia-free colour and paraben-free skincare."
+              },
+              {
+                "icon": "bi-cup-hot",
+                "title": "Time to relax",
+                "description": "Herbal tea, soft music and no rush."
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How it works",
+            "heading": "Simple from start to finish",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-calendar-check",
+                "title": "Book",
+                "description": "Online, by phone or on WhatsApp."
+              },
+              {
+                "icon": "bi-telephone",
+                "title": "Consult",
+                "description": "A short chat about what you would like."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Relax",
+                "description": "Sit back while we look after you."
+              },
+              {
+                "icon": "bi-emoji-smile",
+                "title": "Aftercare",
+                "description": "Tips and products to keep the results longer."
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "35,000",
+                "suffix": "+",
+                "label": "happy guests",
+                "icon": ""
+              },
+              {
+                "number": "13",
+                "suffix": "",
+                "label": "years in Chennai",
+                "icon": ""
+              },
+              {
+                "number": "24",
+                "suffix": "",
+                "label": "stylists and therapists",
+                "icon": ""
+              },
+              {
+                "number": "4.9",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Best haircut I have had in years — and she listened to what I wanted.",
+                "name": "Nandini S.",
+                "role": "Haircut & styling",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "My bridal makeup lasted all night and looked like me, only better.",
+                "name": "Aishwarya R.",
+                "role": "Bridal makeup",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The deep tissue massage fixed a shoulder that had bothered me for months.",
+                "name": "Karthik M.",
+                "role": "Deep tissue massage",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Appointments",
+            "heading": "Book your appointment",
+            "description": "Choose a treatment and a time — we will call to confirm.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Treatment",
+            "select1_options": "Haircut\nHair colour\nFacial\nManicure or pedicure\nMassage\nBridal",
+            "select2_label": "Preferred time",
+            "select2_options": "Morning\nAfternoon\nEvening",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Request an appointment",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-stars",
+                "title": "Senior stylists",
+                "text": "Every stylist has at least five years of experience."
+              },
+              {
+                "icon": "bi-box-seam",
+                "title": "Single-use kits",
+                "text": "Fresh files, buffers and towels for every guest."
+              },
+              {
+                "icon": "bi-flower1",
+                "title": "Gentle products",
+                "text": "Ammonia-free colour and paraben-free skincare."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Ready for some time to yourself?",
+            "description": "Book an appointment online or call us — we are open every day.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book an appointment",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 44 4596 3300",
+              "url": "tel:+914445963300"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A calm salon and spa for hair, skin, nails and massage in the heart of Chennai.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About us",
+            "heading": "A calm space in the middle of the city",
+            "description": "<p>Velvet Lotus opened in 2013 in a quiet bungalow off Khader Nawaz Khan Road.</p><p>Today twenty-four stylists and therapists welcome guests every day of the week.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "13",
+            "experience_label": "years of looking after Chennai",
+            "points": [
+              {
+                "text": "Senior stylists"
+              },
+              {
+                "text": "Single-use kits"
+              },
+              {
+                "text": "Gentle products"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "35,000",
+                "suffix": "+",
+                "label": "happy guests",
+                "icon": ""
+              },
+              {
+                "number": "13",
+                "suffix": "",
+                "label": "years in Chennai",
+                "icon": ""
+              },
+              {
+                "number": "24",
+                "suffix": "",
+                "label": "stylists and therapists",
+                "icon": ""
+              },
+              {
+                "number": "4.9",
+                "suffix": "/5",
+                "label": "average rating",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Our team",
+            "heading": "Our stylists and therapists",
+            "description": "",
+            "members": [
+              {
+                "name": "Lakshmi Venkatesh",
+                "role": "Founder & creative director",
+                "bio": "Trained in London; opened Velvet Lotus in 2013.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Arjun Prakash",
+                "role": "Senior hair stylist",
+                "bio": "Our colour specialist.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Divya Raman",
+                "role": "Skin therapist",
+                "bio": "Certified in advanced facials.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Meera Joseph",
+                "role": "Spa manager",
+                "bio": "Leads our team of massage therapists.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Trusted by",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Coromandel Weddings",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Marina Bay Hotel",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Chennai Fashion Week",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Kaveri Brides",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Lotus Bridal Studio",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pricing": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Pricing",
+            "subheading": "Save on the treatments you book every month. Prices include GST.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "pricing",
+          "data": {
+            "eyebrow": "Pricing",
+            "heading": "Memberships & packages",
+            "description": "Save on the treatments you book every month. Prices include GST.",
+            "plans": [
+              {
+                "name": "Glow",
+                "price": "₹4,999",
+                "period": "/ month",
+                "features": "One facial\nOne manicure\n10% off hair services",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Pamper",
+                "price": "₹8,999",
+                "period": "/ month",
+                "features": "One facial\nOne massage\nManicure and pedicure\n15% off hair services",
+                "featured": true,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "name": "Bridal",
+                "price": "₹45,000",
+                "period": "/ package",
+                "features": "Three pre-bridal sessions\nTrial and bridal makeup\nHairstyling and draping\nTouch-up kit",
+                "featured": false,
+                "button": {
+                  "text": "Get started",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Questions we get asked",
+            "description": "",
+            "items": [
+              {
+                "question": "Do I need an appointment?",
+                "answer": "Walk-ins are welcome, but appointments are guaranteed."
+              },
+              {
+                "question": "Are your products safe for sensitive skin?",
+                "answer": "Yes — tell us about allergies and we will patch-test first."
+              },
+              {
+                "question": "Do you offer services at home?",
+                "answer": "Bridal makeup only, at your venue."
+              },
+              {
+                "question": "Can I cancel?",
+                "answer": "Free cancellation up to 4 hours before your appointment."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Ready for some time to yourself?",
+            "description": "Book an appointment online or call us — we are open every day.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Book an appointment",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "Call +91 44 4596 3300",
+              "url": "tel:+914445963300"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Book an appointment online or call us — we are open every day.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Talk to us",
+            "description": "Call, WhatsApp or write to us. Every day, 10 am – 9 pm.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Appointments",
+            "heading": "Book your appointment",
+            "description": "Choose a treatment and a time — we will call to confirm.",
+            "form_type": "booking",
+            "form_heading": "Your details",
+            "select1_label": "Treatment",
+            "select1_options": "Haircut\nHair colour\nFacial\nManicure or pedicure\nMassage\nBridal",
+            "select2_label": "Preferred time",
+            "select2_options": "Morning\nAfternoon\nEvening",
+            "date_label": "Preferred date",
+            "message_label": "Anything we should know? (optional)",
+            "email_required": false,
+            "button_text": "Request an appointment",
+            "success_message": "Thank you! We have your request and will call you shortly to confirm.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-stars",
+                "title": "Senior stylists",
+                "text": "Every stylist has at least five years of experience."
+              },
+              {
+                "icon": "bi-box-seam",
+                "title": "Single-use kits",
+                "text": "Fresh files, buffers and towels for every guest."
+              },
+              {
+                "icon": "bi-flower1",
+                "title": "Gentle products",
+                "text": "Ammonia-free colour and paraben-free skincare."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Velvet Lotus Salon & Spa uses the details you share — your name, phone number, email, address and the notes in your booking — only to arrange and deliver the services you ask for, and to contact you about them.</p><p>We never sell your details or share them for marketing. Our staff see only what they need for your booking. To see, correct or delete your details, write to hello@velvetlotus.example.</p>"
+          }
+        }
+      ]
+    },
+    "terms": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Terms of Service",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>Prices on this website are starting prices. The final price is confirmed with you before any work begins, and nothing extra is done without your approval.</p><p>GST is extra unless a price says it is included. You can reschedule or cancel free of charge up to 24 hours before a booking. If you are not happy with our work, tell us within 48 hours and we will put it right.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

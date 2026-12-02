@@ -1,0 +1,62 @@
+{
+  "id": "services_template_02",
+  "name": "Spark Digital",
+  "prefix": "sdg",
+  "niche": "marketing",
+  "seed": 2,
+  "direction": "Friendly marketing agency: floating pill navigation, split hero, electric violet and tangerine on white, Plus Jakarta Sans, services as cards with a details button, starting prices, goal cards.",
+  "description": "A bright, friendly design for digital marketing agencies, consultants and freelancers: a split hero, services as cards with a details button, who they suit, results timeline and a starting price, monthly packages and a free-audit booking form.",
+  "theme": {
+    "primary": "#5B3DF5",
+    "secondary": "#FF8A3D",
+    "bg": "#FFFFFF",
+    "text": "#16142B",
+    "heading_font": "plus-jakarta-sans",
+    "body_font": "inter",
+    "radius": "16px",
+    "button_style": "pill"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "pill",
+    "card": "tint",
+    "about": "layered",
+    "services": "cards",
+    "stats": "cards",
+    "process": "cards",
+    "testimonials": "featured",
+    "cta": "box",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "pill",
+    "hero": "split",
+    "listing-card": "service",
+    "listing_categories": "cards",
+    "footer": "centered"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "tint",
+    "icon_radius": "50%",
+    "track": "-.025em",
+    "hero_weight": 800,
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "header_button": "Free audit",
+    "list_heading": "Most popular services",
+    "reviews_heading": "Businesses we have helped grow",
+    "cta_button": "Get my free audit"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

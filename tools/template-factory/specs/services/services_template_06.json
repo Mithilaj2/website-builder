@@ -1,0 +1,64 @@
+{
+  "id": "services_template_06",
+  "name": "CoreShield IT Services",
+  "prefix": "csi",
+  "niche": "it",
+  "seed": 6,
+  "mood": "dark",
+  "direction": "Secure IT services: dark page, info bar header, split hero, electric blue and mint on navy, Sora, services as cards with a details button, per-user prices, area cards.",
+  "description": "A sharp, dark design for IT support companies, managed service providers and tech consultancies: a split hero, services as cards with a details button, set-up time and per-user prices, managed IT plans and a free health-check booking form.",
+  "theme": {
+    "primary": "#3D8BFD",
+    "secondary": "#2EE6A8",
+    "bg": "#0D1424",
+    "text": "#E4EAF5",
+    "heading_font": "sora",
+    "body_font": "inter",
+    "radius": "12px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "light",
+    "head": "pill",
+    "card": "tint",
+    "about": "layered",
+    "services": "cards",
+    "stats": "cards",
+    "process": "line",
+    "testimonials": "cards",
+    "cta": "box",
+    "team": "round",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "bar",
+    "hero": "split",
+    "listing-card": "service",
+    "listing_categories": "cards",
+    "footer": "columns"
+  },
+  "surface": [
+    "services"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "link": "var(--wb-primary)",
+    "icon": "tint",
+    "track": "-.02em",
+    "hero_weight": 700,
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "header_button": "Free IT check",
+    "list_heading": "Core services",
+    "reviews_heading": "What our clients say",
+    "cta_button": "Book a free IT check"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}

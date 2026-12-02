@@ -9,7 +9,85 @@
 | 4 Generated site CMS | ✅ Complete | PR #4 | See below. Blog and listing modules arrive with the templates that need them (Phase 7); payment keys screen with Phase 5 |
 | 5 Payment integration | ✅ Built (PR #5) · ⏳ sandbox verification | All 5 gateways built and tested against a local gateway emulator. Each gateway is marked **Verified** only after a real sandbox payment on cPanel (checklist below) |
 | 6 Export & deployment | ✅ Complete, awaiting review | See below. Final check on a real second cPanel account to be run by Channel Softech |
-| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); Restaurant done (PR #18, awaiting review); Hotel done (PR #19, awaiting review); **Portfolio done** (awaiting review); next: the last category (Services) |
+| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); Restaurant done (PR #18, awaiting review); Hotel done (PR #19, awaiting review); Portfolio done (PR #20, awaiting review); **Services done** (awaiting review). All 10 categories now have 10 templates each. |
+
+## Phase 7c, Services: templates 02–10
+
+### Delivered
+- **Two new service cards for the factory**, chosen per template. Both show who the service is for, two facts and the starting price with its note (for example "From ₹2,999 hatchback"):
+  - `service`: a picture, the details and a "Details" button
+  - `tile`: a short picture with the starting price on a coloured band
+
+  The Services heroes have no search panel. They lead with "see the services" and "book" buttons, using the switch added for Portfolio.
+- **Original artwork.** About seventy new small drawings arranged on studio walls, rooms, a garage, a salon, a spa or a lawn. They include:
+  - cleaning kit and pest control
+  - salon chairs, mirrors, massage beds and nail sets
+  - tools, taps, switchboards, AC units and purifiers
+  - servers, laptops, routers and cloud backups
+  - cars, lifts, tyres and batteries
+  - mandaps, stages, balloons and cakes
+  - trucks, boxes, crates and car carriers
+  - dogs, cats, tubs and kennels
+
+  Marketing services reuse the Portfolio screen mockups. Every service has its own illustration.
+- **Demo businesses for nine niches.** Each has:
+  - nine services (six featured, one unavailable) in three categories, with starting prices and price notes, duration, how or who, billing, what's included and good to know
+  - three-plan pricing
+  - a booking form on the home and contact pages, with the business's own choices, times and date
+  - features, process, team, stats, client logos, reviews and FAQ
+  - generic privacy and terms pages
+- **Nine new Services templates:**
+
+| # | Template | Prefix | Demo business | Hero / header / service card | Look |
+|---|---|---|---|---|---|
+| 02 | Spark Digital | `sdg` | Digital marketing agency, Bengaluru | split / floating pill / service | Electric violet + tangerine on white, Plus Jakarta Sans |
+| 03 | SparkleNest Home Services | `snh` | Home cleaning & pest control, Pune | colour panel / info bar / tile | Teal + sunshine on white, Poppins |
+| 04 | Velvet Lotus Salon & Spa | `vls` | Salon & spa, Chennai | editorial / centred masthead / tile | Plum + blush on cream, Cormorant Garamond |
+| 05 | FixRight Home Repairs | `fxr` | Plumbing, electrical & appliance repair, Hyderabad | centred spread / dark bar / service | Signal red + charcoal on white, Montserrat |
+| 06 | CoreShield IT Services | `csi` | IT support for offices, Noida | split / info bar / service | **Dark**, electric blue + mint, Sora |
+| 07 | Torque Car Care | `tcc` | Car service & detailing, Kochi | full-bleed workshop / floating pill / tile | **Dark**, racing yellow + red, Space Grotesk |
+| 08 | Marigold & Co. Events | `mgc` | Weddings & events, Jaipur | full-bleed lawn / centred masthead / service | Maroon + marigold on ivory, Playfair Display |
+| 09 | SafeShift Packers & Movers | `ssm` | Home & office relocation, Mumbai | colour panel / floating pill / service | Navy + safety orange, Manrope |
+| 10 | Happy Tails Pet Care | `hpc` | Grooming, boarding & training, Gurugram | centred spread / info bar / tile | Grape + sunflower on cream, Jost, light footer |
+
+- Every template has Home, the service index with one page per service, About (team and client logos), Pricing (plans and FAQ), Contact (with the booking form), Privacy and Terms.
+- All businesses, people and clients are invented.
+- No runtime changes of its own; runtime 1.7.1.
+
+### Tests
+`tests/phase7c_services_test.php` runs **234 end-to-end checks**.
+
+- **Template files:** the same checks as the other listing categories, plus:
+  - an illustration for every service
+  - prices in paise, each with a price note from the template's list
+  - no hero search panel
+
+  Prefixes are compared against all 91 existing templates.
+- **Each of the nine websites:**
+  - variants, hero copy and the two hero buttons
+  - the booking form on the home page
+  - three categories and six featured services in the template's card, showing the starting price with its note, who it is for and the facts
+  - about, pricing, contact, privacy and terms pages, and the 404 page
+  - the service index with category, billing, price and text filters
+  - the unavailable service
+  - a service page (image, price with its note, facts, what's included, good to know, similar services)
+  - a booking request stored against the service
+  - a contact enquiry
+- **Export:** a full export of one website.
+
+| Server | 7c Services | 7c Portfolio | 7c Hotel | 7c Restaurant | 7c Travel | 7c Real Estate | 7c E-commerce | 7c Hospital | 7c Education | 7c Business | 7b-3 | 7b-2 | 7b-1 | Shop | 7a | Phase 1 | Phase 2 | Phase 3 | Phase 4 | Phase 5 | Phase 6 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PHP dev server | 234/234 | 225/225 | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| Apache (cPanel-style subfolder) | 234/234 | 225/225 | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+
+All template PHP passes the PHP 8.1 syntax check. Desktop and phone screenshots of the home, service index, service, about, pricing and contact pages of the nine websites show no horizontal scrolling and no script errors.
+
+### Fixed during this phase
+- **Invisible buttons and prices:** the "Details" button and the price band text took the card's link colour and disappeared on some palettes. They now always use the button colours.
+- **Featured count:** some demos featured seven or eight services for a six-card section; each now has exactly six.
+- **Price notes:** a few services used notes (such as "per sq ft") that were not in the template's list for the admin; the lists now include them.
+- **Missing menu name:** the service index had no menu label; it now uses the plural ("Services", "Repairs", "Treatments").
+- **Hero pictures:** the repairs and pet care heroes cut their drawings in half on wide screens; they now show a room and a studio scene cropped to the floor.
 
 ## Phase 7c, Portfolio: templates 02–10
 
@@ -1230,6 +1308,9 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-02 (Phase 7c, Services)
+Services templates 02–10; service and tile cards, about seventy new drawings, nine demo businesses with pricing and booking forms; 234-check test; full regression on dev and Apache. Phase 7c is complete: all 10 categories have 10 templates.
 
 ### 2026-12-01 (Phase 7c, Portfolio)
 Portfolio templates 02–10; work and overlay project cards, a hero without a search, drawings for creative work, nine demo practices; 225-check test; full regression on dev and Apache.

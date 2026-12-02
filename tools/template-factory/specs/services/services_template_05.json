@@ -1,0 +1,64 @@
+{
+  "id": "services_template_05",
+  "name": "FixRight Home Repairs",
+  "prefix": "fxr",
+  "niche": "repairs",
+  "seed": 5,
+  "direction": "Bold home repairs: dark navigation, centred spread hero, signal red and charcoal on white, Montserrat, repairs as cards with a details button, visit prices, trade tiles.",
+  "description": "A bold, practical design for plumbers, electricians, handymen and repair services: a centred hero with two buttons, repairs as cards with a details button, visit price and technician, yearly care plans and a fast booking form.",
+  "theme": {
+    "primary": "#D63A2F",
+    "secondary": "#22262E",
+    "bg": "#FFFFFF",
+    "text": "#1A1C20",
+    "heading_font": "montserrat",
+    "body_font": "open-sans",
+    "radius": "8px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "solid",
+    "head": "bar",
+    "card": "top",
+    "about": "layered",
+    "services": "rows",
+    "stats": "band",
+    "process": "timeline",
+    "testimonials": "cards",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "header": "dark",
+    "hero": "stack",
+    "listing-card": "service",
+    "listing_categories": "tiles",
+    "footer": "columns"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "solid",
+    "heading_weight": 800,
+    "hero_weight": 800,
+    "track": "-.03em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)",
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "header_button": "Book a technician",
+    "list_heading": "Most booked repairs",
+    "reviews_heading": "Fixed right, first time",
+    "cta_button": "Book a technician"
+  },
+  "category": "services",
+  "version": "1.0.0"
+}
