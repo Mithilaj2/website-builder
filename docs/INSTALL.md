@@ -25,6 +25,8 @@ Choose **one** of these two layouts.
 2. Upload the whole project to a folder *outside* `public_html`, e.g. `/home/<user>/website-builder/`.
 3. Set the subdomain's document root to `/home/<user>/website-builder/public`.
 
+Tip: upload the project as one ZIP and extract it in **File Manager** (it has about 9,000 files). The `tests/` and `tools/` folders are only for development and can be left out.
+
 **B. Inside `public_html`**
 1. Upload the whole project to `public_html/` or a subfolder such as `public_html/builder/`.
 2. The project-root `.htaccess` routes every request into `public/`. The `app/`, `config/`, `storage/`, `database/` and `templates/` folders cannot be opened from a browser.
@@ -45,8 +47,8 @@ These must be writable by PHP (755 for folders is usually enough on cPanel):
 ## 5. Sign in and register the bundled templates
 
 1. Open the builder address and sign in. Use **Users & Roles** to add team members.
-2. Go to **Templates → Scan folders** and click **Register** for each bundled template (e.g. *Meridian Corporate*).
-3. Open each template, check its live preview, and click **Activate**.
+2. Go to **Templates → Scan folders**. The 100 bundled templates (10 per category) are listed with their validation result.
+3. Leave **Activate them as well** ticked and click **Register all 100**. Each template is registered and activated in turn, with a progress bar; it takes under a minute. (You can still register one template at a time with its own **Register** button, and activate it later from its page.)
 
 ## 6. QA access to generated websites
 
@@ -93,6 +95,7 @@ The website owner sets payments up in the website admin → **Payments → Setti
 | Website admin shows "Too many failed attempts" | Wait 15 minutes, or in the builder use **Website admin → set new password** for that email, which also clears the lock |
 | Enquiry emails not arriving | Website admin → Settings → Email: set up SMTP and use **Send test email**. Failures are logged in the website's `storage/logs/` |
 | A payment shows "Pending" | The bank or UPI app has not confirmed yet. The receipt page re-checks by itself; in the admin use **Payments → View → Re-check with gateway**. Setting up the gateway's webhook confirms such payments automatically |
+| Disk space running low | **Settings → Disk space** shows what the builder's backups, export packages and temporary files use, and removes leftovers: code backups of deleted websites, snapshots older than 90 days, export packages older than 30 days and old temporary files. The generator already keeps only the last 3 code backups of each website |
 | Errors after setup | Check `storage/logs/app-YYYY-MM-DD.log`. For temporary debugging only, set `'debug' => true` in `config/config.php` |
 
 ## Local development

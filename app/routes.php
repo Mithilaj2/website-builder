@@ -150,6 +150,8 @@ return static function (Router $r): void {
     $r->get('settings', [PlatformSettingsController::class, 'index'], 'settings.manage');
     $r->post('settings', [PlatformSettingsController::class, 'update'], 'settings.manage');
     $r->post('settings/qa-password', [PlatformSettingsController::class, 'regeneratePassword'], 'settings.manage');
+    $r->get('settings/storage', [PlatformSettingsController::class, 'storage'], 'settings.manage');
+    $r->post('settings/storage/clean', [PlatformSettingsController::class, 'clean'], 'settings.manage');
 
     // Activity log
     $r->get('activity', [ActivityController::class, 'index'], 'activity.view');

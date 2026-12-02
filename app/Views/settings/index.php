@@ -23,4 +23,13 @@
       </div>
     </div>
   </div>
+  <div class="col-xl-8">
+    <div class="card" id="storageCard" data-url="<?= e(url('settings/storage')) ?>" data-clean="<?= e(url('settings/storage/clean')) ?>">
+      <div class="card-header d-flex align-items-center">Disk space<button class="btn btn-sm btn-light ms-auto" id="btnStorageRefresh" title="Check again"><i class="bi bi-arrow-clockwise"></i></button></div>
+      <div class="card-body">
+        <p class="small text-muted">Space used by the builder's own files in <code>storage/</code>. The generator already keeps only the last 3 code backups of each website; the clean-ups below remove what is no longer needed. Websites themselves and their uploads are never touched.</p>
+        <div class="storage-table"><div class="text-center p-3"><div class="spinner-border spinner-border-sm text-primary"></div> Measuring…</div></div>
+      </div>
+    </div>
+  </div>
 </div>
