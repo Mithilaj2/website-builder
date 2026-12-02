@@ -1,0 +1,14 @@
+.{{p}}-listing-overlay { position: relative; height: 100%; }
+.{{p}}-listing-overlay .{{p}}-listing-img { aspect-ratio: 4 / 5; border-radius: var(--{{p}}-radius-lg); }
+.{{p}}-listing-overlay .{{p}}-listing-img::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(0, 0, 0, .78)); pointer-events: none; transition: inset .35s ease; }
+.{{p}}-listing-overlay:hover .{{p}}-listing-img::after { inset: 15% 0 0; }
+.{{p}}-listing-overlay .{{p}}-listing-body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 1.25rem 1.3rem 1.35rem; gap: .3rem; }
+.{{p}}-listing-overlay .{{p}}-listing-title { font-size: 1.3rem; }
+.{{p}}-listing-overlay .{{p}}-listing-title a, .{{p}}-listing-overlay .{{p}}-listing-title a:hover { color: #fff; }
+.{{p}}-listing-overlay .{{p}}-listing-meta { display: flex; flex-wrap: wrap; gap: .3rem .8rem; margin: 0; font-size: .8rem; color: rgba(255, 255, 255, .82); }
+.{{p}}-listing-overlay .{{p}}-listing-meta > span + span::before { content: "·"; margin-right: .8rem; }
+.{{p}}-listing-overlay .{{p}}-listing-type { color: #fff; }
+.{{p}}-listing-overlay .{{p}}-listing-client { margin: 0; font-size: .9rem; color: rgba(255, 255, 255, .78); }
+.{{p}}-listing-overlay .{{p}}-listing-tags { z-index: 2; }
+.{{p}}-listing-overlay .{{p}}-listing-title a:focus-visible { outline: none; }
+.{{p}}-listing-overlay:focus-within { outline: 3px solid var(--{{p}}-accent); outline-offset: 4px; border-radius: var(--{{p}}-radius-lg); }

@@ -1,0 +1,70 @@
+{
+  "id": "portfolio_template_07",
+  "name": "Monsoon Reel Films",
+  "prefix": "mrf",
+  "niche": "film",
+  "seed": 7,
+  "mood": "dark",
+  "direction": "Cinematic film company: dark page, centred masthead, full-bleed film-still hero, amber and crimson on black, Space Grotesk, films as tall image tiles, format tiles.",
+  "description": "A cinematic, dark design for film production companies, videographers and studios: a full-bleed film-still hero, films shown as tall tiles with the title on the still, formats as image tiles, crew and process, and a brief form on every film.",
+  "theme": {
+    "primary": "#E8B04B",
+    "secondary": "#D1495B",
+    "bg": "#0E0F12",
+    "text": "#ECE8E1",
+    "heading_font": "space-grotesk",
+    "body_font": "inter",
+    "radius": "6px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "banner": "light",
+    "head": "rule",
+    "card": "tint",
+    "about": "layered",
+    "services": "cards",
+    "stats": "cards",
+    "process": "timeline",
+    "testimonials": "featured",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "header": "center",
+    "hero": "cover",
+    "listing-card": "overlay",
+    "listing_categories": "tiles",
+    "footer": "columns"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "link": "var(--wb-primary)",
+    "icon": "tint",
+    "heading_weight": 700,
+    "hero_weight": 700,
+    "track": "-.02em",
+    "btn_case": "uppercase",
+    "btn_track": ".12em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "hero_bg": true,
+    "work_heading": "Recent films",
+    "work_eyebrow": "Showreel",
+    "header_button": "Start a film",
+    "services_heading": "What we make",
+    "reviews_heading": "Clients and collaborators"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}

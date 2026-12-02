@@ -1,0 +1,66 @@
+{
+  "id": "portfolio_template_05",
+  "name": "Neha Rao Design",
+  "prefix": "nrd",
+  "niche": "ux",
+  "seed": 5,
+  "direction": "Crisp product designer: floating pill navigation, centred hero, cobalt and coral on white, Plus Jakarta Sans, case studies as image cards with captions, type cards.",
+  "description": "A crisp, friendly design for product designers, UX consultants and freelancers: a centred hero with two buttons, case studies with role, timeline and measurable outcomes, work grouped by type, a process timeline and a short “work with me” form on every case study.",
+  "theme": {
+    "primary": "#3B5BDB",
+    "secondary": "#FF7A59",
+    "bg": "#FFFFFF",
+    "text": "#14161F",
+    "heading_font": "plus-jakarta-sans",
+    "body_font": "inter",
+    "radius": "18px",
+    "button_style": "pill"
+  },
+  "variants": {
+    "banner": "image",
+    "head": "pill",
+    "card": "tint",
+    "about": "layered",
+    "services": "cards",
+    "stats": "cards",
+    "process": "cards",
+    "testimonials": "featured",
+    "cta": "box",
+    "team": "round",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "pill",
+    "hero": "stack",
+    "listing-card": "work",
+    "listing_categories": "cards",
+    "footer": "centered"
+  },
+  "surface": [
+    "services"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "tint",
+    "icon_radius": "50%",
+    "track": "-.025em",
+    "hero_weight": 800,
+    "card": "#FFFFFF"
+  },
+  "demo": {
+    "work_heading": "Selected case studies",
+    "work_eyebrow": "Work",
+    "header_button": "Book a call",
+    "services_heading": "How I can help",
+    "reviews_heading": "What founders say",
+    "about_eyebrow": "About me",
+    "team_heading": "Who I work with",
+    "contact_heading": "Tell me about your product"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}

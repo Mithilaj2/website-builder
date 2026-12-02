@@ -1,0 +1,65 @@
+{
+  "id": "portfolio_template_09",
+  "name": "Byteforge Studio",
+  "prefix": "byf",
+  "niche": "dev",
+  "seed": 9,
+  "mood": "dark",
+  "direction": "Technical dev studio: dark page, floating pill navigation, split hero, sky blue and lime on graphite, Sora, projects as image cards with captions, type cards.",
+  "description": "A sharp, technical dark design for web and app developers, software studios and freelancers: a split hero, projects with the stack, timeline and measurable results, work grouped by type, a sprint-based process and an estimate form on every project.",
+  "theme": {
+    "primary": "#38BDF8",
+    "secondary": "#A3E635",
+    "bg": "#0F1218",
+    "text": "#E6EAF0",
+    "heading_font": "sora",
+    "body_font": "inter",
+    "radius": "12px",
+    "button_style": "rounded"
+  },
+  "variants": {
+    "banner": "light",
+    "head": "pill",
+    "card": "tint",
+    "about": "layered",
+    "services": "cards",
+    "stats": "cards",
+    "process": "line",
+    "testimonials": "cards",
+    "cta": "box",
+    "team": "round",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "header": "pill",
+    "hero": "split",
+    "listing-card": "work",
+    "listing_categories": "cards",
+    "footer": "centered"
+  },
+  "surface": [
+    "services"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "link": "var(--wb-primary)",
+    "icon": "tint",
+    "track": "-.02em",
+    "hero_weight": 700,
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "work_heading": "Recent builds",
+    "header_button": "Get an estimate",
+    "services_heading": "What we build",
+    "reviews_heading": "What our clients say",
+    "cta_button": "Get an estimate"
+  },
+  "category": "portfolio",
+  "version": "1.0.0"
+}

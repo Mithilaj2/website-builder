@@ -1,0 +1,905 @@
+{
+  "settings": {
+    "site": {
+      "name": "Neha Rao Design",
+      "tagline": "Independent product designer, Bengaluru",
+      "phone": "+91 98450 17765",
+      "email": "neha@neharao.example",
+      "address": "Indiranagar\nBengaluru 560038",
+      "hours": "Mon–Fri, 10 am – 6 pm IST",
+      "footer_about": "Independent product designer helping startups design apps people understand on the first try.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Book a call",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "linkedin": "https://www.linkedin.com/"
+      }
+    },
+    "seo": {
+      "description": "Neha Rao Design, Bengaluru: Independent product designer helping startups design apps people understand on the first try.",
+      "keywords": "independent product designer, bengaluru, portfolio, Bengaluru"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Mobile apps",
+        "slug": "mobile",
+        "description": "iOS and Android apps.",
+        "image": "theme:images/cat-mobile.svg"
+      },
+      {
+        "name": "Web apps",
+        "slug": "web-apps",
+        "description": "Dashboards and tools people use all day.",
+        "image": "theme:images/cat-web-apps.svg"
+      },
+      {
+        "name": "Websites",
+        "slug": "websites",
+        "description": "Marketing sites that explain clearly.",
+        "image": "theme:images/cat-websites.svg"
+      },
+      {
+        "name": "Design systems",
+        "slug": "systems",
+        "description": "Components and guidelines for growing teams.",
+        "image": "theme:images/cat-systems.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Paisa Pal — first-time investing, simplified",
+        "slug": "paisa-pal",
+        "category": "mobile",
+        "location": "Paisa Pal",
+        "price": null,
+        "image": "theme:images/work-paisa-pal.svg",
+        "gallery": [
+          "theme:images/work-paisa-pal-2.svg",
+          "theme:images/work-paisa-pal-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "industry": "Fintech",
+          "duration": "14 weeks",
+          "team": "Lead product designer",
+          "services": [
+            "User research",
+            "Onboarding redesign",
+            "Interface design",
+            "Usability testing"
+          ],
+          "results": [
+            "Sign-up completion up from 41% to 68%",
+            "Support tickets about KYC halved",
+            "App store rating from 3.9 to 4.6"
+          ]
+        },
+        "short_description": "Redesigning onboarding for an investing app used by first-time investors.",
+        "description": "<p>Most people quit Paisa Pal at the KYC step. Twelve interviews later, the reason was clear: the app asked for documents before it explained why.</p><h3>The approach</h3><p>We rebuilt onboarding as a short conversation, moved KYC after the first “aha” moment and tested every screen with real users in Hindi and English.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "New"
+      },
+      {
+        "title": "CareCircle — family health records",
+        "slug": "carecircle",
+        "category": "mobile",
+        "location": "CareCircle Health",
+        "price": null,
+        "image": "theme:images/work-carecircle.svg",
+        "gallery": [
+          "theme:images/work-carecircle-2.svg",
+          "theme:images/work-carecircle-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "industry": "Health",
+          "duration": "10 weeks",
+          "team": "Product designer",
+          "services": [
+            "Research with caregivers",
+            "Information architecture",
+            "Accessible interface design"
+          ],
+          "results": [
+            "Used by 90,000 families",
+            "Accessibility checks passed for large text",
+            "Featured by the app store in India"
+          ]
+        },
+        "short_description": "An app for adult children looking after their parents’ health.",
+        "description": "<p>Caregivers juggle prescriptions, reports and appointments for two households. We designed one shared timeline for the whole family.</p><h3>The approach</h3><p>Large text, clear contrast and voice notes make it usable for parents too.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Shiksha Dashboard for teachers",
+        "slug": "shiksha-dashboard",
+        "category": "web-apps",
+        "location": "Shiksha Labs",
+        "price": null,
+        "image": "theme:images/work-shiksha-dashboard.svg",
+        "gallery": [
+          "theme:images/work-shiksha-dashboard-2.svg",
+          "theme:images/work-shiksha-dashboard-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "industry": "Education",
+          "duration": "4 months",
+          "team": "Lead designer",
+          "services": [
+            "Classroom research",
+            "Dashboard design",
+            "Design system",
+            "Handover to engineering"
+          ],
+          "results": [
+            "Teachers save 3 hours a week on grading",
+            "Used in 1,200 schools",
+            "Built in 4 months with 5 engineers"
+          ]
+        },
+        "short_description": "A dashboard that helps teachers see who needs help, at a glance.",
+        "description": "<p>I sat in on twenty classes before designing anything. Teachers did not want more charts — they wanted a list of who needed help today.</p><h3>The approach</h3><p>The home screen became exactly that.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Rozgar — jobs for delivery partners",
+        "slug": "rozgar",
+        "category": "mobile",
+        "location": "Rozgar",
+        "price": null,
+        "image": "theme:images/work-rozgar.svg",
+        "gallery": [
+          "theme:images/work-rozgar-2.svg",
+          "theme:images/work-rozgar-3.svg"
+        ],
+        "attributes": {
+          "year": "2024",
+          "industry": "Mobility",
+          "duration": "8 weeks",
+          "team": "Product designer",
+          "services": [
+            "Field research",
+            "Voice-first design",
+            "Interface design"
+          ],
+          "results": [
+            "Applications up 2.4×",
+            "Works on low-cost phones",
+            "Voice search in 6 languages"
+          ]
+        },
+        "short_description": "A job-finding app designed for people who rarely type.",
+        "description": "<p>Delivery partners told us they prefer voice notes to forms. We designed a voice-first app where you can apply for a job without typing.</p><h3>The approach</h3><p>Every screen was tested on a ₹7,000 phone.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Kirana Cloud website",
+        "slug": "kirana-cloud",
+        "category": "websites",
+        "location": "Kirana Cloud",
+        "price": null,
+        "image": "theme:images/work-kirana-cloud.svg",
+        "gallery": [
+          "theme:images/work-kirana-cloud-2.svg",
+          "theme:images/work-kirana-cloud-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "industry": "Commerce",
+          "duration": "6 weeks",
+          "team": "Designer",
+          "services": [
+            "Messaging workshop",
+            "Website design",
+            "Illustration direction"
+          ],
+          "results": [
+            "Demo requests up 3×",
+            "Bounce rate down by a third",
+            "Built in Webflow by the client"
+          ]
+        },
+        "short_description": "A clear, friendly website for software that runs neighbourhood stores.",
+        "description": "<p>Shopkeepers do not care about “cloud”. We rewrote the site around three things they do every day: billing, stock and credit.</p><h3>The approach</h3><p>The client’s team built it in Webflow from my designs.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Ledger design system",
+        "slug": "ledger-system",
+        "category": "systems",
+        "location": "Ledger Finance",
+        "price": null,
+        "image": "theme:images/work-ledger-system.svg",
+        "gallery": [
+          "theme:images/work-ledger-system-2.svg",
+          "theme:images/work-ledger-system-3.svg"
+        ],
+        "attributes": {
+          "year": "2024",
+          "industry": "SaaS",
+          "duration": "5 months",
+          "team": "Design systems lead",
+          "services": [
+            "Component audit",
+            "Design tokens",
+            "Component library",
+            "Documentation"
+          ],
+          "results": [
+            "120 components in Figma and code",
+            "Design time for new features halved",
+            "Adopted by 4 product teams"
+          ]
+        },
+        "short_description": "A design system that brought four product teams onto one set of components.",
+        "description": "<p>We audited 600 screens and found 40 kinds of button. The new system has six.</p><h3>The approach</h3><p>Tokens are shared between Figma and the front-end code, so changes reach every product at once.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "MetroMove trip planner",
+        "slug": "metromove",
+        "category": "web-apps",
+        "location": "MetroMove",
+        "price": null,
+        "image": "theme:images/work-metromove.svg",
+        "gallery": [
+          "theme:images/work-metromove-2.svg",
+          "theme:images/work-metromove-3.svg"
+        ],
+        "attributes": {
+          "year": "2027",
+          "industry": "Mobility",
+          "duration": "12 weeks",
+          "team": "Lead designer",
+          "services": [
+            "Research",
+            "Journey planning",
+            "Interface design"
+          ],
+          "results": [
+            "Pilot launching in two cities in 2027"
+          ]
+        },
+        "short_description": "A trip planner that combines metro, bus and auto-rickshaw.",
+        "description": "<p>The planner shows the whole journey in one view, with live times and fares for every leg.</p><h3>The approach</h3><p>A pilot launches in two cities in 2027.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Hackathon kit 2021",
+        "slug": "hackathon-kit",
+        "category": "systems",
+        "location": "Open source",
+        "price": null,
+        "image": "theme:images/work-hackathon-kit.svg",
+        "gallery": [
+          "theme:images/work-hackathon-kit-2.svg",
+          "theme:images/work-hackathon-kit-3.svg"
+        ],
+        "attributes": {
+          "year": "2021",
+          "industry": "SaaS",
+          "duration": "2 weeks",
+          "team": "Designer",
+          "services": [
+            "UI kit",
+            "Documentation"
+          ],
+          "results": [
+            "Downloaded 8,000 times",
+            "Archived: no longer maintained"
+          ]
+        },
+        "short_description": "A free UI kit for student hackathons (no longer maintained).",
+        "description": "<p>A small kit of components and templates so student teams could spend their weekend building, not drawing buttons.</p><h3>The approach</h3><p>It is no longer maintained; this project is kept in my archive.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Available from February 2027",
+            "heading": "I design apps that people understand on the first try",
+            "subheading": "Independent product designer for fintech, health and education startups — research, UX, interface design and design systems.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See my work",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Book a call",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-asterisk",
+                "text": "11 years in product design"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "40+ shipped products"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Works with your engineers"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Work",
+            "heading": "Selected case studies",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All case studies",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Case studies by type",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About me",
+            "heading": "Hi, I’m Neha",
+            "description": "<p>I have been designing apps for eleven years — first at two Bengaluru startups, and since 2020 on my own.</p><p>I work with a small group of trusted partners for research, illustration and front-end code.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "11",
+            "experience_label": "years in product design",
+            "points": [
+              {
+                "text": "Research first"
+              },
+              {
+                "text": "Works with engineers"
+              },
+              {
+                "text": "Clear, honest writing"
+              }
+            ],
+            "button": {
+              "text": "More about us",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "How I can help",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-search",
+                "title": "Product research",
+                "description": "Interviews, field visits and usability tests that show what is really going on.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-phone",
+                "title": "App & web design",
+                "description": "Flows, wireframes and polished interfaces, ready for engineering.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-grid-3x3-gap",
+                "title": "Design systems",
+                "description": "Components, tokens and documentation your team will actually use.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-lightning",
+                "title": "Design sprints",
+                "description": "Two weeks from question to tested prototype.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-person-video3",
+                "title": "Mentoring",
+                "description": "Coaching for in-house designers and design leads.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-chat-square-text",
+                "title": "UX writing",
+                "description": "Clear words for buttons, errors and onboarding.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "40",
+                "suffix": "+",
+                "label": "products shipped",
+                "icon": ""
+              },
+              {
+                "number": "11",
+                "suffix": "",
+                "label": "years in product design",
+                "icon": ""
+              },
+              {
+                "number": "25",
+                "suffix": "M",
+                "label": "people use apps I designed",
+                "icon": ""
+              },
+              {
+                "number": "6",
+                "suffix": "",
+                "label": "languages tested in",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Kind words",
+            "heading": "What founders say",
+            "description": "",
+            "items": [
+              {
+                "quote": "Neha found the problem in our onboarding in two weeks. The fix doubled our sign-ups.",
+                "name": "Rahul Bansal",
+                "role": "Co-founder, Paisa Pal",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our engineers loved working with her — the files were so clear they barely needed to ask.",
+                "name": "Divya Krishnan",
+                "role": "CTO, Shiksha Labs",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "She asks better questions than anyone we have worked with.",
+                "name": "Tom Mathew",
+                "role": "Head of product, Ledger Finance",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Some of the people we have worked with",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Paisa Pal",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "CareCircle Health",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Shiksha Labs",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Ledger Finance",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Kirana Cloud",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Stuck on a tricky product problem?",
+            "description": "Book a free 30-minute call and let’s talk it through.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See case studies",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About",
+            "subheading": "Independent product designer helping startups design apps people understand on the first try.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About me",
+            "heading": "Hi, I’m Neha",
+            "description": "<p>I have been designing apps for eleven years — first at two Bengaluru startups, and since 2020 on my own.</p><p>I work with a small group of trusted partners for research, illustration and front-end code.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "11",
+            "experience_label": "years in product design",
+            "points": [
+              {
+                "text": "Research first"
+              },
+              {
+                "text": "Works with engineers"
+              },
+              {
+                "text": "Clear, honest writing"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "40",
+                "suffix": "+",
+                "label": "products shipped",
+                "icon": ""
+              },
+              {
+                "number": "11",
+                "suffix": "",
+                "label": "years in product design",
+                "icon": ""
+              },
+              {
+                "number": "25",
+                "suffix": "M",
+                "label": "people use apps I designed",
+                "icon": ""
+              },
+              {
+                "number": "6",
+                "suffix": "",
+                "label": "languages tested in",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "The team",
+            "heading": "Who I work with",
+            "description": "",
+            "members": [
+              {
+                "name": "Neha Rao",
+                "role": "Product designer",
+                "bio": "Designing apps since 2015, previously at two Bengaluru startups.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Arvind Menon",
+                "role": "Research partner",
+                "bio": "Runs field research with me on larger projects.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Sara Thomas",
+                "role": "Illustrator",
+                "bio": "Draws the illustrations for many of my projects.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Karthik Iyer",
+                "role": "Front-end partner",
+                "bio": "Builds prototypes and design-system code.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How we work",
+            "heading": "From first hello to finished work",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-chat-dots",
+                "title": "Understand",
+                "description": "Talk to users and your team; find the real problem."
+              },
+              {
+                "icon": "bi-pencil",
+                "title": "Explore",
+                "description": "Sketch many ideas, test the best ones."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Design",
+                "description": "Detailed screens and prototypes, reviewed every week."
+              },
+              {
+                "icon": "bi-check2-circle",
+                "title": "Ship",
+                "description": "Work with engineers until it is live, then measure."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Services",
+            "subheading": "What we can do for you.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "How I can help",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-search",
+                "title": "Product research",
+                "description": "Interviews, field visits and usability tests that show what is really going on.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-phone",
+                "title": "App & web design",
+                "description": "Flows, wireframes and polished interfaces, ready for engineering.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-grid-3x3-gap",
+                "title": "Design systems",
+                "description": "Components, tokens and documentation your team will actually use.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-lightning",
+                "title": "Design sprints",
+                "description": "Two weeks from question to tested prototype.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-person-video3",
+                "title": "Mentoring",
+                "description": "Coaching for in-house designers and design leads.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-chat-square-text",
+                "title": "UX writing",
+                "description": "Clear words for buttons, errors and onboarding.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Case studies by type",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Good questions",
+            "description": "",
+            "items": [
+              {
+                "question": "Do you work with early-stage startups?",
+                "answer": "Yes — most of my clients are between seed and Series B."
+              },
+              {
+                "question": "Do you work on site?",
+                "answer": "Mostly remote, with visits to Bengaluru teams when it helps."
+              },
+              {
+                "question": "How do you charge?",
+                "answer": "Fixed price for sprints, monthly for longer projects."
+              },
+              {
+                "question": "Can you work with our designers?",
+                "answer": "Yes. I often join an existing team for a few months."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Stuck on a tricky product problem?",
+            "description": "Book a free 30-minute call and let’s talk it through.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See case studies",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Book a free 30-minute call and let’s talk it through.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Tell me about your product",
+            "description": "Send a few lines and we will reply within two working days.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you send us only to reply to your enquiry and, if we work together, to run the project. We never sell or share them with third parties for marketing.</p><p>Write to us at any time to have your details deleted.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

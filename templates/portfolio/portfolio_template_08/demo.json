@@ -1,0 +1,902 @@
+{
+  "settings": {
+    "site": {
+      "name": "Brightside Brand Co.",
+      "tagline": "Branding & packaging agency, Ahmedabad",
+      "phone": "+91 79 4893 2201",
+      "email": "hello@brightside.example",
+      "address": "5th floor, Shivalik Plaza\nIIM Road, Ahmedabad 380015",
+      "hours": "Mon–Fri, 10 am – 7 pm",
+      "footer_about": "A branding and packaging agency for food, beauty and consumer brands.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Start a project",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "linkedin": "https://www.linkedin.com/"
+      }
+    },
+    "seo": {
+      "description": "Brightside Brand Co., Ahmedabad: A branding and packaging agency for food, beauty and consumer brands.",
+      "keywords": "branding & packaging agency, ahmedabad, portfolio, Ahmedabad"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Brand identity",
+        "slug": "identity",
+        "description": "Names, logos and complete brand systems.",
+        "image": "theme:images/cat-identity.svg"
+      },
+      {
+        "name": "Packaging",
+        "slug": "packaging",
+        "description": "Boxes, bottles and bags that sell.",
+        "image": "theme:images/cat-packaging.svg"
+      },
+      {
+        "name": "Campaigns",
+        "slug": "campaigns",
+        "description": "Launches across print, outdoor and social.",
+        "image": "theme:images/cat-campaigns.svg"
+      },
+      {
+        "name": "Digital",
+        "slug": "digital",
+        "description": "Websites and online shops.",
+        "image": "theme:images/cat-digital.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Ghee & Co. — from dairy to brand",
+        "slug": "ghee-and-co",
+        "category": "packaging",
+        "location": "Ghee & Co.",
+        "price": null,
+        "image": "theme:images/work-ghee-and-co.svg",
+        "gallery": [
+          "theme:images/work-ghee-and-co-2.svg",
+          "theme:images/work-ghee-and-co-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "industry": "Food & drink",
+          "duration": "16 weeks",
+          "team": "3 designers, 1 strategist",
+          "services": [
+            "Brand strategy",
+            "Identity",
+            "Glass jar and label design",
+            "Launch campaign"
+          ],
+          "results": [
+            "Listed in 400 stores in its first year",
+            "Premium price held at launch",
+            "Packaging design award"
+          ]
+        },
+        "short_description": "A premium ghee brand for a family dairy in Anand.",
+        "description": "<p>The dairy made excellent ghee but sold it in plain tins. We built a brand around the family’s three generations of cows and craft.</p><h3>The approach</h3><p>The amber jar shows off the ghee; the label is printed with copper foil.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Award winner"
+      },
+      {
+        "title": "Rasa Skin — identity and range",
+        "slug": "rasa-skin",
+        "category": "identity",
+        "location": "Rasa Skin",
+        "price": null,
+        "image": "theme:images/work-rasa-skin.svg",
+        "gallery": [
+          "theme:images/work-rasa-skin-2.svg",
+          "theme:images/work-rasa-skin-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "industry": "Beauty",
+          "duration": "12 weeks",
+          "team": "3 designers",
+          "services": [
+            "Naming support",
+            "Logo and type",
+            "Bottle range",
+            "Guidelines"
+          ],
+          "results": [
+            "Launched online and in 60 stores",
+            "Instagram following of 90,000 in 6 months"
+          ]
+        },
+        "short_description": "A calm, clinical brand for an Ayurvedic skincare range.",
+        "description": "<p>Rasa wanted to feel like science and tradition at once. We paired a clean sans-serif with a mark drawn from a mortar and pestle.</p><h3>The approach</h3><p>The bottles use one colour per ingredient.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Chai Point Express — launch campaign",
+        "slug": "chai-express",
+        "category": "campaigns",
+        "location": "Chai Point Express",
+        "price": null,
+        "image": "theme:images/work-chai-express.svg",
+        "gallery": [
+          "theme:images/work-chai-express-2.svg",
+          "theme:images/work-chai-express-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "industry": "Food & drink",
+          "duration": "6 weeks",
+          "team": "2 designers, 1 copywriter",
+          "services": [
+            "Campaign idea",
+            "Outdoor posters",
+            "Social media",
+            "Store graphics"
+          ],
+          "results": [
+            "30 stores opened in a month",
+            "Campaign seen 12 million times"
+          ]
+        },
+        "short_description": "A loud, cheerful launch for a chain of chai kiosks.",
+        "description": "<p>One idea — “chai o’clock” — ran across posters, cups and stores.</p><h3>The approach</h3><p>The campaign launched thirty kiosks in a month.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Saffron Lane — online shop",
+        "slug": "saffron-lane",
+        "category": "digital",
+        "location": "Saffron Lane",
+        "price": null,
+        "image": "theme:images/work-saffron-lane.svg",
+        "gallery": [
+          "theme:images/work-saffron-lane-2.svg",
+          "theme:images/work-saffron-lane-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "industry": "Retail",
+          "duration": "10 weeks",
+          "team": "2 designers, 2 developers",
+          "services": [
+            "E-commerce design",
+            "Photography direction",
+            "Shopify build"
+          ],
+          "results": [
+            "Online sales up 2.5×",
+            "Mobile checkout time halved"
+          ]
+        },
+        "short_description": "An online shop for a family spice business.",
+        "description": "<p>We redesigned the shop around recipes, not product lists, so customers buy what they need to cook a dish.</p><h3>The approach</h3><p>Built on Shopify with a team the client can manage.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Pinnacle Clinics — healthcare identity",
+        "slug": "pinnacle-clinics",
+        "category": "identity",
+        "location": "Pinnacle Clinics",
+        "price": null,
+        "image": "theme:images/work-pinnacle-clinics.svg",
+        "gallery": [
+          "theme:images/work-pinnacle-clinics-2.svg",
+          "theme:images/work-pinnacle-clinics-3.svg"
+        ],
+        "attributes": {
+          "year": "2024",
+          "industry": "Healthcare",
+          "duration": "14 weeks",
+          "team": "3 designers",
+          "services": [
+            "Strategy",
+            "Identity",
+            "Signage",
+            "Patient materials"
+          ],
+          "results": [
+            "Rolled out in 18 clinics",
+            "Patient satisfaction up 12 points"
+          ]
+        },
+        "short_description": "A warm, reassuring identity for a chain of family clinics.",
+        "description": "<p>Clinics feel cold; we wanted Pinnacle to feel like a friendly doctor. Rounded type, warm colours and clear signage did most of the work.</p><h3>The approach</h3><p>The identity now runs across eighteen clinics.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Masa Snacks — packaging range",
+        "slug": "masa-snacks",
+        "category": "packaging",
+        "location": "Masa Snacks",
+        "price": null,
+        "image": "theme:images/work-masa-snacks.svg",
+        "gallery": [
+          "theme:images/work-masa-snacks-2.svg",
+          "theme:images/work-masa-snacks-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "industry": "Food & drink",
+          "duration": "10 weeks",
+          "team": "2 designers, 1 illustrator",
+          "services": [
+            "Pack architecture",
+            "Six flavour packs",
+            "Shelf testing"
+          ],
+          "results": [
+            "Sales up 40% after the redesign",
+            "Best-selling new range in its category"
+          ]
+        },
+        "short_description": "Bright, bold packs for a range of millet snacks.",
+        "description": "<p>Six flavours, six colours and one big, friendly logo that you can see from the end of the aisle.</p><h3>The approach</h3><p>We tested the packs on real shelves before printing.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Kora Hotels — rebrand",
+        "slug": "kora-hotels",
+        "category": "identity",
+        "location": "Kora Hotels",
+        "price": null,
+        "image": "theme:images/work-kora-hotels.svg",
+        "gallery": [
+          "theme:images/work-kora-hotels-2.svg",
+          "theme:images/work-kora-hotels-3.svg"
+        ],
+        "attributes": {
+          "year": "2027",
+          "industry": "Hospitality",
+          "duration": "20 weeks",
+          "team": "4 designers",
+          "services": [
+            "Strategy",
+            "Identity",
+            "Signage",
+            "Website"
+          ],
+          "results": [
+            "Rolling out across 6 hotels in 2027"
+          ]
+        },
+        "short_description": "A new brand for a group of six heritage hotels.",
+        "description": "<p>A brand that lets each hotel keep its own personality while sharing one family name.</p><h3>The approach</h3><p>Rolling out through 2027.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Navratri campaign 2018",
+        "slug": "navratri-2018",
+        "category": "campaigns",
+        "location": "City Garba Festival",
+        "price": null,
+        "image": "theme:images/work-navratri-2018.svg",
+        "gallery": [
+          "theme:images/work-navratri-2018-2.svg",
+          "theme:images/work-navratri-2018-3.svg"
+        ],
+        "attributes": {
+          "year": "2018",
+          "industry": "Retail",
+          "duration": "4 weeks",
+          "team": "2 designers",
+          "services": [
+            "Posters",
+            "Passes",
+            "Stage graphics"
+          ],
+          "results": [
+            "Archived: the festival has changed organisers"
+          ]
+        },
+        "short_description": "Posters and passes for a city garba festival (since changed organisers).",
+        "description": "<p>A bright, patterned campaign for nine nights of garba.</p><h3>The approach</h3><p>The festival has changed organisers; this project is kept in our archive.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Brand identity · Packaging · Campaigns",
+            "heading": "Brands people pick off the shelf",
+            "subheading": "We build brands and packaging for food, beauty and consumer companies — from the first name idea to the box in your hands.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "See our work",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Start a project",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-asterisk",
+                "text": "150+ brands launched"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Packaging that sells"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Strategy to shelf"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Selected work",
+            "heading": "Brands we have built",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All projects",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Projects by discipline",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "Brand builders from Ahmedabad",
+            "description": "<p>Brightside started in 2011 with three designers and one client.</p><p>Today we are forty strategists, designers and writers working with food, beauty and consumer brands across India.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "15",
+            "experience_label": "years of brand building",
+            "points": [
+              {
+                "text": "Strategy to shelf"
+              },
+              {
+                "text": "Tested on real shelves"
+              },
+              {
+                "text": "Senior people on every project"
+              }
+            ],
+            "button": {
+              "text": "More about us",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "Strategy to shelf",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-compass",
+                "title": "Brand strategy",
+                "description": "Positioning, naming support and the story behind the brand.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-fingerprint",
+                "title": "Identity",
+                "description": "Logos, type, colour and guidelines.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-box-seam",
+                "title": "Packaging",
+                "description": "Single products to full ranges, tested on real shelves.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-megaphone",
+                "title": "Campaigns",
+                "description": "Launches across print, outdoor and social media.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-window",
+                "title": "Websites & shops",
+                "description": "Brand websites and e-commerce.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-signpost",
+                "title": "Retail & signage",
+                "description": "Stores, kiosks and wayfinding.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "150",
+                "suffix": "+",
+                "label": "brands launched",
+                "icon": ""
+              },
+              {
+                "number": "15",
+                "suffix": "",
+                "label": "years in Ahmedabad",
+                "icon": ""
+              },
+              {
+                "number": "28",
+                "suffix": "",
+                "label": "design awards",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": "",
+                "label": "people in the studio",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Kind words",
+            "heading": "Our clients, in their words",
+            "description": "",
+            "items": [
+              {
+                "quote": "They turned our family ghee into a brand people pay more for — happily.",
+                "name": "Jignesh Amin",
+                "role": "Director, Ghee & Co.",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Every pack in the new range outsold the old one in the first month.",
+                "name": "Neha Parikh",
+                "role": "Founder, Masa Snacks",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The clinics finally feel as caring as our doctors are.",
+                "name": "Dr. Sameer Vyas",
+                "role": "Founder, Pinnacle Clinics",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Some of the people we have worked with",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Ghee & Co.",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Rasa Skin",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Masa Snacks",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Pinnacle Clinics",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Saffron Lane",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Launching something new?",
+            "description": "Send us a short brief and a strategist will reply within two days.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See projects",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About",
+            "subheading": "A branding and packaging agency for food, beauty and consumer brands.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "Brand builders from Ahmedabad",
+            "description": "<p>Brightside started in 2011 with three designers and one client.</p><p>Today we are forty strategists, designers and writers working with food, beauty and consumer brands across India.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "15",
+            "experience_label": "years of brand building",
+            "points": [
+              {
+                "text": "Strategy to shelf"
+              },
+              {
+                "text": "Tested on real shelves"
+              },
+              {
+                "text": "Senior people on every project"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "150",
+                "suffix": "+",
+                "label": "brands launched",
+                "icon": ""
+              },
+              {
+                "number": "15",
+                "suffix": "",
+                "label": "years in Ahmedabad",
+                "icon": ""
+              },
+              {
+                "number": "28",
+                "suffix": "",
+                "label": "design awards",
+                "icon": ""
+              },
+              {
+                "number": "40",
+                "suffix": "",
+                "label": "people in the studio",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "The team",
+            "heading": "The people behind the work",
+            "description": "",
+            "members": [
+              {
+                "name": "Rajiv Patel",
+                "role": "Founder & creative director",
+                "bio": "Started Brightside in 2011 after a decade in advertising.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Hetal Shah",
+                "role": "Strategy director",
+                "bio": "Leads every brand workshop.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Aman Desai",
+                "role": "Packaging lead",
+                "bio": "Has designed more than 500 packs.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Krupa Trivedi",
+                "role": "Design director",
+                "bio": "Leads our identity team.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How we work",
+            "heading": "From first hello to finished work",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-chat-dots",
+                "title": "Discover",
+                "description": "Workshops, market visits and research."
+              },
+              {
+                "icon": "bi-pencil",
+                "title": "Define",
+                "description": "Positioning and the big idea."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "Design",
+                "description": "Identity, packaging and everything around it."
+              },
+              {
+                "icon": "bi-check2-circle",
+                "title": "Deliver",
+                "description": "Print checks, launch support and guidelines."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Services",
+            "subheading": "What we can do for you.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "Strategy to shelf",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-compass",
+                "title": "Brand strategy",
+                "description": "Positioning, naming support and the story behind the brand.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-fingerprint",
+                "title": "Identity",
+                "description": "Logos, type, colour and guidelines.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-box-seam",
+                "title": "Packaging",
+                "description": "Single products to full ranges, tested on real shelves.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-megaphone",
+                "title": "Campaigns",
+                "description": "Launches across print, outdoor and social media.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-window",
+                "title": "Websites & shops",
+                "description": "Brand websites and e-commerce.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-signpost",
+                "title": "Retail & signage",
+                "description": "Stores, kiosks and wayfinding.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Projects by discipline",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Good questions",
+            "description": "",
+            "items": [
+              {
+                "question": "How long does a new brand take?",
+                "answer": "Usually twelve to sixteen weeks from the first workshop to guidelines."
+              },
+              {
+                "question": "Do you work with startups?",
+                "answer": "Yes, and with family businesses and large companies."
+              },
+              {
+                "question": "Do you handle printing?",
+                "answer": "We prepare print files and check proofs with your printer."
+              },
+              {
+                "question": "Do you only work in Gujarat?",
+                "answer": "No — our clients are across India and abroad."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Launching something new?",
+            "description": "Send us a short brief and a strategist will reply within two days.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Get in touch",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See projects",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Send us a short brief and a strategist will reply within two days.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Tell us about your project",
+            "description": "Send a few lines and we will reply within two working days.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you send us only to reply to your enquiry and, if we work together, to run the project. We never sell or share them with third parties for marketing.</p><p>Write to us at any time to have your details deleted.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

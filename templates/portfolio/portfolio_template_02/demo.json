@@ -1,0 +1,914 @@
+{
+  "settings": {
+    "site": {
+      "name": "Kesar Frames",
+      "tagline": "Wedding & portrait photography, Jaipur",
+      "phone": "+91 141 402 7788",
+      "email": "hello@kesarframes.example",
+      "address": "B-14, Bhawani Singh Road\nC-Scheme, Jaipur 302001",
+      "hours": "Studio visits by appointment, Tue–Sun",
+      "footer_about": "Wedding, pre-wedding and portrait photographers based in Jaipur, travelling across India.",
+      "footer_text": "All rights reserved.",
+      "header_button": {
+        "text": "Check your date",
+        "url": "page:contact"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "linkedin": "https://www.linkedin.com/"
+      }
+    },
+    "seo": {
+      "description": "Kesar Frames, Jaipur: Wedding, pre-wedding and portrait photographers based in Jaipur, travelling across India.",
+      "keywords": "wedding & portrait photography, jaipur, portfolio, Jaipur"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Weddings",
+        "slug": "weddings",
+        "description": "Full wedding days, from haldi to vidaai.",
+        "image": "theme:images/cat-weddings.svg"
+      },
+      {
+        "name": "Pre-wedding",
+        "slug": "pre-wedding",
+        "description": "Relaxed shoots in places that mean something to you.",
+        "image": "theme:images/cat-pre-wedding.svg"
+      },
+      {
+        "name": "Portraits",
+        "slug": "portraits",
+        "description": "Family, maternity and personal portraits.",
+        "image": "theme:images/cat-portraits.svg"
+      },
+      {
+        "name": "Commercial",
+        "slug": "commercial",
+        "description": "Hotels, designers and brands.",
+        "image": "theme:images/cat-commercial.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Ananya & Kabir — a palace wedding in Udaipur",
+        "slug": "ananya-kabir",
+        "category": "weddings",
+        "location": "Ananya & Kabir",
+        "price": null,
+        "image": "theme:images/work-ananya-kabir.svg",
+        "gallery": [
+          "theme:images/work-ananya-kabir-2.svg",
+          "theme:images/work-ananya-kabir-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "setting": "Palace",
+          "duration": "3 days",
+          "team": "3 photographers, 1 assistant",
+          "services": [
+            "Haldi and mehendi",
+            "Wedding ceremony",
+            "Sangeet night",
+            "60-page linen album"
+          ],
+          "results": [
+            "2,400 edited photographs",
+            "Album delivered in 10 weeks",
+            "Featured in a bridal magazine"
+          ]
+        },
+        "short_description": "Three days of colour, marigolds and lake light at a heritage palace.",
+        "description": "<p>Ananya and Kabir wanted photographs that felt like the weekend itself — loud, warm and full of family. We worked as three photographers so that nothing between the haldi and the vidaai went unseen.</p><h3>The approach</h3><p>Most of the day was photographed in natural light; at night we kept the flash off the dance floor and let the fairy lights do the work.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "New"
+      },
+      {
+        "title": "Meera & Dev — sunrise on the dunes",
+        "slug": "meera-dev",
+        "category": "pre-wedding",
+        "location": "Meera & Dev",
+        "price": null,
+        "image": "theme:images/work-meera-dev.svg",
+        "gallery": [
+          "theme:images/work-meera-dev-2.svg",
+          "theme:images/work-meera-dev-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "setting": "Hills",
+          "duration": "Half day",
+          "team": "1 photographer, 1 assistant",
+          "services": [
+            "Location scouting",
+            "Sunrise shoot",
+            "Outfit styling advice",
+            "40 edited photographs"
+          ],
+          "results": [
+            "Save-the-date cards from the shoot",
+            "Delivered in 2 weeks",
+            "Photographs printed for the wedding foyer"
+          ]
+        },
+        "short_description": "A quiet sunrise shoot in the dunes outside Jaisalmer.",
+        "description": "<p>Meera and Dev met on a road trip through Rajasthan, so the shoot went back to where it started: the dunes at Sam, at five in the morning.</p><h3>The approach</h3><p>We kept it simple — two outfits, one camel and a lot of waiting for the light.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Riya & Arjun — a garden wedding in Bengaluru",
+        "slug": "riya-arjun",
+        "category": "weddings",
+        "location": "Riya & Arjun",
+        "price": null,
+        "image": "theme:images/work-riya-arjun.svg",
+        "gallery": [
+          "theme:images/work-riya-arjun-2.svg",
+          "theme:images/work-riya-arjun-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "setting": "Garden",
+          "duration": "2 days",
+          "team": "2 photographers",
+          "services": [
+            "Ceremony and reception",
+            "Family portraits",
+            "Candid coverage",
+            "Online gallery"
+          ],
+          "results": [
+            "1,600 edited photographs",
+            "Gallery shared with 300 guests",
+            "Album in 8 weeks"
+          ]
+        },
+        "short_description": "A small, sunny garden wedding with 150 guests and a lot of jasmine.",
+        "description": "<p>Riya and Arjun planned a daytime wedding in a family garden. We photographed it the way it felt: unhurried, bright and full of grandparents.</p><h3>The approach</h3><p>The online gallery went to every guest the next week, with downloads for each family.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "The Sharma family — three generations",
+        "slug": "sharma-family",
+        "category": "portraits",
+        "location": "The Sharma family",
+        "price": null,
+        "image": "theme:images/work-sharma-family.svg",
+        "gallery": [
+          "theme:images/work-sharma-family-2.svg",
+          "theme:images/work-sharma-family-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "setting": "Studio",
+          "duration": "2 hours",
+          "team": "1 photographer",
+          "services": [
+            "Studio session",
+            "Outdoor session",
+            "Retouching",
+            "Framed prints"
+          ],
+          "results": [
+            "30 edited photographs",
+            "Three framed prints for the home",
+            "A small gift book for the grandparents"
+          ]
+        },
+        "short_description": "A family portrait session for a grandmother’s eightieth birthday.",
+        "description": "<p>Twelve people, three generations and one restless dog. We started in the studio and finished in the courtyard next door, where everyone relaxed.</p><h3>The approach</h3><p>The family chose three framed prints and a small book for their grandmother.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Nila & Sam — monsoon by the backwaters",
+        "slug": "nila-sam",
+        "category": "pre-wedding",
+        "location": "Nila & Sam",
+        "price": null,
+        "image": "theme:images/work-nila-sam.svg",
+        "gallery": [
+          "theme:images/work-nila-sam-2.svg",
+          "theme:images/work-nila-sam-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "setting": "Beach",
+          "duration": "Full day",
+          "team": "1 photographer, 1 assistant",
+          "services": [
+            "Houseboat shoot",
+            "Rain-day backup plan",
+            "Styling advice",
+            "60 edited photographs"
+          ],
+          "results": [
+            "Photographs used for the wedding invitation",
+            "Delivered in 3 weeks",
+            "Printed on handmade paper"
+          ]
+        },
+        "short_description": "A rainy day on a Kerala houseboat that turned into everyone’s favourite shoot.",
+        "description": "<p>The forecast said rain all day, so we leaned into it: umbrellas, wet paddy fields and a houseboat with nowhere to hide.</p><h3>The approach</h3><p>Nila used one photograph for their wedding invitation, printed on handmade paper.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Haveli Suryagarh — hotel photography",
+        "slug": "haveli-suryagarh",
+        "category": "commercial",
+        "location": "Haveli Suryagarh",
+        "price": null,
+        "image": "theme:images/work-haveli-suryagarh.svg",
+        "gallery": [
+          "theme:images/work-haveli-suryagarh-2.svg",
+          "theme:images/work-haveli-suryagarh-3.svg"
+        ],
+        "attributes": {
+          "year": "2026",
+          "setting": "Palace",
+          "duration": "3 days",
+          "team": "2 photographers, 1 stylist",
+          "services": [
+            "Rooms and suites",
+            "Food and drink",
+            "Lifestyle with models",
+            "Licensing for web and print"
+          ],
+          "results": [
+            "New website launched with our images",
+            "Direct bookings up 22%",
+            "Images used in two travel magazines"
+          ]
+        },
+        "short_description": "Rooms, food and slow mornings for a restored haveli hotel.",
+        "description": "<p>The hotel wanted photographs that sold a feeling rather than a room list. We shot over three days, following the light through each courtyard.</p><h3>The approach</h3><p>Every image was licensed for the website, social media and print.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Saanvi — a maternity portrait",
+        "slug": "saanvi-maternity",
+        "category": "portraits",
+        "location": "Saanvi",
+        "price": null,
+        "image": "theme:images/work-saanvi-maternity.svg",
+        "gallery": [
+          "theme:images/work-saanvi-maternity-2.svg",
+          "theme:images/work-saanvi-maternity-3.svg"
+        ],
+        "attributes": {
+          "year": "2025",
+          "setting": "Garden",
+          "duration": "90 minutes",
+          "team": "1 photographer",
+          "services": [
+            "Outdoor session",
+            "Wardrobe help",
+            "Retouching",
+            "Album"
+          ],
+          "results": [
+            "25 edited photographs",
+            "A small linen album",
+            "Delivered in 10 days"
+          ]
+        },
+        "short_description": "A calm golden-hour session in a mango orchard.",
+        "description": "<p>Saanvi wanted something gentle and unposed. We met an hour before sunset in her parents’ orchard and walked until the light went.</p><h3>The approach</h3><p>The photographs went into a small linen album for the baby’s first year.</p>",
+        "featured": false,
+        "status": "active"
+      },
+      {
+        "title": "Craft Week 2023 — festival coverage",
+        "slug": "craft-week-2023",
+        "category": "commercial",
+        "location": "Jaipur Craft Week",
+        "price": null,
+        "image": "theme:images/work-craft-week-2023.svg",
+        "gallery": [
+          "theme:images/work-craft-week-2023-2.svg",
+          "theme:images/work-craft-week-2023-3.svg"
+        ],
+        "attributes": {
+          "year": "2023",
+          "setting": "City",
+          "duration": "4 days",
+          "team": "3 photographers",
+          "services": [
+            "Event coverage",
+            "Artisan portraits",
+            "Same-day edits for social media",
+            "Press library"
+          ],
+          "results": [
+            "900 images for the press library",
+            "Same-day posts each evening",
+            "Archived after the festival ended"
+          ]
+        },
+        "short_description": "Four days of artisans, workshops and crowds at a city craft festival.",
+        "description": "<p>We photographed workshops, stalls and more than forty artisans at their work, and delivered a set of edits every evening for the festival’s social media.</p><h3>The approach</h3><p>The festival has since ended; this project is kept in our archive.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Booking weddings for winter 2027",
+            "heading": "Honest photographs of the days you never want to forget",
+            "subheading": "We photograph weddings, pre-wedding shoots and family portraits across Rajasthan and beyond — quietly, warmly and in natural light.",
+            "image": "theme:images/hero.svg",
+            "background_image": "theme:images/hero.svg",
+            "primary_button": {
+              "text": "See the stories",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Check your date",
+              "url": "page:contact"
+            },
+            "highlights": [
+              {
+                "icon": "bi-asterisk",
+                "text": "Weddings across India"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Albums printed in Jaipur"
+              },
+              {
+                "icon": "bi-asterisk",
+                "text": "Films with our partner team"
+              }
+            ]
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Selected work",
+            "heading": "Recent stories",
+            "description": "",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All stories",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Stories by type",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "Two photographers who love a good wedding",
+            "description": "<p>Kesar Frames started in 2014 with one camera and a cousin’s wedding in Jaipur.</p><p>Today we are a team of four photographers and an album designer, still based in the Pink City and still travelling for every story we can.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "12",
+            "experience_label": "years of weddings",
+            "points": [
+              {
+                "text": "Natural light first"
+              },
+              {
+                "text": "Albums made in Jaipur"
+              },
+              {
+                "text": "Small team, always the same faces"
+              }
+            ],
+            "button": {
+              "text": "More about us",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "Ways we can tell your story",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-camera",
+                "title": "Weddings",
+                "description": "One to four photographers, from the first function to the last. Albums printed and bound in Jaipur.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-heart",
+                "title": "Pre-wedding shoots",
+                "description": "Half-day or full-day shoots in places that matter to you, with help on outfits and locations.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-people",
+                "title": "Family & portraits",
+                "description": "Studio or outdoor sessions for families, maternity and milestones.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-building",
+                "title": "Hotels & brands",
+                "description": "Rooms, food and lifestyle photography with full licensing.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-book",
+                "title": "Albums & prints",
+                "description": "Linen and leather albums, framed prints and small gift books.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-film",
+                "title": "Wedding films",
+                "description": "Short films and full-length edits with our partner film team.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "320",
+                "suffix": "+",
+                "label": "weddings photographed",
+                "icon": ""
+              },
+              {
+                "number": "12",
+                "suffix": "",
+                "label": "years together",
+                "icon": ""
+              },
+              {
+                "number": "18",
+                "suffix": "",
+                "label": "states travelled",
+                "icon": ""
+              },
+              {
+                "number": "4.9",
+                "suffix": "/5",
+                "label": "average review",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Kind words",
+            "heading": "From our couples",
+            "description": "",
+            "items": [
+              {
+                "quote": "We forgot they were there, and then we saw the photographs. Every single person we love is in our album.",
+                "name": "Ananya Shah",
+                "role": "Married in Udaipur, 2026",
+                "photo": "theme:images/client-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "They handled twelve family members and a dog without losing patience once. The prints are on every wall.",
+                "name": "Neeraj Sharma",
+                "role": "Family portrait session",
+                "photo": "theme:images/client-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our bookings went up the month the new photographs went live.",
+                "name": "Vikram Singh",
+                "role": "Owner, Haveli Suryagarh",
+                "photo": "theme:images/client-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Some of the people we have worked with",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Haveli Suryagarh",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Marigold Weddings",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Jaipur Craft Week",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Rose Courtyard Hotel",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-5.svg",
+                "name": "Linen & Loom",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Getting married? Let’s talk about your day.",
+            "description": "Send us your date and we will tell you within a day if we are free.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Check your date",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See stories",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About",
+            "subheading": "Wedding, pre-wedding and portrait photographers based in Jaipur, travelling across India.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "About",
+            "heading": "Two photographers who love a good wedding",
+            "description": "<p>Kesar Frames started in 2014 with one camera and a cousin’s wedding in Jaipur.</p><p>Today we are a team of four photographers and an album designer, still based in the Pink City and still travelling for every story we can.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "12",
+            "experience_label": "years of weddings",
+            "points": [
+              {
+                "text": "Natural light first"
+              },
+              {
+                "text": "Albums made in Jaipur"
+              },
+              {
+                "text": "Small team, always the same faces"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "320",
+                "suffix": "+",
+                "label": "weddings photographed",
+                "icon": ""
+              },
+              {
+                "number": "12",
+                "suffix": "",
+                "label": "years together",
+                "icon": ""
+              },
+              {
+                "number": "18",
+                "suffix": "",
+                "label": "states travelled",
+                "icon": ""
+              },
+              {
+                "number": "4.9",
+                "suffix": "/5",
+                "label": "average review",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "The team",
+            "heading": "The people behind the work",
+            "description": "",
+            "members": [
+              {
+                "name": "Kavya Rathore",
+                "role": "Lead photographer & founder",
+                "bio": "Has photographed weddings since 2012 and still cries at most of them.",
+                "photo": "theme:images/team-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Imran Qureshi",
+                "role": "Photographer",
+                "bio": "Candid specialist and our night-time light expert.",
+                "photo": "theme:images/team-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Pooja Mathur",
+                "role": "Album designer",
+                "bio": "Lays out every album by hand.",
+                "photo": "theme:images/team-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rahul Saini",
+                "role": "Assistant & second shooter",
+                "bio": "Carries the bags and finds the best angles.",
+                "photo": "theme:images/team-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "process",
+          "data": {
+            "eyebrow": "How we work",
+            "heading": "From first hello to finished work",
+            "description": "",
+            "steps": [
+              {
+                "icon": "bi-chat-dots",
+                "title": "Say hello",
+                "description": "Tell us your date and plans; we reply within a day with availability."
+              },
+              {
+                "icon": "bi-pencil",
+                "title": "Meet us",
+                "description": "A call or a chai at the studio to plan the day together."
+              },
+              {
+                "icon": "bi-tools",
+                "title": "The day",
+                "description": "We arrive early, stay late and stay out of the way."
+              },
+              {
+                "icon": "bi-check2-circle",
+                "title": "Your photographs",
+                "description": "A preview in a week, the full gallery in four, the album soon after."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Services",
+            "subheading": "What we can do for you.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Services",
+            "heading": "Ways we can tell your story",
+            "description": "",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-camera",
+                "title": "Weddings",
+                "description": "One to four photographers, from the first function to the last. Albums printed and bound in Jaipur.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-heart",
+                "title": "Pre-wedding shoots",
+                "description": "Half-day or full-day shoots in places that matter to you, with help on outfits and locations.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-people",
+                "title": "Family & portraits",
+                "description": "Studio or outdoor sessions for families, maternity and milestones.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-building",
+                "title": "Hotels & brands",
+                "description": "Rooms, food and lifestyle photography with full licensing.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-book",
+                "title": "Albums & prints",
+                "description": "Linen and leather albums, framed prints and small gift books.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              },
+              {
+                "icon": "bi-film",
+                "title": "Wedding films",
+                "description": "Short films and full-length edits with our partner film team.",
+                "image": "",
+                "link": {
+                  "text": "",
+                  "url": ""
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Browse",
+            "heading": "Stories by type",
+            "description": "",
+            "limit": 4,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Good questions",
+            "description": "",
+            "items": [
+              {
+                "question": "How far ahead should we book?",
+                "answer": "Most couples book six to twelve months ahead, especially for November to February."
+              },
+              {
+                "question": "Do you travel?",
+                "answer": "Yes, anywhere in India and abroad. Travel and stay are added at cost."
+              },
+              {
+                "question": "When do we get our photographs?",
+                "answer": "A preview within a week and the full gallery within four weeks."
+              },
+              {
+                "question": "Can we print the photographs ourselves?",
+                "answer": "Yes. You get high-resolution files with a personal printing licence."
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Getting married? Let’s talk about your day.",
+            "description": "Send us your date and we will tell you within a day if we are free.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "Check your date",
+              "url": "page:contact"
+            },
+            "secondary_button": {
+              "text": "See stories",
+              "url": "page:listings"
+            }
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "Send us your date and we will tell you within a day if we are free.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Tell us about your project",
+            "description": "Send a few lines and we will reply within two working days.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you send us only to reply to your enquiry and, if we work together, to run the project. We never sell or share them with third parties for marketing.</p><p>Write to us at any time to have your details deleted.</p>"
+          }
+        }
+      ]
+    }
+  }
+}
