@@ -1,0 +1,65 @@
+{
+  "id": "hotel_template_08",
+  "name": "Ganga Nomad Hostel",
+  "prefix": "gnh",
+  "niche": "hostel",
+  "seed": 8,
+  "direction": "Playful backpacker hostel: floating pill navigation, centred hero with a bed search, electric violet and lime on white, Space Grotesk, tinted classic cards, room-type cards and a lime band.",
+  "description": "A playful, youthful design for hostels, backpacker stays and co-living: floating navigation, a centred hero with a bed search, room-type cards, cards with the price and a details button, and social experiences.",
+  "theme": {
+    "primary": "#5B3FD9",
+    "secondary": "#B6E33B",
+    "bg": "#FFFFFF",
+    "text": "#1B1530",
+    "heading_font": "space-grotesk",
+    "body_font": "inter",
+    "radius": "18px",
+    "button_style": "pill"
+  },
+  "variants": {
+    "header": "pill",
+    "hero": "stack",
+    "banner": "light",
+    "head": "pill",
+    "card": "tint",
+    "listing-card": "classic",
+    "listing_categories": "cards",
+    "about": "grid",
+    "services": "cards",
+    "stats": "cards",
+    "process": "cards",
+    "testimonials": "cards",
+    "cta": "band",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "strip",
+    "opening_hours": "band",
+    "footer": "centered"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "icon": "tint",
+    "icon_radius": "50%",
+    "track": "-.02em",
+    "card": "#FFFFFF",
+    "band": "var(--wb-secondary)",
+    "on_band": "var(--wb-on-secondary)"
+  },
+  "demo": {
+    "rooms_heading": "Dorms & private rooms",
+    "rooms_sub": "Beds from ₹550 — book direct for the lowest price.",
+    "header_button": "Book a bed",
+    "xp_heading": "Things to do"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

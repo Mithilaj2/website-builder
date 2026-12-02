@@ -1,0 +1,1104 @@
+{
+  "settings": {
+    "site": {
+      "name": "Casa Malabar",
+      "tagline": "Heritage homestay · Fort Kochi",
+      "phone": "+91 484 221 6600",
+      "email": "stay@casamalabar.example",
+      "address": "Princess Street, near St. Francis Church\nFort Kochi, Kerala 682001",
+      "hours": "Reservations: every day, 8 am – 9 pm",
+      "footer_about": "A seven-room heritage homestay in a 1790s Dutch-Portuguese house in Fort Kochi, with home-cooked Kerala breakfasts.",
+      "footer_text": "All rights reserved. Approved homestay (Gold category) (demo).",
+      "header_button": {
+        "text": "Reserve a room",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Casa Malabar, Kochi: A seven-room heritage homestay in a 1790s Dutch-Portuguese house in Fort Kochi, with home-cooked Kerala breakfasts.",
+      "keywords": "heritage homestay · fort kochi, hotel in Kochi, book rooms Kochi"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Heritage rooms",
+        "slug": "heritage",
+        "description": "Rooms in the original 1790s house.",
+        "image": "theme:images/cat-heritage.svg"
+      },
+      {
+        "name": "Garden rooms",
+        "slug": "garden",
+        "description": "Newer rooms around the garden.",
+        "image": "theme:images/cat-garden.svg"
+      },
+      {
+        "name": "Suite",
+        "slug": "suite",
+        "description": "The upstairs suite with a balcony.",
+        "image": "theme:images/cat-suite.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Dutch Room",
+        "slug": "dutch-room",
+        "category": "heritage",
+        "location": "Original house",
+        "price": 680000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-dutch-room.svg",
+        "gallery": [
+          "theme:images/room-portuguese-room.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-garden.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 340,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Four-poster bed",
+            "Antique furniture",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "High ceilings, a four-poster bed and windows over the courtyard.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Portuguese Room",
+        "slug": "portuguese-room",
+        "category": "heritage",
+        "location": "Original house",
+        "price": 650000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-portuguese-room.svg",
+        "gallery": [
+          "theme:images/room-dutch-room.svg",
+          "theme:images/amen-garden.svg",
+          "theme:images/amen-backwaters.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 320,
+          "view": "Street view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Wooden shutters",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Red-oxide floors and wooden shutters opening onto Princess Street.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Spice Room",
+        "slug": "spice-room",
+        "category": "heritage",
+        "location": "Original house",
+        "price": 590000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-spice-room.svg",
+        "gallery": [
+          "theme:images/room-dutch-room.svg",
+          "theme:images/amen-backwaters.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 300,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Hot shower",
+          "amenities": [
+            "Ceiling fans and AC",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "The old spice storeroom, now a cool twin room.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Garden Room",
+        "slug": "garden-room",
+        "category": "garden",
+        "location": "Garden",
+        "price": 520000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-garden-room.svg",
+        "gallery": [
+          "theme:images/room-family-garden-room.svg",
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-oldtown.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 280,
+          "view": "Garden view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Garden sit-out",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A quiet room opening onto the mango-tree garden.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Family Garden Room",
+        "slug": "family-garden-room",
+        "category": "garden",
+        "location": "Garden",
+        "price": 740000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-family-garden-room.svg",
+        "gallery": [
+          "theme:images/room-garden-room.svg",
+          "theme:images/amen-oldtown.svg",
+          "theme:images/amen-yoga.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "King bed + sofa bed",
+          "size": 420,
+          "view": "Garden view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Sofa bed",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A large garden room with a sofa bed for children.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Merchant’s Suite",
+        "slug": "merchants-suite",
+        "category": "suite",
+        "location": "Upstairs",
+        "price": 980000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-merchants-suite.svg",
+        "gallery": [
+          "theme:images/amen-yoga.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-garden.svg"
+        ],
+        "attributes": {
+          "guests": 3,
+          "bed": "King bed",
+          "size": 560,
+          "view": "Courtyard view",
+          "breakfast": true,
+          "bathroom": "Clawfoot bathtub",
+          "amenities": [
+            "Balcony",
+            "Reading room",
+            "Clawfoot bathtub",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "The upstairs suite with a balcony, a reading room and a clawfoot bathtub.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Signature"
+      },
+      {
+        "title": "Attic Room",
+        "slug": "attic-room",
+        "category": "heritage",
+        "location": "Attic",
+        "price": 480000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-attic-room.svg",
+        "gallery": [
+          "theme:images/room-dutch-room.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-garden.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 240,
+          "view": "Street view",
+          "breakfast": true,
+          "bathroom": "Hot shower",
+          "amenities": [
+            "Sloping ceiling",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Closed for restoration until February.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "A 1790s house in Fort Kochi",
+            "heading": "Stay with a family, live with history",
+            "subheading": "Seven rooms around a courtyard in a Dutch-Portuguese house, two streets from the Chinese fishing nets — with Kerala breakfasts and walks with our family.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Only seven rooms"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Home-cooked Kerala breakfast"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Walking distance to the fishing nets"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A family home since 1790",
+            "description": "<p>Casa Malabar was built by a Dutch merchant in the 1790s and has been in the Mathew family for four generations.</p><p>In 2012 we opened seven rooms to travellers — and we still cook every breakfast ourselves.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "14",
+            "experience_label": "years as a homestay",
+            "points": [
+              {
+                "text": "Only seven rooms"
+              },
+              {
+                "text": "Home-cooked breakfast"
+              },
+              {
+                "text": "Heritage walks with the family"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right room for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Our seven rooms",
+            "description": "Every room is different — furnished by our family.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All rooms & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Days in Fort Kochi",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Kerala breakfast",
+                "description": "Appam, stew and puttu, cooked by our family.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower2",
+                "image": "theme:images/amen-garden.svg",
+                "title": "The garden",
+                "description": "Mango trees, hammocks and a reading corner.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-backwaters.svg",
+                "title": "Backwater trips",
+                "description": "Day trips on a country boat.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Ayurveda",
+                "description": "Massages at a partner centre nearby.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-signpost",
+                "image": "theme:images/amen-oldtown.svg",
+                "title": "Heritage walks",
+                "description": "Walk Fort Kochi with our family.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Cooking class",
+                "description": "Learn three Kerala dishes in our kitchen.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "7",
+                "suffix": "",
+                "label": "Rooms",
+                "icon": ""
+              },
+              {
+                "number": "230",
+                "suffix": "+",
+                "label": "Years of history",
+                "icon": ""
+              },
+              {
+                "number": "14",
+                "suffix": "",
+                "label": "Years as a homestay",
+                "icon": ""
+              },
+              {
+                "number": "9.7",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-garden.svg",
+                "caption": "The gardens"
+              },
+              {
+                "image": "theme:images/amen-backwaters.svg",
+                "caption": "Houseboat on the backwaters"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-oldtown.svg",
+                "caption": "Old town square"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Like staying with family. The breakfasts were the best meals of our Kerala trip.",
+                "name": "Sarah & Tom",
+                "role": "Stayed in the Dutch Room",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The heritage walk with Mrs. Mathew was the highlight of Fort Kochi.",
+                "name": "Anil Kapoor",
+                "role": "Stayed in the Merchant’s Suite",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Quiet, beautiful and full of stories.",
+                "name": "Lena Fischer",
+                "role": "Stayed in a Garden Room",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Heritage Homestay Award",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.7",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Gold category homestay",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Responsible Stay award",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Come and stay with us",
+            "description": "Book direct for the best rate and a heritage walk with our family.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+914842216600"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A seven-room heritage homestay in a 1790s Dutch-Portuguese house in Fort Kochi, with home-cooked Kerala breakfasts.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A family home since 1790",
+            "description": "<p>Casa Malabar was built by a Dutch merchant in the 1790s and has been in the Mathew family for four generations.</p><p>In 2012 we opened seven rooms to travellers — and we still cook every breakfast ourselves.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "14",
+            "experience_label": "years as a homestay",
+            "points": [
+              {
+                "text": "Only seven rooms"
+              },
+              {
+                "text": "Home-cooked breakfast"
+              },
+              {
+                "text": "Heritage walks with the family"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-egg-fried",
+                "title": "Kerala breakfast",
+                "description": "Appam, stew and puttu, cooked by our family."
+              },
+              {
+                "icon": "bi-flower2",
+                "title": "The garden",
+                "description": "Mango trees, hammocks and a reading corner."
+              },
+              {
+                "icon": "bi-water",
+                "title": "Backwater trips",
+                "description": "Day trips on a country boat."
+              },
+              {
+                "icon": "bi-flower3",
+                "title": "Ayurveda",
+                "description": "Massages at a partner centre nearby."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "George & Anna Mathew",
+                "role": "Hosts",
+                "bio": "The fourth generation to live in the house.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Lissy",
+                "role": "Cook",
+                "bio": "Has cooked breakfast here for 14 years.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Thomas Mathew",
+                "role": "Heritage walks",
+                "bio": "Knows every story in Fort Kochi.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rani",
+                "role": "Housekeeping",
+                "bio": "Keeps every room spotless.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Heritage Homestay Award",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.7",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Gold category homestay",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Responsible Stay award",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Days in Fort Kochi",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Kerala breakfast",
+                "description": "Appam, stew and puttu, cooked by our family.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower2",
+                "image": "theme:images/amen-garden.svg",
+                "title": "The garden",
+                "description": "Mango trees, hammocks and a reading corner.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-backwaters.svg",
+                "title": "Backwater trips",
+                "description": "Day trips on a country boat.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Ayurveda",
+                "description": "Massages at a partner centre nearby.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-signpost",
+                "image": "theme:images/amen-oldtown.svg",
+                "title": "Heritage walks",
+                "description": "Walk Fort Kochi with our family.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Cooking class",
+                "description": "Learn three Kerala dishes in our kitchen.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-garden.svg",
+                "caption": "The gardens"
+              },
+              {
+                "image": "theme:images/amen-backwaters.svg",
+                "caption": "Houseboat on the backwaters"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-oldtown.svg",
+                "caption": "Old town square"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Come and stay with us",
+            "description": "Book direct for the best rate and a heritage walk with our family.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+914842216600"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Small celebrations",
+            "subheading": "Celebrate in the courtyard",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Celebrate in the courtyard",
+            "description": "<p>Intimate dinners, anniversaries and small family gatherings in our 1790s courtyard, with Kerala food from our kitchen.</p>",
+            "image": "theme:images/amen-dining.svg",
+            "image_2": "",
+            "experience_number": "40",
+            "experience_label": "Guests in the courtyard",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your small celebrations",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Anniversary dinner\nSmall wedding\nBirthday\nFamily gathering",
+            "select2_label": "Guests",
+            "select2_options": "6–10\n10–25\n25–40",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 484 221 6600"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@casamalabar.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 8 am – 9 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 8 am – 9 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 484 221 6600",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "Is breakfast included?",
+                "answer": "Yes, a home-cooked Kerala breakfast every morning."
+              },
+              {
+                "question": "Can we have dinner at the homestay?",
+                "answer": "Dinner is available on request with a day’s notice."
+              },
+              {
+                "question": "Is there parking?",
+                "answer": "Parking for two cars; more on the street."
+              },
+              {
+                "question": "Are children welcome?",
+                "answer": "Yes — the Family Garden Room has a sofa bed."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

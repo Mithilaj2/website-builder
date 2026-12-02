@@ -1,0 +1,66 @@
+{
+  "id": "hotel_template_05",
+  "name": "Casa Malabar",
+  "prefix": "csm",
+  "niche": "homestay",
+  "seed": 5,
+  "direction": "Heritage homestay: centred masthead, split hero with a room search, indigo and turmeric on lime-washed white, Playfair headings, hairline photo cards, room-type cards and an hours band.",
+  "description": "A warm, heritage design for homestays, guesthouses and boutique heritage hotels: centred masthead, a split hero with a room search, room-type cards, room cards with the price on the photo and family-hosted experiences.",
+  "theme": {
+    "primary": "#2D3A6E",
+    "secondary": "#E0A526",
+    "bg": "#FBF8F1",
+    "text": "#1F2233",
+    "heading_font": "playfair-display",
+    "body_font": "lora",
+    "radius": "4px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "header": "center",
+    "hero": "split",
+    "banner": "image",
+    "head": "serif",
+    "card": "line",
+    "listing-card": "photo",
+    "listing_categories": "cards",
+    "about": "layered",
+    "services": "rows",
+    "stats": "inline",
+    "process": "line",
+    "testimonials": "featured",
+    "cta": "split",
+    "team": "round",
+    "gallery": "masonry",
+    "faq": "center",
+    "logos": "strip",
+    "opening_hours": "band",
+    "footer": "band"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "color-mix(in srgb, var(--wb-secondary) 70%, #000)",
+    "icon": "soft",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "card": "#FFFFFF",
+    "btn_case": "uppercase",
+    "btn_track": ".1em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "rooms_heading": "Our seven rooms",
+    "rooms_sub": "Every room is different — furnished by our family.",
+    "header_button": "Reserve a room",
+    "xp_heading": "Days in Fort Kochi"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "hotel_template_07",
+  "name": "Dune Song Desert Camp",
+  "prefix": "dsc",
+  "niche": "desert",
+  "seed": 7,
+  "mood": "dark",
+  "direction": "Desert nights: dark page, floating pill navigation, full-bleed cover hero with a tent search, saffron and rose on midnight sand, Cormorant serif headings, photo cards and a saffron band.",
+  "description": "A dramatic, dark design for desert camps, glamping sites and luxury tented stays: floating navigation, a full-bleed hero with a tent search, tent-type tiles, cards with the price on the photo and folk experiences.",
+  "theme": {
+    "primary": "#E39B3A",
+    "secondary": "#C8507A",
+    "bg": "#14100E",
+    "text": "#EFE6DA",
+    "heading_font": "cormorant-garamond",
+    "body_font": "jost",
+    "radius": "6px",
+    "button_style": "sharp"
+  },
+  "variants": {
+    "header": "pill",
+    "hero": "cover",
+    "banner": "light",
+    "head": "serif",
+    "card": "tint",
+    "listing-card": "photo",
+    "listing_categories": "tiles",
+    "about": "layered",
+    "services": "cards",
+    "stats": "inline",
+    "process": "cards",
+    "testimonials": "featured",
+    "cta": "band",
+    "team": "round",
+    "gallery": "masonry",
+    "faq": "center",
+    "logos": "strip",
+    "opening_hours": "band",
+    "footer": "centered"
+  },
+  "surface": [
+    "services",
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "primary",
+    "accent_hover": "var(--wb-secondary)",
+    "on_accent_hover": "var(--wb-on-secondary)",
+    "hl": "var(--wb-primary)",
+    "link": "var(--wb-primary)",
+    "icon": "tint",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "track": ".01em",
+    "hero_scale": 1.1,
+    "btn_case": "uppercase",
+    "btn_track": ".12em",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "hero_bg": true,
+    "rooms_heading": "Tents & huts",
+    "header_button": "Book a tent",
+    "xp_heading": "Nights in the Thar"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

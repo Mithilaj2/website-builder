@@ -1,0 +1,1108 @@
+{
+  "settings": {
+    "site": {
+      "name": "Sandbar Beach Resort",
+      "tagline": "Beach resort · Mandrem, North Goa",
+      "phone": "+91 832 224 7700",
+      "email": "stay@sandbarresort.example",
+      "address": "Junasvaddo, Mandrem Beach\nPernem, North Goa 403527",
+      "hours": "Reservations: every day, 8 am – 10 pm",
+      "footer_about": "A barefoot-luxury beach resort on Mandrem beach with sea-view cottages, pool villas, a beach shack and a spa.",
+      "footer_text": "All rights reserved. Approved by the state tourism department (demo).",
+      "header_button": {
+        "text": "Book your stay",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Sandbar Beach Resort, Goa: A barefoot-luxury beach resort on Mandrem beach with sea-view cottages, pool villas, a beach shack and a spa.",
+      "keywords": "beach resort · mandrem, north goa, hotel in Goa, book rooms Goa"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Cottages",
+        "slug": "cottages",
+        "description": "Laterite-stone cottages in the coconut grove.",
+        "image": "theme:images/cat-cottages.svg"
+      },
+      {
+        "name": "Suites",
+        "slug": "suites",
+        "description": "Sea-facing suites with a living room.",
+        "image": "theme:images/cat-suites.svg"
+      },
+      {
+        "name": "Pool villas",
+        "slug": "villas",
+        "description": "Private villas with plunge pools.",
+        "image": "theme:images/cat-villas.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Garden Cottage",
+        "slug": "garden-cottage",
+        "category": "cottages",
+        "location": "Coconut grove",
+        "price": 750000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-garden-cottage.svg",
+        "gallery": [
+          "theme:images/room-sea-view-cottage.svg",
+          "theme:images/amen-pool.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 320,
+          "view": "Garden view",
+          "breakfast": true,
+          "bathroom": "Open-air shower",
+          "amenities": [
+            "Private sit-out",
+            "Outdoor rain shower",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A cosy laterite cottage in the coconut grove, a two-minute walk from the sand.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Sea View Cottage",
+        "slug": "sea-view-cottage",
+        "category": "cottages",
+        "location": "Beachfront",
+        "price": 1150000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-sea-view-cottage.svg",
+        "gallery": [
+          "theme:images/room-garden-cottage.svg",
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 360,
+          "view": "Sea view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Veranda facing the sea",
+            "Hammock",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our most loved room: a cottage on the dune with the sea right in front of your veranda.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Twin Cottage",
+        "slug": "twin-cottage",
+        "category": "cottages",
+        "location": "Coconut grove",
+        "price": 820000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-twin-cottage.svg",
+        "gallery": [
+          "theme:images/room-garden-cottage.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-yoga.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 340,
+          "view": "Garden view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Private sit-out",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two comfortable beds in a garden cottage — ideal for friends travelling together.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Ocean Suite",
+        "slug": "ocean-suite",
+        "category": "suites",
+        "location": "Beachfront",
+        "price": 1750000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-ocean-suite.svg",
+        "gallery": [
+          "theme:images/room-family-suite.svg",
+          "theme:images/amen-yoga.svg",
+          "theme:images/amen-beach.svg"
+        ],
+        "attributes": {
+          "guests": 3,
+          "bed": "King bed + sofa bed",
+          "size": 620,
+          "view": "Sea view",
+          "breakfast": true,
+          "bathroom": "Bathtub and rain shower",
+          "amenities": [
+            "Separate living room",
+            "Balcony with daybed",
+            "Bathtub",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A sea-facing suite with a separate living room and a wide balcony.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Family Suite",
+        "slug": "family-suite",
+        "category": "suites",
+        "location": "Pool wing",
+        "price": 1550000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-family-suite.svg",
+        "gallery": [
+          "theme:images/room-ocean-suite.svg",
+          "theme:images/amen-beach.svg",
+          "theme:images/amen-lawn.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "Two king beds",
+          "size": 680,
+          "view": "Pool view",
+          "breakfast": true,
+          "bathroom": "Two bathrooms",
+          "amenities": [
+            "Two bedrooms",
+            "Kids’ welcome kit",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two bedrooms around a shared living room, steps from the pool.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Pool Villa",
+        "slug": "pool-villa",
+        "category": "villas",
+        "location": "Villa garden",
+        "price": 2850000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-pool-villa.svg",
+        "gallery": [
+          "theme:images/room-beach-villa.svg",
+          "theme:images/amen-lawn.svg",
+          "theme:images/amen-pool.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 1100,
+          "view": "Pool view",
+          "breakfast": true,
+          "bathroom": "Outdoor tub and shower",
+          "amenities": [
+            "Private plunge pool",
+            "Butler on call",
+            "Outdoor bathtub",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A private villa with a plunge pool, an outdoor bathtub and a butler on call.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Honeymoon pick"
+      },
+      {
+        "title": "Two-bedroom Beach Villa",
+        "slug": "beach-villa",
+        "category": "villas",
+        "location": "Beachfront",
+        "price": 4200000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-beach-villa.svg",
+        "gallery": [
+          "theme:images/room-pool-villa.svg",
+          "theme:images/amen-pool.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 6,
+          "bed": "Two king beds",
+          "size": 1800,
+          "view": "Sea view",
+          "breakfast": true,
+          "bathroom": "Three bathrooms",
+          "amenities": [
+            "Private pool",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Fully booked for Christmas and New Year — available again from 3 January.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Barefoot luxury on Mandrem beach",
+            "heading": "Wake up to the sound of the sea",
+            "subheading": "Forty sea-view cottages and pool villas a few steps from one of Goa’s quietest beaches — with a beach shack, a spa and sunset yoga.",
+            "image": "theme:images/hero.svg",
+            "background_image": "theme:images/hero.svg",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Direct beach access"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Free airport transfer for 3+ nights"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Best rate when you book direct"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Seventeen years on Mandrem beach",
+            "description": "<p>Sandbar began in 2009 with eight cottages in a coconut grove on Mandrem beach.</p><p>Today it is forty cottages, suites and villas — still barefoot, still steps from the sea.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "17",
+            "experience_label": "years on the beach",
+            "points": [
+              {
+                "text": "Direct beach access"
+              },
+              {
+                "text": "Ayurvedic spa"
+              },
+              {
+                "text": "Free airport transfer for 3+ nights"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right room for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Cottages, suites & villas",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All rooms & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "More than a place to sleep",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-pool.svg",
+                "title": "Infinity pool",
+                "description": "A 30-metre pool facing the sea, with a swim-up bar.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Ayurvedic spa",
+                "description": "Four treatment rooms and a steam room.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-cup-straw",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Beach shack",
+                "description": "Goan seafood and cocktails on the sand.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Sunset yoga",
+                "description": "Daily yoga on the beach deck.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tsunami",
+                "image": "theme:images/amen-beach.svg",
+                "title": "Water sports",
+                "description": "Kayaks, paddleboards and dolphin trips.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-heart",
+                "image": "theme:images/amen-lawn.svg",
+                "title": "Beach weddings",
+                "description": "Ceremonies on the lawn by the sea.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "40",
+                "suffix": "",
+                "label": "Cottages and villas",
+                "icon": ""
+              },
+              {
+                "number": "30",
+                "suffix": " m",
+                "label": "Infinity pool",
+                "icon": ""
+              },
+              {
+                "number": "17",
+                "suffix": "",
+                "label": "Years on the beach",
+                "icon": ""
+              },
+              {
+                "number": "9.2",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-pool.svg",
+                "caption": "Swimming pool"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              },
+              {
+                "image": "theme:images/amen-beach.svg",
+                "caption": "Palm-lined beach"
+              },
+              {
+                "image": "theme:images/amen-lawn.svg",
+                "caption": "Wedding lawn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "We stepped off our veranda straight onto the sand every morning. Pure bliss.",
+                "name": "Rhea & Kunal",
+                "role": "Stayed in a Sea View Cottage",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The pool villa was perfect for our honeymoon — the butler arranged a dinner on the beach.",
+                "name": "Ananya Shah",
+                "role": "Stayed in a Pool Villa",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Kids loved the pool, we loved the spa. We are coming back at Easter.",
+                "name": "The D’Souza family",
+                "role": "Stayed in a Family Suite",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Coastal Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.2",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Beach Spa",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Green Coast certified",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Your cottage by the sea is waiting",
+            "description": "Book direct for the best rate, breakfast and a late check-out when available.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+918322247700"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A barefoot-luxury beach resort on Mandrem beach with sea-view cottages, pool villas, a beach shack and a spa.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Seventeen years on Mandrem beach",
+            "description": "<p>Sandbar began in 2009 with eight cottages in a coconut grove on Mandrem beach.</p><p>Today it is forty cottages, suites and villas — still barefoot, still steps from the sea.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "17",
+            "experience_label": "years on the beach",
+            "points": [
+              {
+                "text": "Direct beach access"
+              },
+              {
+                "text": "Ayurvedic spa"
+              },
+              {
+                "text": "Free airport transfer for 3+ nights"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-water",
+                "title": "Infinity pool",
+                "description": "A 30-metre pool facing the sea, with a swim-up bar."
+              },
+              {
+                "icon": "bi-flower3",
+                "title": "Ayurvedic spa",
+                "description": "Four treatment rooms and a steam room."
+              },
+              {
+                "icon": "bi-cup-straw",
+                "title": "Beach shack",
+                "description": "Goan seafood and cocktails on the sand."
+              },
+              {
+                "icon": "bi-sun",
+                "title": "Sunset yoga",
+                "description": "Daily yoga on the beach deck."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Natasha Fernandes",
+                "role": "General manager",
+                "bio": "Has run the resort since it opened.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Chef Anthony Gomes",
+                "role": "Executive chef",
+                "bio": "Goan seafood, grandmother-style.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Priya Kamat",
+                "role": "Spa manager",
+                "bio": "Ayurveda practitioner for 15 years.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Rahul Naik",
+                "role": "Guest experiences",
+                "bio": "Plans every surprise.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Coastal Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.2",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Beach Spa",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Green Coast certified",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "More than a place to sleep",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-pool.svg",
+                "title": "Infinity pool",
+                "description": "A 30-metre pool facing the sea, with a swim-up bar.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Ayurvedic spa",
+                "description": "Four treatment rooms and a steam room.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-cup-straw",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Beach shack",
+                "description": "Goan seafood and cocktails on the sand.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Sunset yoga",
+                "description": "Daily yoga on the beach deck.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tsunami",
+                "image": "theme:images/amen-beach.svg",
+                "title": "Water sports",
+                "description": "Kayaks, paddleboards and dolphin trips.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-heart",
+                "image": "theme:images/amen-lawn.svg",
+                "title": "Beach weddings",
+                "description": "Ceremonies on the lawn by the sea.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-pool.svg",
+                "caption": "Swimming pool"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              },
+              {
+                "image": "theme:images/amen-beach.svg",
+                "caption": "Palm-lined beach"
+              },
+              {
+                "image": "theme:images/amen-lawn.svg",
+                "caption": "Wedding lawn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Your cottage by the sea is waiting",
+            "description": "Book direct for the best rate, breakfast and a late check-out when available.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+918322247700"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Beach weddings",
+            "subheading": "Say “I do” on the sand",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Say “I do” on the sand",
+            "description": "<p>Exchange vows on the lawn by the sea, dance under the stars and stay with all your guests in our cottages.</p>",
+            "image": "theme:images/amen-lawn.svg",
+            "image_2": "",
+            "experience_number": "250",
+            "experience_label": "Guests on the lawn",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your beach weddings",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nEngagement or sangeet\nBirthday or anniversary\nCompany retreat",
+            "select2_label": "Guests",
+            "select2_options": "20–50\n50–100\n100–250",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 832 224 7700"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@sandbarresort.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 8 am – 10 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 8 am – 10 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 832 224 7700",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "Is breakfast included?",
+                "answer": "Yes, breakfast is included with every room when you book direct."
+              },
+              {
+                "question": "Do you offer airport transfers?",
+                "answer": "Free airport transfer for stays of three nights or more; otherwise ₹3,500 each way."
+              },
+              {
+                "question": "Are pets allowed?",
+                "answer": "Well-behaved dogs are welcome in the garden cottages."
+              },
+              {
+                "question": "Is the beach safe for swimming?",
+                "answer": "Mandrem is calm from November to April; lifeguards are on duty."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

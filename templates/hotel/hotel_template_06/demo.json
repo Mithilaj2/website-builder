@@ -1,0 +1,1105 @@
+{
+  "settings": {
+    "site": {
+      "name": "Canopy Eco Lodge",
+      "tagline": "Rainforest eco lodge · Coorg",
+      "phone": "+91 8272 223 400",
+      "email": "stay@canopyecolodge.example",
+      "address": "Plantation Road, near Abbey Falls\nMadikeri, Kodagu, Karnataka 571201",
+      "hours": "Reservations: every day, 8 am – 8 pm",
+      "footer_about": "A solar-powered eco lodge in a coffee and cardamom plantation in Coorg, with treehouses, plantation cottages and nature walks.",
+      "footer_text": "All rights reserved. Certified eco-lodge (demo).",
+      "header_button": {
+        "text": "Book a stay",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Canopy Eco Lodge, Coorg: A solar-powered eco lodge in a coffee and cardamom plantation in Coorg, with treehouses, plantation cottages and nature walks.",
+      "keywords": "rainforest eco lodge · coorg, hotel in Coorg, book stays Coorg"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Treehouses",
+        "slug": "treehouses",
+        "description": "Rooms on stilts among the silver oaks.",
+        "image": "theme:images/cat-treehouses.svg"
+      },
+      {
+        "name": "Plantation cottages",
+        "slug": "cottages",
+        "description": "Stone cottages among the coffee bushes.",
+        "image": "theme:images/cat-cottages.svg"
+      },
+      {
+        "name": "Tents",
+        "slug": "tents",
+        "description": "Safari tents by the stream.",
+        "image": "theme:images/cat-tents.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Canopy Treehouse",
+        "slug": "canopy-treehouse",
+        "category": "treehouses",
+        "location": "Silver oak grove",
+        "price": 1250000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-canopy-treehouse.svg",
+        "gallery": [
+          "theme:images/room-family-treehouse.svg",
+          "theme:images/amen-tea.svg",
+          "theme:images/amen-waterfall.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 380,
+          "view": "Valley view",
+          "breakfast": true,
+          "bathroom": "Open-air shower",
+          "amenities": [
+            "Deck in the trees",
+            "Open-air shower",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A treehouse 20 feet up among the silver oaks, with a deck over the valley.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Family Treehouse",
+        "slug": "family-treehouse",
+        "category": "treehouses",
+        "location": "Silver oak grove",
+        "price": 1550000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-family-treehouse.svg",
+        "gallery": [
+          "theme:images/room-canopy-treehouse.svg",
+          "theme:images/amen-waterfall.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "King bed + sofa bed",
+          "size": 520,
+          "view": "Valley view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Loft bed for children",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A larger treehouse with a loft bed for children.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Coffee Cottage",
+        "slug": "coffee-cottage",
+        "category": "cottages",
+        "location": "Coffee estate",
+        "price": 850000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-coffee-cottage.svg",
+        "gallery": [
+          "theme:images/room-twin-cottage.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-bonfire.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 360,
+          "view": "Plantation view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Veranda",
+            "Coffee from the estate",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A stone cottage among the coffee bushes, with a veranda.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Twin Plantation Cottage",
+        "slug": "twin-cottage",
+        "category": "cottages",
+        "location": "Coffee estate",
+        "price": 820000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-twin-cottage.svg",
+        "gallery": [
+          "theme:images/room-coffee-cottage.svg",
+          "theme:images/amen-bonfire.svg",
+          "theme:images/amen-yoga.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 340,
+          "view": "Plantation view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Veranda",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two beds and a veranda facing the cardamom.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Stream Tent",
+        "slug": "stream-tent",
+        "category": "tents",
+        "location": "Stream side",
+        "price": 680000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-stream-tent.svg",
+        "gallery": [
+          "theme:images/room-monsoon-tent.svg",
+          "theme:images/amen-yoga.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 300,
+          "view": "Stream view",
+          "breakfast": true,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Stream-side deck",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A safari tent by the stream with an attached bathroom.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Planter’s Bungalow",
+        "slug": "planters-bungalow",
+        "category": "cottages",
+        "location": "Estate bungalow",
+        "price": 1950000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-planters-bungalow.svg",
+        "gallery": [
+          "theme:images/room-coffee-cottage.svg",
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-tea.svg"
+        ],
+        "attributes": {
+          "guests": 6,
+          "bed": "Two king beds",
+          "size": 1400,
+          "view": "Valley view",
+          "breakfast": true,
+          "bathroom": "Three bathrooms",
+          "amenities": [
+            "Three bedrooms",
+            "Fireplace",
+            "Private cook",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "The original 1920s planter’s bungalow, with three bedrooms and a fireplace.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Whole bungalow"
+      },
+      {
+        "title": "Monsoon Tent",
+        "slug": "monsoon-tent",
+        "category": "tents",
+        "location": "Stream side",
+        "price": 590000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-monsoon-tent.svg",
+        "gallery": [
+          "theme:images/room-stream-tent.svg",
+          "theme:images/amen-tea.svg",
+          "theme:images/amen-waterfall.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 280,
+          "view": "Stream view",
+          "breakfast": true,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Stream-side deck",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Fully booked for the Christmas week.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "In a 40-acre coffee plantation",
+            "heading": "Sleep in the trees, wake to birdsong",
+            "subheading": "Treehouses and plantation cottages powered by the sun, in a coffee and cardamom estate near Abbey Falls — with birding walks and plantation-to-table meals.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "100% solar powered"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Birding walks every morning"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Plantation-to-table meals"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A coffee estate that opened its gates",
+            "description": "<p>Canopy began in 2014 when a family of coffee planters built three treehouses in their silver oaks.</p><p>Today the lodge runs entirely on solar power, and the estate still grows coffee, cardamom and pepper.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "12",
+            "experience_label": "years in the forest",
+            "points": [
+              {
+                "text": "100% solar powered"
+              },
+              {
+                "text": "Coffee from our own estate"
+              },
+              {
+                "text": "Birding walks every morning"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right stay for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Treehouses, cottages & tents",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All stays & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Life on the plantation",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-tea.svg",
+                "title": "Plantation walk",
+                "description": "Coffee, cardamom and pepper, from bush to cup.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-waterfall.svg",
+                "title": "Waterfall trail",
+                "description": "A morning walk to a hidden waterfall.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Plantation-to-table",
+                "description": "Kodava pork, bamboo shoot curry and estate coffee.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Bonfire nights",
+                "description": "Stories and stars around the fire.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-binoculars",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Birding walks",
+                "description": "180 species recorded on the estate.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Forest spa",
+                "description": "Massages with estate-grown oils.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "40",
+                "suffix": " acres",
+                "label": "Coffee plantation",
+                "icon": ""
+              },
+              {
+                "number": "180",
+                "suffix": "",
+                "label": "Bird species",
+                "icon": ""
+              },
+              {
+                "number": "100",
+                "suffix": "%",
+                "label": "Solar powered",
+                "icon": ""
+              },
+              {
+                "number": "9.5",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-tea.svg",
+                "caption": "Tea gardens"
+              },
+              {
+                "image": "theme:images/amen-waterfall.svg",
+                "caption": "Waterfall in the forest"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Falling asleep in the treehouse to the sound of the rain — unforgettable.",
+                "name": "Kavya & Nikhil",
+                "role": "Stayed in the Canopy Treehouse",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "We saw 40 species of birds on one morning walk.",
+                "name": "Dr. Ramesh Iyer",
+                "role": "Stayed in a Coffee Cottage",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The Kodava food and the estate coffee alone are worth the trip.",
+                "name": "Fatima Sheikh",
+                "role": "Stayed in the Planter’s Bungalow",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Eco Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.5",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Solar Champion",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Responsible Tourism Gold",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "The forest is waiting",
+            "description": "Book direct for the best rate, breakfast and a free plantation walk.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See stays & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+918272223400"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A solar-powered eco lodge in a coffee and cardamom plantation in Coorg, with treehouses, plantation cottages and nature walks.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "A coffee estate that opened its gates",
+            "description": "<p>Canopy began in 2014 when a family of coffee planters built three treehouses in their silver oaks.</p><p>Today the lodge runs entirely on solar power, and the estate still grows coffee, cardamom and pepper.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "12",
+            "experience_label": "years in the forest",
+            "points": [
+              {
+                "text": "100% solar powered"
+              },
+              {
+                "text": "Coffee from our own estate"
+              },
+              {
+                "text": "Birding walks every morning"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-tree",
+                "title": "Plantation walk",
+                "description": "Coffee, cardamom and pepper, from bush to cup."
+              },
+              {
+                "icon": "bi-water",
+                "title": "Waterfall trail",
+                "description": "A morning walk to a hidden waterfall."
+              },
+              {
+                "icon": "bi-egg-fried",
+                "title": "Plantation-to-table",
+                "description": "Kodava pork, bamboo shoot curry and estate coffee."
+              },
+              {
+                "icon": "bi-fire",
+                "title": "Bonfire nights",
+                "description": "Stories and stars around the fire."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Bopanna & Divya Kariappa",
+                "role": "Owners",
+                "bio": "Third-generation coffee planters.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Kalappa",
+                "role": "Naturalist",
+                "bio": "Has recorded 180 bird species on the estate.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Chef Muthamma",
+                "role": "Head cook",
+                "bio": "Kodava food from family recipes.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Ravi",
+                "role": "Estate manager",
+                "bio": "Runs the plantation walks.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Eco Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.5",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Solar Champion",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Responsible Tourism Gold",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Life on the plantation",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-tea.svg",
+                "title": "Plantation walk",
+                "description": "Coffee, cardamom and pepper, from bush to cup.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-waterfall.svg",
+                "title": "Waterfall trail",
+                "description": "A morning walk to a hidden waterfall.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Plantation-to-table",
+                "description": "Kodava pork, bamboo shoot curry and estate coffee.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Bonfire nights",
+                "description": "Stories and stars around the fire.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-binoculars",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Birding walks",
+                "description": "180 species recorded on the estate.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Forest spa",
+                "description": "Massages with estate-grown oils.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-tea.svg",
+                "caption": "Tea gardens"
+              },
+              {
+                "image": "theme:images/amen-waterfall.svg",
+                "caption": "Waterfall in the forest"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "The forest is waiting",
+            "description": "Book direct for the best rate, breakfast and a free plantation walk.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See stays & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+918272223400"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Plantation celebrations",
+            "subheading": "Celebrate in the coffee",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Celebrate in the coffee",
+            "description": "<p>Intimate weddings and family gatherings on the plantation lawn, with Kodava food and coffee from our estate.</p>",
+            "image": "theme:images/amen-dining.svg",
+            "image_2": "",
+            "experience_number": "120",
+            "experience_label": "Guests on the lawn",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your plantation celebrations",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nFamily reunion\nBirthday\nCompany retreat",
+            "select2_label": "Guests",
+            "select2_options": "10–30\n30–60\n60–120",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 8272 223 400"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@canopyecolodge.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 8 am – 8 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 8 am – 8 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 8272 223 400",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "How do we reach the lodge?",
+                "answer": "It is 10 km from Madikeri; the last 2 km are an estate road suitable for all cars."
+              },
+              {
+                "question": "Is there mobile signal?",
+                "answer": "Patchy — we have Wi-Fi in the main lodge."
+              },
+              {
+                "question": "Are meals included?",
+                "answer": "Breakfast is included; lunch and dinner are served in the dining hall."
+              },
+              {
+                "question": "Is it safe for children?",
+                "answer": "Yes, though treehouse decks need supervision for under-fives."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

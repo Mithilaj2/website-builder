@@ -9,7 +9,75 @@
 | 4 Generated site CMS | ✅ Complete | PR #4 | See below. Blog and listing modules arrive with the templates that need them (Phase 7); payment keys screen with Phase 5 |
 | 5 Payment integration | ✅ Built (PR #5) · ⏳ sandbox verification | All 5 gateways built and tested against a local gateway emulator. Each gateway is marked **Verified** only after a real sandbox payment on cPanel (checklist below) |
 | 6 Export & deployment | ✅ Complete, awaiting review | See below. Final check on a real second cPanel account to be run by Channel Softech |
-| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); **Restaurant done** (awaiting review); next: the remaining 3 categories (Hotel, Portfolio, Services) |
+| 7 Template library | 🔄 In progress | 7a and 7b done: template 01 for all 10 categories. 7c (templates 02–10, one category per PR): Business done (PR #12, merged); Education done (PR #13, awaiting review); Hospital done (PR #14, awaiting review); E-commerce done (PR #15, awaiting review); Real Estate done (PR #16, awaiting review); Travel done (PR #17, awaiting review); Restaurant done (PR #18, awaiting review); **Hotel done** (awaiting review); next: the remaining 2 categories (Portfolio, Services) |
+
+## Phase 7c, Hotel: templates 02–10
+
+### Delivered
+- **Hotel stay search.** The hero search (shared with Real Estate and Travel) now adapts to hotels:
+  - a free-text room search
+  - the room-type select
+  - a guests select (1+ to 6+)
+  - a nightly budget (up to ₹5,000 … ₹50,000)
+
+  Any listing type with a filterable "guests" number now gets the guests select.
+- **Original artwork.** New room interiors in nine styles: Swiss tent, dorm, log cabin, suite, villa, houseboat cabin, twin, king and cottage. Each is drawn with the niche's view through the window (sea, peaks, dunes, backwaters, tea gardens). Also new:
+  - amenity scenes: spa, pool, dining, yoga, bonfire, lawn, lobby, meeting room, café
+  - resort exteriors and heroes built from the Real Estate buildings and Travel landscapes
+  - host and guest portraits
+  - invented award marks
+- **Demo properties for nine niches.** Each has:
+  - seven rooms (six featured, one "Fully booked") in three room types, with their own beds, views, sizes, nightly rates, in-room amenities and policies
+  - experiences
+  - an events or weddings page with an event enquiry form (event type, guests, event date)
+  - reservations hours, FAQ, awards and reviews
+- **Nine new Hotel templates:**
+
+| # | Template | Prefix | Demo property | Hero / header / room card | Look |
+|---|---|---|---|---|---|
+| 02 | Sandbar Beach Resort | `sbr` | Beach resort, Goa | full-bleed cover / floating pill / photo | Sea teal + coral on sand, Jost |
+| 03 | Pinecrest Mountain Lodge | `pml` | Mountain lodge, Manali | colour panel / dark bar / classic | Pine green + ember, Fraunces |
+| 04 | Axis Grand Hotel | `axg` | Business hotel, Bengaluru | editorial / centred masthead / classic | **Dark**, champagne + steel blue, Manrope |
+| 05 | Casa Malabar | `csm` | Heritage homestay, Fort Kochi | split / centred masthead / photo | Indigo + turmeric, Playfair Display |
+| 06 | Canopy Eco Lodge | `cel` | Eco lodge, Coorg | colour panel / info bar / photo | Moss + cardamom, DM Serif Display |
+| 07 | Dune Song Desert Camp | `dsc` | Desert camp, Jaisalmer | full-bleed cover / floating pill / photo | **Dark**, saffron + rose, Cormorant Garamond |
+| 08 | Ganga Nomad Hostel | `gnh` | Backpacker hostel, Rishikesh | centred spread / floating pill / classic | Violet + lime, Space Grotesk |
+| 09 | Kayal Houseboats & Resort | `kyl` | Houseboats, Alappuzha | split / dark bar / classic | Lagoon green + coral, Lora |
+| 10 | Glenmist Tea Estate Bungalows | `gtb` | Tea estate bungalows, Darjeeling | editorial / info bar / photo | Tea green + burgundy, Merriweather, light footer |
+
+- Every template has eight pages: Home, Rooms (listing index and one page per room), About (hosts and awards), Experiences, Weddings or Events (event enquiry), Contact (reservations hours and FAQ), Privacy and Booking policy.
+- All properties, people and awards are invented.
+- No runtime changes of its own; includes runtime 1.7.1 from the Restaurant branch (demo events stay upcoming).
+
+### Tests
+`tests/phase7c_hotel_test.php` runs **243 end-to-end checks**.
+
+- **Template files:** the same checks as Real Estate and Travel: prefixes, theme-driven CSS, images for every room with a three-image gallery, listing settings ("Rate", "Fully booked"), valid room attributes, validator. Prefixes are compared against all 73 existing templates.
+- **Each of the nine websites:**
+  - variants, hero copy, menu with room types
+  - the hero stay search (room search, type, guests, nightly budget)
+  - room-type and featured-room sections
+  - about, experiences, weddings, contact and policy pages, and the 404 page
+  - the rooms index with type, view, guests, breakfast, price and text filters
+  - the fully booked room
+  - a room page (facts, "In your room", "Good to know", gallery, similar rooms)
+  - an availability request stored with nights and check-in date
+  - an event enquiry stored with event type, guests and event date
+  - a contact enquiry
+- **Export:** a full export of one website.
+
+| Server | 7c Hotel | 7c Restaurant | 7c Travel | 7c Real Estate | 7c E-commerce | 7c Hospital | 7c Education | 7c Business | 7b-3 | 7b-2 | 7b-1 | Shop | 7a | Phase 1 | Phase 2 | Phase 3 | Phase 4 | Phase 5 | Phase 6 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PHP dev server | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+| Apache (cPanel-style subfolder) | 243/243 | 199/199 | 225/225 | 213/213 | 216/216 | 162/162 | 153/153 | 126/126 | 37/37 | 54/54 | 69/69 | 102/102 | 68/68 | 80/80 | 99/99 | 79/79 | 105/105 | 68/68 | 53/53 |
+
+All template PHP passes the PHP 8.1 syntax check. Desktop and phone screenshots of the home, rooms, room, experiences and weddings pages of the nine websites show no horizontal scrolling and no script errors.
+
+### Fixed during this phase
+- **Paths:** the room list must use one of the runtime's listing paths, so tents and stays also live under `/rooms` (the menu label still says "Tents" or "Stays").
+- **Room facts per property:** bed types and views are set for each property, so a hostel offers bunks and a desert camp offers dune views.
+- **Floating buildings:** the desert camp and houseboat heroes drew a house over the landscape; those two now show the landscape alone.
+- **Thin galleries:** some rooms had only two gallery images; every room now has three.
 
 ## Phase 7c, Restaurant: templates 02–10
 
@@ -1089,6 +1157,9 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-01 (Phase 7c, Hotel)
+Hotel templates 02–10; stay search with guests and nightly budgets, room interiors and amenity drawings, nine demo properties; 243-check test; full regression on dev and Apache.
 
 ### 2026-11-28 (Phase 7c, Restaurant)
 Restaurant templates 02–10; menu board and dish-card menus, dish and room drawings, nine demo restaurants; 189-check test; full regression on dev and Apache.

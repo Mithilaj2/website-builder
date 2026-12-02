@@ -1,0 +1,64 @@
+{
+  "id": "hotel_template_03",
+  "name": "Pinecrest Mountain Lodge",
+  "prefix": "pml",
+  "niche": "mountain",
+  "seed": 3,
+  "direction": "Cosy alpine lodge: dark navigation, colour-panel hero with a stay search, pine green and ember orange on cream, Fraunces headings, classic room cards, room-type cards and an hours panel.",
+  "description": "A cosy, rustic design for mountain lodges, hill-station hotels and cabins: dark navigation, a colour-panel hero with a stay search, room-type cards, room cards with the rate and a details button, and guided experiences.",
+  "theme": {
+    "primary": "#24483A",
+    "secondary": "#D9762F",
+    "bg": "#FAF6EF",
+    "text": "#1F261F",
+    "heading_font": "fraunces",
+    "body_font": "inter",
+    "radius": "10px",
+    "button_style": "solid"
+  },
+  "variants": {
+    "header": "dark",
+    "hero": "panel",
+    "banner": "solid",
+    "head": "serif",
+    "card": "line",
+    "listing-card": "classic",
+    "listing_categories": "cards",
+    "about": "single",
+    "services": "rows",
+    "stats": "band",
+    "process": "line",
+    "testimonials": "cards",
+    "cta": "split",
+    "team": "cards",
+    "gallery": "grid",
+    "faq": "split",
+    "logos": "boxed",
+    "opening_hours": "panel",
+    "footer": "columns"
+  },
+  "surface": [
+    "testimonials"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-primary)",
+    "icon": "soft",
+    "icon_radius": "50%",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "track": "-.01em",
+    "card": "#FFFFFF",
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "rooms_heading": "Rooms & cottages",
+    "header_button": "Book a room",
+    "xp_heading": "Days in the mountains"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}

@@ -1,0 +1,1107 @@
+{
+  "settings": {
+    "site": {
+      "name": "Pinecrest Mountain Lodge",
+      "tagline": "Mountain lodge · Old Manali",
+      "phone": "+91 1902 252 600",
+      "email": "stay@pinecrestlodge.example",
+      "address": "Log Huts Area, near Manu Temple Road\nOld Manali, Himachal Pradesh 175131",
+      "hours": "Reservations: every day, 8 am – 9 pm",
+      "footer_about": "A timber mountain lodge among the deodars of Old Manali, with log rooms, family cottages, a fireplace lounge and guided treks.",
+      "footer_text": "All rights reserved. Registered with the state tourism department (demo).",
+      "header_button": {
+        "text": "Book a room",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Pinecrest Mountain Lodge, Manali: A timber mountain lodge among the deodars of Old Manali, with log rooms, family cottages, a fireplace lounge and guided treks.",
+      "keywords": "mountain lodge · old manali, hotel in Manali, book rooms Manali"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Log rooms",
+        "slug": "log-rooms",
+        "description": "Cedar-panelled rooms with valley views.",
+        "image": "theme:images/cat-log-rooms.svg"
+      },
+      {
+        "name": "Cottages",
+        "slug": "cottages",
+        "description": "Two-bedroom cottages for families.",
+        "image": "theme:images/cat-cottages.svg"
+      },
+      {
+        "name": "Suites",
+        "slug": "suites",
+        "description": "Attic suites with a fireplace.",
+        "image": "theme:images/cat-suites.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "Cedar Room",
+        "slug": "cedar-room",
+        "category": "log-rooms",
+        "location": "Main lodge",
+        "price": 580000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-cedar-room.svg",
+        "gallery": [
+          "theme:images/room-peak-view-room.svg",
+          "theme:images/amen-bonfire.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Queen bed",
+          "size": 280,
+          "view": "Valley view",
+          "breakfast": true,
+          "bathroom": "Hot shower",
+          "amenities": [
+            "Window seat",
+            "Room heater",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A warm cedar-panelled room with a window seat facing the valley.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Peak View Room",
+        "slug": "peak-view-room",
+        "category": "log-rooms",
+        "location": "Main lodge",
+        "price": 740000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-peak-view-room.svg",
+        "gallery": [
+          "theme:images/room-cedar-room.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-mountains.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 320,
+          "view": "Mountain view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Balcony facing the peaks",
+            "Heated floor",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A balcony room facing the snow peaks of the Pir Panjal range.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most loved"
+      },
+      {
+        "title": "Twin Log Room",
+        "slug": "twin-log-room",
+        "category": "log-rooms",
+        "location": "Annexe",
+        "price": 620000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-twin-log-room.svg",
+        "gallery": [
+          "theme:images/room-cedar-room.svg",
+          "theme:images/amen-mountains.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 300,
+          "view": "Forest view",
+          "breakfast": true,
+          "bathroom": "Hot shower",
+          "amenities": [
+            "Boot-drying rack",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two beds and a view of the deodar forest — perfect for trekking friends.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Attic Fireplace Suite",
+        "slug": "attic-suite",
+        "category": "suites",
+        "location": "Main lodge",
+        "price": 1180000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-attic-suite.svg",
+        "gallery": [
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-camp.svg",
+          "theme:images/amen-lawn.svg"
+        ],
+        "attributes": {
+          "guests": 3,
+          "bed": "King bed + sofa bed",
+          "size": 520,
+          "view": "Mountain view",
+          "breakfast": true,
+          "bathroom": "Bathtub",
+          "amenities": [
+            "Wood-burning fireplace",
+            "Skylight",
+            "Bathtub",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "An attic suite with a wood-burning fireplace and a skylight over the bed.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Winter favourite"
+      },
+      {
+        "title": "Family Cottage",
+        "slug": "family-cottage",
+        "category": "cottages",
+        "location": "Orchard",
+        "price": 1350000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-family-cottage.svg",
+        "gallery": [
+          "theme:images/room-orchard-cottage.svg",
+          "theme:images/amen-camp.svg",
+          "theme:images/amen-lawn.svg"
+        ],
+        "attributes": {
+          "guests": 5,
+          "bed": "Two king beds",
+          "size": 900,
+          "view": "Valley view",
+          "breakfast": true,
+          "bathroom": "Two bathrooms",
+          "amenities": [
+            "Kitchenette",
+            "Private sit-out",
+            "Barbecue on request",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A two-bedroom cottage in the apple orchard with a sit-out and a kitchenette.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Orchard Cottage",
+        "slug": "orchard-cottage",
+        "category": "cottages",
+        "location": "Orchard",
+        "price": 980000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-orchard-cottage.svg",
+        "gallery": [
+          "theme:images/room-family-cottage.svg",
+          "theme:images/amen-lawn.svg",
+          "theme:images/amen-bonfire.svg"
+        ],
+        "attributes": {
+          "guests": 3,
+          "bed": "King bed",
+          "size": 560,
+          "view": "Forest view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Private sit-out",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A one-bedroom cottage among the apple trees.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Lodge Dormitory",
+        "slug": "lodge-dorm",
+        "category": "log-rooms",
+        "location": "Annexe",
+        "price": 140000,
+        "price_note": "per bed",
+        "image": "theme:images/room-lodge-dorm.svg",
+        "gallery": [
+          "theme:images/room-cedar-room.svg",
+          "theme:images/amen-bonfire.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 1,
+          "bed": "Twin beds",
+          "size": 600,
+          "view": "Forest view",
+          "breakfast": false,
+          "bathroom": "Shared bathrooms",
+          "amenities": [
+            "Lockers",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Closed for the winter — the dormitory reopens on 1 March.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "Among the deodars of Old Manali",
+            "heading": "Snow peaks outside, a fire inside",
+            "subheading": "Timber rooms and family cottages with balconies facing the Pir Panjal range — plus guided walks, a fireplace lounge and Himachali home cooking.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Heated rooms all winter"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "Guided walks every morning"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Free parking"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Twenty years among the deodars",
+            "description": "<p>Pinecrest started in 2006 as a six-room family guesthouse in Old Manali.</p><p>Today it is a 22-room timber lodge, still run by the same family, still cooking from the orchard.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "20",
+            "experience_label": "years in the mountains",
+            "points": [
+              {
+                "text": "Heated rooms all winter"
+              },
+              {
+                "text": "Guided walks every morning"
+              },
+              {
+                "text": "Himachali home cooking"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right room for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Rooms & cottages",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All rooms & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Days in the mountains",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Bonfire evenings",
+                "description": "Music and hot chocolate around the fire.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Himachali kitchen",
+                "description": "Siddu, trout and apple pie from the orchard.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-signpost-2",
+                "image": "theme:images/amen-mountains.svg",
+                "title": "Guided walks",
+                "description": "Morning walks to Vashisht, Jogini falls and beyond.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Massage room",
+                "description": "Deep-tissue massages after a day on the trail.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-camp.svg",
+                "title": "Overnight camping",
+                "description": "A night in tents at Lama Dugh meadow.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-snow",
+                "image": "theme:images/amen-lawn.svg",
+                "title": "Snow days",
+                "description": "Sledging and snowmen on the lawn in January.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "22",
+                "suffix": "",
+                "label": "Rooms and cottages",
+                "icon": ""
+              },
+              {
+                "number": "2,050",
+                "suffix": " m",
+                "label": "Above sea level",
+                "icon": ""
+              },
+              {
+                "number": "20",
+                "suffix": "",
+                "label": "Years in Old Manali",
+                "icon": ""
+              },
+              {
+                "number": "9.4",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-mountains.svg",
+                "caption": "Snow peaks and pine valley"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-camp.svg",
+                "caption": "Camping under the stars"
+              },
+              {
+                "image": "theme:images/amen-lawn.svg",
+                "caption": "Wedding lawn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Waking up to snow on the peaks from our balcony was magical.",
+                "name": "Shalini & Ravi",
+                "role": "Stayed in a Peak View Room",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The attic suite with the fireplace is the cosiest room in the Himalayas.",
+                "name": "Joel Mathew",
+                "role": "Stayed in the Attic Suite",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "Our kids still talk about the bonfire and the apple pie.",
+                "name": "The Khanna family",
+                "role": "Stayed in a Family Cottage",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Mountain Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.4",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Himalayan Lodge",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Eco-Lodge certified",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "The mountains are calling",
+            "description": "Book direct for the best rate, breakfast and a guided walk on your first morning.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+911902252600"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A timber mountain lodge among the deodars of Old Manali, with log rooms, family cottages, a fireplace lounge and guided treks.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Twenty years among the deodars",
+            "description": "<p>Pinecrest started in 2006 as a six-room family guesthouse in Old Manali.</p><p>Today it is a 22-room timber lodge, still run by the same family, still cooking from the orchard.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "20",
+            "experience_label": "years in the mountains",
+            "points": [
+              {
+                "text": "Heated rooms all winter"
+              },
+              {
+                "text": "Guided walks every morning"
+              },
+              {
+                "text": "Himachali home cooking"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-fire",
+                "title": "Bonfire evenings",
+                "description": "Music and hot chocolate around the fire."
+              },
+              {
+                "icon": "bi-egg-fried",
+                "title": "Himachali kitchen",
+                "description": "Siddu, trout and apple pie from the orchard."
+              },
+              {
+                "icon": "bi-signpost-2",
+                "title": "Guided walks",
+                "description": "Morning walks to Vashisht, Jogini falls and beyond."
+              },
+              {
+                "icon": "bi-flower3",
+                "title": "Massage room",
+                "description": "Deep-tissue massages after a day on the trail."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Karan Thakur",
+                "role": "Owner & host",
+                "bio": "Grew up in Old Manali.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Meena Thakur",
+                "role": "Head of kitchen",
+                "bio": "Cooks from her mother’s recipes.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Dorje Negi",
+                "role": "Mountain guide",
+                "bio": "Leads every morning walk.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Ankita Rana",
+                "role": "Front office",
+                "bio": "Looks after every booking.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Mountain Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.4",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Best Himalayan Lodge",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Eco-Lodge certified",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Days in the mountains",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-fire",
+                "image": "theme:images/amen-bonfire.svg",
+                "title": "Bonfire evenings",
+                "description": "Music and hot chocolate around the fire.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Himachali kitchen",
+                "description": "Siddu, trout and apple pie from the orchard.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-signpost-2",
+                "image": "theme:images/amen-mountains.svg",
+                "title": "Guided walks",
+                "description": "Morning walks to Vashisht, Jogini falls and beyond.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Massage room",
+                "description": "Deep-tissue massages after a day on the trail.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-camp.svg",
+                "title": "Overnight camping",
+                "description": "A night in tents at Lama Dugh meadow.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-snow",
+                "image": "theme:images/amen-lawn.svg",
+                "title": "Snow days",
+                "description": "Sledging and snowmen on the lawn in January.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-bonfire.svg",
+                "caption": "Bonfire under the stars"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-mountains.svg",
+                "caption": "Snow peaks and pine valley"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-camp.svg",
+                "caption": "Camping under the stars"
+              },
+              {
+                "image": "theme:images/amen-lawn.svg",
+                "caption": "Wedding lawn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "The mountains are calling",
+            "description": "Book direct for the best rate, breakfast and a guided walk on your first morning.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See rooms & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+911902252600"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Mountain celebrations",
+            "subheading": "Celebrate among the pines",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Celebrate among the pines",
+            "description": "<p>Intimate weddings and family gatherings on the orchard lawn, with the snow peaks as your backdrop.</p>",
+            "image": "theme:images/amen-lawn.svg",
+            "image_2": "",
+            "experience_number": "80",
+            "experience_label": "Guests on the lawn",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your mountain celebrations",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nFamily reunion\nBirthday or anniversary\nCompany offsite",
+            "select2_label": "Guests",
+            "select2_options": "10–20\n20–50\n50–80",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 1902 252 600"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@pinecrestlodge.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 8 am – 9 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 8 am – 9 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 1902 252 600",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "Is the lodge open in winter?",
+                "answer": "Yes — all rooms are heated and the roads are cleared after snowfall."
+              },
+              {
+                "question": "Can we drive up to the lodge?",
+                "answer": "Yes, with free parking; in heavy snow we pick you up from the Mall Road."
+              },
+              {
+                "question": "Do you arrange treks?",
+                "answer": "Daily guided walks, plus overnight camps and multi-day treks with our partners."
+              },
+              {
+                "question": "Is the food vegetarian?",
+                "answer": "We serve both vegetarian and non-vegetarian Himachali food."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

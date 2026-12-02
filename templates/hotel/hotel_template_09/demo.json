@@ -1,0 +1,1106 @@
+{
+  "settings": {
+    "site": {
+      "name": "Kayal Houseboats & Resort",
+      "tagline": "Houseboats & lakeside resort · Alappuzha",
+      "phone": "+91 477 226 9900",
+      "email": "stay@kayalresort.example",
+      "address": "Punnamada Lake Road, Finishing Point\nAlappuzha, Kerala 688013",
+      "hours": "Reservations: every day, 8 am – 9 pm",
+      "footer_about": "A lakeside resort and fleet of eight private houseboats on Vembanad lake, with overnight cruises and Kerala cooking.",
+      "footer_text": "All rights reserved. Approved houseboats (Gold category) (demo).",
+      "header_button": {
+        "text": "Book a cruise",
+        "url": "page:listings"
+      },
+      "social": {
+        "instagram": "https://www.instagram.com/",
+        "facebook": "https://www.facebook.com/",
+        "youtube": "https://www.youtube.com/"
+      }
+    },
+    "seo": {
+      "description": "Kayal Houseboats & Resort, Alappuzha: A lakeside resort and fleet of eight private houseboats on Vembanad lake, with overnight cruises and Kerala cooking.",
+      "keywords": "houseboats & lakeside resort · alappuzha, hotel in Alappuzha, book stays Alappuzha"
+    }
+  },
+  "listings": {
+    "categories": [
+      {
+        "name": "Houseboats",
+        "slug": "houseboats",
+        "description": "Private houseboats with a crew of three.",
+        "image": "theme:images/cat-houseboats.svg"
+      },
+      {
+        "name": "Lake cottages",
+        "slug": "cottages",
+        "description": "Cottages on the lake shore.",
+        "image": "theme:images/cat-cottages.svg"
+      },
+      {
+        "name": "Pool villas",
+        "slug": "villas",
+        "description": "Villas with a private pool.",
+        "image": "theme:images/cat-villas.svg"
+      }
+    ],
+    "items": [
+      {
+        "title": "One-bedroom Houseboat",
+        "slug": "one-bedroom-houseboat",
+        "category": "houseboats",
+        "location": "Vembanad lake",
+        "price": 950000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-one-bedroom-houseboat.svg",
+        "gallery": [
+          "theme:images/room-two-bedroom-houseboat.svg",
+          "theme:images/amen-backwaters.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 280,
+          "view": "Lake view",
+          "breakfast": true,
+          "bathroom": "Attached bathroom",
+          "amenities": [
+            "Private crew of three",
+            "Upper deck",
+            "All meals",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A private houseboat for two, with a crew of three and all meals cooked on board.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Couples’ favourite"
+      },
+      {
+        "title": "Two-bedroom Houseboat",
+        "slug": "two-bedroom-houseboat",
+        "category": "houseboats",
+        "location": "Vembanad lake",
+        "price": 1450000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-two-bedroom-houseboat.svg",
+        "gallery": [
+          "theme:images/room-one-bedroom-houseboat.svg",
+          "theme:images/amen-dining.svg",
+          "theme:images/amen-pool.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "Two king beds",
+          "size": 520,
+          "view": "Lake view",
+          "breakfast": true,
+          "bathroom": "Two bathrooms",
+          "amenities": [
+            "Upper deck",
+            "All meals",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A two-bedroom houseboat for families or friends.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Most booked"
+      },
+      {
+        "title": "Premium Houseboat",
+        "slug": "premium-houseboat",
+        "category": "houseboats",
+        "location": "Vembanad lake",
+        "price": 2200000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-premium-houseboat.svg",
+        "gallery": [
+          "theme:images/room-one-bedroom-houseboat.svg",
+          "theme:images/amen-pool.svg",
+          "theme:images/amen-spa.svg"
+        ],
+        "attributes": {
+          "guests": 6,
+          "bed": "Three king beds",
+          "size": 800,
+          "view": "Lake view",
+          "breakfast": true,
+          "bathroom": "Three bathrooms",
+          "amenities": [
+            "AC lounge",
+            "Sun deck",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our largest houseboat with an air-conditioned lounge and a sun deck.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Lake Cottage",
+        "slug": "lake-cottage",
+        "category": "cottages",
+        "location": "Lake shore",
+        "price": 850000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-lake-cottage.svg",
+        "gallery": [
+          "theme:images/room-paddy-view-twin.svg",
+          "theme:images/amen-spa.svg",
+          "theme:images/amen-tea.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 380,
+          "view": "Lake view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Veranda over the water",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A cottage on the lake shore with a veranda over the water.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active",
+        "badge": "Best value"
+      },
+      {
+        "title": "Paddy View Twin",
+        "slug": "paddy-view-twin",
+        "category": "cottages",
+        "location": "Paddy side",
+        "price": 720000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-paddy-view-twin.svg",
+        "gallery": [
+          "theme:images/room-lake-cottage.svg",
+          "theme:images/amen-tea.svg",
+          "theme:images/amen-yoga.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "Twin beds",
+          "size": 340,
+          "view": "Paddy-field view",
+          "breakfast": true,
+          "bathroom": "Rain shower",
+          "amenities": [
+            "Sit-out",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Two beds and a view across the paddy fields.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Pool Villa",
+        "slug": "pool-villa",
+        "category": "villas",
+        "location": "Garden",
+        "price": 1850000,
+        "price_note": "per night, with breakfast",
+        "image": "theme:images/room-pool-villa.svg",
+        "gallery": [
+          "theme:images/amen-yoga.svg",
+          "theme:images/amen-backwaters.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 2,
+          "bed": "King bed",
+          "size": 900,
+          "view": "Garden view",
+          "breakfast": true,
+          "bathroom": "Outdoor shower",
+          "amenities": [
+            "Plunge pool",
+            "Garden",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "A private villa with a plunge pool and a garden.",
+        "description": "<p>Every room is cleaned and checked by our housekeeping team before you arrive. Tell us about any special occasion and we will prepare a small surprise.</p>",
+        "featured": true,
+        "status": "active"
+      },
+      {
+        "title": "Heritage Kettuvallam",
+        "slug": "heritage-kettuvallam",
+        "category": "houseboats",
+        "location": "Vembanad lake",
+        "price": 2800000,
+        "price_note": "per night, all meals",
+        "image": "theme:images/room-heritage-kettuvallam.svg",
+        "gallery": [
+          "theme:images/room-one-bedroom-houseboat.svg",
+          "theme:images/amen-backwaters.svg",
+          "theme:images/amen-dining.svg"
+        ],
+        "attributes": {
+          "guests": 4,
+          "bed": "Two king beds",
+          "size": 600,
+          "view": "Lake view",
+          "breakfast": true,
+          "bathroom": "Two bathrooms",
+          "amenities": [
+            "Restored rice barge",
+            "Air conditioning",
+            "Free high-speed Wi-Fi",
+            "Smart TV",
+            "Tea and coffee tray",
+            "In-room safe",
+            "Daily housekeeping"
+          ],
+          "policies": [
+            "Check-in from 2 pm, check-out by 11 am",
+            "Children under 6 stay free using existing beds",
+            "Free cancellation up to 7 days before arrival"
+          ]
+        },
+        "short_description": "Our restored 80-year-old houseboat is in dry dock for maintenance until January.",
+        "description": "<p>Send us your dates anyway — we keep a waiting list and will write to you if anything opens up.</p>",
+        "featured": false,
+        "status": "closed"
+      }
+    ]
+  },
+  "pages": {
+    "": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "hero",
+          "data": {
+            "eyebrow": "On Vembanad lake",
+            "heading": "Drift through the backwaters",
+            "subheading": "Private houseboats for overnight cruises and lakeside cottages at our resort — with Kerala meals cooked on board and sunsets over the paddy fields.",
+            "image": "theme:images/hero.svg",
+            "background_image": "",
+            "primary_button": {
+              "text": "",
+              "url": ""
+            },
+            "secondary_button": {
+              "text": "",
+              "url": ""
+            },
+            "highlights": [
+              {
+                "icon": "bi-geo-alt",
+                "text": "Private houseboats with crew"
+              },
+              {
+                "icon": "bi-star-fill",
+                "text": "All meals cooked on board"
+              },
+              {
+                "icon": "bi-patch-check",
+                "text": "Lakeside resort with a pool"
+              }
+            ]
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Eighteen years on Vembanad lake",
+            "description": "<p>Kayal began in 2008 with a single restored rice barge.</p><p>Today we run eight private houseboats and a lakeside resort, with crews from the villages around the lake.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "18",
+            "experience_label": "years on the lake",
+            "points": [
+              {
+                "text": "Private houseboats with crew"
+              },
+              {
+                "text": "All meals cooked on board"
+              },
+              {
+                "text": "Lakeside resort with a pool"
+              }
+            ],
+            "button": {
+              "text": "Our story",
+              "url": "page:about"
+            }
+          }
+        },
+        {
+          "type": "listing_categories",
+          "data": {
+            "eyebrow": "Choose your stay",
+            "heading": "Find the right stay for you",
+            "description": "",
+            "limit": 3,
+            "show_counts": true
+          }
+        },
+        {
+          "type": "listings",
+          "data": {
+            "eyebrow": "Stay",
+            "heading": "Houseboats, cottages & villas",
+            "description": "Book direct for the best rate.",
+            "source": "featured",
+            "category": "",
+            "limit": 6,
+            "button": {
+              "text": "All stays & rates",
+              "url": "page:listings"
+            }
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Life on the lake",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-backwaters.svg",
+                "title": "Overnight cruises",
+                "description": "Cruise from noon to the next morning.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Kerala meals on board",
+                "description": "Karimeen pollichathu and appam.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-pool.svg",
+                "title": "Lakeside pool",
+                "description": "A pool facing the lake at the resort.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Ayurveda",
+                "description": "Abhyangam and shirodhara at our spa.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-tea.svg",
+                "title": "Village walks",
+                "description": "Coir making, toddy tapping and paddy fields.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Canoe at sunrise",
+                "description": "Small canals by country canoe.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "stats",
+          "data": {
+            "heading": "",
+            "items": [
+              {
+                "number": "8",
+                "suffix": "",
+                "label": "Private houseboats",
+                "icon": ""
+              },
+              {
+                "number": "16",
+                "suffix": "",
+                "label": "Lake cottages and villas",
+                "icon": ""
+              },
+              {
+                "number": "18",
+                "suffix": "",
+                "label": "Years on the lake",
+                "icon": ""
+              },
+              {
+                "number": "9.3",
+                "suffix": "/10",
+                "label": "Guest score",
+                "icon": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-backwaters.svg",
+                "caption": "Houseboat on the backwaters"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-pool.svg",
+                "caption": "Swimming pool"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-tea.svg",
+                "caption": "Tea gardens"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              }
+            ]
+          }
+        },
+        {
+          "type": "testimonials",
+          "data": {
+            "eyebrow": "Guest reviews",
+            "heading": "Kind words from our guests",
+            "description": "",
+            "items": [
+              {
+                "quote": "Our crew cooked the best fish we have ever eaten. The sunset from the deck — wow.",
+                "name": "Rohan & Megha",
+                "role": "One-bedroom Houseboat",
+                "photo": "theme:images/guest-1.svg",
+                "rating": 5
+              },
+              {
+                "quote": "A night on the houseboat, two nights at the resort — the perfect combination.",
+                "name": "Sarah Thomas",
+                "role": "Cruise + resort",
+                "photo": "theme:images/guest-2.svg",
+                "rating": 5
+              },
+              {
+                "quote": "The kids loved the village walk and the canoe ride.",
+                "name": "The Agarwal family",
+                "role": "Two-bedroom Houseboat",
+                "photo": "theme:images/guest-3.svg",
+                "rating": 5
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Backwater Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.3",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Gold category houseboats",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Clean Lake Partner",
+                "url": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Spend a night on the lake",
+            "description": "Book direct for the best rate, all meals on board and a sunrise canoe ride.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See stays & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+914772269900"
+            }
+          }
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "About us",
+            "subheading": "A lakeside resort and fleet of eight private houseboats on Vembanad lake, with overnight cruises and Kerala cooking.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Welcome",
+            "heading": "Eighteen years on Vembanad lake",
+            "description": "<p>Kayal began in 2008 with a single restored rice barge.</p><p>Today we run eight private houseboats and a lakeside resort, with crews from the villages around the lake.</p>",
+            "image": "theme:images/about-1.svg",
+            "image_2": "theme:images/about-2.svg",
+            "experience_number": "18",
+            "experience_label": "years on the lake",
+            "points": [
+              {
+                "text": "Private houseboats with crew"
+              },
+              {
+                "text": "All meals cooked on board"
+              },
+              {
+                "text": "Lakeside resort with a pool"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "features",
+          "data": {
+            "eyebrow": "Why stay with us",
+            "heading": "Little things that make a stay",
+            "description": "",
+            "image": "",
+            "items": [
+              {
+                "icon": "bi-water",
+                "title": "Overnight cruises",
+                "description": "Cruise from noon to the next morning."
+              },
+              {
+                "icon": "bi-egg-fried",
+                "title": "Kerala meals on board",
+                "description": "Karimeen pollichathu and appam."
+              },
+              {
+                "icon": "bi-water",
+                "title": "Lakeside pool",
+                "description": "A pool facing the lake at the resort."
+              },
+              {
+                "icon": "bi-flower3",
+                "title": "Ayurveda",
+                "description": "Abhyangam and shirodhara at our spa."
+              }
+            ]
+          }
+        },
+        {
+          "type": "team",
+          "data": {
+            "eyebrow": "Your hosts",
+            "heading": "The people who will look after you",
+            "description": "",
+            "members": [
+              {
+                "name": "Joseph Varghese",
+                "role": "Founder",
+                "bio": "Grew up on the backwaters.",
+                "photo": "theme:images/host-1.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Mini Joseph",
+                "role": "Resort manager",
+                "bio": "Looks after every guest.",
+                "photo": "theme:images/host-2.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Captain Sasi",
+                "role": "Head of fleet",
+                "bio": "Thirty years on the lake.",
+                "photo": "theme:images/host-3.svg",
+                "linkedin": ""
+              },
+              {
+                "name": "Chef Babu",
+                "role": "Head cook",
+                "bio": "Cooks on board and at the resort.",
+                "photo": "theme:images/host-4.svg",
+                "linkedin": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "logos",
+          "data": {
+            "heading": "Awards & recognition",
+            "items": [
+              {
+                "image": "theme:images/logo-1.svg",
+                "name": "Backwater Stay Award 2025",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-2.svg",
+                "name": "Guest score 9.3",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-3.svg",
+                "name": "Gold category houseboats",
+                "url": ""
+              },
+              {
+                "image": "theme:images/logo-4.svg",
+                "name": "Clean Lake Partner",
+                "url": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "experiences": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Experiences",
+            "subheading": "Ways to spend your days with us.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "services",
+          "data": {
+            "eyebrow": "Experiences",
+            "heading": "Life on the lake",
+            "description": "Our team will plan every day of your stay — or leave you entirely in peace.",
+            "columns": "3",
+            "items": [
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-backwaters.svg",
+                "title": "Overnight cruises",
+                "description": "Cruise from noon to the next morning.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-egg-fried",
+                "image": "theme:images/amen-dining.svg",
+                "title": "Kerala meals on board",
+                "description": "Karimeen pollichathu and appam.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-water",
+                "image": "theme:images/amen-pool.svg",
+                "title": "Lakeside pool",
+                "description": "A pool facing the lake at the resort.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-flower3",
+                "image": "theme:images/amen-spa.svg",
+                "title": "Ayurveda",
+                "description": "Abhyangam and shirodhara at our spa.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-tree",
+                "image": "theme:images/amen-tea.svg",
+                "title": "Village walks",
+                "description": "Coir making, toddy tapping and paddy fields.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              },
+              {
+                "icon": "bi-sun",
+                "image": "theme:images/amen-yoga.svg",
+                "title": "Canoe at sunrise",
+                "description": "Small canals by country canoe.",
+                "link": {
+                  "text": "Ask us",
+                  "url": "page:contact"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "gallery",
+          "data": {
+            "eyebrow": "Gallery",
+            "heading": "A look around",
+            "description": "",
+            "columns": "3",
+            "images": [
+              {
+                "image": "theme:images/amen-backwaters.svg",
+                "caption": "Houseboat on the backwaters"
+              },
+              {
+                "image": "theme:images/amen-dining.svg",
+                "caption": "The restaurant"
+              },
+              {
+                "image": "theme:images/amen-pool.svg",
+                "caption": "Swimming pool"
+              },
+              {
+                "image": "theme:images/amen-spa.svg",
+                "caption": "The spa"
+              },
+              {
+                "image": "theme:images/amen-tea.svg",
+                "caption": "Tea gardens"
+              },
+              {
+                "image": "theme:images/amen-yoga.svg",
+                "caption": "Sunrise yoga"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "data": {
+            "heading": "Spend a night on the lake",
+            "description": "Book direct for the best rate, all meals on board and a sunrise canoe ride.",
+            "background_image": "theme:images/cta.svg",
+            "button": {
+              "text": "See stays & rates",
+              "url": "page:listings"
+            },
+            "secondary_button": {
+              "text": "Call reservations",
+              "url": "tel:+914772269900"
+            }
+          }
+        }
+      ]
+    },
+    "weddings": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Lake celebrations",
+            "subheading": "Celebrate on the lake",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "about",
+          "data": {
+            "eyebrow": "Celebrations",
+            "heading": "Celebrate on the lake",
+            "description": "<p>Weddings on the lakeside lawn, engagement cruises and anniversary dinners on the deck, with Kerala food and music.</p>",
+            "image": "theme:images/amen-dining.svg",
+            "image_2": "",
+            "experience_number": "150",
+            "experience_label": "Guests on the lawn",
+            "points": [
+              {
+                "text": "Events team for every celebration"
+              },
+              {
+                "text": "Catering from our kitchen"
+              },
+              {
+                "text": "Special rates for guest rooms"
+              }
+            ],
+            "button": {
+              "text": "",
+              "url": ""
+            }
+          }
+        },
+        {
+          "type": "booking_form",
+          "data": {
+            "eyebrow": "Plan with us",
+            "heading": "Plan your lake celebrations",
+            "description": "Tell us about your celebration and our team will send venue options and packages.",
+            "form_type": "enquiry",
+            "form_heading": "Event enquiry",
+            "select1_label": "Event type",
+            "select1_options": "Wedding\nEngagement cruise\nAnniversary\nCompany retreat",
+            "select2_label": "Guests",
+            "select2_options": "10–30\n30–80\n80–150",
+            "date_label": "Event date",
+            "message_label": "Tell us about your plans",
+            "email_required": true,
+            "button_text": "Send enquiry",
+            "success_message": "Thank you! Our events team will send you venue options and packages within a day.",
+            "image": "",
+            "points": [
+              {
+                "icon": "bi-telephone",
+                "title": "Call our events team",
+                "text": "+91 477 226 9900"
+              },
+              {
+                "icon": "bi-envelope",
+                "title": "Email",
+                "text": "stay@kayalresort.example"
+              },
+              {
+                "icon": "bi-clock",
+                "title": "Reply within a day",
+                "text": "Usually much sooner"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Contact",
+            "subheading": "We are here to help you plan your stay.",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "contact",
+          "data": {
+            "eyebrow": "Get in touch",
+            "heading": "Questions before you book?",
+            "description": "Send us a message and our reservations team will reply within a few hours.",
+            "form_heading": "Send a message",
+            "show_form": true,
+            "show_details": true,
+            "map_url": ""
+          }
+        },
+        {
+          "type": "opening_hours",
+          "data": {
+            "eyebrow": "Reservations",
+            "heading": "Talk to our team",
+            "description": "Reservations: every day, 8 am – 9 pm",
+            "rows": [
+              {
+                "label": "Check-in",
+                "hours": "From 2 pm"
+              },
+              {
+                "label": "Check-out",
+                "hours": "By 11 am"
+              },
+              {
+                "label": "Reservations",
+                "hours": "every day, 8 am – 9 pm"
+              }
+            ],
+            "highlight_label": "Call reservations",
+            "highlight_value": "+91 477 226 9900",
+            "note": "Early check-in and late check-out are subject to availability."
+          }
+        },
+        {
+          "type": "faq",
+          "data": {
+            "eyebrow": "FAQ",
+            "heading": "Before you arrive",
+            "description": "",
+            "items": [
+              {
+                "question": "What time does a cruise start?",
+                "answer": "Check-in is at noon; the boat cruises until sunset, anchors for the night and returns by 9 am."
+              },
+              {
+                "question": "Are meals included?",
+                "answer": "Yes — lunch, tea, dinner and breakfast are cooked on board."
+              },
+              {
+                "question": "Is the houseboat air-conditioned?",
+                "answer": "Bedrooms are air-conditioned from 9 pm to 6 am, as per houseboat rules; the premium boat has an AC lounge."
+              },
+              {
+                "question": "Can we combine a cruise and a resort stay?",
+                "answer": "Yes — ask for our cruise + resort packages."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "privacy-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Privacy Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<p>We use the details you give us — name, contact details, travel dates and preferences — only to answer your enquiry and manage your stay. As required by law, we record identity documents of guests at check-in. We never sell your information.</p>"
+          }
+        }
+      ]
+    },
+    "booking-policy": {
+      "seo_title": "",
+      "sections": [
+        {
+          "type": "page_banner",
+          "data": {
+            "heading": "Booking & Cancellation Policy",
+            "subheading": "",
+            "background_image": "theme:images/banner.svg"
+          }
+        },
+        {
+          "type": "rich_text",
+          "data": {
+            "heading": "",
+            "width": "narrow",
+            "content": "<ul><li>A 30% deposit confirms your booking; the balance is paid at check-out.</li><li>Free cancellation up to 7 days before arrival.</li><li>Cancellations within 7 days, or no-shows, are charged one night.</li><li>For 15 October to 15 January, cancellations within 21 days are charged 50% of the stay.</li></ul><p>Rates are per room per night, include breakfast and exclude GST unless stated.</p>"
+          }
+        }
+      ]
+    }
+  }
+}

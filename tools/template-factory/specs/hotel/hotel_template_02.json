@@ -1,0 +1,65 @@
+{
+  "id": "hotel_template_02",
+  "name": "Sandbar Beach Resort",
+  "prefix": "sbr",
+  "niche": "beach",
+  "seed": 2,
+  "direction": "Breezy beach resort: floating pill navigation, full-bleed cover hero with a stay search, sea teal and coral on sand, Jost, price-on-photo room cards, image room-type tiles.",
+  "description": "A breezy, sunlit design for beach resorts, boutique beach hotels and island stays: floating navigation, a full-bleed hero with a stay search, room-type tiles, room cards with the price on the photo and beach experiences.",
+  "theme": {
+    "primary": "#0F7C86",
+    "secondary": "#F2795C",
+    "bg": "#FFFBF4",
+    "text": "#13282C",
+    "heading_font": "jost",
+    "body_font": "dm-sans",
+    "radius": "22px",
+    "button_style": "pill"
+  },
+  "variants": {
+    "header": "pill",
+    "hero": "cover",
+    "banner": "image",
+    "head": "pill",
+    "card": "shadow",
+    "listing-card": "photo",
+    "listing_categories": "tiles",
+    "about": "layered",
+    "services": "cards",
+    "stats": "inline",
+    "process": "cards",
+    "testimonials": "featured",
+    "cta": "band",
+    "team": "round",
+    "gallery": "masonry",
+    "faq": "center",
+    "logos": "strip",
+    "opening_hours": "band",
+    "footer": "centered"
+  },
+  "surface": [
+    "testimonials",
+    "services"
+  ],
+  "footer_style": "dark",
+  "tokens": {
+    "accent": "secondary",
+    "accent_hover": "var(--wb-primary)",
+    "hl": "var(--wb-primary)",
+    "icon": "tint",
+    "icon_radius": "50%",
+    "heading_weight": 600,
+    "hero_weight": 600,
+    "card": "#FFFFFF",
+    "hero_scale": 1.05,
+    "band": "var(--wb-primary)",
+    "on_band": "var(--wb-on-primary)"
+  },
+  "demo": {
+    "hero_bg": true,
+    "rooms_heading": "Cottages, suites & villas",
+    "header_button": "Book your stay"
+  },
+  "category": "hotel",
+  "version": "1.0.0"
+}
