@@ -19,6 +19,7 @@
         </div>
         <button class="btn btn-primary w-100" type="submit" data-busy-text="Signing in…">Sign in</button>
       </form>
+      <p class="text-center small mt-3 mb-0"><a href="<?= e(url('forgot-password')) ?>">Forgot your password?</a></p>
     </div>
   </div>
   <p class="text-center text-muted small mt-3">© <?= date('Y') ?> Channel Softech (P) Ltd.</p>

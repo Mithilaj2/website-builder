@@ -111,7 +111,7 @@ final class App
             ['GET', 'navigation', 'navigationPage', 'auth'],
             ['GET', 'enquiries', 'enquiriesPage', 'auth'],
             ['GET', 'profile', 'profilePage', 'auth'], ['POST', 'profile', 'saveProfile', 'auth'], ['POST', 'profile/password', 'changePassword', 'auth'],
-            ['GET', 'settings', 'settingsPage', 'owner'], ['POST', 'settings/mail', 'saveMail', 'owner'], ['POST', 'settings/mail-test', 'testMail', 'owner'],
+            ['GET', 'settings', 'settingsPage', 'owner'], ['POST', 'settings/mail', 'saveMail', 'owner'], ['POST', 'settings/mail-test', 'testMail', 'owner'], ['POST', 'settings/extras', 'saveExtras', 'owner'],
             // JSON API used by the shared editor (same shapes as the builder's endpoints)
             ['GET', 'api/pages', 'apiPages', 'auth'], ['POST', 'api/pages', 'apiPageCreate', 'auth'], ['POST', 'api/pages/reorder', 'apiPagesReorder', 'auth'],
             ['POST', 'api/pages/{pid}', 'apiPageUpdate', 'auth'], ['POST', 'api/pages/{pid}/home', 'apiPageHome', 'auth'],
@@ -305,8 +305,50 @@ final class App
 
     private function settingsPage(): void
     {
-        $mail = (array) ($this->settings()->all()['mail'] ?? []);
-        $this->render('settings', ['title' => 'Settings', 'active' => 'settings', 'mail' => $mail, 'siteEmail' => (string) ($this->settings()->all()['site']['email'] ?? ''), 'scripts' => ['js/admin-settings.js']]);
+        $all = $this->settings()->all();
+        $this->render('settings', ['title' => 'Settings', 'active' => 'settings', 'mail' => (array) ($all['mail'] ?? []), 'siteEmail' => (string) ($all['site']['email'] ?? ''),
+            'extras' => (array) ($all['extras'] ?? []), 'whatsapp' => (string) ($all['site']['whatsapp'] ?? ''), 'https' => \SiteRuntime\Site::requestIsHttps(),
+            'scripts' => ['js/admin-settings.js']]);
+    }
+
+    /** Search Console, Google Analytics, the WhatsApp chat button and Force HTTPS (owner only). */
+    private function saveExtras(): void
+    {
+        $in = $_POST;
+        $errors = [];
+        $ga = strtoupper(trim((string) ($in['ga_id'] ?? '')));
+        if ($ga !== '' && !preg_match('/^G-[A-Z0-9]{4,15}$/', $ga)) {
+            $errors['ga_id'] = 'Enter a Google Analytics 4 measurement ID, e.g. G-AB12CD34EF.';
+        }
+        // Accept the bare code or the whole <meta name="google-site-verification" content="…"> tag.
+        $gsc = trim((string) ($in['gsc_verification'] ?? ''));
+        if (preg_match('/content\s*=\s*["\']([^"\']+)["\']/i', $gsc, $m)) {
+            $gsc = trim($m[1]);
+        }
+        if ($gsc !== '' && !preg_match('/^[A-Za-z0-9_\-]{10,100}$/', $gsc)) {
+            $errors['gsc_verification'] = 'Paste the verification code from Google Search Console (the HTML tag method).';
+        }
+        $wa = ($in['whatsapp_button'] ?? '') === '1';
+        $number = preg_replace('/\D/', '', (string) ($this->settings()->all()['site']['whatsapp'] ?? ''));
+        if ($wa && strlen((string) $number) < 8) {
+            $errors['whatsapp_button'] = 'Add a WhatsApp number in Appearance → Website details first.';
+        }
+        $msg = trim(strip_tags((string) ($in['whatsapp_message'] ?? '')));
+        if (mb_strlen($msg) > 200) {
+            $errors['whatsapp_message'] = 'Keep the message under 200 characters.';
+        }
+        $force = ($in['force_https'] ?? '') === '1';
+        if ($force && !\SiteRuntime\Site::requestIsHttps()) {
+            $errors['force_https'] = 'Open this admin page with https:// first. If it does not open, SSL is not set up yet and this switch would lock visitors out.';
+        }
+        if ($errors) {
+            $this->fail('Please correct the highlighted fields.', $errors);
+        }
+        $this->settings()->save('extras', [
+            'ga_id' => $ga, 'gsc_verification' => $gsc, 'whatsapp_button' => $wa, 'whatsapp_message' => $msg,
+            'whatsapp_position' => ($in['whatsapp_position'] ?? 'right') === 'left' ? 'left' : 'right', 'force_https' => $force,
+        ]);
+        $this->ok('Saved.');
     }
 
     // ================================================================== profile & users

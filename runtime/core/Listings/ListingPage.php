@@ -101,13 +101,13 @@ final class ListingPage
         }
         $similar = $this->svc->search(['category' => $item['category_id'], 'exclude' => $item['id'], 'include_closed' => false, 'limit' => 3])['rows'];
         $this->render('detail', (string) $item['title'], ['item' => $item, 'similar' => $similar, 'config' => $this->svc->config()],
-            (string) ($item['short_description'] ?? ''), false, $this->svc->config()['path'] . '/' . $slug);
+            (string) ($item['short_description'] ?? ''), false, $this->svc->config()['path'] . '/' . $slug, (string) ($item['image'] ?? ''));
     }
 
-    private function render(string $view, string $title, array $vars, string $description, bool $noindex, ?string $slug = null): void
+    private function render(string $view, string $title, array $vars, string $description, bool $noindex, ?string $slug = null, string $image = ''): void
     {
         $page = ['id' => 0, 'title' => $title, 'slug' => $slug ?? $this->svc->config()['path'], 'page_type' => 'listings', 'is_home' => 0, 'status' => 'active',
-            'seo_title' => $title, 'seo_description' => mb_substr($description, 0, 300), 'seo_keywords' => '', 'robots' => $noindex ? 'noindex' : null];
+            'seo_title' => $title, 'seo_description' => mb_substr($description, 0, 300), 'seo_keywords' => '', 'robots' => $noindex ? 'noindex' : null, 'og_image' => $image];
         $v = $this->renderer->view($page);
         $custom = $this->ctx['theme_dir'] . '/listings/' . $view . '.php';
         $body = $v->capture(is_file($custom) ? $custom : __DIR__ . '/views/' . $view . '.php', $vars);

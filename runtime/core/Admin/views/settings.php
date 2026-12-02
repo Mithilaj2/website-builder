@@ -24,6 +24,29 @@
         <div class="d-flex flex-wrap gap-2 mt-3"><button class="btn btn-primary" type="submit">Save email settings</button><button class="btn btn-outline-primary" type="button" data-post="<?= e($admin->url('settings/mail-test')) ?>" data-busy-text="Sending…">Send test email to me</button></div>
       </form>
     </div></div>
+    <?php $x = $extras; ?>
+    <div class="card mt-3" id="extrasCard"><div class="card-header">Search, analytics &amp; WhatsApp</div><div class="card-body">
+      <form data-ajax action="<?= e($admin->url('settings/extras')) ?>" novalidate autocomplete="off">
+        <?= csrf_field() ?>
+        <div class="alert alert-danger form-alert d-none py-2 small"></div>
+        <p class="small text-muted">Your website already publishes a sitemap for search engines at <code>/sitemap.xml</code> (listed in <code>/robots.txt</code>), with share previews and business details on every page.</p>
+        <div class="row g-3 mb-3">
+          <div class="col-md-6"><label class="form-label" for="gaId">Google Analytics measurement ID</label><input class="form-control" id="gaId" name="ga_id" value="<?= e($x['ga_id'] ?? '') ?>" placeholder="G-AB12CD34EF" maxlength="20"><div class="form-text">From Google Analytics → Admin → Data streams. Leave empty for no tracking.</div></div>
+          <div class="col-md-6"><label class="form-label" for="gscCode">Google Search Console verification</label><input class="form-control" id="gscCode" name="gsc_verification" value="<?= e($x['gsc_verification'] ?? '') ?>" maxlength="300"><div class="form-text">Choose the “HTML tag” method and paste the tag or just its code.</div></div>
+        </div>
+        <hr>
+        <div class="form-check form-switch mb-2"><input class="form-check-input" type="checkbox" name="whatsapp_button" value="1" id="waOn" <?= !empty($x['whatsapp_button']) ? 'checked' : '' ?>><label class="form-check-label" for="waOn">Show a “Chat on WhatsApp” button on every page</label></div>
+        <div class="form-text mb-2"><?= $whatsapp !== '' ? 'Opens a chat with ' . e($whatsapp) . ' (the WhatsApp number in Website details).' : 'Add a WhatsApp number in Appearance → Website details first.' ?></div>
+        <div class="row g-3 mb-3">
+          <div class="col-md-8"><label class="form-label" for="waMsg">First message (optional)</label><input class="form-control" id="waMsg" name="whatsapp_message" value="<?= e($x['whatsapp_message'] ?? '') ?>" maxlength="200" placeholder="Hello! I have a question about…"></div>
+          <div class="col-md-4"><label class="form-label" for="waPos">Position</label><select class="form-select" id="waPos" name="whatsapp_position"><option value="right" <?= ($x['whatsapp_position'] ?? 'right') === 'right' ? 'selected' : '' ?>>Bottom right</option><option value="left" <?= ($x['whatsapp_position'] ?? '') === 'left' ? 'selected' : '' ?>>Bottom left</option></select></div>
+        </div>
+        <hr>
+        <div class="form-check form-switch mb-1"><input class="form-check-input" type="checkbox" name="force_https" value="1" id="httpsOn" <?= !empty($x['force_https']) ? 'checked' : '' ?>><label class="form-check-label" for="httpsOn">Force HTTPS: always open the website with https://</label></div>
+        <div class="form-text mb-3"><?= $https ? 'This page is open over https://, so SSL works and this is safe to switch on.' : 'This page is open over plain http://. Install SSL (cPanel → SSL/TLS Status) and open the admin with https:// before switching this on.' ?></div>
+        <button class="btn btn-primary" type="submit">Save</button>
+      </form>
+    </div></div>
   </div>
   <div class="col-xl-5">
     <div class="card"><div class="card-header d-flex align-items-center">Administrators<button class="btn btn-primary btn-sm ms-auto" id="btnAddUser"><i class="bi bi-plus-lg"></i> Add</button></div><div id="userTable"></div>

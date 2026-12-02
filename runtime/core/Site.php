@@ -46,6 +46,16 @@ final class Site
                 require_once $this->root . '/vendor/autoload.php';
             }
             $path = $this->path();
+            $extras = $this->extras();
+            // "Force HTTPS" (website admin → Settings): send every plain-http request to the https address.
+            if (!empty($extras['force_https']) && !$this->isHttps()) {
+                $this->toHttps();
+                return;
+            }
+            if ($path === 'robots.txt' || $path === 'sitemap.xml') {
+                $this->seoFile($path);
+                return;
+            }
             if ($path === 'admin' || str_starts_with($path, 'admin/')) {
                 (new Admin\App($this->root, $this->db(), $app, $this->baseUrl()))->handle(substr($path, 6), $this);
                 return;
@@ -277,13 +287,54 @@ final class Site
     /** Scheme and host of the current request, e.g. https://example.com (for addresses given to gateways). */
     private function origin(): string
     {
-        $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || ($_SERVER['SERVER_PORT'] ?? '') === '443'
+        return ($this->isHttps() ? 'https' : 'http') . '://' . $this->host();
+    }
+
+    public static function requestIsHttps(): bool
+    {
+        return (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || ($_SERVER['SERVER_PORT'] ?? '') === '443'
             || strtolower((string) ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')) === 'https';
+    }
+
+    private function isHttps(): bool
+    {
+        return self::requestIsHttps();
+    }
+
+    private function host(): string
+    {
         $host = (string) ($_SERVER['HTTP_HOST'] ?? 'localhost');
-        if (!preg_match('/^[a-z0-9.\-]+(:\d{1,5})?$/i', $host)) {
-            $host = 'localhost';
+        return preg_match('/^[a-z0-9.\-]+(:\d{1,5})?$/i', $host) ? $host : 'localhost';
+    }
+
+    private function toHttps(): void
+    {
+        $uri = (string) ($_SERVER['REQUEST_URI'] ?? '/');
+        header('Location: https://' . preg_replace('/:\d+$/', '', $this->host()) . (str_starts_with($uri, '/') ? $uri : '/'), true, 301);
+    }
+
+    /** Optional extras saved in the website admin: analytics, verification, WhatsApp button, Force HTTPS. */
+    private function extras(): array
+    {
+        try {
+            return (array) ((new DbSource($this->db()))->settings()['extras'] ?? []);
+        } catch (\Throwable) {
+            return [];
         }
-        return ($https ? 'https' : 'http') . '://' . $host;
+    }
+
+    /** /robots.txt and /sitemap.xml, built from the website's own pages, listings and products. */
+    private function seoFile(string $path): void
+    {
+        $clean = !empty($this->app['clean_urls']);
+        $base = $this->baseUrl();
+        if ($path === 'robots.txt') {
+            header('Content-Type: text/plain; charset=utf-8');
+            echo Sitemap::robots($this->origin() . $base . ($clean ? '' : '/index.php') . '/sitemap.xml', $base);
+            return;
+        }
+        header('Content-Type: application/xml; charset=utf-8');
+        echo (new Sitemap($this->db(), $this->manifest(), $this->origin(), $this->urls()))->xml();
     }
 
     /** Receipt to the payer and a notification to the owner, once per payment. Never throws. */
@@ -363,6 +414,7 @@ final class Site
             'shop' => $this->shopBase(),
             'listings' => $base . ($clean ? '' : '/index.php') . '/{path}',
             'cart_count' => $this->cart()->count(),
+            'origin' => $this->origin(),
         ];
     }
 

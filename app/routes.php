@@ -4,6 +4,7 @@ declare(strict_types=1);
 use App\Core\Router;
 use App\Modules\Activity\ActivityController;
 use App\Modules\Auth\AuthController;
+use App\Modules\Auth\PasswordResetController;
 use App\Modules\Categories\CategoryController;
 use App\Modules\Clients\ClientController;
 use App\Modules\Dashboard\DashboardController;
@@ -26,6 +27,10 @@ return static function (Router $r): void {
     $r->get('login', [AuthController::class, 'showLogin'], null, true);
     $r->post('login', [AuthController::class, 'login'], null, true);
     $r->post('logout', [AuthController::class, 'logout']);
+    $r->get('forgot-password', [PasswordResetController::class, 'showRequest'], null, true);
+    $r->post('forgot-password', [PasswordResetController::class, 'request'], null, true);
+    $r->get('reset-password', [PasswordResetController::class, 'showReset'], null, true);
+    $r->post('reset-password', [PasswordResetController::class, 'reset'], null, true);
 
     // Dashboard
     $r->get('', [DashboardController::class, 'index'], 'dashboard.view');

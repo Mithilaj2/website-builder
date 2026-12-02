@@ -22,6 +22,11 @@
 - [ ] Owner can sign in at `/admin`
 - [ ] Settings → Email: SMTP set up, “Send test email” received
 - [ ] Extra administrators added if needed (Settings → Administrators)
+- [ ] Settings → Search, analytics & WhatsApp: **Force HTTPS** on (once `https://` works), Google Analytics ID and Search Console code added if the owner uses them, WhatsApp button on if wanted
+
+## Search engines
+- [ ] `https://{{DOMAIN}}/sitemap.xml` lists the pages, and `https://{{DOMAIN}}/robots.txt` points to it
+- [ ] Website added to Google Search Console (verify with the HTML tag code above), then the sitemap address submitted there
 
 ## Payments
 {{PAYMENTS}}

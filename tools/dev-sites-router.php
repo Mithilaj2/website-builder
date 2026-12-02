@@ -14,7 +14,7 @@ if (preg_match('#^/(config|core|vendor|storage|database)(/|$)|^/theme/(layouts|p
     return true;
 }
 $file = __DIR__ . '/../generated_websites/' . $m[1] . $rest;
-if ($rest !== '/' && is_file($file) && !preg_match('/\.php\d?$/i', $file)) {
+if ($rest !== '/' && is_file($file) && !preg_match('/\.php\d?$/i', $file) && !preg_match('#^/(robots\.txt|sitemap\.xml)$#', $rest)) {
     return false;
 }
 $_SERVER['SCRIPT_NAME'] = '/' . $m[1] . '/index.php';

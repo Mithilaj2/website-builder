@@ -11,6 +11,43 @@
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
+## Forgot password; search, analytics and WhatsApp for client websites (runtime 1.8.0)
+
+### Delivered
+- **Builder: Forgot password.** The sign-in page links to **Forgot your password?**, which emails a link to choose a new password.
+  - The link works once, for one hour.
+  - Only a SHA-256 hash of the token is stored.
+  - The reply is the same whether or not the address has an account.
+  - At most 3 emails per address and 10 requests per IP per hour.
+  - A new link cancels earlier ones, and a reset clears earlier failed sign-ins.
+  - Requests and resets go into the activity log.
+
+  The builder sends with PHP `mail()` by default, which works on cPanel. An optional `mail` block in `config/config.php` switches it to SMTP (see `config/config.example.php`).
+
+  Database update `002_password_resets.sql` is applied automatically on the first request after upload.
+- **Client websites: search engines (runtime 1.8.0).**
+  - `/sitemap.xml` lists every published page, the listing index and each listing, and the shop with its categories and products, with last-modified dates.
+  - `/robots.txt` keeps search engines out of `/admin` and points to the sitemap. Both are built by the website itself and work with or without clean URLs.
+  - Every page has a canonical address, plus `og:url`, `og:site_name`, `og:description`, `og:image` and a Twitter card. Listing and product pages share their own photo.
+  - SVG images are never used for share previews, because WhatsApp, Facebook and LinkedIn do not show them; the logo or the first photo is used instead.
+  - The homepage carries schema.org business details (name, address, phone, email, logo and social profiles), so Google can show them.
+- **Client website admin: Settings → Search, analytics & WhatsApp** (owner only):
+  - **Google Analytics 4** measurement ID. It is never loaded in the builder preview.
+  - **Google Search Console** verification. The whole HTML tag can be pasted; the code is taken from it.
+  - **Chat on WhatsApp** floating button. It uses the WhatsApp number from Website details, takes an optional first message and sits bottom right or bottom left.
+  - **Force HTTPS** sends every plain-http visit to the same https address. It can only be switched on from an https page, so it cannot lock visitors out of a site without SSL.
+- **Faster pages:** the website's `.htaccess` now compresses HTML, CSS, JavaScript, SVG, XML and JSON (gzip), on top of the existing browser caching.
+- The client install guide and deployment checklist that ship with every export now cover SSL with Force HTTPS, Search Console and the sitemap.
+
+### Tests
+`tests/seo_extras_test.php` runs **39 to 40 checks** (depending on whether the website has listings or a shop) on the PHP dev server and on Apache (with real URL rewriting and gzip):
+- **Password reset:** link and form, same reply for unknown addresses, email received, token stored hashed, weak or mismatched passwords refused, single use, new password works and the old one doesn't, rate limit, activity log.
+- **Robots and sitemap:** robots.txt; sitemap.xml with every menu page, the listing index and its listings, and the shop and its products.
+- **Head tags:** canonical and share tags, business details, no SVG share images, canonical on inner pages, none on 404 pages.
+- **Website admin:** settings validation; analytics, verification and WhatsApp output; no analytics in the builder preview; the Force HTTPS redirect; switching everything off.
+
+Every test website in all ten categories was regenerated with runtime 1.8.0, and every suite was run again on both servers.
+
 ## Builder operations: register all templates, disk space
 
 ### Delivered
@@ -1349,6 +1386,9 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-02 (Runtime 1.8.0)
+Forgot password for the builder; sitemap, robots, canonical and share tags, business details, Google Analytics, Search Console, WhatsApp button, Force HTTPS and gzip for client websites; 39-check test.
 
 ### 2026-12-02 (Builder operations)
 Pre-deployment check of main; Register all templates in one click; Disk space card with safe clean-ups; 13-check test.
