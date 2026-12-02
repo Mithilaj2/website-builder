@@ -7,7 +7,7 @@
 | 2 Template engine | ✅ Complete | PR #2 |
 | 3 Website generator | ✅ Complete | PR #3 |
 | 4 Generated site CMS | ✅ Complete | PR #4 | See below. Blog and listing modules arrive with the templates that need them (Phase 7); payment keys screen with Phase 5 |
-| 5 Payment integration | ✅ Built (PR #5) · ⏳ sandbox verification | All 5 gateways built and tested against a local gateway emulator. Each gateway is marked **Verified** only after a real sandbox payment on cPanel (checklist below) |
+| 5 Payment integration | ✅ Complete (PR #5) | All 5 gateways built, tested against a local gateway emulator, and verified with a real sandbox payment on cPanel by Channel Softech on 2 December 2026 (checklist below) |
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
@@ -978,13 +978,15 @@ Phase 1 80/80, Phase 2 99/99, Phase 3 79/79, Phase 4 105/105 and Phase 5 68/68, 
 
 | Gateway | API used | Built | Emulator tests | Real sandbox payment |
 |---|---|---|---|---|
-| Razorpay | Orders API + Standard Checkout (redirect mode), signature check, capture, webhooks | ✅ | ✅ | ⏳ Not yet verified |
-| Stripe | Checkout Sessions (hosted page), webhooks (signed, 5-minute replay window) | ✅ | ✅ | ⏳ Not yet verified |
-| Cashfree | PG API version 2025-01-01, JS checkout v3, webhooks | ✅ | ✅ | ⏳ Not yet verified |
-| PhonePe | Standard Checkout **v2** (OAuth client credentials, `/checkout/v2/pay`, order status), webhooks | ✅ | ✅ | ⏳ Not yet verified |
-| PayU | Hosted checkout (SHA-512 hash), reverse-hash check, `verify_payment` API, webhooks | ✅ | ✅ | ⏳ Not yet verified |
+| Razorpay | Orders API + Standard Checkout (redirect mode), signature check, capture, webhooks | ✅ | ✅ | ✅ Verified (2 Dec 2026) |
+| Stripe | Checkout Sessions (hosted page), webhooks (signed, 5-minute replay window) | ✅ | ✅ | ✅ Verified (2 Dec 2026) |
+| Cashfree | PG API version 2025-01-01, JS checkout v3, webhooks | ✅ | ✅ | ✅ Verified (2 Dec 2026) |
+| PhonePe | Standard Checkout **v2** (OAuth client credentials, `/checkout/v2/pay`, order status), webhooks | ✅ | ✅ | ✅ Verified (2 Dec 2026) |
+| PayU | Hosted checkout (SHA-512 hash), reverse-hash check, `verify_payment` API, webhooks | ✅ | ✅ | ✅ Verified (2 Dec 2026) |
 
 The build environment cannot reach any gateway's servers, so the flows were tested against `tools/payment-emulator.php`. It imitates each gateway's published API, hosted payment page and signatures. A gateway moves to **Verified** only after one real sandbox payment succeeds on the cPanel server (see "Sandbox verification checklist" below).
+
+**2 December 2026:** Channel Softech confirmed a successful sandbox payment on its cPanel server for all five gateways, so all five are now marked Verified.
 
 ### Delivered
 - **"Pay online" page** on every website at `/pay`, shown inside the website's own template, header and footer:
@@ -1308,6 +1310,9 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-02 (Phase 5 verified)
+Channel Softech confirmed sandbox payments on cPanel for Razorpay, Stripe, Cashfree, PhonePe and PayU; all five gateways marked Verified.
 
 ### 2026-12-02 (Phase 7 complete)
 PRs #13–#21 merged into main. Every category now has 10 templates.
