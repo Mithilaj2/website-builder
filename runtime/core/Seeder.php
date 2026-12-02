@@ -27,10 +27,14 @@ final class Seeder
                 if (!in_array($st, $supported, true) || $types->get($st) === null) {
                     continue;
                 }
+                $data = array_replace($types->defaults($st), (array) ($s['data'] ?? []));
+                if ($st === 'events' && !empty($data['hide_past'])) {
+                    $data['items'] = self::upcoming((array) ($data['items'] ?? []));
+                }
                 $sections[] = [
                     'section_type' => $st,
                     'label' => $s['label'] ?? null,
-                    'data' => array_replace($types->defaults($st), (array) ($s['data'] ?? [])),
+                    'data' => $data,
                     'style' => (array) ($s['style'] ?? []),
                     'is_enabled' => 1,
                     'sort_order' => $j + 1,
@@ -57,6 +61,45 @@ final class Seeder
         $settings['seo'] = (array) ($settings['seo'] ?? []);
         $shop = (array) ($demo['shop'] ?? []);
         return ['settings' => $settings, 'pages' => $pages, 'shop' => $shop, 'listings' => (array) ($demo['listings'] ?? [])];
+    }
+
+    /**
+     * Demo events are dated when the template is made. If the earliest one has already passed, move every
+     * event forward by the same whole number of years, so a new site starts with its full list of upcoming
+     * events, in the same order and season.
+     */
+    public static function upcoming(array $items, ?string $today = null): array
+    {
+        $today ??= date('Y-m-d');
+        $dates = [];
+        foreach ($items as $e) {
+            $d = (string) ($e['date'] ?? '');
+            if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $d) === 1) {
+                $dates[] = $d;
+            }
+        }
+        if (!$dates || min($dates) >= $today) {
+            return $items;
+        }
+        $years = 0;
+        while (self::addYears(min($dates), $years) < $today) {
+            $years++;
+        }
+        foreach ($items as $i => $e) {
+            $d = (string) ($e['date'] ?? '');
+            if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $d) === 1) {
+                $items[$i]['date'] = self::addYears($d, $years);
+            }
+        }
+        return $items;
+    }
+
+    private static function addYears(string $date, int $years): string
+    {
+        [$y, $m, $d] = array_map('intval', explode('-', $date));
+        $y += $years;
+        $d = min($d, (int) date('t', mktime(0, 0, 0, $m, 1, $y)));
+        return sprintf('%04d-%02d-%02d', $y, $m, $d);
     }
 
     /** Insert a seed into an (empty) site database. */
