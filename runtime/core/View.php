@@ -197,7 +197,7 @@ final class View
         return $out;
     }
 
-    /** <script> tags for the JS of every library the template declares. */
+    /** <script> tags for the JS of every library the template declares (plus the WhatsApp chat button, when on). */
     public function libScripts(): string
     {
         $out = '';
@@ -206,7 +206,123 @@ final class View
                 $out .= '<script src="' . $this->lib($js) . '"></script>';
             }
         }
+        return $out . $this->whatsappButton();
+    }
+
+    /** Floating "Chat on WhatsApp" button (website admin → Settings), linking to wa.me with an optional message. */
+    public function whatsappButton(): string
+    {
+        $x = (array) ($this->source->settings()['extras'] ?? []);
+        $num = preg_replace('/\D/', '', (string) $this->site('whatsapp'));
+        if (empty($x['whatsapp_button']) || strlen((string) $num) < 8) {
+            return '';
+        }
+        $msg = trim((string) ($x['whatsapp_message'] ?? ''));
+        $href = 'https://wa.me/' . $num . ($msg !== '' ? '?text=' . rawurlencode($msg) : '');
+        $right = ($x['whatsapp_position'] ?? 'right') !== 'left';
+        return '<a class="wb-wa-float" href="' . $this->e($href) . '" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp"'
+            . ' style="position:fixed;' . ($right ? 'right' : 'left') . ':18px;bottom:18px;z-index:1050;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;'
+            . 'display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.22);text-decoration:none">'
+            . '<svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" fill="#fff"><path d="M16.04 3C8.86 3 3.05 8.8 3.05 15.97c0 2.3.6 4.53 1.74 6.5L3 29l6.73-1.76a12.9 12.9 0 0 0 6.3 1.6h.01c7.17 0 13-5.8 13-12.97C29.04 8.8 23.21 3 16.04 3Zm0 23.66h-.01c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-4 1.04 1.07-3.89-.26-.4a10.7 10.7 0 0 1-1.65-5.69c0-5.95 4.85-10.79 10.8-10.79 2.88 0 5.6 1.12 7.63 3.16a10.7 10.7 0 0 1 3.16 7.63c0 5.95-4.85 10.79-10.81 10.79Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.59 1.16 3.12 1.32 3.34.16.21 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></svg></a>';
+    }
+
+    /**
+     * Search and sharing tags: canonical address, share preview (og:url, og:image, twitter card),
+     * Google Search Console verification, Google Analytics, and business details for Google on the homepage.
+     */
+    private function seoExtras(string $title, string $desc): string
+    {
+        $x = (array) ($this->source->settings()['extras'] ?? []);
+        $origin = (string) ($this->urls['origin'] ?? '');
+        $out = '';
+        $is404 = ($this->page['page_type'] ?? '') === '404';
+        if ($origin !== '' && !$this->preview && !$is404) {
+            $uri = (string) (parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) ?: '/');
+            $q = isset($_GET['page']) && is_string($_GET['page']) ? '?page=' . rawurlencode($_GET['page']) : '';
+            $canonical = $origin . $uri . $q;
+            $out .= '<link rel="canonical" href="' . $this->e($canonical) . '"><meta property="og:url" content="' . $this->e($canonical) . '">';
+        }
+        $image = $this->shareImage();
+        if ($image !== '') {
+            $abs = preg_match('#^https?://#', $image) ? $image : $origin . $image;
+            if (preg_match('#^https?://#', $abs)) {
+                $out .= '<meta property="og:image" content="' . $this->e($abs) . '">';
+            }
+        }
+        $out .= '<meta name="twitter:card" content="' . ($image !== '' ? 'summary_large_image' : 'summary') . '">';
+        $gsc = (string) ($x['gsc_verification'] ?? '');
+        if ($gsc !== '' && preg_match('/^[A-Za-z0-9_\-]{10,100}$/', $gsc)) {
+            $out .= '<meta name="google-site-verification" content="' . $this->e($gsc) . '">';
+        }
+        $ga = (string) ($x['ga_id'] ?? '');
+        if ($ga !== '' && !$this->preview && preg_match('/^G-[A-Z0-9]{4,15}$/', $ga)) {
+            $out .= '<script async src="https://www.googletagmanager.com/gtag/js?id=' . $ga . '"></script>'
+                . "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','" . $ga . "');</script>";
+        }
+        if (!empty($this->page['is_home']) && $origin !== '') {
+            $out .= $this->businessData($origin);
+        }
         return $out;
+    }
+
+    /**
+     * The picture shown when the page is shared: the page's own image, else its first section image, else the logo.
+     * SVG is skipped: WhatsApp, Facebook and LinkedIn previews only show JPEG, PNG, WebP or GIF.
+     */
+    private function shareImage(): string
+    {
+        $refs = [(string) ($this->page['og_image'] ?? '')];
+        if (!empty($this->page['id'])) {
+            foreach ($this->source->sections((int) $this->page['id']) as $sec) {
+                $d = (array) ($sec['data'] ?? []);
+                foreach (['image', 'background_image'] as $k) {
+                    if (!empty($d[$k]) && is_string($d[$k])) {
+                        $refs[] = $d[$k];
+                    }
+                }
+            }
+        }
+        $refs[] = (string) ($this->theme['logo'] ?? '');
+        foreach ($refs as $ref) {
+            $url = $ref !== '' ? $this->img($ref) : '';
+            if ($url !== '' && !preg_match('/\.svg$/i', (string) parse_url($url, PHP_URL_PATH))) {
+                return $url;
+            }
+        }
+        return '';
+    }
+
+    /** schema.org details for the homepage, so search engines can show the business name, contact and address. */
+    private function businessData(string $origin): string
+    {
+        $address = trim((string) $this->site('address'));
+        $d = ['@context' => 'https://schema.org', '@type' => $address !== '' ? 'LocalBusiness' : 'Organization',
+            'name' => (string) $this->site('name', 'Website'), 'url' => $origin . rtrim((string) $this->urls['home'], '/') . '/'];
+        if (($desc = trim((string) ($this->source->settings()['seo']['description'] ?? ''))) !== '') {
+            $d['description'] = $desc;
+        }
+        $logo = $this->logo();
+        if ($logo !== '') {
+            $d['logo'] = preg_match('#^https?://#', $logo) ? $logo : $origin . $logo;
+            if ($d['@type'] === 'LocalBusiness') {
+                $d['image'] = $d['logo'];
+            }
+        }
+        foreach (['phone' => 'telephone', 'email' => 'email'] as $k => $prop) {
+            if (($v = trim((string) $this->site($k))) !== '') {
+                $d[$prop] = $v;
+            }
+        }
+        if ($address !== '') {
+            $d['address'] = ['@type' => 'PostalAddress', 'streetAddress' => preg_replace('/\s*\n\s*/', ', ', $address)];
+        }
+        $social = (array) ($this->site('social') ?: []);
+        unset($social['whatsapp']);
+        $same = array_values(array_filter(array_map('strval', $social), static fn ($u) => str_starts_with($u, 'https://')));
+        if ($same) {
+            $d['sameAs'] = $same;
+        }
+        return '<script type="application/ld+json">' . json_encode($d, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) . '</script>';
     }
 
     private function libraries(): array
@@ -485,9 +601,16 @@ final class View
             $out .= '<meta name="keywords" content="' . $this->e($keywords) . '">';
         }
         $out .= '<meta property="og:title" content="' . $this->e($title) . '"><meta property="og:type" content="website">';
+        $out .= '<meta property="og:site_name" content="' . $this->e($siteName) . '">';
+        if ($desc !== '') {
+            $out .= '<meta property="og:description" content="' . $this->e($desc) . '">';
+        }
         if ($this->preview) {
             $out .= '<meta name="robots" content="noindex, nofollow">';
+        } elseif (($this->page['robots'] ?? null) === 'noindex') {
+            $out .= '<meta name="robots" content="noindex">';
         }
+        $out .= $this->seoExtras($title, $desc);
         $fav = $this->img($this->theme['favicon'] ?? '');
         if ($fav !== '') {
             $out .= '<link rel="icon" href="' . $fav . '">';

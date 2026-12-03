@@ -139,6 +139,7 @@
       if (res.ok) {
         WB.toast(res.message || 'Saved.');
         $form.trigger('wb:saved', [res]);
+        if ($form.data('success')) { $($form.data('success')).removeClass('d-none').text(res.message); $form.addClass('d-none'); }
         const $modal = $form.closest('.modal');
         if ($modal.length) bootstrap.Modal.getOrCreateInstance($modal[0]).hide();
         if (res.redirect) { setTimeout(() => { window.location.href = res.redirect; }, 400); }

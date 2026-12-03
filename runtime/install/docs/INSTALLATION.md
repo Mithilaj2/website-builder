@@ -43,7 +43,8 @@ This package is a complete, independent website: its own files, its own database
 6. Delete `install.php`, `config/install.php` and the `database/*.sql` files.
 
 ## After installing
-- **SSL:** cPanel → *SSL/TLS Status* → *Run AutoSSL*, so the website opens on `https://`.
+- **SSL:** cPanel → *SSL/TLS Status* → *Run AutoSSL*, so the website opens on `https://`. Then, in the admin over `https://`, switch on *Settings → Search, analytics & WhatsApp → Force HTTPS*.
+- **Search engines:** the website publishes `/sitemap.xml` and `/robots.txt` by itself. Add it to Google Search Console (paste the HTML-tag code in *Settings → Search, analytics & WhatsApp*) and submit the sitemap there.
 - **Email:** admin → Settings → Email → SMTP. Use a mailbox on your domain (cPanel → *Email Accounts* → *Connect Devices* shows the server and port). Then press *Send test email to me*.
 - **Payments:** {{PAYMENTS}}
 - **Content:** {{ENQUIRIES}} Administrator logins from the testing copy are not included.

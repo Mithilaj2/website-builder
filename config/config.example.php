@@ -15,6 +15,10 @@ return [
         'charset' => 'utf8mb4',
     ],
     'session' => ['name' => 'CSWBSESSID', 'idle_timeout' => 1800],
+    // Optional: how the builder sends its own email (password reset links). Without this block it uses
+    // PHP mail(), which works on cPanel. To use SMTP instead:
+    // 'mail' => ['from' => 'builder@yourdomain.com', 'from_name' => 'Website Builder',
+    //            'smtp' => ['host' => 'mail.yourdomain.com', 'port' => 587, 'encryption' => 'tls', 'username' => 'builder@yourdomain.com', 'password' => '']],
     // Developers only: local imitation of the payment gateways (tools/payment-emulator.php) used by
     // generated websites in TEST mode. Never set this on a production builder.
     // 'payment_emulator' => 'http://127.0.0.1:8090',

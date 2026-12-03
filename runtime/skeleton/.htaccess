@@ -10,6 +10,8 @@ DirectoryIndex index.php
     RewriteRule ^(config|core|vendor|storage|database)(/|$) - [F,L]
     RewriteRule ^theme/(layouts|partials|sections)(/|$) - [F,L]
     RewriteRule ^theme/[^/]+\.(json|php)$ - [F,L]
+    # robots.txt and sitemap.xml are built by the website from its own pages.
+    RewriteRule ^(robots\.txt|sitemap\.xml)$ index.php [L]
     # Everything that is not a real file goes to the front controller (clean URLs).
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L,QSA]
@@ -33,4 +35,9 @@ DirectoryIndex index.php
     ExpiresByType image/png "access plus 30 days"
     ExpiresByType image/webp "access plus 30 days"
     ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# Compress text files on the way out (smaller, faster pages).
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/javascript application/json image/svg+xml font/ttf
 </IfModule>

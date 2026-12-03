@@ -100,7 +100,7 @@ final class ShopPage
         }
         $related = $this->shop->products(['category' => $p['category_id'], 'exclude' => $p['id'], 'limit' => 4])['rows'];
         $this->render('product', (string) $p['name'], ['product' => $p, 'related' => $related, 'added' => ($_GET['added'] ?? '') === '1'],
-            (string) ($p['short_description'] ?? ''));
+            (string) ($p['short_description'] ?? ''), false, 200, (string) ($p['image'] ?? ''));
     }
 
     // ------------------------------------------------------------------ cart
@@ -436,10 +436,10 @@ final class ShopPage
 
     // ------------------------------------------------------------------ rendering
 
-    private function render(string $view, string $title, array $vars, string $description = '', bool $noindex = false, int $status = 200): void
+    private function render(string $view, string $title, array $vars, string $description = '', bool $noindex = false, int $status = 200, string $image = ''): void
     {
         $page = ['id' => 0, 'title' => $title, 'slug' => 'shop', 'page_type' => 'shop', 'is_home' => 0, 'status' => 'active',
-            'seo_title' => $title, 'seo_description' => mb_substr($description, 0, 300), 'seo_keywords' => '', 'robots' => $noindex ? 'noindex' : null];
+            'seo_title' => $title, 'seo_description' => mb_substr($description, 0, 300), 'seo_keywords' => '', 'robots' => $noindex ? 'noindex' : null, 'og_image' => $image];
         $v = $this->renderer->view($page);
         $custom = $this->ctx['theme_dir'] . '/shop/' . $view . '.php';
         $file = is_file($custom) ? $custom : __DIR__ . '/views/' . $view . '.php';
