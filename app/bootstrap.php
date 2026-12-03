@@ -60,6 +60,17 @@ set_error_handler(static function (int $no, string $str, string $file, int $line
     if (!(error_reporting() & $no)) {
         return false;
     }
+    // Deprecation notices (e.g. after a PHP upgrade on the host) are logged once per
+    // place, never fatal: the code still works, it only needs updating later.
+    if ($no === E_DEPRECATED || $no === E_USER_DEPRECATED) {
+        static $seen = [];
+        $key = $file . ':' . $line;
+        if (!isset($seen[$key])) {
+            $seen[$key] = true;
+            Logger::info('PHP deprecation: ' . $str, ['file' => $file, 'line' => $line]);
+        }
+        return true;
+    }
     throw new ErrorException($str, 0, $no, $file, $line);
 });
 

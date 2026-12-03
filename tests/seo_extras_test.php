@@ -113,7 +113,7 @@ foreach ($b->req('GET', 'users/list', ['q' => $user])['json']['rows'] ?? [] as $
 
 echo "\n== Website: robots.txt and sitemap.xml ==\n";
 $set = $b->req('GET', 'settings', [], false)['body'];
-preg_match('/font-monospace" value="([A-Za-z0-9]+)"/', $set, $m);
+preg_match('/id="qaPassword" value="([A-Za-z0-9]+)"/', $set, $m);
 $qa = 'qa:' . ($m[1] ?? '');
 $acc = $b->req('GET', "websites/$wid/admin-account")['json'] ?? [];
 $adminUrl = rtrim((string) ($acc['url'] ?? ''), '/');

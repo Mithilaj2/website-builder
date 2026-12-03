@@ -93,7 +93,7 @@ final class ImageStore
             'image/webp' => imagewebp($img, $target, 85),
             'image/gif' => imagegif($img, $target),
         };
-        imagedestroy($img);
+        unset($img); // freed automatically (the destroy function is deprecated in PHP 8.5)
         if (!$ok) {
             throw new \RuntimeException('Could not save the processed image.');
         }

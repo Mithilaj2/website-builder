@@ -50,7 +50,7 @@ final class Client
         $body = (string) curl_exec($ch);
         $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
         $location = (string) curl_getinfo($ch, CURLINFO_REDIRECT_URL);
-        curl_close($ch);
+        unset($ch);
         if (preg_match('/name="csrf-token" content="([a-f0-9]{64})"/', $body, $m)) {
             $this->csrf = $m[1];
         }
@@ -81,7 +81,7 @@ function makeImage(string $path, int $w = 800, int $h = 500): void
     imagefill($im, 0, 0, imagecolorallocate($im, 46, 49, 146));
     imagefilledrectangle($im, 40, 40, $w - 40, $h - 40, imagecolorallocate($im, 0, 174, 239));
     str_ends_with($path, '.png') ? imagepng($im, $path) : imagejpeg($im, $path, 85);
-    imagedestroy($im);
+    unset($im);
 }
 
 /** Build a minimal valid template folder and zip it. $mutate can add/alter files. */
@@ -128,6 +128,6 @@ function makeImageFile(string $path, int $w = 400, int $h = 160): string
     $im = imagecreatetruecolor($w, $h);
     imagefill($im, 0, 0, imagecolorallocate($im, 120, 30, 60));
     str_ends_with($path, '.png') ? imagepng($im, $path) : imagejpeg($im, $path, 85);
-    imagedestroy($im);
+    unset($im);
     return $path;
 }

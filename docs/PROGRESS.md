@@ -11,6 +11,47 @@
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
+## PHP 8.5 and fixes from the first cPanel test (runtime 1.8.1)
+
+Channel Softech's first test on cPanel (PHP 8.5) found that website generation failed at **Run website checks** and every image upload returned a server error.
+
+### Cause
+PHP 8.5 marks `curl_close()` and `imagedestroy()` as deprecated: they have done nothing since PHP 8.0. The builder turned every PHP notice into an error, so the website checks (which use curl) and every image upload (which uses GD) stopped.
+
+### Fixed
+- **PHP 8.5:**
+  - Removed `curl_close()` and `imagedestroy()` from the builder, the website engine, the client installer and the payment gateways.
+  - CSV exports in the website admin (enquiries, payments, orders) now pass the `escape` argument that PHP 8.4+ asks for.
+  - A deprecation notice is now written to the builder log (once per place in the code) instead of stopping the request, so a future PHP upgrade on the host cannot break the builder this way.
+  - Every builder, engine, template and library file compiles on PHP 8.5 without notices.
+- **Website checks that crash no longer leave the website live.** Before, if a page failed a check, the previous version was put back, but if the checks themselves stopped with an error, the new code stayed published. Now any failure of the checks puts the previous version back; on a first generation the code is removed. **Retry** after such a failure rebuilds from the first step instead of re-checking the restored code.
+- **Upload errors are visible.** When the server refuses or fails an upload (an error, a file over the host's size limit, or a lost connection), the form shows the reason inside the form until the next attempt, as well as in a message. The media library says **Upload failed: …** instead of "Uploaded files appear first".
+- **Review checklist: demo text.** A warning appears when the template's demo business name (for example "Butter & Bloom") is still in the SEO description or keywords, a page's SEO title or description, the tagline or the footer.
+- **Accessibility:** every form label in the builder is linked to its field, so screen readers can name them (including forms built in the page).
+- **QA password:** hidden on **Settings** and on the website's **Review & generate** page, with **Show** and **Copy** buttons. On Review & generate it is not in the page at all until Show or Copy is clicked. Viewers never receive it (unchanged); Settings is Super Admin only.
+- **Template pictures:** the template cards in **New website** and **Templates** showed grey placeholders on cPanel. 91 of the 100 bundled templates already had a `preview.jpg`, but **Register all** ran before the PHP 8.5 fix, so importing each picture failed and the template was registered without it. Templates without a picture now get it automatically the first time a template list is shown. The 9 templates that had no picture (template 01 of every category except Business) now have one too.
+- **Pop-up forms scroll again:** in pop-ups whose fields sit in one form (New website, Add/Edit category, template upload, Add client), the middle part did not scroll, so on a laptop screen the template list and the Save button could not be reached. The body of these pop-ups now scrolls, with the title and buttons fixed.
+- **Dashboard on the smallest phones (320px):** the stat cards put the icon above the number, so two cards fit side by side without sideways scrolling.
+
+### For existing websites
+Websites whose generation failed on PHP 8.5 (marked **Generation failed**): upload this version, then open the website → **Review & generate** → **Retry** (or **Generate** again).
+
+### Not changed, by design
+- Payment gateway keys are entered by the client in their website admin → **Payments → Settings**; they are never stored in the builder or in exports.
+- Builder sign-ins are tied to the browser. A browser's device emulation (for example Chrome's device toolbar with a phone preset) changes the browser identity and signs you out. To check the mobile layout while signed in, choose **Responsive** in the device toolbar or make the window narrow.
+
+### Tests
+- PHP 8.5 was built on the test server. The builder, the generated websites and the test scripts all ran on PHP 8.5.
+- New `tests/php85_compat_test.php` (25 checks, including the template pictures):
+  - no deprecated calls anywhere;
+  - category and media uploads (JPG, PNG, GIF);
+  - the demo-text warning;
+  - website checks over HTTP with the QA login;
+  - a crash during the checks (simulated) restores the previous files, and **Retry** rebuilds and succeeds;
+  - upload error messages, linked labels, hidden QA password;
+  - no deprecation notices logged.
+- Every test website in all ten categories was regenerated on PHP 8.5, and every suite passed.
+
 ## Forgot password; search, analytics and WhatsApp for client websites (runtime 1.8.0)
 
 ### Delivered

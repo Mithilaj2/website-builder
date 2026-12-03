@@ -178,7 +178,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST' && $reqOk) {
             curl_exec($ch);
             $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
             $loc = (string) curl_getinfo($ch, CURLINFO_REDIRECT_URL);
-            curl_close($ch);
+            unset($ch); // freed automatically (the close function is deprecated in PHP 8.5)
             if ($code === 404) {
                 $clean = false;
                 $rewriteNote = 'Clean addresses are not available on this server (mod_rewrite or .htaccess is off), so pages use addresses like index.php?page=about. Ask your host to enable mod_rewrite, then set clean_urls to true in config/app.php.';

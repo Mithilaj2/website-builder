@@ -37,7 +37,7 @@ final class Checklist
         }
 
         // Pages
-        $pages = $db->fetchAll('SELECT p.id, p.title, p.slug, p.status, p.is_home, p.seo_description, (SELECT COUNT(*) FROM ' . $db->t('sections') . ' s WHERE s.page_id = p.id AND s.is_enabled = 1) AS visible FROM ' . $db->t('pages') . ' p ORDER BY p.sort_order');
+        $pages = $db->fetchAll('SELECT p.id, p.title, p.slug, p.status, p.is_home, p.seo_title, p.seo_description, (SELECT COUNT(*) FROM ' . $db->t('sections') . ' s WHERE s.page_id = p.id AND s.is_enabled = 1) AS visible FROM ' . $db->t('pages') . ' p ORDER BY p.sort_order');
         $active = array_filter($pages, static fn ($p) => $p['status'] === 'active');
         $home = array_filter($active, static fn ($p) => (int) $p['is_home'] === 1);
         $home ? $add('ok', 'Homepage is set', current($home)['title'], 3) : $add('error', 'No active homepage', 'Set an active page as the homepage.', 3);
@@ -50,6 +50,38 @@ final class Checklist
         $noSeo = array_filter($active, static fn ($p) => trim((string) $p['seo_description']) === '');
         if ($noSeo && trim((string) ($settings['seo']['description'] ?? '')) === '') {
             $add('warn', count($noSeo) . ' page(s) without a meta description', 'Add SEO descriptions to pages, or a default one in Site details.', 3);
+        }
+
+        // Template demo text left in SEO and site details (e.g. the demo business name in the meta description)
+        try {
+            $demoFile = $site->themeDir() . '/demo.json';
+            $demo = is_file($demoFile) ? (json_decode((string) file_get_contents($demoFile), true) ?: []) : [];
+        } catch (\Throwable) {
+            $demo = [];
+        }
+        $demoName = trim((string) ($demo['settings']['site']['name'] ?? ''));
+        $siteName = trim((string) ($siteInfo['name'] ?? ''));
+        if ($demoName !== '' && mb_strtolower($demoName) !== mb_strtolower($siteName)) {
+            $places = [];
+            $seo = (array) ($settings['seo'] ?? []);
+            foreach (['title' => 'default SEO title', 'description' => 'default meta description', 'keywords' => 'SEO keywords'] as $k => $label) {
+                if (mb_stripos((string) ($seo[$k] ?? ''), $demoName) !== false) {
+                    $places[] = $label;
+                }
+            }
+            foreach (['tagline' => 'tagline', 'footer_about' => 'footer text', 'footer_text' => 'copyright line'] as $k => $label) {
+                if (mb_stripos((string) ($siteInfo[$k] ?? ''), $demoName) !== false) {
+                    $places[] = $label;
+                }
+            }
+            foreach ($active as $p) {
+                if (mb_stripos((string) $p['seo_title'] . ' ' . (string) $p['seo_description'], $demoName) !== false) {
+                    $places[] = "SEO of “{$p['title']}”";
+                }
+            }
+            if ($places) {
+                $add('warn', 'Template demo text is still in use', "“{$demoName}” appears in: " . implode(', ', array_slice($places, 0, 6)) . (count($places) > 6 ? ' and ' . (count($places) - 6) . ' more' : '') . '. Replace it with the client\'s own text.', 3);
+            }
         }
 
         // Content references

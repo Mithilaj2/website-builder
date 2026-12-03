@@ -485,7 +485,8 @@ $(function () {
         const fd = new FormData(); fd.append('file', this.files[0]);
         $.ajax({ url: U('media/' + m.id + '/replace'), method: 'POST', data: fd, processData: false, contentType: false, dataType: 'json' })
           .done(r => { WB.toast(r.message); load(); $d.find('img').attr('src', r.url); })
-          .fail(x => x.responseJSON && WB.toast(x.responseJSON.message, 'danger'));
+          .fail(x => { if (x.status === 422 && x.responseJSON) WB.toast(x.responseJSON.message, 'danger'); })
+          .always(() => { this.value = ''; });
       });
       $d.find('[data-del]').on('click', async function () {
         if (!await WB.confirm({ title: 'Delete image', message: 'Delete this image permanently?', confirmText: 'Delete' })) return;
@@ -512,8 +513,13 @@ $(function () {
       const input = this;
       $.ajax({ url: U('media'), method: 'POST', data: fd, processData: false, contentType: false, dataType: 'json' })
         .done(r => { WB.toast(r.message, r.skipped && r.skipped.length ? 'warning' : 'success'); st.page = 1; load(); if (opts.mode === 'pick' && r.items.length === 1) opts.onPick(r.items[0]); })
-        .fail(x => x.responseJSON && WB.toast(x.responseJSON.message, 'danger'))
-        .always(() => { input.value = ''; $hint.text('Uploaded files appear first.'); });
+        .done(() => $hint.text('Uploaded files appear first.'))
+        .fail(x => {
+          const msg = (x.status === 422 && x.responseJSON) ? x.responseJSON.message : WB.failMessage(x, true);
+          $hint.empty().append($('<span class="text-danger fw-semibold"></span>').text('Upload failed: ' + msg));
+          if (x.status === 422 && x.responseJSON) WB.toast(msg, 'danger');
+        })
+        .always(() => { input.value = ''; });
     });
     this.load = load;
     load();
@@ -660,8 +666,22 @@ $(function () {
       const generated = ['generated', 'testing', 'ready', 'deployed'].indexOf(cfg.status) >= 0 || res.runs.some(r => r.status === 'success');
       $('#qaInfo').html(generated
         ? '<i class="bi bi-globe2 me-1"></i>Generated website: <a href="' + WB.esc(res.site_url) + '" target="_blank" rel="noopener">' + WB.esc(res.site_url) + '</a>' +
-          (res.qa_password ? '<span class="text-muted ms-2">(QA login: <code>' + WB.esc(res.qa_user) + '</code> / <code>' + WB.esc(res.qa_password) + '</code>)</span>' : '')
+          (res.qa_password ? '<span class="text-muted ms-2">QA login: <code>' + WB.esc(res.qa_user) + '</code> / <code data-qa-pw>••••••••</code>' +
+            ' <button type="button" class="btn btn-link btn-sm p-0 ms-1 align-baseline" data-qa-show aria-pressed="false">Show</button>' +
+            ' <button type="button" class="btn btn-link btn-sm p-0 ms-1 align-baseline" data-qa-copy>Copy</button></span>' : '')
         : '<span class="text-muted">The preview above is rendered by the builder. After generation, the standalone website address appears here.</span>');
+      // The password is kept out of the page text until someone asks to see or copy it.
+      $('#qaInfo').off('click.qa')
+        .on('click.qa', '[data-qa-show]', function () {
+          const shown = $(this).attr('aria-pressed') === 'true';
+          $('#qaInfo [data-qa-pw]').text(shown ? '••••••••' : res.qa_password);
+          $(this).attr('aria-pressed', shown ? 'false' : 'true').text(shown ? 'Show' : 'Hide');
+        })
+        .on('click.qa', '[data-qa-copy]', function () {
+          const ok = () => WB.toast('QA password copied.');
+          if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(res.qa_password).then(ok, () => WB.toast('Copy failed. Use Show and copy it by hand.', 'warning'));
+          else { const $t = $('<textarea class="visually-hidden">').val(res.qa_password).appendTo('body'); $t[0].select(); document.execCommand('copy'); $t.remove(); ok(); }
+        });
     });
   }
 

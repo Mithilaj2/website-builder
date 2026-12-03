@@ -4,7 +4,7 @@ These steps install the Channel Softech Website Builder itself (not a client web
 
 ## Requirements
 
-- PHP 8.1 or newer, with these extensions: `pdo_mysql`, `mbstring`, `fileinfo`, `gd`, `zip`, `openssl`, `sodium`
+- PHP 8.1 or newer (tested up to PHP 8.5), with these extensions: `pdo_mysql`, `mbstring`, `fileinfo`, `gd`, `zip`, `openssl`, `sodium`
   - In cPanel, open **Select PHP Version** (or **MultiPHP Manager**) to choose the version and enable extensions.
 - MySQL 5.7+ or MariaDB 10.3+
 - Apache with `mod_rewrite` (standard on cPanel)
@@ -48,7 +48,7 @@ These must be writable by PHP (755 for folders is usually enough on cPanel):
 
 1. Open the builder address and sign in. Use **Users & Roles** to add team members.
 2. Go to **Templates → Scan folders**. The 100 bundled templates (10 per category) are listed with their validation result.
-3. Leave **Activate them as well** ticked and click **Register all 100**. Each template is registered and activated in turn, with a progress bar; it takes under a minute. (You can still register one template at a time with its own **Register** button, and activate it later from its page.)
+3. Leave **Activate them as well** ticked and click **Register all 100**. Each template's picture (`preview.jpg` in its folder) is added as it is registered. Each template is registered and activated in turn, with a progress bar; it takes under a minute. (You can still register one template at a time with its own **Register** button, and activate it later from its page.)
 
 ## 6. QA access to generated websites
 
@@ -97,6 +97,8 @@ The website owner sets payments up in the website admin → **Payments → Setti
 | A payment shows "Pending" | The bank or UPI app has not confirmed yet. The receipt page re-checks by itself; in the admin use **Payments → View → Re-check with gateway**. Setting up the gateway's webhook confirms such payments automatically |
 | Forgot the builder password | Use **Forgot your password?** on the sign-in page: a reset link is emailed, valid once for one hour. If the server cannot send email, another Super Admin can set a new password in **Users & Roles**. To send through SMTP instead of PHP `mail()`, add the `mail` block shown in `config/config.example.php` |
 | Disk space running low | **Settings → Disk space** shows what the builder's backups, export packages and temporary files use, and removes leftovers: code backups of deleted websites, snapshots older than 90 days, export packages older than 30 days and old temporary files. The generator already keeps only the last 3 code backups of each website |
+| Website generation failed at "Run website checks" with "Function curl_close() is deprecated", or image uploads give a server error | The builder is older than this fix for PHP 8.5. Upload the current version, then use **Retry** on the website's failed generation |
+| Signed out when switching a browser to phone view | Builder sign-ins are tied to the browser, and a phone preset in the browser's device toolbar changes it. Use **Responsive** in the device toolbar, or make the window narrow |
 | Errors after setup | Check `storage/logs/app-YYYY-MM-DD.log`. For temporary debugging only, set `'debug' => true` in `config/config.php` |
 
 ## Local development

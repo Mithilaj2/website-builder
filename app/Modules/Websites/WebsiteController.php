@@ -64,6 +64,7 @@ final class WebsiteController extends SiteController
     /** Active templates of a category (for the "new website" form). */
     public function templatesFor(Request $request): void
     {
+        (new \App\Modules\Templates\TemplateService())->fillMissingPreviews($request->int('category'));
         $rows = Database::fetchAll(
             "SELECT id, code, name, description, preview_image FROM wb_templates WHERE category_id = ? AND status = 'active' ORDER BY name",
             [$request->int('category')]
