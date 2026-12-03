@@ -161,6 +161,9 @@ $ws = $a->req('GET', 'assets/js/pages/website-workspace.js', [], false)['body'];
 check('Media library says "Upload failed" instead of "Uploaded files appear first"', str_contains($ws, "'Upload failed: '") && str_contains($ws, ".done(() => \$hint.text('Uploaded files appear first.'))"));
 check('Every form label is linked to its field', str_contains($app, 'WB.linkLabels') && str_contains($app, 'htmlFor'));
 $set = $a->req('GET', 'settings', [], false)['body'];
+check('Review & generate hides the QA password until Show or Copy is clicked', str_contains($ws, 'data-qa-show') && str_contains($ws, 'data-qa-copy') && !str_contains($ws, "WB.esc(res.qa_password)"));
+$css = $a->req('GET', 'assets/css/app.css', [], false)['body'];
+check('Dashboard cards fit the smallest phones (320px)', str_contains($css, '@media (max-width: 399.98px)') && str_contains($css, '.stat-card > div:last-child { min-width: 0; }'));
 check('QA password is hidden, with Show and Copy buttons', (bool) preg_match('/<input[^>]+type="password"[^>]+id="qaPassword"/', $set) && str_contains($set, 'id="qaPwToggle"') && str_contains($set, 'id="qaPwCopy"'));
 
 echo "\n== Builder log ==\n";

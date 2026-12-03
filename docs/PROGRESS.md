@@ -28,7 +28,8 @@ PHP 8.5 marks `curl_close()` and `imagedestroy()` as deprecated: they have done 
 - **Upload errors are visible.** When the server refuses or fails an upload (an error, a file over the host's size limit, or a lost connection), the form shows the reason inside the form until the next attempt, as well as in a message. The media library says **Upload failed: …** instead of "Uploaded files appear first".
 - **Review checklist: demo text.** A warning appears when the template's demo business name (for example "Butter & Bloom") is still in the SEO description or keywords, a page's SEO title or description, the tagline or the footer.
 - **Accessibility:** every form label in the builder is linked to its field, so screen readers can name them (including forms built in the page).
-- **Settings:** the QA password is hidden, with **Show** and **Copy** buttons.
+- **QA password:** hidden on **Settings** and on the website's **Review & generate** page, with **Show** and **Copy** buttons. On Review & generate it is not in the page at all until Show or Copy is clicked. Viewers never receive it (unchanged); Settings is Super Admin only.
+- **Dashboard on the smallest phones (320px):** the stat cards put the icon above the number, so two cards fit side by side without sideways scrolling.
 
 ### For existing websites
 Websites whose generation failed on PHP 8.5 (marked **Generation failed**): upload this version, then open the website → **Review & generate** → **Retry** (or **Generate** again).
@@ -39,7 +40,7 @@ Websites whose generation failed on PHP 8.5 (marked **Generation failed**): uplo
 
 ### Tests
 - PHP 8.5 was built on the test server. The builder, the generated websites and the test scripts all ran on PHP 8.5.
-- New `tests/php85_compat_test.php` (21 checks):
+- New `tests/php85_compat_test.php` (23 checks):
   - no deprecated calls anywhere;
   - category and media uploads (JPG, PNG, GIF);
   - the demo-text warning;
