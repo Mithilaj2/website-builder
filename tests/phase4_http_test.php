@@ -56,7 +56,7 @@ function mails(string $dir, string $rcpt, float $since, int $wait = 8): array
 $b = new Client($base);
 check('Builder login', ($b->login($email, $password)['json']['ok'] ?? false) === true);
 $set = $b->req('GET', 'settings', [], false)['body'];
-preg_match('/font-monospace" value="([A-Za-z0-9]+)"/', $set, $m);
+preg_match('/id="qaPassword" value="([A-Za-z0-9]+)"/', $set, $m);
 $qa = 'qa:' . ($m[1] ?? '');
 
 echo "\n== Builder: website admin login ==\n";

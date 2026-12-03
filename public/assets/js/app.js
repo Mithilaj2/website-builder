@@ -40,6 +40,32 @@
     return '<span class="badge text-bg-' + (badgeMap[status] || 'secondary') + '">' + WB.esc(text) + '</span>';
   };
 
+  /* ---------- Accessible labels: link each <label class="form-label"> to the field after it ---------- */
+  let labelSeq = 0;
+  WB.linkLabels = function (root) {
+    $(root || document).find('label.form-label:not([for])').each(function () {
+      if ($(this).find('input, select, textarea').length) return;
+      let $f = $();
+      $(this).nextAll().each(function () {
+        const $c = $(this).is('input:not([type=hidden]), select, textarea') ? $(this) : $(this).find('input:not([type=hidden]), select, textarea').first();
+        if ($c.length) { $f = $c; return false; }
+        return true;
+      });
+      if (!$f.length) return;
+      if (!$f.attr('id')) $f.attr('id', 'wbf-' + (++labelSeq));
+      this.htmlFor = $f.attr('id');
+    });
+  };
+  $(function () {
+    WB.linkLabels(document);
+    let pending = false;
+    new MutationObserver(function () {
+      if (pending) return;
+      pending = true;
+      requestAnimationFrame(function () { pending = false; WB.linkLabels(document); });
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+
   /* ---------- AJAX defaults ---------- */
   $.ajaxSetup({ headers: { 'X-CSRF-Token': WB.csrf, 'X-Requested-With': 'XMLHttpRequest' } });
   $(document).ajaxError(function (e, xhr) {
@@ -49,6 +75,8 @@
       setTimeout(() => { window.location.href = r || WB.url('login'); }, 1200);
     } else if (xhr.status === 403) {
       WB.toast((xhr.responseJSON && xhr.responseJSON.message) || 'You do not have permission to do this.', 'danger');
+    } else if (xhr.status === 413) {
+      WB.toast(WB.failMessage(xhr), 'danger');
     } else if (xhr.status >= 500 || xhr.status === 0) {
       WB.toast((xhr.responseJSON && xhr.responseJSON.message) || 'Server error. Please try again.', 'danger');
     }
@@ -105,6 +133,24 @@
     $form.find('.is-invalid').removeClass('is-invalid');
     $form.find('.invalid-feedback.wb-err').remove();
     $form.find('.form-alert').addClass('d-none').text('');
+    $form.find('.wb-fail').remove();
+  };
+
+  /* Plain-language reason for a request that failed at the server or network level. */
+  WB.failMessage = function (xhr, hasFiles) {
+    const r = xhr && xhr.responseJSON;
+    if (xhr && xhr.status === 413) return 'The file is larger than this server accepts. Use a smaller file, or raise upload_max_filesize and post_max_size in cPanel → MultiPHP INI Editor.';
+    if (!xhr || xhr.status === 0) return 'The server could not be reached. Check your connection and try again.';
+    const base = (r && r.message) || ('The server returned an error (' + xhr.status + ').');
+    return base + ' Nothing was saved.' + (hasFiles ? ' If this happens with every image, the server log (storage/logs) shows the cause.' : '');
+  };
+  /* Show a failure inside the form (stays until the next attempt), not only as a toast. */
+  WB.showFail = function ($form, message) {
+    $form.find('.wb-fail').remove();
+    const $a = $('<div class="alert alert-danger small wb-fail" role="alert"><i class="bi bi-exclamation-octagon-fill me-2"></i></div>');
+    $a.append(document.createTextNode(message));
+    const $body = $form.find('.modal-body').first();
+    ($body.length ? $body : $form).prepend($a);
   };
   WB.showErrors = function ($form, errors, message) {
     let first = null;
@@ -154,6 +200,9 @@
       if ((xhr.status === 422 || xhr.status === 429) && r) {
         WB.showErrors($form, r.errors, r.message);
         WB.toast(r.message || 'Please correct the errors.', 'danger');
+      } else if (xhr.status !== 401 && xhr.status !== 403) {
+        const hasFiles = $form.find('input[type=file]').toArray().some(i => i.files && i.files.length);
+        WB.showFail($form, WB.failMessage(xhr, hasFiles));
       }
     }).always(function () { WB.busy($btn, false); });
   });

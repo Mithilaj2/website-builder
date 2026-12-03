@@ -17,7 +17,13 @@
         <hr>
         <div class="row g-3 align-items-end">
           <div class="col-sm-4"><label class="form-label">QA username</label><input class="form-control" value="<?= e($qaUser) ?>" readonly></div>
-          <div class="col-sm-5"><label class="form-label">QA password</label><input class="form-control font-monospace" value="<?= e($qaPassword) ?>" readonly></div>
+          <div class="col-sm-5"><label class="form-label" for="qaPassword">QA password</label>
+            <div class="input-group">
+              <input class="form-control font-monospace" type="password" id="qaPassword" value="<?= e($qaPassword) ?>" readonly autocomplete="off">
+              <button class="btn btn-outline-secondary" type="button" id="qaPwToggle" aria-controls="qaPassword" aria-pressed="false" title="Show password"><i class="bi bi-eye"></i><span class="visually-hidden">Show password</span></button>
+              <button class="btn btn-outline-secondary" type="button" id="qaPwCopy" title="Copy password"><i class="bi bi-clipboard"></i><span class="visually-hidden">Copy password</span></button>
+            </div>
+          </div>
           <div class="col-sm-3"><button class="btn btn-outline-danger w-100" data-post="<?= e(url('settings/qa-password')) ?>" data-confirm="Generate a new QA password? The old one stops working immediately.">New password</button></div>
         </div>
       </div>

@@ -43,7 +43,7 @@ function qa(string $url, string $user, string $pw): array
     $body = (string) curl_exec($ch);
     $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
     $loc = (string) curl_getinfo($ch, CURLINFO_REDIRECT_URL);
-    curl_close($ch);
+    unset($ch);
     return ['code' => $code, 'body' => $body, 'location' => $loc];
 }
 
@@ -53,7 +53,7 @@ function qaPost(string $url, array $data, string $user, string $pw): array
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_USERPWD => "$user:$pw", CURLOPT_POST => true, CURLOPT_POSTFIELDS => http_build_query($data)]);
     curl_exec($ch);
     $r = ['code' => (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE), 'location' => (string) curl_getinfo($ch, CURLINFO_REDIRECT_URL)];
-    curl_close($ch);
+    unset($ch);
     return $r;
 }
 
@@ -63,7 +63,7 @@ check('Login', ($a->login($email, $password)['json']['ok'] ?? false) === true);
 echo "\n== Settings: QA access ==\n";
 $r = $a->req('GET', 'settings', [], false);
 check('Settings page (Super Admin)', $r['code'] === 200 && preg_match('/name="qa_sites_url"/', $r['body']) === 1);
-preg_match('/font-monospace" value="([A-Za-z0-9]+)"/', $r['body'], $m);
+preg_match('/id="qaPassword" value="([A-Za-z0-9]+)"/', $r['body'], $m);
 $qaPw = $m[1] ?? '';
 check('QA password generated', strlen($qaPw) === 18);
 if ($qaUrl !== '') {

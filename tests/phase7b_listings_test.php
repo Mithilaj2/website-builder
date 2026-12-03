@@ -67,7 +67,7 @@ foreach ([$re, $tr] as $p) {
 
 $b = new Client($base);
 check('Builder login', ($b->login($email, $password)['json']['ok'] ?? false) === true);
-preg_match('/font-monospace" value="([A-Za-z0-9]+)"/', $b->req('GET', 'settings', [], false)['body'], $m);
+preg_match('/id="qaPassword" value="([A-Za-z0-9]+)"/', $b->req('GET', 'settings', [], false)['body'], $m);
 $qa = 'qa:' . ($m[1] ?? '');
 
 /** Owner account + clients for one website. */

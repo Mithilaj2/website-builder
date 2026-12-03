@@ -485,7 +485,8 @@ $(function () {
         const fd = new FormData(); fd.append('file', this.files[0]);
         $.ajax({ url: U('media/' + m.id + '/replace'), method: 'POST', data: fd, processData: false, contentType: false, dataType: 'json' })
           .done(r => { WB.toast(r.message); load(); $d.find('img').attr('src', r.url); })
-          .fail(x => x.responseJSON && WB.toast(x.responseJSON.message, 'danger'));
+          .fail(x => { if (x.status === 422 && x.responseJSON) WB.toast(x.responseJSON.message, 'danger'); })
+          .always(() => { this.value = ''; });
       });
       $d.find('[data-del]').on('click', async function () {
         if (!await WB.confirm({ title: 'Delete image', message: 'Delete this image permanently?', confirmText: 'Delete' })) return;
@@ -512,8 +513,13 @@ $(function () {
       const input = this;
       $.ajax({ url: U('media'), method: 'POST', data: fd, processData: false, contentType: false, dataType: 'json' })
         .done(r => { WB.toast(r.message, r.skipped && r.skipped.length ? 'warning' : 'success'); st.page = 1; load(); if (opts.mode === 'pick' && r.items.length === 1) opts.onPick(r.items[0]); })
-        .fail(x => x.responseJSON && WB.toast(x.responseJSON.message, 'danger'))
-        .always(() => { input.value = ''; $hint.text('Uploaded files appear first.'); });
+        .done(() => $hint.text('Uploaded files appear first.'))
+        .fail(x => {
+          const msg = (x.status === 422 && x.responseJSON) ? x.responseJSON.message : WB.failMessage(x, true);
+          $hint.empty().append($('<span class="text-danger fw-semibold"></span>').text('Upload failed: ' + msg));
+          if (x.status === 422 && x.responseJSON) WB.toast(msg, 'danger');
+        })
+        .always(() => { input.value = ''; });
     });
     this.load = load;
     load();

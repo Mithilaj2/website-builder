@@ -122,10 +122,11 @@ final class Generator
             throw new RuntimeException('Another generation is running for this website.');
         }
         $failed = Database::fetch("SELECT * FROM wb_generation_steps WHERE run_id = ? AND status = 'failed' ORDER BY id LIMIT 1", [$this->run['id']]);
-        // The staging folder is removed on failure, so restart from "prepare" when the failure was before the swap.
+        // The staging folder is removed on failure, and a failed swap or failed website checks put the
+        // previous version back, so restart from the beginning unless only the final step failed.
         $order = array_keys(self::STEPS);
         $from = $failed ? array_search($failed['step_key'], $order, true) : 0;
-        if ($from !== false && $from <= array_search('validate_files', $order, true)) {
+        if ($from !== false && $from <= array_search('smoke_test', $order, true)) {
             $from = 0;
         }
         foreach (array_slice($order, (int) $from) as $key) {
@@ -407,7 +408,27 @@ final class Generator
     }
 
     /** Request every active page over HTTP (as a visitor would) and check the responses. */
+    /** True once failSmoke() has rolled the website back, so the rollback is not repeated. */
+    private bool $rolledBack = false;
+
+    /**
+     * Website checks. Any failure, including an unexpected error in the checks themselves,
+     * puts the previous version back (or removes a first generation), so a website that
+     * was not checked is never left live.
+     */
     private function stepSmokeTest(): string
+    {
+        try {
+            return $this->smokeChecks();
+        } catch (Throwable $e) {
+            if ($this->rolledBack) {
+                throw $e;
+            }
+            $this->failSmoke('The website checks could not run: ' . $e->getMessage());
+        }
+    }
+
+    private function smokeChecks(): string
     {
         $url = QaAccess::siteUrl($this->site->website());
         $this->waitForOpcache();
@@ -515,6 +536,7 @@ final class Generator
 
     private function failSmoke(string $message): never
     {
+        $this->rolledBack = true;
         $backup = $this->getMeta('backup');
         $live = $this->site->folder();
         if ($backup) {
@@ -588,7 +610,7 @@ final class Generator
         $body = (string) curl_exec($ch);
         $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
         $err = curl_error($ch);
-        curl_close($ch);
+        unset($ch); // freed automatically (the close function is deprecated in PHP 8.5)
         return ['code' => $code, 'body' => $body, 'error' => $err];
     }
 

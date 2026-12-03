@@ -40,3 +40,20 @@ $(function () {
   $('#btnStorageRefresh').on('click', load);
   load();
 });
+
+/* QA password: hidden by default, with show and copy buttons */
+$(function () {
+  $('#qaPwToggle').on('click', function () {
+    const $i = $('#qaPassword'), show = $i.attr('type') === 'password';
+    $i.attr('type', show ? 'text' : 'password');
+    $(this).attr('aria-pressed', show ? 'true' : 'false').attr('title', show ? 'Hide password' : 'Show password')
+      .find('i').toggleClass('bi-eye', !show).toggleClass('bi-eye-slash', show);
+    $(this).find('.visually-hidden').text(show ? 'Hide password' : 'Show password');
+  });
+  $('#qaPwCopy').on('click', function () {
+    const v = $('#qaPassword').val();
+    const ok = () => WB.toast('QA password copied.');
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(v).then(ok, () => WB.toast('Copy failed. Use Show and copy it by hand.', 'warning'));
+    else { const $t = $('<textarea class="visually-hidden">').val(v).appendTo('body'); $t[0].select(); document.execCommand('copy'); $t.remove(); ok(); }
+  });
+});

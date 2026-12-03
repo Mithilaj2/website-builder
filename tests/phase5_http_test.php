@@ -59,7 +59,7 @@ function optionsOf(string $html): array
 
 $b = new Client($base);
 check('Builder login', ($b->login($email, $password)['json']['ok'] ?? false) === true);
-preg_match('/font-monospace" value="([A-Za-z0-9]+)"/', $b->req('GET', 'settings', [], false)['body'], $m);
+preg_match('/id="qaPassword" value="([A-Za-z0-9]+)"/', $b->req('GET', 'settings', [], false)['body'], $m);
 $qa = 'qa:' . ($m[1] ?? '');
 $owner = "payowner$sfx@example.com";
 $r = $b->req('POST', "websites/$wid/admin-account", ['email' => $owner, 'name' => 'Pay Owner']);
@@ -251,7 +251,7 @@ $wh = function (string $gw, string $body, array $headers) use ($siteUrl): int {
     curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => $body, CURLOPT_HTTPHEADER => $h, CURLOPT_RETURNTRANSFER => true]);
     curl_exec($ch);
     $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-    curl_close($ch);
+    unset($ch);
     return $code;
 };
 check('Webhook with a wrong signature rejected (401)', $wh('razorpay', $body, ['Content-Type' => 'application/json', 'X-Razorpay-Signature' => hash_hmac('sha256', $body, 'nope')]) === 401);

@@ -135,7 +135,7 @@ foreach (array_keys($expect) as $n) {
 }
 check('Template validator: no errors or warnings for any of the nine', !$report, json_encode($report));
 
-preg_match('/font-monospace" value="([A-Za-z0-9]+)"/', $b->req('GET', 'settings', [], false)['body'], $mm);
+preg_match('/id="qaPassword" value="([A-Za-z0-9]+)"/', $b->req('GET', 'settings', [], false)['body'], $mm);
 $qa = 'qa:' . ($mm[1] ?? '');
 
 echo "\n== Generated sites ==\n";

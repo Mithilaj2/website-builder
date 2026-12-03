@@ -737,14 +737,14 @@ final class App
         header('Content-Disposition: attachment; filename="enquiries-' . date('Y-m-d') . '.csv"');
         $out = fopen('php://output', 'w');
         fwrite($out, "\xEF\xBB\xBF");
-        fputcsv($out, ['ID', 'Date', 'Form', 'Name', 'Email', 'Phone', 'Subject', 'Message', 'Details', 'Status', 'Page']);
+        fputcsv($out, ['ID', 'Date', 'Form', 'Name', 'Email', 'Phone', 'Subject', 'Message', 'Details', 'Status', 'Page'], ',', '"', '');
         foreach ($rows as $r) {
             $details = [];
             foreach (json_decode((string) $r['extra_json'], true) ?: [] as $k => $v) {
                 $details[] = "$k: $v";
             }
             $r['extra_json'] = implode('; ', $details);
-            fputcsv($out, array_map(static fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v, array_values($r)));
+            fputcsv($out, array_map(static fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v, array_values($r)), ',', '"', '');
         }
         fclose($out);
         exit;
@@ -843,11 +843,11 @@ final class App
         header('Content-Disposition: attachment; filename="payments-' . date('Y-m-d') . '.csv"');
         $out = fopen('php://output', 'w');
         fwrite($out, "\xEF\xBB\xBF");
-        fputcsv($out, ['Reference', 'Created', 'Paid at', 'Status', 'Mode', 'Gateway', 'For', 'Amount (INR)', 'Name', 'Email', 'Phone', 'Note', 'Gateway order', 'Gateway payment ID', 'Method', 'Message']);
+        fputcsv($out, ['Reference', 'Created', 'Paid at', 'Status', 'Mode', 'Gateway', 'For', 'Amount (INR)', 'Name', 'Email', 'Phone', 'Note', 'Gateway order', 'Gateway payment ID', 'Method', 'Message'], ',', '"', '');
         foreach ($rows as $r) {
             $r['amount'] = PaymentService::inr((int) $r['amount']);
             $r['amount'] = str_replace(',', '', $r['amount']);
-            fputcsv($out, array_map(static fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v, array_values($r)));
+            fputcsv($out, array_map(static fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v, array_values($r)), ',', '"', '');
         }
         fclose($out);
         exit;

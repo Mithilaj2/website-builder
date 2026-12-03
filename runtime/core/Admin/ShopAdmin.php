@@ -138,12 +138,12 @@ final class ShopAdmin
         $out = fopen('php://output', 'w');
         fwrite($out, "\xEF\xBB\xBF");
         fputcsv($out, ['Order', 'Date', 'Status', 'Payment', 'Payment status', 'Invoice', 'Name', 'Email', 'Phone', 'Address', 'City', 'State', 'PIN', 'GSTIN',
-            'Items (INR)', 'Discount (INR)', 'Coupon', 'Shipping (INR)', 'COD fee (INR)', 'GST (INR)', 'Total (INR)', 'Courier', 'Tracking']);
+            'Items (INR)', 'Discount (INR)', 'Coupon', 'Shipping (INR)', 'COD fee (INR)', 'GST (INR)', 'Total (INR)', 'Courier', 'Tracking'], ',', '"', '');
         foreach ($rows as $r) {
             foreach (['subtotal', 'discount', 'shipping', 'cod_fee', 'tax', 'total'] as $k) {
                 $r[$k] = number_format(((int) $r[$k]) / 100, 2, '.', '');
             }
-            fputcsv($out, array_map(static fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v, array_values($r)));
+            fputcsv($out, array_map(static fn ($v) => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v, array_values($r)), ',', '"', '');
         }
         fclose($out);
         exit;
