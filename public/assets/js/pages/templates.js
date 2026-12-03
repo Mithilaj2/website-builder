@@ -77,6 +77,18 @@ $(function () {
     $.getJSON(WB.url('templates/scan')).done(function (res) {
       if (!res.items.length) { $res.html('<div class="empty-state"><i class="bi bi-check2-circle"></i>All template folders are registered.</div>'); return; }
       $res.empty();
+      const valid = res.items.filter(it => it.report.ok);
+      if (valid.length > 1) {
+        const $all = $('<div class="border rounded p-3 mb-3 bg-light" id="registerAll"></div>').html(
+          '<div class="d-flex flex-wrap align-items-center gap-3">' +
+            '<div class="fw-semibold">' + valid.length + ' template' + (valid.length === 1 ? '' : 's') + ' passed validation</div>' +
+            '<div class="form-check mb-0"><input class="form-check-input" type="checkbox" id="registerAllActivate" checked><label class="form-check-label" for="registerAllActivate">Activate them as well</label></div>' +
+            '<button class="btn btn-sm btn-primary ms-auto" id="btnRegisterAll"><i class="bi bi-collection me-1"></i>Register all ' + valid.length + '</button>' +
+          '</div>' +
+          '<div class="progress mt-3 d-none" role="progressbar" aria-label="Registering templates"><div class="progress-bar" style="width:0%"></div></div>' +
+          '<div class="small mt-2 status" aria-live="polite"></div>');
+        $res.append($all);
+      }
       res.items.forEach(function (it, i) {
         const $card = $('<div class="border rounded p-3 mb-2"></div>');
         $card.append('<div class="d-flex align-items-center gap-2"><div><div class="fw-semibold">' + WB.esc(it.name) + ' <small class="text-muted">v' + WB.esc(it.version) + '</small></div><code class="small">' + WB.esc(it.path) + '</code></div>' +
@@ -90,7 +102,51 @@ $(function () {
             .fail(x => { const r = x.responseJSON || {}; if (r.report) WB.renderReport($card.find('.rep'), r.report); if (r.message) WB.toast(r.message, 'danger'); })
             .always(() => WB.busy($b, false));
         });
+        $card.attr('data-scan-index', i);
         $res.append($card);
+      });
+
+      /* Register (and optionally activate) every valid folder, one request at a time, so a slow host
+         never hits PHP's time limit and the progress stays visible. */
+      $('#btnRegisterAll').on('click', function () {
+        const $b = $(this);
+        const activate = $('#registerAllActivate').is(':checked');
+        const queue = res.items.map((it, i) => ({ it, i })).filter(q => q.it.report.ok);
+        const $bar = $('#registerAll .progress').removeClass('d-none').find('.progress-bar');
+        const $status = $('#registerAll .status');
+        const total = queue.length;
+        let done = 0, failed = 0;
+        WB.busy($b, true);
+        $('#registerAllActivate').prop('disabled', true);
+        $res.find('[data-register]').prop('disabled', true);
+
+        function finish() {
+          WB.busy($b, false);
+          $b.prop('disabled', true);
+          const msg = (done - failed) + ' of ' + total + ' registered' + (activate ? ' and activated' : '') + (failed ? '; ' + failed + ' failed (see below).' : '.');
+          $status.text(msg);
+          WB.toast(msg, failed ? 'warning' : 'success');
+          if (WB.tables.templates) WB.tables.templates.load();
+        }
+
+        function next() {
+          if (!queue.length) { finish(); return; }
+          const { it, i } = queue.shift();
+          const $card = $res.find('[data-scan-index="' + i + '"]');
+          const mark = (ok, text) => { $card.find('[data-register]').replaceWith('<span class="badge ms-auto ' + (ok ? 'text-bg-success' : 'text-bg-danger') + '">' + WB.esc(text) + '</span>'); };
+          const step = () => { done++; $bar.css('width', Math.round(done * 100 / total) + '%'); $status.text('Registering… ' + done + ' of ' + total); next(); };
+          WB.post(WB.url('templates/register'), { category: it.category, folder: it.folder })
+            .done(function (r) {
+              const id = String(r.redirect || '').split('/').pop();
+              if (!activate || !/^\d+$/.test(id)) { mark(true, 'Registered'); step(); return; }
+              WB.post(WB.url('templates/' + id + '/status'))
+                .done(() => mark(true, 'Active'))
+                .fail(x => { failed++; mark(false, 'Registered, not activated'); const j = x.responseJSON || {}; if (j.report) WB.renderReport($card.find('.rep'), j.report); })
+                .always(step);
+            })
+            .fail(function (x) { failed++; const j = x.responseJSON || {}; mark(false, 'Failed'); if (j.report) WB.renderReport($card.find('.rep'), j.report); else if (j.message) $card.find('.rep').html('<div class="small text-danger">' + WB.esc(j.message) + '</div>'); step(); });
+        }
+        next();
       });
     });
   });

@@ -10,7 +10,7 @@ use App\Core\Settings;
 use App\Core\View;
 use App\Modules\Generator\QaAccess;
 
-/** Platform settings (Super Admin): QA access to generated websites. */
+/** Platform settings (Super Admin): QA access to generated websites, and disk space. */
 final class SettingsController
 {
     public function index(Request $request): void
@@ -22,7 +22,7 @@ final class SettingsController
             'qaDefault' => rtrim(url('generated_websites'), '/'),
             'qaUser' => QaAccess::USER,
             'qaPassword' => QaAccess::password(),
-            'scripts' => [],
+            'scripts' => ['assets/js/pages/settings.js'],
         ]);
     }
 
@@ -43,5 +43,29 @@ final class SettingsController
         QaAccess::regenerate();
         Activity::log('settings.qa_password_regenerated');
         Response::ok('A new QA password was generated.', ['redirect' => url('settings')]);
+    }
+
+    /** Disk space used by backups, exports and temporary files (JSON, loaded after the page). */
+    public function storage(Request $request): void
+    {
+        $groups = StorageCleaner::usage();
+        foreach ($groups as &$g) {
+            $g['size'] = StorageCleaner::human((int) $g['bytes']);
+            if ($g['clean']) {
+                $g['clean']['size'] = StorageCleaner::human((int) $g['clean']['bytes']);
+            }
+        }
+        Response::json(['ok' => true, 'groups' => $groups, 'total' => StorageCleaner::human(array_sum(array_column($groups, 'bytes')))]);
+    }
+
+    public function clean(Request $request): void
+    {
+        $key = $request->str('key');
+        if (!in_array($key, ['orphans', 'snapshots', 'exports', 'temp'], true)) {
+            Response::fail('Unknown clean-up.');
+        }
+        [$n, $bytes] = StorageCleaner::clean($key);
+        Activity::log('settings.storage_cleaned', null, null, "$key: $n item(s), " . StorageCleaner::human($bytes));
+        Response::ok($n ? "Removed $n item" . ($n === 1 ? '' : 's') . ', freeing ' . StorageCleaner::human($bytes) . '.' : 'Nothing to remove.');
     }
 }

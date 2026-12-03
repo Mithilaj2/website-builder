@@ -11,6 +11,45 @@
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
+## Builder operations: register all templates, disk space
+
+### Delivered
+- **Register all templates at once.** **Templates → Scan folders** now has a **Register all** button for every folder that passed validation, with an **Activate them as well** option (on by default). It registers, and then activates, one template at a time with a progress bar, so a slow host never hits PHP's time limit. A folder that fails is marked in the list and the rest carry on. On a fresh install, the 100 bundled templates were registered and activated in about 6 seconds.
+- **Disk space in Settings.** A new **Disk space** card shows what the builder's own files in `storage/` use:
+  - code backups of websites
+  - snapshots taken when a website is deleted or its template changed
+  - export packages
+  - template version history
+  - temporary files
+
+  It offers four clean-ups, each confirmed first and recorded in the activity log:
+  - code backups of websites that have been deleted
+  - snapshots older than 90 days
+  - export packages older than 30 days (a website can be exported again at any time)
+  - leftovers of interrupted jobs older than 24 hours
+
+  Websites, their uploads, recent snapshots, template history and the HTML cache are never touched. (The generator already kept only the last 3 code backups of each website; what grew without limit were these leftovers.)
+- **Install guide:** step 5 now uses **Register all**; tips added for uploading the project as one ZIP and for freeing disk space.
+
+### Pre-deployment check (main, 2 December 2026)
+A fresh copy of `main` was installed from scratch on the Apache test server, in a cPanel-style folder with a new database:
+- `setup.php` showed every requirement as OK and installed cleanly; `config/config.php` was written with debug off and file mode 600.
+- All 100 templates passed validation.
+- All PHP passed the PHP 8.1 syntax check, and the server logs showed no PHP warnings.
+- No secrets were committed.
+- A full export package contained no builder passwords, server paths or payment secrets.
+
+### Tests
+`tests/builder_ops_test.php` runs **13 checks** on the PHP dev server and on Apache:
+- the Register all controls
+- two copied template folders found by the scan, registered, activated and gone from the scan
+- the Disk space card and its figures
+- leftovers found and removed (an unknown clean-up is refused)
+- live backups, recent snapshots and the cache kept
+- the activity log entry
+
+The phase regression suites were re-run on both servers.
+
 ## Phase 7c, Services: templates 02–10
 
 ### Delivered
@@ -1310,6 +1349,9 @@ Every generated website now has its own admin panel at **`/admin`** (for example
 - Apache turned HTTP 419 (CSRF) into 500. Fixed: CSRF failures now return 403 with a clear message.
 
 ## Log
+
+### 2026-12-02 (Builder operations)
+Pre-deployment check of main; Register all templates in one click; Disk space card with safe clean-ups; 13-check test.
 
 ### 2026-12-02 (Phase 5 verified)
 Channel Softech confirmed sandbox payments on cPanel for Razorpay, Stripe, Cashfree, PhonePe and PayU; all five gateways marked Verified.
