@@ -166,6 +166,22 @@ $css = $a->req('GET', 'assets/css/app.css', [], false)['body'];
 check('Dashboard cards fit the smallest phones (320px)', str_contains($css, '@media (max-width: 399.98px)') && str_contains($css, '.stat-card > div:last-child { min-width: 0; }'));
 check('QA password is hidden, with Show and Copy buttons', (bool) preg_match('/<input[^>]+type="password"[^>]+id="qaPassword"/', $set) && str_contains($set, 'id="qaPwToggle"') && str_contains($set, 'id="qaPwCopy"'));
 
+echo "\n== Template preview pictures ==\n";
+$folders = glob("$root/templates/*/*_template_[0-9][0-9]", GLOB_ONLYDIR) ?: [];
+$withPrev = array_filter($folders, static fn ($f) => is_file("$f/preview.jpg") && (getimagesize("$f/preview.jpg")[0] ?? 0) >= 800);
+check('Every bundled template folder has a preview.jpg', count($folders) === 100 && count($withPrev) === 100, count($withPrev) . ' of ' . count($folders));
+$t = $pdo->query("SELECT id, category_id, preview_image FROM wb_templates WHERE code = 'services_template_03'")->fetch(PDO::FETCH_ASSOC);
+if ($t) {
+    $pdo->exec('UPDATE wb_templates SET preview_image = NULL WHERE id = ' . (int) $t['id']); // as if registered before the picture existed
+    $list = $a->req('GET', 'websites/templates', ['category' => $t['category_id']])['json']['templates'] ?? [];
+    $row = array_values(array_filter($list, static fn ($r) => (int) $r['id'] === (int) $t['id']))[0] ?? [];
+    $img = (string) $pdo->query('SELECT preview_image FROM wb_templates WHERE id = ' . (int) $t['id'])->fetchColumn();
+    check('A template registered without a picture gets it the next time the template list is shown', !empty($row['preview_url']) && $img !== '' && is_file("$root/public/$img"), json_encode($row));
+    if ($t['preview_image'] && $t['preview_image'] !== $img) {
+        @unlink("$root/public/{$t['preview_image']}");
+    }
+}
+
 echo "\n== Builder log ==\n";
 $log = is_file($logFile) ? (string) file_get_contents($logFile, false, null, $logStart) : '';
 check('No PHP deprecation notices logged during this test', !str_contains($log, 'PHP deprecation:'), implode("\n", array_slice(preg_grep('/PHP deprecation/', explode("\n", $log)) ?: [], 0, 3)));

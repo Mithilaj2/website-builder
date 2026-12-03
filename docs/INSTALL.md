@@ -48,7 +48,7 @@ These must be writable by PHP (755 for folders is usually enough on cPanel):
 
 1. Open the builder address and sign in. Use **Users & Roles** to add team members.
 2. Go to **Templates → Scan folders**. The 100 bundled templates (10 per category) are listed with their validation result.
-3. Leave **Activate them as well** ticked and click **Register all 100**. Each template is registered and activated in turn, with a progress bar; it takes under a minute. (You can still register one template at a time with its own **Register** button, and activate it later from its page.)
+3. Leave **Activate them as well** ticked and click **Register all 100**. Each template's picture (`preview.jpg` in its folder) is added as it is registered. Each template is registered and activated in turn, with a progress bar; it takes under a minute. (You can still register one template at a time with its own **Register** button, and activate it later from its page.)
 
 ## 6. QA access to generated websites
 

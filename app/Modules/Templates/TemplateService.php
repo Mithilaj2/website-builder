@@ -177,6 +177,31 @@ final class TemplateService
         return null;
     }
 
+    /**
+     * Templates registered before their folder had a preview image (e.g. the bundled templates,
+     * whose preview.jpg was added later) get it now. Cheap when nothing is missing.
+     * @return int number of previews added
+     */
+    public function fillMissingPreviews(?int $categoryId = null, int $limit = 30): int
+    {
+        $rows = Database::fetchAll(
+            'SELECT id, folder_path FROM wb_templates WHERE preview_image IS NULL' . ($categoryId ? ' AND category_id = ' . (int) $categoryId : '') . ' ORDER BY id LIMIT ' . max(1, $limit)
+        );
+        $added = 0;
+        foreach ($rows as $r) {
+            try {
+                $preview = $this->importPreviewImage($this->absoluteFolder($r));
+            } catch (\Throwable) {
+                $preview = null;
+            }
+            if ($preview) {
+                Database::update('wb_templates', ['preview_image' => $preview], (int) $r['id']);
+                $added++;
+            }
+        }
+        return $added;
+    }
+
     /** Write manifest.json back with changed keys (pretty-printed). */
     public function updateManifest(string $folder, array $changes): void
     {

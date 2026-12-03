@@ -29,6 +29,7 @@ PHP 8.5 marks `curl_close()` and `imagedestroy()` as deprecated: they have done 
 - **Review checklist: demo text.** A warning appears when the template's demo business name (for example "Butter & Bloom") is still in the SEO description or keywords, a page's SEO title or description, the tagline or the footer.
 - **Accessibility:** every form label in the builder is linked to its field, so screen readers can name them (including forms built in the page).
 - **QA password:** hidden on **Settings** and on the website's **Review & generate** page, with **Show** and **Copy** buttons. On Review & generate it is not in the page at all until Show or Copy is clicked. Viewers never receive it (unchanged); Settings is Super Admin only.
+- **Template pictures:** each of the 100 bundled templates now has a `preview.jpg` (a 960×600 picture of its homepage), shown on the template cards in **New website** and **Templates**. Templates that were registered before the pictures existed get theirs automatically the first time a template list is shown. A template uploaded as a ZIP with a `preview.jpg` (or .png/.webp) in its folder gets its picture the same way.
 - **Pop-up forms scroll again:** in pop-ups whose fields sit in one form (New website, Add/Edit category, template upload, Add client), the middle part did not scroll, so on a laptop screen the template list and the Save button could not be reached. The body of these pop-ups now scrolls, with the title and buttons fixed.
 - **Dashboard on the smallest phones (320px):** the stat cards put the icon above the number, so two cards fit side by side without sideways scrolling.
 
@@ -41,7 +42,7 @@ Websites whose generation failed on PHP 8.5 (marked **Generation failed**): uplo
 
 ### Tests
 - PHP 8.5 was built on the test server. The builder, the generated websites and the test scripts all ran on PHP 8.5.
-- New `tests/php85_compat_test.php` (23 checks):
+- New `tests/php85_compat_test.php` (25 checks, including the template pictures):
   - no deprecated calls anywhere;
   - category and media uploads (JPG, PNG, GIF);
   - the demo-text warning;

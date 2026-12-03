@@ -52,6 +52,7 @@ final class TemplateController
             $where[] = 't.status = :status';
             $params['status'] = $request->str('status');
         }
+        $this->svc->fillMissingPreviews();
         $sort = self::SORTS[$request->str('sort')] ?? 't.updated_at';
         $dir = $request->str('dir') === 'asc' ? 'ASC' : 'DESC';
         $result = Database::paginate(
@@ -72,6 +73,7 @@ final class TemplateController
 
     public function show(Request $request): void
     {
+        $this->svc->fillMissingPreviews();
         $tpl = $this->find($request->params['id']);
         $folder = BASE_PATH . '/' . $tpl['folder_path'];
         $folderExists = is_dir($folder);
