@@ -13,6 +13,7 @@ $nav = [
     ['heading' => 'Catalogue'],
     ['key' => 'categories', 'label' => 'Categories', 'icon' => 'grid-3x3-gap', 'url' => 'categories', 'perm' => 'categories.view'],
     ['key' => 'templates', 'label' => 'Templates', 'icon' => 'layout-text-window-reverse', 'url' => 'templates', 'perm' => 'templates.view'],
+    ['key' => 'template-shares', 'label' => 'Shared designs', 'icon' => 'share', 'url' => 'template-shares', 'perm' => 'clients.view'],
     ['heading' => 'Clients & websites'],
     ['key' => 'clients', 'label' => 'Clients', 'icon' => 'people', 'url' => 'clients', 'perm' => 'clients.view'],
     ['key' => 'websites', 'label' => 'Websites', 'icon' => 'globe2', 'url' => 'websites', 'perm' => 'websites.view'],

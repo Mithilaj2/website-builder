@@ -11,6 +11,8 @@ use App\Modules\Dashboard\DashboardController;
 use App\Modules\Exports\ExportController;
 use App\Modules\Generator\GeneratorController;
 use App\Modules\Settings\SettingsController as PlatformSettingsController;
+use App\Modules\Shares\PublicGalleryController;
+use App\Modules\Shares\ShareController;
 use App\Modules\Templates\TemplateController;
 use App\Modules\Users\ProfileController;
 use App\Modules\Users\UserController;
@@ -31,6 +33,14 @@ return static function (Router $r): void {
     $r->post('forgot-password', [PasswordResetController::class, 'request'], null, true);
     $r->get('reset-password', [PasswordResetController::class, 'showReset'], null, true);
     $r->post('reset-password', [PasswordResetController::class, 'reset'], null, true);
+
+    // Template share links: what a client opens (no login; only the templates of the link)
+    $r->get('t/{token~}', [PublicGalleryController::class, 'gallery'], null, true);
+    $r->get('t/{token~}/view/{id}', [PublicGalleryController::class, 'view'], null, true);
+    $r->get('t/{token~}/asset/{id}/{path*}', [PublicGalleryController::class, 'asset'], null, true);
+    $r->get('t/{token~}/runtime/fonts/{path*}', [PublicGalleryController::class, 'font'], null, true);
+    $r->get('t/{token~}/runtime/lib/{path*}', [PublicGalleryController::class, 'lib'], null, true);
+    $r->post('t/{token~}/pick', [PublicGalleryController::class, 'pick'], null, true);
 
     // Dashboard
     $r->get('', [DashboardController::class, 'index'], 'dashboard.view');
@@ -64,6 +74,11 @@ return static function (Router $r): void {
     $r->post('templates/{id}/screens', [TemplateController::class, 'addScreens'], 'templates.manage');
     $r->post('templates/{id}/screens/{sid}/delete', [TemplateController::class, 'deleteScreen'], 'templates.manage');
     $r->post('templates/{id}/delete', [TemplateController::class, 'destroy'], 'templates.manage');
+
+    // Shared designs (links for clients)
+    $r->get('template-shares', [ShareController::class, 'index'], 'clients.view');
+    $r->post('template-shares', [ShareController::class, 'store'], 'clients.manage');
+    $r->post('template-shares/{id}/revoke', [ShareController::class, 'revoke'], 'clients.manage');
 
     // Template live preview (demo content rendered by the site runtime)
     $r->get('templates/{id}/preview', [PreviewController::class, 'template'], 'templates.view');

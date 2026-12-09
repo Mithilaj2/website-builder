@@ -11,6 +11,54 @@
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
+## Sharing designs with clients (share links)
+
+Clients often ask to see all the designs for their business before choosing. The builder now makes a link for that.
+
+### For the team
+- **Creating a link:** **Shared designs** in the sidebar, or **Share with client** on the Templates page (it picks the category filtered there). You choose:
+  - the designs: one category or all;
+  - a client, optionally;
+  - the title the client sees;
+  - how long the link works: 7, 30 or 90 days, or no end date;
+  - whether the client can choose designs.
+- **Sending it:** after creating, the link can be copied, sent on WhatsApp or emailed.
+- **The list of links** shows, for each:
+  - its category, client and end date;
+  - how often it was opened, and when it was last opened;
+  - the number of choices and its status;
+  - buttons to copy, send on WhatsApp, open it, or switch it off.
+- **Designs clients chose:** what was chosen, with the client's name, mobile number, email and note. Each choice is also logged in the Activity Log, and emailed to the person who created the link when mail is set up.
+- **Who can do what:** Admins and Super Admins create and switch off links. Designers and Viewers can see the list.
+
+### For the client (no login)
+- **The gallery** (`/t/<code>`) shows the designs with pictures, plus category filters when the link covers all categories.
+- **Live demo** opens the template's full demo website. A small bar at the bottom has **All designs** and **I like this one**.
+- **I like this one** asks for their name, mobile number, an optional email and a note. The details are remembered for the next choice.
+- Expired or switched-off links show "This link has expired".
+
+### Security
+- **Link codes:** 32 random letters and digits.
+- **What a link shows:** only active templates of its category, and the files of those templates. Paths outside a template folder are refused.
+- **Demo forms** send nothing.
+- **Browsers and search engines:** pages have `noindex` and `Referrer-Policy: no-referrer`.
+- **Choosing a design:** needs the page's security token, and is limited to 20 per hour per address and 60 per day per link.
+- **Builder pages** and template previews still need a login.
+
+### Changes
+- **Database:** migration `003_template_shares.sql` (applied automatically) creates `wb_template_shares` and `wb_template_share_picks`.
+- **Router:** a new `{name~}` placeholder matches letters and digits, for link codes.
+
+### Tests
+- New `tests/template_shares_test.php`: 32 checks. They cover:
+  - creating a link, and the client's view without a login;
+  - templates of other categories, inactive templates and paths outside the template all refused;
+  - the builder still needing a login;
+  - choosing designs: the security token, validation, rate limits, and HTML escaped in the builder;
+  - switched-off, expired and all-category links.
+- Phases 1 (80 checks) and 2 (99 checks) pass again with the router change.
+- Browser check of the gallery, the live demo and its bar, choosing a design, a phone screen (no sideways scrolling), and the builder's create and list pages.
+
 ## Template photos: 1,939 photos replace drawn images
 
 Channel Softech chose photos for the drawn images in all 100 templates, following `template-photo-list.xlsx`. All are from Unsplash (free commercial use), with the photo page and photographer recorded.
