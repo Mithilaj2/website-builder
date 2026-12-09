@@ -29,25 +29,25 @@
         "name": "Tableware",
         "slug": "tableware",
         "description": "Plates, bowls and cups for daily use.",
-        "image": "theme:images/cat-tableware.svg"
+        "image": "theme:images/cat-tableware.webp"
       },
       {
         "name": "Vases & vessels",
         "slug": "vessels",
         "description": "Pots for flowers, light and quiet corners.",
-        "image": "theme:images/cat-vessels.svg"
+        "image": "theme:images/cat-vessels.webp"
       },
       {
         "name": "Sculpture",
         "slug": "sculpture",
         "description": "One-off pieces for galleries.",
-        "image": "theme:images/cat-sculpture.svg"
+        "image": "theme:images/cat-sculpture.webp"
       },
       {
         "name": "Restaurant commissions",
         "slug": "commissions",
         "description": "Sets made for a chef’s menu.",
-        "image": "theme:images/cat-commissions.svg"
+        "image": "theme:images/cat-commissions.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "tableware",
         "location": "Studio collection",
         "price": null,
-        "image": "theme:images/work-monsoon-tableware.svg",
+        "image": "theme:images/work-monsoon-tableware.webp",
         "gallery": [
           "theme:images/work-monsoon-tableware-2.svg",
           "theme:images/work-monsoon-tableware-3.svg"
@@ -91,7 +91,7 @@
         "category": "vessels",
         "location": "Studio collection",
         "price": null,
-        "image": "theme:images/work-lantern-vessels.svg",
+        "image": "theme:images/work-lantern-vessels.webp",
         "gallery": [
           "theme:images/work-lantern-vessels-2.svg",
           "theme:images/work-lantern-vessels-3.svg"
@@ -122,7 +122,7 @@
         "category": "sculpture",
         "location": "Gallery Mar",
         "price": null,
-        "image": "theme:images/work-tide-series.svg",
+        "image": "theme:images/work-tide-series.webp",
         "gallery": [
           "theme:images/work-tide-series-2.svg",
           "theme:images/work-tide-series-3.svg"
@@ -152,7 +152,7 @@
         "category": "commissions",
         "location": "Kaadu Restaurant",
         "price": null,
-        "image": "theme:images/work-kaadu-set.svg",
+        "image": "theme:images/work-kaadu-set.webp",
         "gallery": [
           "theme:images/work-kaadu-set-2.svg",
           "theme:images/work-kaadu-set-3.svg"
@@ -183,7 +183,7 @@
         "category": "tableware",
         "location": "Studio collection",
         "price": null,
-        "image": "theme:images/work-everyday-mugs.svg",
+        "image": "theme:images/work-everyday-mugs.webp",
         "gallery": [
           "theme:images/work-everyday-mugs-2.svg",
           "theme:images/work-everyday-mugs-3.svg"
@@ -213,7 +213,7 @@
         "category": "vessels",
         "location": "Villa Shanti Hotel",
         "price": null,
-        "image": "theme:images/work-bloom-vases.svg",
+        "image": "theme:images/work-bloom-vases.webp",
         "gallery": [
           "theme:images/work-bloom-vases-2.svg",
           "theme:images/work-bloom-vases-3.svg"
@@ -243,7 +243,7 @@
         "category": "tableware",
         "location": "Studio collection",
         "price": null,
-        "image": "theme:images/work-salt-teaware.svg",
+        "image": "theme:images/work-salt-teaware.webp",
         "gallery": [
           "theme:images/work-salt-teaware-2.svg",
           "theme:images/work-salt-teaware-3.svg"
@@ -273,7 +273,7 @@
         "category": "commissions",
         "location": "Auroville Arts Festival",
         "price": null,
-        "image": "theme:images/work-festival-bowls-2021.svg",
+        "image": "theme:images/work-festival-bowls-2021.webp",
         "gallery": [
           "theme:images/work-festival-bowls-2021-2.svg",
           "theme:images/work-festival-bowls-2021-3.svg"
@@ -307,7 +307,7 @@
             "eyebrow": "Handmade in Puducherry",
             "heading": "Handmade pots for everyday tables",
             "subheading": "Wheel-thrown stoneware and porcelain, glazed with ash and earth — for homes, restaurants and galleries.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See the collections",
@@ -364,8 +364,8 @@
             "eyebrow": "About",
             "heading": "Clay, fire and a lot of patience",
             "description": "<p>Lakshmi opened the studio in 2010 in an old house in White Town.</p><p>Today four of us make tableware, vessels and gallery pieces, and fire a wood kiln three times a year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "16",
             "experience_label": "years at the wheel",
             "points": [
@@ -557,7 +557,7 @@
           "data": {
             "heading": "Would you like something made for you?",
             "description": "Tell us about your table, your restaurant or your space.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -577,7 +577,7 @@
           "data": {
             "heading": "About",
             "subheading": "Handmade stoneware and porcelain for homes, restaurants and galleries.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -586,8 +586,8 @@
             "eyebrow": "About",
             "heading": "Clay, fire and a lot of patience",
             "description": "<p>Lakshmi opened the studio in 2010 in an old house in White Town.</p><p>Today four of us make tableware, vessels and gallery pieces, and fire a wood kiln three times a year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "16",
             "experience_label": "years at the wheel",
             "points": [
@@ -650,28 +650,28 @@
                 "name": "Lakshmi Iyer",
                 "role": "Potter & founder",
                 "bio": "Trained in Pondicherry and Japan; opened the studio in 2010.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Jean-Marc Dubois",
                 "role": "Kiln master",
                 "bio": "Fires the wood kiln three times a year.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Divya Subramanian",
                 "role": "Potter",
                 "bio": "Makes most of our tableware.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Arun Kumar",
                 "role": "Studio assistant",
                 "bio": "Mixes glazes and packs every order.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -716,7 +716,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -831,7 +831,7 @@
           "data": {
             "heading": "Would you like something made for you?",
             "description": "Tell us about your table, your restaurant or your space.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -851,7 +851,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us about your table, your restaurant or your space.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -876,7 +876,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

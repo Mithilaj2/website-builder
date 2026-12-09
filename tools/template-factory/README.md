@@ -9,7 +9,7 @@ python3 tools/template-factory/factory.py --category business           # build 
 python3 tools/template-factory/factory.py specs/business/business_template_04.json
 ```
 
-Each run rewrites `templates/<category>/<id>/` completely, keeping only an existing `preview.jpg`.
+Each run rewrites `templates/<category>/<id>/` completely, keeping an existing `preview.jpg` and the template's photos (`assets/images/*.webp` and `photo-credits.csv`).
 After building, register the template in the builder (Templates → Scan) as usual. The builder's
 validator checks factory output exactly like a hand-made template.
 
@@ -180,3 +180,17 @@ background (set `bg`/`text` in `theme` accordingly).
 3. Add sections the category needs to `lib/sections` (with prefix placeholders) and their CSS modules.
 4. Write the specs. Vary at least the palette family, the heading typeface, the hero, the header
    and the card style between templates of the same category.
+
+## Photos
+
+Drawn images can be replaced by photos with `photos.py`:
+
+```
+python3 tools/template-factory/photos.py import "/path/to/Template images"   # <template>/<image>.jpg + optional sources.csv
+python3 tools/template-factory/photos.py apply                               # point every template at its photos
+```
+
+- **Where a photo goes:** a photo becomes `assets/images/<image>.webp` beside the drawing `<image>.svg`. It is resized to the largest size the template shows it at (hero, banner and call-to-action 1920 px wide; About 1400 px; staff portraits 800 px; everything else 1200 px) and saved as WebP, quality 75.
+- **What it changes:** the template's `demo.json`, sections, partials, layouts and CSS are pointed at the photo. The drawing stays, so websites created earlier keep working.
+- **Credits:** the credits from `sources.csv` go into `assets/images/photo-credits.csv`.
+- **Rebuilds:** the factory runs `apply` after every build, so a rebuilt template keeps its photos.

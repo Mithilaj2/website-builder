@@ -29,25 +29,25 @@
         "name": "Brand identity",
         "slug": "identity",
         "description": "Names, logos and complete brand systems.",
-        "image": "theme:images/cat-identity.svg"
+        "image": "theme:images/cat-identity.webp"
       },
       {
         "name": "Packaging",
         "slug": "packaging",
         "description": "Boxes, bottles and bags that sell.",
-        "image": "theme:images/cat-packaging.svg"
+        "image": "theme:images/cat-packaging.webp"
       },
       {
         "name": "Campaigns",
         "slug": "campaigns",
         "description": "Launches across print, outdoor and social.",
-        "image": "theme:images/cat-campaigns.svg"
+        "image": "theme:images/cat-campaigns.webp"
       },
       {
         "name": "Digital",
         "slug": "digital",
         "description": "Websites and online shops.",
-        "image": "theme:images/cat-digital.svg"
+        "image": "theme:images/cat-digital.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "packaging",
         "location": "Ghee & Co.",
         "price": null,
-        "image": "theme:images/work-ghee-and-co.svg",
+        "image": "theme:images/work-ghee-and-co.webp",
         "gallery": [
           "theme:images/work-ghee-and-co-2.svg",
           "theme:images/work-ghee-and-co-3.svg"
@@ -91,7 +91,7 @@
         "category": "identity",
         "location": "Rasa Skin",
         "price": null,
-        "image": "theme:images/work-rasa-skin.svg",
+        "image": "theme:images/work-rasa-skin.webp",
         "gallery": [
           "theme:images/work-rasa-skin-2.svg",
           "theme:images/work-rasa-skin-3.svg"
@@ -123,7 +123,7 @@
         "category": "campaigns",
         "location": "Chai Point Express",
         "price": null,
-        "image": "theme:images/work-chai-express.svg",
+        "image": "theme:images/work-chai-express.webp",
         "gallery": [
           "theme:images/work-chai-express-2.svg",
           "theme:images/work-chai-express-3.svg"
@@ -155,7 +155,7 @@
         "category": "digital",
         "location": "Saffron Lane",
         "price": null,
-        "image": "theme:images/work-saffron-lane.svg",
+        "image": "theme:images/work-saffron-lane.webp",
         "gallery": [
           "theme:images/work-saffron-lane-2.svg",
           "theme:images/work-saffron-lane-3.svg"
@@ -186,7 +186,7 @@
         "category": "identity",
         "location": "Pinnacle Clinics",
         "price": null,
-        "image": "theme:images/work-pinnacle-clinics.svg",
+        "image": "theme:images/work-pinnacle-clinics.webp",
         "gallery": [
           "theme:images/work-pinnacle-clinics-2.svg",
           "theme:images/work-pinnacle-clinics-3.svg"
@@ -218,7 +218,7 @@
         "category": "packaging",
         "location": "Masa Snacks",
         "price": null,
-        "image": "theme:images/work-masa-snacks.svg",
+        "image": "theme:images/work-masa-snacks.webp",
         "gallery": [
           "theme:images/work-masa-snacks-2.svg",
           "theme:images/work-masa-snacks-3.svg"
@@ -249,7 +249,7 @@
         "category": "identity",
         "location": "Kora Hotels",
         "price": null,
-        "image": "theme:images/work-kora-hotels.svg",
+        "image": "theme:images/work-kora-hotels.webp",
         "gallery": [
           "theme:images/work-kora-hotels-2.svg",
           "theme:images/work-kora-hotels-3.svg"
@@ -280,7 +280,7 @@
         "category": "campaigns",
         "location": "City Garba Festival",
         "price": null,
-        "image": "theme:images/work-navratri-2018.svg",
+        "image": "theme:images/work-navratri-2018.webp",
         "gallery": [
           "theme:images/work-navratri-2018-2.svg",
           "theme:images/work-navratri-2018-3.svg"
@@ -316,7 +316,7 @@
             "eyebrow": "Brand identity · Packaging · Campaigns",
             "heading": "Brands people pick off the shelf",
             "subheading": "We build brands and packaging for food, beauty and consumer companies — from the first name idea to the box in your hands.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See our work",
@@ -373,8 +373,8 @@
             "eyebrow": "About",
             "heading": "Brand builders from Ahmedabad",
             "description": "<p>Brightside started in 2011 with three designers and one client.</p><p>Today we are forty strategists, designers and writers working with food, beauty and consumer brands across India.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years of brand building",
             "points": [
@@ -566,7 +566,7 @@
           "data": {
             "heading": "Launching something new?",
             "description": "Send us a short brief and a strategist will reply within two days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -586,7 +586,7 @@
           "data": {
             "heading": "About",
             "subheading": "A branding and packaging agency for food, beauty and consumer brands.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -595,8 +595,8 @@
             "eyebrow": "About",
             "heading": "Brand builders from Ahmedabad",
             "description": "<p>Brightside started in 2011 with three designers and one client.</p><p>Today we are forty strategists, designers and writers working with food, beauty and consumer brands across India.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years of brand building",
             "points": [
@@ -659,28 +659,28 @@
                 "name": "Rajiv Patel",
                 "role": "Founder & creative director",
                 "bio": "Started Brightside in 2011 after a decade in advertising.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Hetal Shah",
                 "role": "Strategy director",
                 "bio": "Leads every brand workshop.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Aman Desai",
                 "role": "Packaging lead",
                 "bio": "Has designed more than 500 packs.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Krupa Trivedi",
                 "role": "Design director",
                 "bio": "Leads our identity team.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -725,7 +725,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -840,7 +840,7 @@
           "data": {
             "heading": "Launching something new?",
             "description": "Send us a short brief and a strategist will reply within two days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -860,7 +860,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Send us a short brief and a strategist will reply within two days.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -885,7 +885,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

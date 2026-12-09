@@ -36,7 +36,7 @@
             "eyebrow": "Independent creative agency",
             "heading": "Ideas that get noticed. Campaigns that grow.",
             "subheading": "Brand identity, websites, social and performance marketing for ambitious D2C brands, startups and institutions.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Start a project",
@@ -152,8 +152,8 @@
             "eyebrow": "Who we are",
             "heading": "Strategists, designers and growth marketers under one roof",
             "description": "<p>Pulse started in a Hauz Khas studio with three people and a simple belief: great creative and hard numbers belong together.</p><p>Today 45 strategists, designers, writers and media buyers build brands from first logo to the hundredth campaign — and report on what each rupee returns.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2016",
             "experience_label": "Making brands since",
             "points": [
@@ -295,8 +295,8 @@
             "eyebrow": "Who we are",
             "heading": "Strategists, designers and growth marketers under one roof",
             "description": "<p>Pulse started in a Hauz Khas studio with three people and a simple belief: great creative and hard numbers belong together.</p><p>Today 45 strategists, designers, writers and media buyers build brands from first logo to the hundredth campaign — and report on what each rupee returns.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2016",
             "experience_label": "Making brands since",
             "points": [
@@ -356,28 +356,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Aditya Sen",
                 "role": "Founder & Creative Director",
                 "bio": "Former ECD at a global network agency.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Ritika Malhotra",
                 "role": "Head of Strategy",
                 "bio": "Builds brand and go-to-market plans.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Kunal Bhatia",
                 "role": "Head of Performance",
                 "bio": "Manages ₹40 crore of annual ad spend.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Zoya Hussain",
                 "role": "Design Lead",
                 "bio": "Identity, packaging and digital design.",
@@ -595,27 +595,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Our Hauz Khas studio"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Packaging design"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Product shoot"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Strategy workshop"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Campaign launch"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Award night"
               }
             ]

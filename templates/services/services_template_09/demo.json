@@ -29,19 +29,19 @@
         "name": "Home moves",
         "slug": "home-moves",
         "description": "Local and intercity house moves.",
-        "image": "theme:images/cat-home-moves.svg"
+        "image": "theme:images/cat-home-moves.webp"
       },
       {
         "name": "Office & storage",
         "slug": "office-storage",
         "description": "Office relocation and warehousing.",
-        "image": "theme:images/cat-office-storage.svg"
+        "image": "theme:images/cat-office-storage.webp"
       },
       {
         "name": "Vehicles",
         "slug": "vehicles",
         "description": "Car and bike transport.",
-        "image": "theme:images/cat-vehicles.svg"
+        "image": "theme:images/cat-vehicles.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Moves within Mumbai and Thane",
         "price": 899900,
         "price_note": "1 BHK",
-        "image": "theme:images/svc-local-shifting.svg",
+        "image": "theme:images/svc-local-shifting.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 day",
@@ -81,7 +81,7 @@
         "location": "Moves to any city in India",
         "price": 2499900,
         "price_note": "1 BHK",
-        "image": "theme:images/svc-intercity-move.svg",
+        "image": "theme:images/svc-intercity-move.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–7 days",
@@ -110,7 +110,7 @@
         "location": "Do-it-yourself movers",
         "price": 399900,
         "price_note": "1 BHK",
-        "image": "theme:images/svc-packing-only.svg",
+        "image": "theme:images/svc-packing-only.webp",
         "gallery": [],
         "attributes": {
           "duration": "4–6 hours",
@@ -137,7 +137,7 @@
         "location": "Offices and co-working spaces",
         "price": 4999900,
         "price_note": "onwards",
-        "image": "theme:images/svc-office-relocation.svg",
+        "image": "theme:images/svc-office-relocation.webp",
         "gallery": [],
         "attributes": {
           "duration": "Over a weekend",
@@ -165,7 +165,7 @@
         "location": "Between homes or abroad for a while",
         "price": 299900,
         "price_note": "per month",
-        "image": "theme:images/svc-storage.svg",
+        "image": "theme:images/svc-storage.webp",
         "gallery": [],
         "attributes": {
           "duration": "Any length",
@@ -192,7 +192,7 @@
         "location": "Moves abroad",
         "price": 15000000,
         "price_note": "onwards",
-        "image": "theme:images/svc-international.svg",
+        "image": "theme:images/svc-international.webp",
         "gallery": [],
         "attributes": {
           "duration": "4–8 weeks",
@@ -219,7 +219,7 @@
         "location": "Cars moving with you",
         "price": 999900,
         "price_note": "per vehicle",
-        "image": "theme:images/svc-car-transport.svg",
+        "image": "theme:images/svc-car-transport.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–8 days",
@@ -247,7 +247,7 @@
         "location": "Two-wheelers",
         "price": 349900,
         "price_note": "per vehicle",
-        "image": "theme:images/svc-bike-transport.svg",
+        "image": "theme:images/svc-bike-transport.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–7 days",
@@ -274,7 +274,7 @@
         "location": "A few items across town",
         "price": 249900,
         "price_note": "per move",
-        "image": "theme:images/svc-mini-moves.svg",
+        "image": "theme:images/svc-mini-moves.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–3 hours",
@@ -304,7 +304,7 @@
             "eyebrow": "Insured moves since 2008",
             "heading": "Moving house? We will pack it all",
             "subheading": "Careful packing, insured transport and on-time delivery for homes, offices and vehicles — in Mumbai, across India and overseas.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See moving services",
@@ -361,7 +361,7 @@
             "eyebrow": "Why SafeShift",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-clipboard-check",
@@ -521,7 +521,7 @@
           "data": {
             "heading": "Moving soon?",
             "description": "Book a free survey and get a fixed quote the same day.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a free survey",
               "url": "page:contact"
@@ -541,7 +541,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Packers and movers for homes, offices and vehicles — local, across India and overseas.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -550,8 +550,8 @@
             "eyebrow": "About us",
             "heading": "Careful hands since 2008",
             "description": "<p>SafeShift started with one tempo and two packers in Andheri.</p><p>Today sixty trucks and three hundred packers move homes and offices across India.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "18",
             "experience_label": "years of moving",
             "points": [
@@ -614,28 +614,28 @@
                 "name": "Harish Shetty",
                 "role": "Founder",
                 "bio": "Started with one tempo in Andheri in 2008.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rekha Iyer",
                 "role": "Head of operations",
                 "bio": "Plans 300 moves a month.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Sameer Khan",
                 "role": "Packing supervisor",
                 "bio": "Has trained more than 200 packers.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Jaya Patil",
                 "role": "Customer care",
                 "bio": "Your contact from survey to delivery.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -683,7 +683,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Within Mumbai and Thane. Intercity moves are quoted after a free survey. GST extra.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -760,7 +760,7 @@
           "data": {
             "heading": "Moving soon?",
             "description": "Book a free survey and get a fixed quote the same day.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a free survey",
               "url": "page:contact"
@@ -780,7 +780,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book a free survey and get a fixed quote the same day.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -841,7 +841,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -861,7 +861,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

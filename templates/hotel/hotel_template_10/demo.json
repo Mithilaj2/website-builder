@@ -30,19 +30,19 @@
         "name": "Manager’s Bungalow",
         "slug": "managers-bungalow",
         "description": "The 1882 bungalow with four suites.",
-        "image": "theme:images/cat-managers-bungalow.svg"
+        "image": "theme:images/cat-managers-bungalow.webp"
       },
       {
         "name": "Assistant’s Bungalow",
         "slug": "assistants-bungalow",
         "description": "A cosy bungalow with three suites.",
-        "image": "theme:images/cat-assistants-bungalow.svg"
+        "image": "theme:images/cat-assistants-bungalow.webp"
       },
       {
         "name": "Garden Cottages",
         "slug": "cottages",
         "description": "Cottages among the tea bushes.",
-        "image": "theme:images/cat-cottages.svg"
+        "image": "theme:images/cat-cottages.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Manager’s Bungalow",
         "price": 1850000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-kanchenjunga-suite.svg",
+        "image": "theme:images/room-kanchenjunga-suite.webp",
         "gallery": [
-          "theme:images/room-planters-suite.svg",
-          "theme:images/amen-tea.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-planters-suite.webp",
+          "theme:images/amen-tea.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -96,11 +96,11 @@
         "location": "Manager’s Bungalow",
         "price": 1550000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-planters-suite.svg",
+        "image": "theme:images/room-planters-suite.webp",
         "gallery": [
-          "theme:images/room-kanchenjunga-suite.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-mountains.svg"
+          "theme:images/room-kanchenjunga-suite.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-mountains.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -137,11 +137,11 @@
         "location": "Manager’s Bungalow",
         "price": 1450000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-twin-heritage-suite.svg",
+        "image": "theme:images/room-twin-heritage-suite.webp",
         "gallery": [
-          "theme:images/room-kanchenjunga-suite.svg",
-          "theme:images/amen-mountains.svg",
-          "theme:images/amen-bonfire.svg"
+          "theme:images/room-kanchenjunga-suite.webp",
+          "theme:images/amen-mountains.webp",
+          "theme:images/amen-bonfire.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -177,11 +177,11 @@
         "location": "Assistant’s Bungalow",
         "price": 1250000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-assistants-suite.svg",
+        "image": "theme:images/room-assistants-suite.webp",
         "gallery": [
-          "theme:images/room-family-bungalow-suite.svg",
-          "theme:images/amen-bonfire.svg",
-          "theme:images/amen-garden.svg"
+          "theme:images/room-family-bungalow-suite.webp",
+          "theme:images/amen-bonfire.webp",
+          "theme:images/amen-garden.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -218,11 +218,11 @@
         "location": "Assistant’s Bungalow",
         "price": 2150000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-family-bungalow-suite.svg",
+        "image": "theme:images/room-family-bungalow-suite.webp",
         "gallery": [
-          "theme:images/room-assistants-suite.svg",
-          "theme:images/amen-garden.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-assistants-suite.webp",
+          "theme:images/amen-garden.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -259,11 +259,11 @@
         "location": "Tea garden",
         "price": 1050000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-tea-garden-cottage.svg",
+        "image": "theme:images/room-tea-garden-cottage.webp",
         "gallery": [
-          "theme:images/room-first-flush-cottage.svg",
-          "theme:images/amen-spa.svg",
-          "theme:images/amen-tea.svg"
+          "theme:images/room-first-flush-cottage.webp",
+          "theme:images/amen-spa.webp",
+          "theme:images/amen-tea.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -299,11 +299,11 @@
         "location": "Tea garden",
         "price": 1150000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-first-flush-cottage.svg",
+        "image": "theme:images/room-first-flush-cottage.webp",
         "gallery": [
-          "theme:images/room-tea-garden-cottage.svg",
-          "theme:images/amen-tea.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-tea-garden-cottage.webp",
+          "theme:images/amen-tea.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -344,7 +344,7 @@
             "eyebrow": "A working tea estate since 1882",
             "heading": "Tea, mist and Kanchenjunga",
             "subheading": "Stay in restored planters’ bungalows on a working tea estate — with butlers, fireplaces, tea tastings in the factory and the sunrise over Kanchenjunga.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -376,8 +376,8 @@
             "eyebrow": "Welcome",
             "heading": "A working tea estate since 1882",
             "description": "<p>Glenmist has grown Darjeeling tea since 1882. In 2011 the Pradhan family restored the planters’ bungalows for guests.</p><p>Today you can stay where the planters lived, and taste tea where it is made.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years of hosting",
             "points": [
@@ -432,7 +432,7 @@
             "items": [
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "title": "Tea tasting",
                 "description": "First, second and autumn flush in the factory.",
                 "link": {
@@ -442,7 +442,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Planter’s dinners",
                 "description": "Anglo-Indian dinners by the fireplace.",
                 "link": {
@@ -452,7 +452,7 @@
               },
               {
                 "icon": "bi-sunrise",
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "title": "Sunrise at Tiger Hill",
                 "description": "Sunrise over Kanchenjunga, with breakfast.",
                 "link": {
@@ -462,7 +462,7 @@
               },
               {
                 "icon": "bi-fire",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Fireside evenings",
                 "description": "Stories of the estate by the fire.",
                 "link": {
@@ -472,7 +472,7 @@
               },
               {
                 "icon": "bi-flower2",
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "title": "Estate walks",
                 "description": "Pluckers, the factory and the forest.",
                 "link": {
@@ -482,7 +482,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Tea spa",
                 "description": "Green-tea scrubs and massages.",
                 "link": {
@@ -534,27 +534,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "caption": "Tea gardens"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "caption": "The gardens"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               }
             ]
@@ -624,7 +624,7 @@
           "data": {
             "heading": "A stay on a tea estate",
             "description": "Book direct for all meals, a tea tasting and a sunrise trip to Tiger Hill.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See suites & rates",
               "url": "page:listings"
@@ -644,7 +644,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Colonial planters’ bungalows on a working tea estate in Darjeeling, with views of Kanchenjunga, tea tastings and estate walks.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -653,8 +653,8 @@
             "eyebrow": "Welcome",
             "heading": "A working tea estate since 1882",
             "description": "<p>Glenmist has grown Darjeeling tea since 1882. In 2011 the Pradhan family restored the planters’ bungalows for guests.</p><p>Today you can stay where the planters lived, and taste tea where it is made.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years of hosting",
             "points": [
@@ -716,28 +716,28 @@
                 "name": "Rajiv & Sunita Pradhan",
                 "role": "Owners",
                 "bio": "Third-generation tea planters.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Pasang Sherpa",
                 "role": "Estate manager",
                 "bio": "Runs the factory and the tastings.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Bimal",
                 "role": "Head butler",
                 "bio": "Thirty years in the bungalow.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Chef Roshni",
                 "role": "Head cook",
                 "bio": "Anglo-Indian and Nepali food.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -780,7 +780,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -793,7 +793,7 @@
             "items": [
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "title": "Tea tasting",
                 "description": "First, second and autumn flush in the factory.",
                 "link": {
@@ -803,7 +803,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Planter’s dinners",
                 "description": "Anglo-Indian dinners by the fireplace.",
                 "link": {
@@ -813,7 +813,7 @@
               },
               {
                 "icon": "bi-sunrise",
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "title": "Sunrise at Tiger Hill",
                 "description": "Sunrise over Kanchenjunga, with breakfast.",
                 "link": {
@@ -823,7 +823,7 @@
               },
               {
                 "icon": "bi-fire",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Fireside evenings",
                 "description": "Stories of the estate by the fire.",
                 "link": {
@@ -833,7 +833,7 @@
               },
               {
                 "icon": "bi-flower2",
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "title": "Estate walks",
                 "description": "Pluckers, the factory and the forest.",
                 "link": {
@@ -843,7 +843,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Tea spa",
                 "description": "Green-tea scrubs and massages.",
                 "link": {
@@ -863,27 +863,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "caption": "Tea gardens"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "caption": "The gardens"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               }
             ]
@@ -894,7 +894,7 @@
           "data": {
             "heading": "A stay on a tea estate",
             "description": "Book direct for all meals, a tea tasting and a sunrise trip to Tiger Hill.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See suites & rates",
               "url": "page:listings"
@@ -914,7 +914,7 @@
           "data": {
             "heading": "Estate celebrations",
             "subheading": "Celebrate among the tea",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -923,7 +923,7 @@
             "eyebrow": "Celebrations",
             "heading": "Celebrate among the tea",
             "description": "<p>Intimate weddings, anniversaries and family gatherings on the bungalow lawn, with Kanchenjunga as your backdrop.</p>",
-            "image": "theme:images/amen-dining.svg",
+            "image": "theme:images/amen-dining.webp",
             "image_2": "",
             "experience_number": "60",
             "experience_label": "Guests on the lawn",
@@ -990,7 +990,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1066,7 +1066,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1087,7 +1087,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

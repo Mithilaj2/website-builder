@@ -31,25 +31,25 @@
         "name": "Farmhouses",
         "slug": "farmhouses",
         "description": "Homes on one to five acres with orchards and pools.",
-        "image": "theme:images/cat-farmhouses.svg"
+        "image": "theme:images/cat-farmhouses.webp"
       },
       {
         "name": "Hill cottages",
         "slug": "cottages",
         "description": "Cottages with valley views in gated communities.",
-        "image": "theme:images/cat-cottages.svg"
+        "image": "theme:images/cat-cottages.webp"
       },
       {
         "name": "Pool villas",
         "slug": "pool-villas",
         "description": "Weekend villas with private pools.",
-        "image": "theme:images/cat-pool-villas.svg"
+        "image": "theme:images/cat-pool-villas.webp"
       },
       {
         "name": "Farm plots",
         "slug": "farm-plots",
         "description": "NA plots and farmland to build your own retreat.",
-        "image": "theme:images/cat-farm-plots.svg"
+        "image": "theme:images/cat-farm-plots.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "farmhouses",
         "location": "Karjat",
         "price": 3800000000,
-        "image": "theme:images/prop-mango-orchard-farmhouse.svg",
+        "image": "theme:images/prop-mango-orchard-farmhouse.webp",
         "gallery": [
           "theme:images/room-pool.svg",
           "theme:images/room-living.svg",
@@ -105,7 +105,7 @@
         "category": "cottages",
         "location": "Tungarli, Lonavala",
         "price": 1450000000,
-        "image": "theme:images/prop-valley-view-cottage.svg",
+        "image": "theme:images/prop-valley-view-cottage.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-balcony.svg",
@@ -151,7 +151,7 @@
         "category": "pool-villas",
         "location": "Pawna Lake",
         "price": 2650000000,
-        "image": "theme:images/prop-casa-monsoon.svg",
+        "image": "theme:images/prop-casa-monsoon.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -198,7 +198,7 @@
         "category": "farmhouses",
         "location": "Mulshi",
         "price": 8500000,
-        "image": "theme:images/prop-riverside-farmhouse-rental.svg",
+        "image": "theme:images/prop-riverside-farmhouse-rental.webp",
         "gallery": [
           "theme:images/room-pool.svg",
           "theme:images/room-living.svg",
@@ -245,7 +245,7 @@
         "category": "farm-plots",
         "location": "Karjat",
         "price": 950000000,
-        "image": "theme:images/prop-karjat-farm-plot.svg",
+        "image": "theme:images/prop-karjat-farm-plot.webp",
         "gallery": [
           "theme:images/room-garden.svg",
           "theme:images/room-living.svg",
@@ -283,7 +283,7 @@
         "category": "cottages",
         "location": "Khandala",
         "price": 2100000000,
-        "image": "theme:images/prop-hilltop-cottage.svg",
+        "image": "theme:images/prop-hilltop-cottage.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-balcony.svg",
@@ -328,7 +328,7 @@
         "category": "farmhouses",
         "location": "Pawna Lake",
         "price": 2900000000,
-        "image": "theme:images/prop-pawna-farmhouse.svg",
+        "image": "theme:images/prop-pawna-farmhouse.webp",
         "gallery": [
           "theme:images/room-pool.svg",
           "theme:images/room-living.svg",
@@ -379,7 +379,7 @@
             "eyebrow": "Two hours from Mumbai and Pune",
             "heading": "Weekends in the hills, every weekend",
             "subheading": "Farmhouses with land, hill cottages and pool villas in Lonavala, Karjat and Mulshi — with caretakers and holiday-rental management.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -436,8 +436,8 @@
             "eyebrow": "About Hillcrest",
             "heading": "Fifteen years of weekend homes",
             "description": "<p>Hillcrest Retreats began in 2011 selling hill cottages around Lonavala. Today we sell and manage farmhouses, cottages and villas across Lonavala, Karjat and Mulshi.</p><p>We check titles and NA permissions before we list, and our caretakers look after more than 120 retreats.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years in the hills",
             "points": [
@@ -639,7 +639,7 @@
           "data": {
             "heading": "Your weekend home is closer than you think",
             "description": "Plan a visit this weekend. We will show you two or three retreats that fit what you are looking for.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -659,7 +659,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Hillcrest Retreats sells farmhouses, hill cottages and weekend villas in Lonavala, Karjat and Mulshi.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -668,8 +668,8 @@
             "eyebrow": "About Hillcrest",
             "heading": "Fifteen years of weekend homes",
             "description": "<p>Hillcrest Retreats began in 2011 selling hill cottages around Lonavala. Today we sell and manage farmhouses, cottages and villas across Lonavala, Karjat and Mulshi.</p><p>We check titles and NA permissions before we list, and our caretakers look after more than 120 retreats.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years in the hills",
             "points": [
@@ -763,28 +763,28 @@
                 "name": "Rajat Kapoor",
                 "role": "Founder",
                 "bio": "15 years selling weekend homes in the Sahyadris.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Gauri Sathe",
                 "role": "Sales — Lonavala & Khandala",
                 "bio": "Knows every hill road in the area.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Prakash More",
                 "role": "Caretaker services",
                 "bio": "Leads a team of 60 caretakers.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Tanya Rodrigues",
                 "role": "Holiday rentals",
                 "bio": "Manages bookings for 120 retreats.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -799,7 +799,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -934,7 +934,7 @@
           "data": {
             "heading": "Your weekend home is closer than you think",
             "description": "Plan a visit this weekend. We will show you two or three retreats that fit what you are looking for.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -954,7 +954,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "MahaRERA Agent Reg. No. A51700000000 (demo).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -968,28 +968,28 @@
                 "name": "Rajat Kapoor",
                 "role": "Founder",
                 "bio": "15 years selling weekend homes in the Sahyadris.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Gauri Sathe",
                 "role": "Sales — Lonavala & Khandala",
                 "bio": "Knows every hill road in the area.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Prakash More",
                 "role": "Caretaker services",
                 "bio": "Leads a team of 60 caretakers.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Tanya Rodrigues",
                 "role": "Holiday rentals",
                 "bio": "Manages bookings for 120 retreats.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1031,7 +1031,7 @@
           "data": {
             "heading": "Your weekend home is closer than you think",
             "description": "Plan a visit this weekend. We will show you two or three retreats that fit what you are looking for.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1051,7 +1051,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Lonavala office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1076,7 +1076,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1097,7 +1097,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1118,7 +1118,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

@@ -36,7 +36,7 @@
             "eyebrow": "Built in Pune since 1998",
             "heading": "Engineered to spec. Built to last.",
             "subheading": "Heavy fabrication, CNC machining and turnkey automation lines for manufacturers who cannot afford downtime.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Request a quote",
@@ -100,8 +100,8 @@
             "eyebrow": "About Ironclad",
             "heading": "Twenty-five years of getting the details right",
             "description": "<p>Ironclad started as a small job shop in Bhosari. Today our 45,000 sq ft facility in Chakan builds structures, skids, machined parts and automation cells for some of India’s largest manufacturers.</p><p>Our engineers design, fabricate, test and install — so one team is responsible from drawing to commissioning.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1998",
             "experience_label": "Engineering since",
             "points": [
@@ -133,7 +133,7 @@
                 "icon": "bi-bricks",
                 "title": "Structural fabrication",
                 "description": "Steel structures, platforms, pipe racks and skids up to 40 tonnes.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -143,7 +143,7 @@
                 "icon": "bi-gear-wide-connected",
                 "title": "Precision machining",
                 "description": "5-axis CNC machining, turning and grinding to tight tolerances.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -153,7 +153,7 @@
                 "icon": "bi-robot",
                 "title": "Automation",
                 "description": "Robotic welding cells, conveyors and PLC-controlled special machines.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -163,7 +163,7 @@
                 "icon": "bi-clipboard-check",
                 "title": "Quality assurance",
                 "description": "NDT, dimensional inspection and full documentation for every job.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -178,7 +178,7 @@
             "eyebrow": "Why us",
             "heading": "What sets our work apart",
             "description": "",
-            "image": "theme:images/svc-1.svg",
+            "image": "theme:images/svc-1.webp",
             "items": [
               {
                 "icon": "bi-award",
@@ -326,8 +326,8 @@
             "eyebrow": "About Ironclad",
             "heading": "Twenty-five years of getting the details right",
             "description": "<p>Ironclad started as a small job shop in Bhosari. Today our 45,000 sq ft facility in Chakan builds structures, skids, machined parts and automation cells for some of India’s largest manufacturers.</p><p>Our engineers design, fabricate, test and install — so one team is responsible from drawing to commissioning.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1998",
             "experience_label": "Engineering since",
             "points": [
@@ -387,28 +387,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Prakash Deshmukh",
                 "role": "Founder & MD",
                 "bio": "Mechanical engineer with 30 years in heavy fabrication.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Rohit Joshi",
                 "role": "Head of Automation",
                 "bio": "Builds robotic cells and special-purpose machines.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Sunita Gaikwad",
                 "role": "Quality Head",
                 "bio": "Certified welding inspector and NDT Level III.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Aman Verma",
                 "role": "Projects Manager",
                 "bio": "Plans and delivers our largest site installations.",
@@ -626,27 +626,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Chakan fabrication bay"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Robotic welding cell"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "CNC machining centre"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Site erection"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Quality inspection"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Design office"
               }
             ]

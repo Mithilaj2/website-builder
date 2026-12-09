@@ -30,25 +30,25 @@
         "name": "Char Dham",
         "slug": "char-dham",
         "description": "Yamunotri, Gangotri, Kedarnath and Badrinath.",
-        "image": "theme:images/dest-char-dham.svg"
+        "image": "theme:images/dest-char-dham.webp"
       },
       {
         "name": "Kashi & Ayodhya",
         "slug": "kashi-ayodhya",
         "description": "Ganga aarti, Kashi Vishwanath and Ram Janmabhoomi.",
-        "image": "theme:images/dest-kashi-ayodhya.svg"
+        "image": "theme:images/dest-kashi-ayodhya.webp"
       },
       {
         "name": "South India temples",
         "slug": "south-india",
         "description": "Tirupati, Rameswaram, Madurai and Kanyakumari.",
-        "image": "theme:images/dest-south-india.svg"
+        "image": "theme:images/dest-south-india.webp"
       },
       {
         "name": "Nepal",
         "slug": "nepal",
         "description": "Pashupatinath and Muktinath.",
-        "image": "theme:images/dest-nepal.svg"
+        "image": "theme:images/dest-nepal.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Haridwar → Yamunotri → Gangotri → Kedarnath → Badrinath",
         "price": 3850000,
         "price_note": "per person",
-        "image": "theme:images/trip-char-dham-road.svg",
+        "image": "theme:images/trip-char-dham-road.webp",
         "gallery": [
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 12,
@@ -108,12 +108,12 @@
         "location": "Dehradun → four dhams by helicopter",
         "price": 19500000,
         "price_note": "per person",
-        "image": "theme:images/trip-char-dham-heli.svg",
+        "image": "theme:images/trip-char-dham-heli.webp",
         "gallery": [
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -156,12 +156,12 @@
         "location": "Varanasi → Prayagraj → Ayodhya",
         "price": 1450000,
         "price_note": "per person",
-        "image": "theme:images/trip-kashi-ayodhya.svg",
+        "image": "theme:images/trip-kashi-ayodhya.webp",
         "gallery": [
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -204,12 +204,12 @@
         "location": "Somnath → Mallikarjun → … → Kedarnath",
         "price": 9200000,
         "price_note": "per person",
-        "image": "theme:images/trip-twelve-jyotirlinga.svg",
+        "image": "theme:images/trip-twelve-jyotirlinga.webp",
         "gallery": [
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 18,
@@ -251,12 +251,12 @@
         "location": "Chennai → Tirupati → Madurai → Rameswaram → Kanyakumari",
         "price": 2850000,
         "price_note": "per person",
-        "image": "theme:images/trip-south-india-temples.svg",
+        "image": "theme:images/trip-south-india-temples.webp",
         "gallery": [
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -298,12 +298,12 @@
         "location": "Kathmandu → Pokhara → Muktinath",
         "price": 4650000,
         "price_note": "per person",
-        "image": "theme:images/trip-pashupatinath-muktinath.svg",
+        "image": "theme:images/trip-pashupatinath-muktinath.webp",
         "gallery": [
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -345,12 +345,12 @@
         "location": "Srinagar → Baltal → Holy cave",
         "price": 2450000,
         "price_note": "per person",
-        "image": "theme:images/trip-amarnath-yatra.svg",
+        "image": "theme:images/trip-amarnath-yatra.webp",
         "gallery": [
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-temple.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-temple.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -396,7 +396,7 @@
             "eyebrow": "Thirty years of yatras",
             "heading": "A peaceful yatra, cared for at every step",
             "subheading": "Char Dham, Kashi, the Jyotirlingas and the temples of the south — with darshan arrangements, pure vegetarian meals and a tour manager who travels with you.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -534,19 +534,19 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-temple.svg",
+                "image": "theme:images/scene-temple.webp",
                 "caption": "Temple and river ghats"
               },
               {
-                "image": "theme:images/scene-mountains.svg",
+                "image": "theme:images/scene-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/scene-lake.svg",
+                "image": "theme:images/scene-lake.webp",
                 "caption": "Shikara on a mountain lake"
               },
               {
-                "image": "theme:images/scene-backwaters.svg",
+                "image": "theme:images/scene-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               }
             ]
@@ -588,7 +588,7 @@
           "data": {
             "heading": "Planning a yatra for your family?",
             "description": "Call us or send an enquiry. We will help you choose the right yatra and dates.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan our yatra",
               "url": "page:contact"
@@ -608,7 +608,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Yatra Seva has guided families and senior citizens on pilgrimages across India for thirty years, with comfortable stays and pure vegetarian meals.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -617,8 +617,8 @@
             "eyebrow": "Our story",
             "heading": "Thirty years of seva",
             "description": "<p>Yatra Seva began in 1996 with a single bus to the Char Dham. Since then we have guided more than 85,000 yatris.</p><p>We believe a yatra should be peaceful — so we take care of everything else.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "30",
             "experience_label": "years of yatras",
             "points": [
@@ -681,28 +681,28 @@
                 "name": "Pandit Ramesh Tiwari",
                 "role": "Founder",
                 "bio": "Has led yatras since 1996.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Anil Mishra",
                 "role": "Head of operations",
                 "bio": "Char Dham and Himalayan yatras.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Savitri Iyer",
                 "role": "South India",
                 "bio": "Temple trails across Tamil Nadu and Kerala.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Dr. Prakash Singh",
                 "role": "Medical advisor",
                 "bio": "Briefs every Himalayan group.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -745,7 +745,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -880,7 +880,7 @@
           "data": {
             "heading": "Planning a yatra for your family?",
             "description": "Call us or send an enquiry. We will help you choose the right yatra and dates.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan our yatra",
               "url": "page:contact"
@@ -900,7 +900,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -925,7 +925,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -946,7 +946,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -967,7 +967,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

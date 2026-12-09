@@ -29,19 +29,19 @@
         "name": "Grooming",
         "slug": "grooming",
         "description": "Baths, haircuts and spa days.",
-        "image": "theme:images/cat-grooming.svg"
+        "image": "theme:images/cat-grooming.webp"
       },
       {
         "name": "Boarding & day care",
         "slug": "boarding",
         "description": "Cage-free stays and play days.",
-        "image": "theme:images/cat-boarding.svg"
+        "image": "theme:images/cat-boarding.webp"
       },
       {
         "name": "Training",
         "slug": "training",
         "description": "Puppy classes and behaviour help.",
-        "image": "theme:images/cat-training.svg"
+        "image": "theme:images/cat-training.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Dogs of every size",
         "price": 149900,
         "price_note": "per session",
-        "image": "theme:images/svc-full-grooming.svg",
+        "image": "theme:images/svc-full-grooming.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 hours",
@@ -82,7 +82,7 @@
         "location": "Cats, especially long-haired",
         "price": 129900,
         "price_note": "per session",
-        "image": "theme:images/svc-cat-grooming.svg",
+        "image": "theme:images/svc-cat-grooming.webp",
         "gallery": [],
         "attributes": {
           "duration": "90 minutes",
@@ -110,7 +110,7 @@
         "location": "Anxious pets and busy owners",
         "price": 199900,
         "price_note": "per session",
-        "image": "theme:images/svc-home-grooming.svg",
+        "image": "theme:images/svc-home-grooming.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 hours",
@@ -136,7 +136,7 @@
         "location": "Holidays and work trips",
         "price": 120000,
         "price_note": "per night",
-        "image": "theme:images/svc-boarding.svg",
+        "image": "theme:images/svc-boarding.webp",
         "gallery": [],
         "attributes": {
           "duration": "Any length",
@@ -166,7 +166,7 @@
         "location": "Working pet parents",
         "price": 70000,
         "price_note": "per day",
-        "image": "theme:images/svc-day-care.svg",
+        "image": "theme:images/svc-day-care.webp",
         "gallery": [],
         "attributes": {
           "duration": "8 am – 8 pm",
@@ -193,7 +193,7 @@
         "location": "Cats while you travel",
         "price": 80000,
         "price_note": "per night",
-        "image": "theme:images/svc-cat-boarding.svg",
+        "image": "theme:images/svc-cat-boarding.webp",
         "gallery": [],
         "attributes": {
           "duration": "Any length",
@@ -220,7 +220,7 @@
         "location": "Puppies 3–6 months",
         "price": 800000,
         "price_note": "per course",
-        "image": "theme:images/svc-puppy-training.svg",
+        "image": "theme:images/svc-puppy-training.webp",
         "gallery": [],
         "attributes": {
           "duration": "6 weeks",
@@ -248,7 +248,7 @@
         "location": "Barking, pulling or anxiety",
         "price": 250000,
         "price_note": "per session",
-        "image": "theme:images/svc-behaviour.svg",
+        "image": "theme:images/svc-behaviour.webp",
         "gallery": [],
         "attributes": {
           "duration": "90 minutes",
@@ -275,7 +275,7 @@
         "location": "Energetic dogs",
         "price": 600000,
         "price_note": "per course",
-        "image": "theme:images/svc-agility.svg",
+        "image": "theme:images/svc-agility.webp",
         "gallery": [],
         "attributes": {
           "duration": "8 weeks",
@@ -305,7 +305,7 @@
             "eyebrow": "Grooming · Boarding · Day care · Training",
             "heading": "Happy pets, happy humans",
             "subheading": "Gentle grooming, cage-free boarding, day care and positive-reinforcement training for dogs and cats in Gurugram.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See our services",
@@ -362,7 +362,7 @@
             "eyebrow": "Why Happy",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-house-heart",
@@ -522,7 +522,7 @@
           "data": {
             "heading": "Going away soon?",
             "description": "Book a free meet-and-greet and a trial day for your pet.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a visit",
               "url": "page:contact"
@@ -542,7 +542,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Grooming, boarding, day care and training for dogs and cats in Gurugram.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -551,8 +551,8 @@
             "eyebrow": "About us",
             "heading": "Run by pet people, for pet people",
             "description": "<p>Happy Tails started in 2018 in a house with a big garden in Sector 47.</p><p>Today our team of twenty-five looks after more than a hundred pets every day.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "8",
             "experience_label": "years of happy tails",
             "points": [
@@ -615,28 +615,28 @@
                 "name": "Ananya Bhalla",
                 "role": "Founder",
                 "bio": "Left a corporate job to look after dogs full time.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rohit Yadav",
                 "role": "Head groomer",
                 "bio": "Certified groomer with ten years of experience.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Dr. Kavya Sood",
                 "role": "Partner vet",
                 "bio": "On call around the clock.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Vikram Singh",
                 "role": "Lead trainer",
                 "bio": "Certified in positive-reinforcement training.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -684,7 +684,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Save on the care your pet gets every week. Prices include GST.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -761,7 +761,7 @@
           "data": {
             "heading": "Going away soon?",
             "description": "Book a free meet-and-greet and a trial day for your pet.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a visit",
               "url": "page:contact"
@@ -781,7 +781,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book a free meet-and-greet and a trial day for your pet.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -842,7 +842,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -862,7 +862,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

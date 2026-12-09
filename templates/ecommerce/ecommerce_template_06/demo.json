@@ -50,25 +50,25 @@
         "name": "Rings",
         "slug": "rings",
         "description": "Solitaires, bands and cocktail rings.",
-        "image": "theme:images/cat-rings.svg"
+        "image": "theme:images/cat-rings.webp"
       },
       {
         "name": "Necklaces",
         "slug": "necklaces",
         "description": "Chains, pendants and temple necklaces.",
-        "image": "theme:images/cat-necklaces.svg"
+        "image": "theme:images/cat-necklaces.webp"
       },
       {
         "name": "Earrings",
         "slug": "earrings",
         "description": "Studs, hoops and traditional jhumkas.",
-        "image": "theme:images/cat-earrings.svg"
+        "image": "theme:images/cat-earrings.webp"
       },
       {
         "name": "Bangles",
         "slug": "bangles",
         "description": "Gold and silver bangles and kadas.",
-        "image": "theme:images/cat-bangles.svg"
+        "image": "theme:images/cat-bangles.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "solitaire-diamond-ring",
         "category": "rings",
         "price": 4850000,
-        "image": "theme:images/product-solitaire-diamond-ring.svg",
+        "image": "theme:images/product-solitaire-diamond-ring.webp",
         "gallery": [
           "theme:images/product-solitaire-diamond-ring-2.svg"
         ],
@@ -116,7 +116,7 @@
         "slug": "ruby-cocktail-ring",
         "category": "rings",
         "price": 3680000,
-        "image": "theme:images/product-ruby-cocktail-ring.svg",
+        "image": "theme:images/product-ruby-cocktail-ring.webp",
         "gallery": [
           "theme:images/product-ruby-cocktail-ring-2.svg"
         ],
@@ -133,7 +133,7 @@
         "slug": "everyday-gold-band",
         "category": "rings",
         "price": 1490000,
-        "image": "theme:images/product-everyday-gold-band.svg",
+        "image": "theme:images/product-everyday-gold-band.webp",
         "gallery": [
           "theme:images/product-everyday-gold-band-2.svg"
         ],
@@ -150,7 +150,7 @@
         "slug": "lakshmi-temple-necklace",
         "category": "necklaces",
         "price": 18900000,
-        "image": "theme:images/product-lakshmi-temple-necklace.svg",
+        "image": "theme:images/product-lakshmi-temple-necklace.webp",
         "gallery": [
           "theme:images/product-lakshmi-temple-necklace-2.svg"
         ],
@@ -168,7 +168,7 @@
         "slug": "emerald-drop-pendant",
         "category": "necklaces",
         "price": 4250000,
-        "image": "theme:images/product-emerald-drop-pendant.svg",
+        "image": "theme:images/product-emerald-drop-pendant.webp",
         "gallery": [
           "theme:images/product-emerald-drop-pendant-2.svg"
         ],
@@ -185,7 +185,7 @@
         "slug": "silver-coin-necklace",
         "category": "necklaces",
         "price": 490000,
-        "image": "theme:images/product-silver-coin-necklace.svg",
+        "image": "theme:images/product-silver-coin-necklace.webp",
         "gallery": [
           "theme:images/product-silver-coin-necklace-2.svg"
         ],
@@ -203,7 +203,7 @@
         "slug": "gold-jhumkas",
         "category": "earrings",
         "price": 3290000,
-        "image": "theme:images/product-gold-jhumkas.svg",
+        "image": "theme:images/product-gold-jhumkas.webp",
         "gallery": [
           "theme:images/product-gold-jhumkas-2.svg"
         ],
@@ -221,7 +221,7 @@
         "slug": "diamond-stud-earrings",
         "category": "earrings",
         "price": 2750000,
-        "image": "theme:images/product-diamond-stud-earrings.svg",
+        "image": "theme:images/product-diamond-stud-earrings.webp",
         "gallery": [
           "theme:images/product-diamond-stud-earrings-2.svg"
         ],
@@ -238,7 +238,7 @@
         "slug": "silver-jhumkas",
         "category": "earrings",
         "price": 290000,
-        "image": "theme:images/product-silver-jhumkas.svg",
+        "image": "theme:images/product-silver-jhumkas.webp",
         "gallery": [
           "theme:images/product-silver-jhumkas-2.svg"
         ],
@@ -255,7 +255,7 @@
         "slug": "kerala-gold-bangles-pair",
         "category": "bangles",
         "price": 9600000,
-        "image": "theme:images/product-kerala-gold-bangles-pair.svg",
+        "image": "theme:images/product-kerala-gold-bangles-pair.webp",
         "gallery": [
           "theme:images/product-kerala-gold-bangles-pair-2.svg"
         ],
@@ -272,7 +272,7 @@
         "slug": "ruby-kada",
         "category": "bangles",
         "price": 7200000,
-        "image": "theme:images/product-ruby-kada.svg",
+        "image": "theme:images/product-ruby-kada.webp",
         "gallery": [
           "theme:images/product-ruby-kada-2.svg"
         ],
@@ -289,7 +289,7 @@
         "slug": "silver-bangle-set",
         "category": "bangles",
         "price": 390000,
-        "image": "theme:images/product-silver-bangle-set.svg",
+        "image": "theme:images/product-silver-bangle-set.webp",
         "gallery": [
           "theme:images/product-silver-bangle-set-2.svg"
         ],
@@ -332,7 +332,7 @@
             "eyebrow": "The wedding collection",
             "heading": "Jewellery to be treasured for generations.",
             "subheading": "Hallmarked gold, temple jewellery and everyday diamonds — with clear making charges, insured delivery and lifetime exchange.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -390,8 +390,8 @@
             "eyebrow": "Our heritage",
             "heading": "Three generations of craftsmanship",
             "description": "<p>Aurum & Co. opened in T. Nagar in 1988. Three generations later, our karigars still hand-finish every piece, from delicate everyday chains to temple jewellery for weddings.</p><p>Every gold piece is BIS hallmarked, and we print the weight, purity and making charges on every invoice.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1988",
             "experience_label": "Crafting jewellery since",
             "points": [
@@ -494,7 +494,7 @@
           "data": {
             "heading": "Visit our T. Nagar showroom",
             "description": "See the wedding collection in person, or book a video call with our stylists.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -523,8 +523,8 @@
             "eyebrow": "Our heritage",
             "heading": "Three generations of craftsmanship",
             "description": "<p>Aurum & Co. opened in T. Nagar in 1988. Three generations later, our karigars still hand-finish every piece, from delicate everyday chains to temple jewellery for weddings.</p><p>Every gold piece is BIS hallmarked, and we print the weight, purity and making charges on every invoice.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1988",
             "experience_label": "Crafting jewellery since",
             "points": [
@@ -585,15 +585,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-rings.svg",
+                "image": "theme:images/cat-rings.webp",
                 "caption": "Rings"
               },
               {
-                "image": "theme:images/cat-necklaces.svg",
+                "image": "theme:images/cat-necklaces.webp",
                 "caption": "Necklaces"
               },
               {
-                "image": "theme:images/cat-earrings.svg",
+                "image": "theme:images/cat-earrings.webp",
                 "caption": "Earrings"
               }
             ]
@@ -650,7 +650,7 @@
           "data": {
             "heading": "Visit our T. Nagar showroom",
             "description": "See the wedding collection in person, or book a video call with our stylists.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

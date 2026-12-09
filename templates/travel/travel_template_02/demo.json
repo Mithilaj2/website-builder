@@ -30,25 +30,25 @@
         "name": "Maldives",
         "slug": "maldives",
         "description": "Overwater villas and house reefs.",
-        "image": "theme:images/dest-maldives.svg"
+        "image": "theme:images/dest-maldives.webp"
       },
       {
         "name": "Bali",
         "slug": "bali",
         "description": "Rice terraces, cliff-top villas and spa days.",
-        "image": "theme:images/dest-bali.svg"
+        "image": "theme:images/dest-bali.webp"
       },
       {
         "name": "Kerala",
         "slug": "kerala",
         "description": "Houseboats, tea hills and private pool villas.",
-        "image": "theme:images/dest-kerala.svg"
+        "image": "theme:images/dest-kerala.webp"
       },
       {
         "name": "Switzerland",
         "slug": "switzerland",
         "description": "Alpine lakes, scenic trains and chalets.",
-        "image": "theme:images/dest-switzerland.svg"
+        "image": "theme:images/dest-switzerland.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Malé → South Ari Atoll",
         "price": 24500000,
         "price_note": "per couple",
-        "image": "theme:images/trip-maldives-overwater.svg",
+        "image": "theme:images/trip-maldives-overwater.webp",
         "gallery": [
-          "theme:images/scene-island.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-island.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -108,12 +108,12 @@
         "location": "Ubud → Uluwatu",
         "price": 11800000,
         "price_note": "per couple",
-        "image": "theme:images/trip-bali-cliffs-terraces.svg",
+        "image": "theme:images/trip-bali-cliffs-terraces.webp",
         "gallery": [
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -157,12 +157,12 @@
         "location": "Kochi → Munnar → Alleppey",
         "price": 6800000,
         "price_note": "per couple",
-        "image": "theme:images/trip-kerala-houseboat-honeymoon.svg",
+        "image": "theme:images/trip-kerala-houseboat-honeymoon.webp",
         "gallery": [
-          "theme:images/scene-backwaters.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg"
+          "theme:images/scene-backwaters.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -205,12 +205,12 @@
         "location": "Zurich → Lucerne → Interlaken → Zermatt",
         "price": 31200000,
         "price_note": "per couple",
-        "image": "theme:images/trip-swiss-alps-train.svg",
+        "image": "theme:images/trip-swiss-alps-train.webp",
         "gallery": [
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg"
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -254,12 +254,12 @@
         "location": "Colombo → Bentota → Maldives",
         "price": 19800000,
         "price_note": "per couple",
-        "image": "theme:images/trip-maldives-sri-lanka.svg",
+        "image": "theme:images/trip-maldives-sri-lanka.webp",
         "gallery": [
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -301,12 +301,12 @@
         "location": "Seminyak → Ubud",
         "price": 16500000,
         "price_note": "per couple",
-        "image": "theme:images/trip-bali-spa-retreat.svg",
+        "image": "theme:images/trip-bali-spa-retreat.webp",
         "gallery": [
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -348,12 +348,12 @@
         "location": "Port Blair → Havelock",
         "price": 7200000,
         "price_note": "per couple",
-        "image": "theme:images/trip-andaman-honeymoon.svg",
+        "image": "theme:images/trip-andaman-honeymoon.webp",
         "gallery": [
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -399,7 +399,7 @@
             "eyebrow": "Honeymoons, planned with love",
             "heading": "The trip you’ll talk about for years",
             "subheading": "Private villas, candle-lit dinners and slow mornings — honeymoons in the Maldives, Bali, Kerala and the Alps, planned around the two of you.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -537,27 +537,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-beach.svg",
+                "image": "theme:images/scene-beach.webp",
                 "caption": "Palm-lined beach"
               },
               {
-                "image": "theme:images/scene-island.svg",
+                "image": "theme:images/scene-island.webp",
                 "caption": "Overwater villas"
               },
               {
-                "image": "theme:images/scene-terraces.svg",
+                "image": "theme:images/scene-terraces.webp",
                 "caption": "Rice terraces"
               },
               {
-                "image": "theme:images/scene-lake.svg",
+                "image": "theme:images/scene-lake.webp",
                 "caption": "Shikara on a mountain lake"
               },
               {
-                "image": "theme:images/scene-backwaters.svg",
+                "image": "theme:images/scene-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               },
               {
-                "image": "theme:images/scene-oldtown.svg",
+                "image": "theme:images/scene-oldtown.webp",
                 "caption": "Old town square"
               }
             ]
@@ -599,7 +599,7 @@
           "data": {
             "heading": "Planning your honeymoon?",
             "description": "Tell us your dates and dream destination. We will send two itineraries within 24 hours.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan our honeymoon",
               "url": "page:contact"
@@ -619,7 +619,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Coral & Co. plans honeymoons and anniversary trips in India and abroad, with private stays and thoughtful surprises.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -628,8 +628,8 @@
             "eyebrow": "Our story",
             "heading": "Thirteen years of honeymoons",
             "description": "<p>Coral & Co. began in 2013 when our founder planned her own honeymoon — and her friends asked her to plan theirs.</p><p>Today we plan more than 400 honeymoons a year, each one built around the couple.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "13",
             "experience_label": "years of honeymoons",
             "points": [
@@ -692,28 +692,28 @@
                 "name": "Tanvi Kapoor",
                 "role": "Founder",
                 "bio": "Has planned 1,200 honeymoons and still checks every villa herself.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Aditya Rao",
                 "role": "Maldives & Sri Lanka",
                 "bio": "Knows every island resort by name.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Sara Mehta",
                 "role": "Bali & South-East Asia",
                 "bio": "Lived in Ubud for three years.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Vikram Joshi",
                 "role": "Europe",
                 "bio": "Swiss trains and Alpine chalets.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -756,7 +756,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -891,7 +891,7 @@
           "data": {
             "heading": "Planning your honeymoon?",
             "description": "Tell us your dates and dream destination. We will send two itineraries within 24 hours.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan our honeymoon",
               "url": "page:contact"
@@ -911,7 +911,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -936,7 +936,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -957,7 +957,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -978,7 +978,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

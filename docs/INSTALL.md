@@ -25,7 +25,7 @@ Choose **one** of these two layouts.
 2. Upload the whole project to a folder *outside* `public_html`, e.g. `/home/<user>/website-builder/`.
 3. Set the subdomain's document root to `/home/<user>/website-builder/public`.
 
-Tip: upload the project as one ZIP and extract it in **File Manager** (it has about 9,000 files). The `tests/` and `tools/` folders are only for development and can be left out.
+Tip: upload the project as one ZIP and extract it in **File Manager** (it has about 13,000 files and is about 250 MB, mostly template photos; if the upload stalls, upload `templates/` as one ZIP per category, or use FTP). The `tests/` and `tools/` folders are only for development and can be left out.
 
 **B. Inside `public_html`**
 1. Upload the whole project to `public_html/` or a subfolder such as `public_html/builder/`.

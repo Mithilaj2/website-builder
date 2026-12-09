@@ -37,7 +37,7 @@
             "eyebrow": "24×7 emergency & trauma care",
             "heading": "Expert care for every stage of life.",
             "subheading": "Thirty-two specialities, 80 consultants and a 24-hour emergency department — with clear pricing and cashless insurance.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book appointment",
@@ -75,7 +75,7 @@
                 "icon": "bi-heart-pulse",
                 "title": "Cardiology",
                 "description": "Heart check-ups, angiography, angioplasty and cardiac rehabilitation.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -85,7 +85,7 @@
                 "icon": "bi-activity",
                 "title": "Neurology",
                 "description": "Stroke care, epilepsy, headache and nerve disorders.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -95,7 +95,7 @@
                 "icon": "bi-person-wheelchair",
                 "title": "Orthopaedics",
                 "description": "Joint replacement, sports injuries and spine surgery.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -105,7 +105,7 @@
                 "icon": "bi-gender-female",
                 "title": "Obstetrics & Gynaecology",
                 "description": "Pregnancy care, high-risk deliveries and women’s health.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -115,7 +115,7 @@
                 "icon": "bi-scissors",
                 "title": "General & Laparoscopic Surgery",
                 "description": "Minimally invasive surgery with faster recovery.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -125,7 +125,7 @@
                 "icon": "bi-emoji-smile",
                 "title": "Paediatrics",
                 "description": "Child health, vaccinations and a 20-bed neonatal ICU.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -140,8 +140,8 @@
             "eyebrow": "About Sunrise",
             "heading": "Two decades of trusted care in Hyderabad",
             "description": "<p>Sunrise Multispeciality Hospital opened in 2005 with a promise of honest, high-quality care. Today our 300-bed hospital treats more than 2 lakh patients a year.</p><p>Our specialists work as teams across departments, so every patient gets a coordinated plan, clear explanations and fair, upfront pricing.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2005",
             "experience_label": "Caring for patients since",
             "points": [
@@ -206,7 +206,7 @@
                 "specialty": "Cardiology",
                 "experience": "18 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -218,7 +218,7 @@
                 "specialty": "Gynaecology",
                 "experience": "15 years",
                 "timings": "Mon–Fri, 10 am – 2 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -230,7 +230,7 @@
                 "specialty": "Orthopaedics",
                 "experience": "20 years",
                 "timings": "Tue–Sat, 4 – 8 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -242,7 +242,7 @@
                 "specialty": "Neurology",
                 "experience": "12 years",
                 "timings": "Mon–Sat, 11 am – 3 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -389,8 +389,8 @@
             "eyebrow": "About Sunrise",
             "heading": "Two decades of trusted care in Hyderabad",
             "description": "<p>Sunrise Multispeciality Hospital opened in 2005 with a promise of honest, high-quality care. Today our 300-bed hospital treats more than 2 lakh patients a year.</p><p>Our specialists work as teams across departments, so every patient gets a coordinated plan, clear explanations and fair, upfront pricing.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2005",
             "experience_label": "Caring for patients since",
             "points": [
@@ -481,28 +481,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Venkat Rao",
                 "role": "Medical Director",
                 "bio": "Cardiologist with 30 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Ms. Anita Reddy",
                 "role": "Chief Executive",
                 "bio": "Twenty years in hospital management.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ms. Grace Thomas",
                 "role": "Chief Nursing Officer",
                 "bio": "Leads a team of 420 nurses.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Dr. Farhan Ali",
                 "role": "Head, Emergency",
                 "bio": "Emergency physician and trauma specialist.",
@@ -520,27 +520,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Emergency and ambulance"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Cardiac care"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Consultation room"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Imaging suite"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Operation theatre"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Children’s ward"
               }
             ]
@@ -570,7 +570,7 @@
                 "icon": "bi-heart-pulse",
                 "title": "Cardiology",
                 "description": "Heart check-ups, angiography, angioplasty and cardiac rehabilitation.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -580,7 +580,7 @@
                 "icon": "bi-activity",
                 "title": "Neurology",
                 "description": "Stroke care, epilepsy, headache and nerve disorders.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -590,7 +590,7 @@
                 "icon": "bi-person-wheelchair",
                 "title": "Orthopaedics",
                 "description": "Joint replacement, sports injuries and spine surgery.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -600,7 +600,7 @@
                 "icon": "bi-gender-female",
                 "title": "Obstetrics & Gynaecology",
                 "description": "Pregnancy care, high-risk deliveries and women’s health.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -610,7 +610,7 @@
                 "icon": "bi-scissors",
                 "title": "General & Laparoscopic Surgery",
                 "description": "Minimally invasive surgery with faster recovery.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -620,7 +620,7 @@
                 "icon": "bi-emoji-smile",
                 "title": "Paediatrics",
                 "description": "Child health, vaccinations and a 20-bed neonatal ICU.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -726,7 +726,7 @@
                 "specialty": "Cardiology",
                 "experience": "18 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -738,7 +738,7 @@
                 "specialty": "Gynaecology",
                 "experience": "15 years",
                 "timings": "Mon–Fri, 10 am – 2 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -750,7 +750,7 @@
                 "specialty": "Orthopaedics",
                 "experience": "20 years",
                 "timings": "Tue–Sat, 4 – 8 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -762,7 +762,7 @@
                 "specialty": "Neurology",
                 "experience": "12 years",
                 "timings": "Mon–Sat, 11 am – 3 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -774,7 +774,7 @@
                 "specialty": "General Surgery",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 9 am – 12 noon",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -786,7 +786,7 @@
                 "specialty": "Paediatrics",
                 "experience": "10 years",
                 "timings": "Mon–Sat, 5 – 8 pm",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -798,7 +798,7 @@
                 "specialty": "Internal Medicine",
                 "experience": "16 years",
                 "timings": "Mon–Sat, 8 am – 12 noon",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -810,7 +810,7 @@
                 "specialty": "Radiology",
                 "experience": "9 years",
                 "timings": "Daily, 9 am – 5 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

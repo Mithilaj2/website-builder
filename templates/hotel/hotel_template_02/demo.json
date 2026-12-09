@@ -30,19 +30,19 @@
         "name": "Cottages",
         "slug": "cottages",
         "description": "Laterite-stone cottages in the coconut grove.",
-        "image": "theme:images/cat-cottages.svg"
+        "image": "theme:images/cat-cottages.webp"
       },
       {
         "name": "Suites",
         "slug": "suites",
         "description": "Sea-facing suites with a living room.",
-        "image": "theme:images/cat-suites.svg"
+        "image": "theme:images/cat-suites.webp"
       },
       {
         "name": "Pool villas",
         "slug": "villas",
         "description": "Private villas with plunge pools.",
-        "image": "theme:images/cat-villas.svg"
+        "image": "theme:images/cat-villas.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Coconut grove",
         "price": 750000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-garden-cottage.svg",
+        "image": "theme:images/room-garden-cottage.webp",
         "gallery": [
-          "theme:images/room-sea-view-cottage.svg",
-          "theme:images/amen-pool.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-sea-view-cottage.webp",
+          "theme:images/amen-pool.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -95,11 +95,11 @@
         "location": "Beachfront",
         "price": 1150000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-sea-view-cottage.svg",
+        "image": "theme:images/room-sea-view-cottage.webp",
         "gallery": [
-          "theme:images/room-garden-cottage.svg",
-          "theme:images/amen-spa.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-garden-cottage.webp",
+          "theme:images/amen-spa.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -137,11 +137,11 @@
         "location": "Coconut grove",
         "price": 820000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-twin-cottage.svg",
+        "image": "theme:images/room-twin-cottage.webp",
         "gallery": [
-          "theme:images/room-garden-cottage.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-yoga.svg"
+          "theme:images/room-garden-cottage.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-yoga.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -177,11 +177,11 @@
         "location": "Beachfront",
         "price": 1750000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-ocean-suite.svg",
+        "image": "theme:images/room-ocean-suite.webp",
         "gallery": [
-          "theme:images/room-family-suite.svg",
-          "theme:images/amen-yoga.svg",
-          "theme:images/amen-beach.svg"
+          "theme:images/room-family-suite.webp",
+          "theme:images/amen-yoga.webp",
+          "theme:images/amen-beach.webp"
         ],
         "attributes": {
           "guests": 3,
@@ -219,11 +219,11 @@
         "location": "Pool wing",
         "price": 1550000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-family-suite.svg",
+        "image": "theme:images/room-family-suite.webp",
         "gallery": [
-          "theme:images/room-ocean-suite.svg",
-          "theme:images/amen-beach.svg",
-          "theme:images/amen-lawn.svg"
+          "theme:images/room-ocean-suite.webp",
+          "theme:images/amen-beach.webp",
+          "theme:images/amen-lawn.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -260,11 +260,11 @@
         "location": "Villa garden",
         "price": 2850000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-pool-villa.svg",
+        "image": "theme:images/room-pool-villa.webp",
         "gallery": [
-          "theme:images/room-beach-villa.svg",
-          "theme:images/amen-lawn.svg",
-          "theme:images/amen-pool.svg"
+          "theme:images/room-beach-villa.webp",
+          "theme:images/amen-lawn.webp",
+          "theme:images/amen-pool.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -303,11 +303,11 @@
         "location": "Beachfront",
         "price": 4200000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-beach-villa.svg",
+        "image": "theme:images/room-beach-villa.webp",
         "gallery": [
-          "theme:images/room-pool-villa.svg",
-          "theme:images/amen-pool.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-pool-villa.webp",
+          "theme:images/amen-pool.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 6,
@@ -348,8 +348,8 @@
             "eyebrow": "Barefoot luxury on Mandrem beach",
             "heading": "Wake up to the sound of the sea",
             "subheading": "Forty sea-view cottages and pool villas a few steps from one of Goa’s quietest beaches — with a beach shack, a spa and sunset yoga.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "",
               "url": ""
@@ -380,8 +380,8 @@
             "eyebrow": "Welcome",
             "heading": "Seventeen years on Mandrem beach",
             "description": "<p>Sandbar began in 2009 with eight cottages in a coconut grove on Mandrem beach.</p><p>Today it is forty cottages, suites and villas — still barefoot, still steps from the sea.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years on the beach",
             "points": [
@@ -436,7 +436,7 @@
             "items": [
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "title": "Infinity pool",
                 "description": "A 30-metre pool facing the sea, with a swim-up bar.",
                 "link": {
@@ -446,7 +446,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Ayurvedic spa",
                 "description": "Four treatment rooms and a steam room.",
                 "link": {
@@ -456,7 +456,7 @@
               },
               {
                 "icon": "bi-cup-straw",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Beach shack",
                 "description": "Goan seafood and cocktails on the sand.",
                 "link": {
@@ -466,7 +466,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Sunset yoga",
                 "description": "Daily yoga on the beach deck.",
                 "link": {
@@ -476,7 +476,7 @@
               },
               {
                 "icon": "bi-tsunami",
-                "image": "theme:images/amen-beach.svg",
+                "image": "theme:images/amen-beach.webp",
                 "title": "Water sports",
                 "description": "Kayaks, paddleboards and dolphin trips.",
                 "link": {
@@ -486,7 +486,7 @@
               },
               {
                 "icon": "bi-heart",
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "title": "Beach weddings",
                 "description": "Ceremonies on the lawn by the sea.",
                 "link": {
@@ -538,27 +538,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "caption": "Swimming pool"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               },
               {
-                "image": "theme:images/amen-beach.svg",
+                "image": "theme:images/amen-beach.webp",
                 "caption": "Palm-lined beach"
               },
               {
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "caption": "Wedding lawn"
               }
             ]
@@ -628,7 +628,7 @@
           "data": {
             "heading": "Your cottage by the sea is waiting",
             "description": "Book direct for the best rate, breakfast and a late check-out when available.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -648,7 +648,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A barefoot-luxury beach resort on Mandrem beach with sea-view cottages, pool villas, a beach shack and a spa.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -657,8 +657,8 @@
             "eyebrow": "Welcome",
             "heading": "Seventeen years on Mandrem beach",
             "description": "<p>Sandbar began in 2009 with eight cottages in a coconut grove on Mandrem beach.</p><p>Today it is forty cottages, suites and villas — still barefoot, still steps from the sea.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years on the beach",
             "points": [
@@ -720,28 +720,28 @@
                 "name": "Natasha Fernandes",
                 "role": "General manager",
                 "bio": "Has run the resort since it opened.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Chef Anthony Gomes",
                 "role": "Executive chef",
                 "bio": "Goan seafood, grandmother-style.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Priya Kamat",
                 "role": "Spa manager",
                 "bio": "Ayurveda practitioner for 15 years.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rahul Naik",
                 "role": "Guest experiences",
                 "bio": "Plans every surprise.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -784,7 +784,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -797,7 +797,7 @@
             "items": [
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "title": "Infinity pool",
                 "description": "A 30-metre pool facing the sea, with a swim-up bar.",
                 "link": {
@@ -807,7 +807,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Ayurvedic spa",
                 "description": "Four treatment rooms and a steam room.",
                 "link": {
@@ -817,7 +817,7 @@
               },
               {
                 "icon": "bi-cup-straw",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Beach shack",
                 "description": "Goan seafood and cocktails on the sand.",
                 "link": {
@@ -827,7 +827,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Sunset yoga",
                 "description": "Daily yoga on the beach deck.",
                 "link": {
@@ -837,7 +837,7 @@
               },
               {
                 "icon": "bi-tsunami",
-                "image": "theme:images/amen-beach.svg",
+                "image": "theme:images/amen-beach.webp",
                 "title": "Water sports",
                 "description": "Kayaks, paddleboards and dolphin trips.",
                 "link": {
@@ -847,7 +847,7 @@
               },
               {
                 "icon": "bi-heart",
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "title": "Beach weddings",
                 "description": "Ceremonies on the lawn by the sea.",
                 "link": {
@@ -867,27 +867,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "caption": "Swimming pool"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               },
               {
-                "image": "theme:images/amen-beach.svg",
+                "image": "theme:images/amen-beach.webp",
                 "caption": "Palm-lined beach"
               },
               {
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "caption": "Wedding lawn"
               }
             ]
@@ -898,7 +898,7 @@
           "data": {
             "heading": "Your cottage by the sea is waiting",
             "description": "Book direct for the best rate, breakfast and a late check-out when available.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -918,7 +918,7 @@
           "data": {
             "heading": "Beach weddings",
             "subheading": "Say “I do” on the sand",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -927,7 +927,7 @@
             "eyebrow": "Celebrations",
             "heading": "Say “I do” on the sand",
             "description": "<p>Exchange vows on the lawn by the sea, dance under the stars and stay with all your guests in our cottages.</p>",
-            "image": "theme:images/amen-lawn.svg",
+            "image": "theme:images/amen-lawn.webp",
             "image_2": "",
             "experience_number": "250",
             "experience_label": "Guests on the lawn",
@@ -994,7 +994,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1070,7 +1070,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1091,7 +1091,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

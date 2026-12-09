@@ -35,7 +35,7 @@
       "heading": "Flavours worth slowing down for",
       "subheading": "Charcoal-kissed kebabs, overnight dal and biryani sealed the old way — served in a candle-lit room in the heart of Lower Parel.",
       "image": "",
-      "background_image": "theme:images/hero-table.svg",
+      "background_image": "theme:images/hero-table.webp",
       "primary_button": {
        "text": "Reserve a table",
        "url": "page:reservations"
@@ -66,7 +66,7 @@
       "eyebrow": "Our story",
       "heading": "Home-style recipes, cooked with fire and patience",
       "description": "<p>Saffron Table opened in 2016 in a restored mill building in Lower Parel. Our menu travels across India — from the kebab lanes of Lucknow to the toddy shops of Kerala — and everything is made in-house, from the spice blends to the paneer.</p><p>Dal cooks overnight on the embers of our tandoor, breads are baked to order and our biryani is sealed and slow-cooked the old way.</p>",
-      "image": "theme:images/about-spices.svg",
+      "image": "theme:images/about-spices.webp",
       "image_2": "",
       "experience_number": "10",
       "experience_label": "years of good food",
@@ -107,7 +107,7 @@
         "diet": "veg",
         "spice": "1",
         "tag": "Bestseller",
-        "image": "theme:images/dish-paneer-tikka.svg"
+        "image": "theme:images/dish-paneer-tikka.webp"
        },
        {
         "course": "Signatures",
@@ -117,7 +117,7 @@
         "diet": "nonveg",
         "spice": "1",
         "tag": "Signature",
-        "image": "theme:images/dish-butter-chicken.svg"
+        "image": "theme:images/dish-butter-chicken.webp"
        },
        {
         "course": "Signatures",
@@ -127,7 +127,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "Bestseller",
-        "image": "theme:images/dish-dal-makhani.svg"
+        "image": "theme:images/dish-dal-makhani.webp"
        },
        {
         "course": "Signatures",
@@ -137,7 +137,7 @@
         "diet": "nonveg",
         "spice": "1",
         "tag": "Chef’s special",
-        "image": "theme:images/dish-biryani.svg"
+        "image": "theme:images/dish-biryani.webp"
        },
        {
         "course": "Signatures",
@@ -147,7 +147,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "Must try",
-        "image": "theme:images/dish-kulfi.svg"
+        "image": "theme:images/dish-kulfi.webp"
        },
        {
         "course": "Signatures",
@@ -157,7 +157,7 @@
         "diet": "veg",
         "spice": "1",
         "tag": "",
-        "image": "theme:images/dish-chaat.svg"
+        "image": "theme:images/dish-chaat.webp"
        },
        {
         "course": "Signatures",
@@ -167,7 +167,7 @@
         "diet": "nonveg",
         "spice": "2",
         "tag": "",
-        "image": "theme:images/dish-prawn-curry.svg"
+        "image": "theme:images/dish-prawn-curry.webp"
        }
       ],
       "note": "Prices in rupees, exclusive of GST. Please tell us about any allergies.",
@@ -217,27 +217,27 @@
       "columns": "3",
       "images": [
        {
-        "image": "theme:images/interior-dining.svg",
+        "image": "theme:images/interior-dining.webp",
         "caption": "The dining room"
        },
        {
-        "image": "theme:images/kitchen.svg",
+        "image": "theme:images/kitchen.webp",
         "caption": "Our tandoor"
        },
        {
-        "image": "theme:images/interior-bar.svg",
+        "image": "theme:images/interior-bar.webp",
         "caption": "The bar"
        },
        {
-        "image": "theme:images/dish-biryani.svg",
+        "image": "theme:images/dish-biryani.webp",
         "caption": "Gosht biryani"
        },
        {
-        "image": "theme:images/private-dining.svg",
+        "image": "theme:images/private-dining.webp",
         "caption": "Private dining"
        },
        {
-        "image": "theme:images/dish-paneer-tikka.svg",
+        "image": "theme:images/dish-paneer-tikka.webp",
         "caption": "Paneer tikka"
        }
       ]
@@ -291,7 +291,7 @@
       "email_required": false,
       "button_text": "Request booking",
       "success_message": "Thank you! We will confirm your table by phone or WhatsApp within 30 minutes.",
-      "image": "theme:images/interior-dining.svg",
+      "image": "theme:images/interior-dining.webp",
       "points": [
        {
         "icon": "bi-clock",
@@ -316,7 +316,7 @@
      "data": {
       "heading": "Celebrations, corporate dinners and weddings",
       "description": "Our private dining room seats 24, and our chefs cater events of up to 400 guests across the city.",
-      "background_image": "theme:images/private-dining.svg",
+      "background_image": "theme:images/private-dining.webp",
       "button": {
        "text": "Plan an event",
        "url": "page:events"
@@ -337,7 +337,7 @@
      "data": {
       "heading": "Our menu",
       "subheading": "Small plates, curries, breads from the tandoor and desserts — made fresh every day.",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {
@@ -357,7 +357,7 @@
         "diet": "veg",
         "spice": "1",
         "tag": "Bestseller",
-        "image": "theme:images/dish-paneer-tikka.svg"
+        "image": "theme:images/dish-paneer-tikka.webp"
        },
        {
         "course": "Small plates",
@@ -367,7 +367,7 @@
         "diet": "veg",
         "spice": "1",
         "tag": "",
-        "image": "theme:images/dish-chaat.svg"
+        "image": "theme:images/dish-chaat.webp"
        },
        {
         "course": "Small plates",
@@ -377,7 +377,7 @@
         "diet": "nonveg",
         "spice": "2",
         "tag": "",
-        "image": "theme:images/dish-seekh-kebab.svg"
+        "image": "theme:images/dish-seekh-kebab.webp"
        },
        {
         "course": "Small plates",
@@ -407,7 +407,7 @@
         "diet": "nonveg",
         "spice": "1",
         "tag": "Signature",
-        "image": "theme:images/dish-butter-chicken.svg"
+        "image": "theme:images/dish-butter-chicken.webp"
        },
        {
         "course": "Mains",
@@ -417,7 +417,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "Bestseller",
-        "image": "theme:images/dish-dal-makhani.svg"
+        "image": "theme:images/dish-dal-makhani.webp"
        },
        {
         "course": "Mains",
@@ -427,7 +427,7 @@
         "diet": "nonveg",
         "spice": "2",
         "tag": "",
-        "image": "theme:images/dish-prawn-curry.svg"
+        "image": "theme:images/dish-prawn-curry.webp"
        },
        {
         "course": "Mains",
@@ -437,7 +437,7 @@
         "diet": "nonveg",
         "spice": "1",
         "tag": "Chef’s special",
-        "image": "theme:images/dish-biryani.svg"
+        "image": "theme:images/dish-biryani.webp"
        },
        {
         "course": "Mains",
@@ -447,7 +447,7 @@
         "diet": "veg",
         "spice": "1",
         "tag": "",
-        "image": "theme:images/dish-masala-dosa.svg"
+        "image": "theme:images/dish-masala-dosa.webp"
        },
        {
         "course": "Mains",
@@ -467,7 +467,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "",
-        "image": "theme:images/dish-naan.svg"
+        "image": "theme:images/dish-naan.webp"
        },
        {
         "course": "Breads & rice",
@@ -507,7 +507,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "",
-        "image": "theme:images/dish-gulab-jamun.svg"
+        "image": "theme:images/dish-gulab-jamun.webp"
        },
        {
         "course": "Desserts",
@@ -517,7 +517,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "Must try",
-        "image": "theme:images/dish-kulfi.svg"
+        "image": "theme:images/dish-kulfi.webp"
        },
        {
         "course": "Desserts",
@@ -537,7 +537,7 @@
         "diet": "veg",
         "spice": "0",
         "tag": "",
-        "image": "theme:images/dish-mango-lassi.svg"
+        "image": "theme:images/dish-mango-lassi.webp"
        },
        {
         "course": "Drinks",
@@ -572,7 +572,7 @@
      "data": {
       "heading": "Celebrations, corporate dinners and weddings",
       "description": "Our private dining room seats 24, and our chefs cater events of up to 400 guests across the city.",
-      "background_image": "theme:images/private-dining.svg",
+      "background_image": "theme:images/private-dining.webp",
       "button": {
        "text": "Plan an event",
        "url": "page:events"
@@ -593,7 +593,7 @@
      "data": {
       "heading": "Our story",
       "subheading": "Ten years of cooking with fire, patience and family recipes.",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {
@@ -602,7 +602,7 @@
       "eyebrow": "Our story",
       "heading": "Home-style recipes, cooked with fire and patience",
       "description": "<p>Saffron Table opened in 2016 in a restored mill building in Lower Parel. Our menu travels across India — from the kebab lanes of Lucknow to the toddy shops of Kerala — and everything is made in-house, from the spice blends to the paneer.</p><p>Dal cooks overnight on the embers of our tandoor, breads are baked to order and our biryani is sealed and slow-cooked the old way.</p>",
-      "image": "theme:images/about-spices.svg",
+      "image": "theme:images/about-spices.webp",
       "image_2": "",
       "experience_number": "10",
       "experience_label": "years of good food",
@@ -666,21 +666,21 @@
       "description": "",
       "members": [
        {
-        "photo": "theme:images/chef-1.svg",
+        "photo": "theme:images/chef-1.webp",
         "name": "Chef Aarav Kapoor",
         "role": "Chef & founder",
         "bio": "Trained in Lucknow and London; cooks the food of his grandmother’s kitchen with a modern hand.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/chef-2.svg",
+        "photo": "theme:images/chef-2.webp",
         "name": "Chef Ishita Rao",
         "role": "Head chef",
         "bio": "Brings the coastal flavours of Mangalore and Kerala to the menu.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/chef-3.svg",
+        "photo": "theme:images/chef-3.webp",
         "name": "Ustad Rafiq Ahmed",
         "role": "Tandoor master",
         "bio": "Thirty years at the tandoor. His seekh kebabs have a following of their own.",
@@ -727,7 +727,7 @@
      "data": {
       "heading": "Events & private dining",
       "subheading": "Birthdays, anniversaries, office dinners and weddings.",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {
@@ -740,7 +740,7 @@
       "items": [
        {
         "icon": "bi-door-closed",
-        "image": "theme:images/private-dining.svg",
+        "image": "theme:images/private-dining.webp",
         "title": "Private dining room",
         "description": "A candle-lit room for up to 24 guests with set menus from ₹1,800 per person.",
         "link": {
@@ -750,7 +750,7 @@
        },
        {
         "icon": "bi-building",
-        "image": "theme:images/interior-bar.svg",
+        "image": "theme:images/interior-bar.webp",
         "title": "Full-venue buyouts",
         "description": "The whole restaurant and bar for up to 120 guests — launches, receptions and parties.",
         "link": {
@@ -760,7 +760,7 @@
        },
        {
         "icon": "bi-truck",
-        "image": "theme:images/kitchen.svg",
+        "image": "theme:images/kitchen.webp",
         "title": "Outdoor catering",
         "description": "Our chefs and live tandoor at your venue, for 50 to 400 guests.",
         "link": {
@@ -785,7 +785,7 @@
         "title": "Ghazal night with Aman Ali",
         "location": "Main dining room",
         "description": "An evening of ghazals with a special Awadhi set menu.",
-        "image": "theme:images/interior-dining.svg",
+        "image": "theme:images/interior-dining.webp",
         "link": {
          "text": "Book a table",
          "url": "page:reservations"
@@ -797,7 +797,7 @@
         "title": "New Year’s Eve dinner",
         "location": "Whole restaurant",
         "description": "A seven-course tasting menu, live band and a midnight toast. ₹6,500 per guest.",
-        "image": "theme:images/interior-bar.svg",
+        "image": "theme:images/interior-bar.webp",
         "link": {
          "text": "Reserve",
          "url": "page:reservations"
@@ -809,7 +809,7 @@
         "title": "Kerala sadya Sunday brunch",
         "location": "Main dining room",
         "description": "A traditional 24-dish feast served on banana leaves.",
-        "image": "theme:images/dish-prawn-curry.svg",
+        "image": "theme:images/dish-prawn-curry.webp",
         "link": {
          "text": "Book a table",
          "url": "page:reservations"
@@ -823,7 +823,7 @@
      "data": {
       "heading": "Celebrations, corporate dinners and weddings",
       "description": "Our private dining room seats 24, and our chefs cater events of up to 400 guests across the city.",
-      "background_image": "theme:images/private-dining.svg",
+      "background_image": "theme:images/private-dining.webp",
       "button": {
        "text": "Plan an event",
        "url": "page:events"
@@ -844,7 +844,7 @@
      "data": {
       "heading": "Reservations",
       "subheading": "Book a table for lunch, dinner or Sunday brunch.",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {
@@ -864,7 +864,7 @@
       "email_required": false,
       "button_text": "Request booking",
       "success_message": "Thank you! We will confirm your table by phone or WhatsApp within 30 minutes.",
-      "image": "theme:images/interior-dining.svg",
+      "image": "theme:images/interior-dining.webp",
       "points": [
        {
         "icon": "bi-clock",
@@ -949,7 +949,7 @@
      "data": {
       "heading": "Contact",
       "subheading": "We would love to hear from you.",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {
@@ -1003,7 +1003,7 @@
      "data": {
       "heading": "Privacy Policy",
       "subheading": "",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {
@@ -1024,7 +1024,7 @@
      "data": {
       "heading": "Terms and Conditions",
       "subheading": "",
-      "background_image": "theme:images/banner-spice.svg"
+      "background_image": "theme:images/banner-spice.webp"
      }
     },
     {

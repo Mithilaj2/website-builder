@@ -1,5 +1,5 @@
 <?php
-$img = $view->img($data['image'] ?? '', 'theme:images/hero.svg');
+$img = $view->img($data['image'] ?? '', 'theme:images/hero.webp');
 $bg = $view->img($data['background_image'] ?? '');
 $stats = (array) ($data['highlights'] ?? []);
 ?>

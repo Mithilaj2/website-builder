@@ -29,25 +29,25 @@
         "name": "Brand films",
         "slug": "brand-films",
         "description": "Stories for brands and companies.",
-        "image": "theme:images/cat-brand-films.svg"
+        "image": "theme:images/cat-brand-films.webp"
       },
       {
         "name": "Documentaries",
         "slug": "documentaries",
         "description": "Real people, real places.",
-        "image": "theme:images/cat-documentaries.svg"
+        "image": "theme:images/cat-documentaries.webp"
       },
       {
         "name": "Music videos",
         "slug": "music-videos",
         "description": "For independent artists and labels.",
-        "image": "theme:images/cat-music-videos.svg"
+        "image": "theme:images/cat-music-videos.webp"
       },
       {
         "name": "Commercials",
         "slug": "commercials",
         "description": "Short films for TV and social media.",
-        "image": "theme:images/cat-commercials.svg"
+        "image": "theme:images/cat-commercials.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "documentaries",
         "location": "Loom Trust",
         "price": null,
-        "image": "theme:images/work-threads-paithan.svg",
+        "image": "theme:images/work-threads-paithan.webp",
         "gallery": [
           "theme:images/work-threads-paithan-2.svg",
           "theme:images/work-threads-paithan-3.svg"
@@ -91,7 +91,7 @@
         "category": "brand-films",
         "location": "Swift Bank",
         "price": null,
-        "image": "theme:images/work-swift-small-steps.svg",
+        "image": "theme:images/work-swift-small-steps.webp",
         "gallery": [
           "theme:images/work-swift-small-steps-2.svg",
           "theme:images/work-swift-small-steps-3.svg"
@@ -124,7 +124,7 @@
         "category": "music-videos",
         "location": "Ruhaan",
         "price": null,
-        "image": "theme:images/work-monsoon-letters.svg",
+        "image": "theme:images/work-monsoon-letters.webp",
         "gallery": [
           "theme:images/work-monsoon-letters-2.svg",
           "theme:images/work-monsoon-letters-3.svg"
@@ -155,7 +155,7 @@
         "category": "commercials",
         "location": "FreshBasket",
         "price": null,
-        "image": "theme:images/work-freshbasket-spots.svg",
+        "image": "theme:images/work-freshbasket-spots.webp",
         "gallery": [
           "theme:images/work-freshbasket-spots-2.svg",
           "theme:images/work-freshbasket-spots-3.svg"
@@ -186,7 +186,7 @@
         "category": "documentaries",
         "location": "Gearhead Cycles",
         "price": null,
-        "image": "theme:images/work-high-passes.svg",
+        "image": "theme:images/work-high-passes.webp",
         "gallery": [
           "theme:images/work-high-passes-2.svg",
           "theme:images/work-high-passes-3.svg"
@@ -217,7 +217,7 @@
         "category": "brand-films",
         "location": "Arora Hotels",
         "price": null,
-        "image": "theme:images/work-arora-arrivals.svg",
+        "image": "theme:images/work-arora-arrivals.webp",
         "gallery": [
           "theme:images/work-arora-arrivals-2.svg",
           "theme:images/work-arora-arrivals-3.svg"
@@ -248,7 +248,7 @@
         "category": "documentaries",
         "location": "Self-funded",
         "price": null,
-        "image": "theme:images/work-coastline-feature.svg",
+        "image": "theme:images/work-coastline-feature.webp",
         "gallery": [
           "theme:images/work-coastline-feature-2.svg",
           "theme:images/work-coastline-feature-3.svg"
@@ -277,7 +277,7 @@
         "category": "commercials",
         "location": "Citizens Media",
         "price": null,
-        "image": "theme:images/work-explainers-2019.svg",
+        "image": "theme:images/work-explainers-2019.webp",
         "gallery": [
           "theme:images/work-explainers-2019-2.svg",
           "theme:images/work-explainers-2019-3.svg"
@@ -312,8 +312,8 @@
             "eyebrow": "Brand films · Documentaries · Music videos",
             "heading": "Films that people watch till the end",
             "subheading": "We write, shoot and edit brand films, documentaries and music videos — from a single interview to a forty-person shoot.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "Watch our work",
               "url": "page:listings"
@@ -369,8 +369,8 @@
             "eyebrow": "About",
             "heading": "A small production company with big stories",
             "description": "<p>Monsoon Reel started in 2012 with one camera and a documentary about Mumbai’s dabbawalas.</p><p>Today we are a team of twelve with an edit suite in Andheri and crews across India.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years of film-making",
             "points": [
@@ -562,7 +562,7 @@
           "data": {
             "heading": "Have a story worth filming?",
             "description": "Send us a short brief — our producer will call you within a day.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -582,7 +582,7 @@
           "data": {
             "heading": "About",
             "subheading": "A film production company making brand films, documentaries and music videos with heart.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -591,8 +591,8 @@
             "eyebrow": "About",
             "heading": "A small production company with big stories",
             "description": "<p>Monsoon Reel started in 2012 with one camera and a documentary about Mumbai’s dabbawalas.</p><p>Today we are a team of twelve with an edit suite in Andheri and crews across India.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years of film-making",
             "points": [
@@ -655,28 +655,28 @@
                 "name": "Aditya Kapoor",
                 "role": "Director & founder",
                 "bio": "Started as a documentary cameraman in 2008.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Shreya Menon",
                 "role": "Executive producer",
                 "bio": "Makes sure every film is delivered on time and on budget.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Zubin Irani",
                 "role": "Director of photography",
                 "bio": "Has shot in every state of India.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Nandini Rao",
                 "role": "Editor & colourist",
                 "bio": "Cuts most of our films.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -721,7 +721,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -836,7 +836,7 @@
           "data": {
             "heading": "Have a story worth filming?",
             "description": "Send us a short brief — our producer will call you within a day.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -856,7 +856,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Send us a short brief — our producer will call you within a day.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -881,7 +881,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

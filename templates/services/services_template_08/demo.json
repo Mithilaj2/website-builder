@@ -29,19 +29,19 @@
         "name": "Weddings",
         "slug": "weddings",
         "description": "From roka to reception.",
-        "image": "theme:images/cat-weddings.svg"
+        "image": "theme:images/cat-weddings.webp"
       },
       {
         "name": "Celebrations",
         "slug": "celebrations",
         "description": "Birthdays, anniversaries and baby showers.",
-        "image": "theme:images/cat-celebrations.svg"
+        "image": "theme:images/cat-celebrations.webp"
       },
       {
         "name": "Corporate",
         "slug": "corporate",
         "description": "Conferences, offsites and launches.",
-        "image": "theme:images/cat-corporate.svg"
+        "image": "theme:images/cat-corporate.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Couples who want it all handled",
         "price": 50000000,
         "price_note": "onwards",
-        "image": "theme:images/svc-wedding-planning.svg",
+        "image": "theme:images/svc-wedding-planning.webp",
         "gallery": [],
         "attributes": {
           "duration": "6–12 months",
@@ -82,7 +82,7 @@
         "location": "Couples with a planner or family organiser",
         "price": 25000000,
         "price_note": "onwards",
-        "image": "theme:images/svc-wedding-decor.svg",
+        "image": "theme:images/svc-wedding-decor.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–6 months",
@@ -110,7 +110,7 @@
         "location": "Pre-wedding functions",
         "price": 15000000,
         "price_note": "per event",
-        "image": "theme:images/svc-mehendi-sangeet.svg",
+        "image": "theme:images/svc-mehendi-sangeet.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–4 months",
@@ -138,7 +138,7 @@
         "location": "Milestone birthdays and anniversaries",
         "price": 6000000,
         "price_note": "onwards",
-        "image": "theme:images/svc-birthday-parties.svg",
+        "image": "theme:images/svc-birthday-parties.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–6 weeks",
@@ -166,7 +166,7 @@
         "location": "Families",
         "price": 3500000,
         "price_note": "onwards",
-        "image": "theme:images/svc-baby-shower.svg",
+        "image": "theme:images/svc-baby-shower.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–4 weeks",
@@ -193,7 +193,7 @@
         "location": "Couples",
         "price": 2500000,
         "price_note": "onwards",
-        "image": "theme:images/svc-proposals.svg",
+        "image": "theme:images/svc-proposals.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 weeks",
@@ -220,7 +220,7 @@
         "location": "Companies and associations",
         "price": 20000000,
         "price_note": "per day",
-        "image": "theme:images/svc-conferences.svg",
+        "image": "theme:images/svc-conferences.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–4 months",
@@ -249,7 +249,7 @@
         "location": "Brands and dealerships",
         "price": 30000000,
         "price_note": "per event",
-        "image": "theme:images/svc-product-launches.svg",
+        "image": "theme:images/svc-product-launches.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 months",
@@ -276,7 +276,7 @@
         "location": "Companies",
         "price": 18000000,
         "price_note": "per event",
-        "image": "theme:images/svc-awards-night.svg",
+        "image": "theme:images/svc-awards-night.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 months",
@@ -307,8 +307,8 @@
             "eyebrow": "Weddings · Celebrations · Corporate events",
             "heading": "Celebrations people talk about for years",
             "subheading": "Planning, décor and on-the-day management for weddings, parties and corporate events across Rajasthan.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "Explore services",
               "url": "page:listings"
@@ -364,7 +364,7 @@
             "eyebrow": "Why Marigold",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-person-heart",
@@ -524,7 +524,7 @@
           "data": {
             "heading": "Planning something special?",
             "description": "Tell us your date — we will tell you within a day if we are free.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan my event",
               "url": "page:contact"
@@ -544,7 +544,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Event planners and decorators for weddings, celebrations and corporate events across Rajasthan.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -553,8 +553,8 @@
             "eyebrow": "About us",
             "heading": "We have been planning celebrations since 2011",
             "description": "<p>Marigold & Co. started with one wedding in a family haveli.</p><p>Today our planners, designers and crew run more than sixty events a year across Rajasthan.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years of celebrations",
             "points": [
@@ -617,28 +617,28 @@
                 "name": "Radhika Shekhawat",
                 "role": "Founder & lead planner",
                 "bio": "Planned her first wedding — her sister’s — in 2011.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Kunal Bhatia",
                 "role": "Décor head",
                 "bio": "Designs every mandap and stage.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Simran Kaur",
                 "role": "Corporate events lead",
                 "bio": "Runs conferences for up to 1,500 people.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Mohit Sharma",
                 "role": "Operations head",
                 "bio": "Leads the on-the-day crew.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -686,7 +686,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Planning fees only — vendor, venue and décor costs are separate and shared openly.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -763,7 +763,7 @@
           "data": {
             "heading": "Planning something special?",
             "description": "Tell us your date — we will tell you within a day if we are free.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan my event",
               "url": "page:contact"
@@ -783,7 +783,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us your date — we will tell you within a day if we are free.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -844,7 +844,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -864,7 +864,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

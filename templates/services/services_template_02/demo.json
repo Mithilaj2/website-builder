@@ -29,19 +29,19 @@
         "name": "Get found",
         "slug": "get-found",
         "description": "Search, maps and your website.",
-        "image": "theme:images/cat-get-found.svg"
+        "image": "theme:images/cat-get-found.webp"
       },
       {
         "name": "Get leads",
         "slug": "get-leads",
         "description": "Ads that bring enquiries.",
-        "image": "theme:images/cat-get-leads.svg"
+        "image": "theme:images/cat-get-leads.webp"
       },
       {
         "name": "Build your brand",
         "slug": "brand",
         "description": "Social media and content.",
-        "image": "theme:images/cat-brand.svg"
+        "image": "theme:images/cat-brand.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Shops, clinics and restaurants",
         "price": 999900,
         "price_note": "per month",
-        "image": "theme:images/svc-local-seo.svg",
+        "image": "theme:images/svc-local-seo.webp",
         "gallery": [],
         "attributes": {
           "duration": "6–8 weeks",
@@ -82,7 +82,7 @@
         "location": "Businesses without a good website",
         "price": 3499900,
         "price_note": "one-time",
-        "image": "theme:images/svc-website-care.svg",
+        "image": "theme:images/svc-website-care.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–4 weeks",
@@ -111,7 +111,7 @@
         "location": "Online stores and service companies",
         "price": 2499900,
         "price_note": "per month",
-        "image": "theme:images/svc-seo.svg",
+        "image": "theme:images/svc-seo.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–6 months",
@@ -140,7 +140,7 @@
         "location": "Businesses that want enquiries this month",
         "price": 1499900,
         "price_note": "per month",
-        "image": "theme:images/svc-google-ads.svg",
+        "image": "theme:images/svc-google-ads.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 weeks",
@@ -169,7 +169,7 @@
         "location": "Restaurants, salons and online stores",
         "price": 1299900,
         "price_note": "per month",
-        "image": "theme:images/svc-meta-ads.svg",
+        "image": "theme:images/svc-meta-ads.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–3 weeks",
@@ -198,7 +198,7 @@
         "location": "Shops and service businesses with repeat customers",
         "price": 799900,
         "price_note": "one-time",
-        "image": "theme:images/svc-whatsapp-marketing.svg",
+        "image": "theme:images/svc-whatsapp-marketing.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 week",
@@ -226,7 +226,7 @@
         "location": "Brands that want to post consistently",
         "price": 1999900,
         "price_note": "per month",
-        "image": "theme:images/svc-social-media.svg",
+        "image": "theme:images/svc-social-media.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 month",
@@ -254,7 +254,7 @@
         "location": "New launches and refreshed brands",
         "price": 2999900,
         "price_note": "per campaign",
-        "image": "theme:images/svc-brand-shoot.svg",
+        "image": "theme:images/svc-brand-shoot.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 weeks",
@@ -282,7 +282,7 @@
         "location": "Consumer brands",
         "price": 4999900,
         "price_note": "per campaign",
-        "image": "theme:images/svc-influencers.svg",
+        "image": "theme:images/svc-influencers.webp",
         "gallery": [],
         "attributes": {
           "duration": "4–6 weeks",
@@ -314,7 +314,7 @@
             "eyebrow": "400+ small businesses helped",
             "heading": "More customers from the internet, without the jargon",
             "subheading": "Search, social media, ads and websites for small and growing businesses — with a monthly report you can actually read.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See our services",
@@ -371,7 +371,7 @@
             "eyebrow": "Why Spark",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-graph-up-arrow",
@@ -531,7 +531,7 @@
           "data": {
             "heading": "Want more customers next month?",
             "description": "Get a free audit of your website and Google profile — no obligation.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get my free audit",
               "url": "page:contact"
@@ -551,7 +551,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A digital marketing agency helping small businesses get found, get leads and grow online.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -560,8 +560,8 @@
             "eyebrow": "About us",
             "heading": "A small agency for small businesses",
             "description": "<p>Spark Digital started in 2015 to give small businesses the kind of marketing big brands get, without the big-agency price.</p><p>Today we are twenty-two people in Koramangala, working with more than four hundred businesses across India.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "11",
             "experience_label": "years of digital marketing",
             "points": [
@@ -624,28 +624,28 @@
                 "name": "Karthik Shenoy",
                 "role": "Founder",
                 "bio": "Ran digital marketing for a retail chain before starting Spark in 2015.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Divya Hegde",
                 "role": "Head of performance",
                 "bio": "Manages more than ₹2 crore of ad spend a year.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rohan Pai",
                 "role": "SEO lead",
                 "bio": "Has ranked local businesses in 40 cities.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ayesha Siddiqui",
                 "role": "Social media lead",
                 "bio": "Plans and shoots content for 30 brands.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -693,7 +693,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Pick a package or mix services. GST extra; ad spend is paid directly to Google or Meta.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -770,7 +770,7 @@
           "data": {
             "heading": "Want more customers next month?",
             "description": "Get a free audit of your website and Google profile — no obligation.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get my free audit",
               "url": "page:contact"
@@ -790,7 +790,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Get a free audit of your website and Google profile — no obligation.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -851,7 +851,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -871,7 +871,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

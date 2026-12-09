@@ -29,25 +29,25 @@
     "name": "Branding",
     "slug": "branding",
     "description": "Identities, naming support and brand systems.",
-    "image": "theme:images/work-kaapi.svg"
+    "image": "theme:images/work-kaapi.webp"
    },
    {
     "name": "Web & app",
     "slug": "web-app",
     "description": "Websites, products and design systems.",
-    "image": "theme:images/work-paisa-app.svg"
+    "image": "theme:images/work-paisa-app.webp"
    },
    {
     "name": "Packaging",
     "slug": "packaging",
     "description": "Packs, labels and shelf presence.",
-    "image": "theme:images/work-soma.svg"
+    "image": "theme:images/work-soma.webp"
    },
    {
     "name": "Illustration",
     "slug": "illustration",
     "description": "Posters, covers and editorial work.",
-    "image": "theme:images/work-sound-fest.svg"
+    "image": "theme:images/work-sound-fest.webp"
    }
   ],
   "items": [
@@ -57,7 +57,7 @@
     "category": "branding",
     "location": "Kaapi Co.",
     "price": null,
-    "image": "theme:images/work-kaapi.svg",
+    "image": "theme:images/work-kaapi.webp",
     "gallery": [
      "theme:images/detail-palette.svg",
      "theme:images/detail-type.svg"
@@ -92,7 +92,7 @@
     "category": "web-app",
     "location": "Paisa Technologies",
     "price": null,
-    "image": "theme:images/work-paisa-app.svg",
+    "image": "theme:images/work-paisa-app.webp",
     "gallery": [
      "theme:images/detail-ui.svg",
      "theme:images/detail-type.svg"
@@ -125,7 +125,7 @@
     "category": "packaging",
     "location": "SOMA Botanicals",
     "price": null,
-    "image": "theme:images/work-soma.svg",
+    "image": "theme:images/work-soma.webp",
     "gallery": [
      "theme:images/detail-palette.svg"
     ],
@@ -153,7 +153,7 @@
     "category": "illustration",
     "location": "Hillside Collective",
     "price": null,
-    "image": "theme:images/work-sound-fest.svg",
+    "image": "theme:images/work-sound-fest.webp",
     "gallery": [
      "theme:images/detail-type.svg"
     ],
@@ -183,7 +183,7 @@
     "category": "web-app",
     "location": "BuildSchool",
     "price": null,
-    "image": "theme:images/work-buildschool.svg",
+    "image": "theme:images/work-buildschool.webp",
     "gallery": [
      "theme:images/detail-ui.svg"
     ],
@@ -213,7 +213,7 @@
     "category": "packaging",
     "location": "Bylane Brewing",
     "price": null,
-    "image": "theme:images/work-bylane.svg",
+    "image": "theme:images/work-bylane.webp",
     "gallery": [
      "theme:images/detail-palette.svg"
     ],
@@ -242,7 +242,7 @@
     "category": "branding",
     "location": "Tamarind Kitchen & Bar",
     "price": null,
-    "image": "theme:images/work-tamarind.svg",
+    "image": "theme:images/work-tamarind.webp",
     "gallery": [
      "theme:images/detail-type.svg"
     ],
@@ -271,7 +271,7 @@
     "category": "branding",
     "location": "Institute of Making",
     "price": null,
-    "image": "theme:images/work-wayfinding.svg",
+    "image": "theme:images/work-wayfinding.webp",
     "gallery": [],
     "attributes": {
      "year": "2024",
@@ -294,7 +294,7 @@
     "category": "illustration",
     "location": "Ink & Leaf Publishing",
     "price": null,
-    "image": "theme:images/work-books.svg",
+    "image": "theme:images/work-books.webp",
     "gallery": [],
     "attributes": {
      "year": "2023",
@@ -315,7 +315,7 @@
     "category": "illustration",
     "location": "City Weekly",
     "price": null,
-    "image": "theme:images/work-editorial.svg",
+    "image": "theme:images/work-editorial.webp",
     "gallery": [],
     "attributes": {
      "year": "2022",
@@ -392,7 +392,7 @@
       "eyebrow": "The studio",
       "heading": "An independent design studio in Bengaluru",
       "description": "<p>We are a team of eight designers, writers and developers. Since 2017 we have helped founders, cultural organisations and family businesses look like who they really are.</p><p>We keep the team small on purpose: the people you meet are the people who do the work.</p>",
-      "image": "theme:images/studio.svg",
+      "image": "theme:images/studio.webp",
       "image_2": "",
       "experience_number": "9",
       "experience_label": "years, 140 projects",
@@ -571,7 +571,7 @@
       "eyebrow": "The studio",
       "heading": "An independent design studio in Bengaluru",
       "description": "<p>We are a team of eight designers, writers and developers. Since 2017 we have helped founders, cultural organisations and family businesses look like who they really are.</p><p>We keep the team small on purpose: the people you meet are the people who do the work.</p>",
-      "image": "theme:images/studio.svg",
+      "image": "theme:images/studio.webp",
       "image_2": "",
       "experience_number": "9",
       "experience_label": "years, 140 projects",
@@ -635,28 +635,28 @@
       "description": "",
       "members": [
        {
-        "photo": "theme:images/team-1.svg",
+        "photo": "theme:images/team-1.webp",
         "name": "Nikhil Rao",
         "role": "Founder, creative director",
         "bio": "Fifteen years in branding, previously at a London agency.",
         "linkedin": "https://www.linkedin.com/"
        },
        {
-        "photo": "theme:images/team-2.svg",
+        "photo": "theme:images/team-2.webp",
         "name": "Ananya Pillai",
         "role": "Design director",
         "bio": "Leads identity and packaging projects.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/team-3.svg",
+        "photo": "theme:images/team-3.webp",
         "name": "Sara Fernandes",
         "role": "Product designer",
         "bio": "Designs apps and websites people enjoy using.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/team-4.svg",
+        "photo": "theme:images/team-4.webp",
         "name": "Vikram Shetty",
         "role": "Studio manager",
         "bio": "Keeps projects on time and printers honest.",

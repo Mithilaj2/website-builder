@@ -31,25 +31,25 @@
         "name": "Apartments",
         "slug": "apartments",
         "description": "1, 2 and 3 BHK homes in mid-rise towers.",
-        "image": "theme:images/cat-apartments.svg"
+        "image": "theme:images/cat-apartments.webp"
       },
       {
         "name": "Row houses",
         "slug": "row-houses",
         "description": "Duplex row houses facing the parks.",
-        "image": "theme:images/cat-row-houses.svg"
+        "image": "theme:images/cat-row-houses.webp"
       },
       {
         "name": "Villas",
         "slug": "villas",
         "description": "Independent villas on the lake front.",
-        "image": "theme:images/cat-villas.svg"
+        "image": "theme:images/cat-villas.webp"
       },
       {
         "name": "Plots",
         "slug": "plots",
         "description": "NMRDA-approved plots to build your own home.",
-        "image": "theme:images/cat-plots.svg"
+        "image": "theme:images/cat-plots.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "apartments",
         "location": "Sector 4",
         "price": 365000000,
-        "image": "theme:images/prop-sector4-2bhk.svg",
+        "image": "theme:images/prop-sector4-2bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -105,7 +105,7 @@
         "category": "apartments",
         "location": "Sector 4",
         "price": 525000000,
-        "image": "theme:images/prop-sector4-3bhk.svg",
+        "image": "theme:images/prop-sector4-3bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -150,7 +150,7 @@
         "category": "row-houses",
         "location": "Sector 7",
         "price": 780000000,
-        "image": "theme:images/prop-lakeview-row-house.svg",
+        "image": "theme:images/prop-lakeview-row-house.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -195,7 +195,7 @@
         "category": "villas",
         "location": "Sector 8",
         "price": 1450000000,
-        "image": "theme:images/prop-lakefront-villa.svg",
+        "image": "theme:images/prop-lakefront-villa.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-garden.svg",
@@ -240,7 +240,7 @@
         "category": "plots",
         "location": "Sector 9",
         "price": 240000000,
-        "image": "theme:images/prop-sector9-plots.svg",
+        "image": "theme:images/prop-sector9-plots.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -280,7 +280,7 @@
         "category": "apartments",
         "location": "Sector 2",
         "price": 225000000,
-        "image": "theme:images/prop-sector2-1bhk.svg",
+        "image": "theme:images/prop-sector2-1bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -326,7 +326,7 @@
         "category": "row-houses",
         "location": "Sector 1",
         "price": 620000000,
-        "image": "theme:images/prop-sector1-row-houses.svg",
+        "image": "theme:images/prop-sector1-row-houses.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -374,7 +374,7 @@
             "eyebrow": "240 acres near MIHAN",
             "heading": "A whole neighbourhood, ready for you",
             "subheading": "Apartments, row houses, villas and plots in an integrated township on Wardha Road — with a school, a hospital, a market and 60 acres of open green inside.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -431,8 +431,8 @@
             "eyebrow": "About Greenfield",
             "heading": "A neighbourhood planned for the long term",
             "description": "<p>Greenfield Township was planned in 2014 as a complete neighbourhood on 240 acres along Wardha Road.</p><p>Today more than 3,200 families live here, with a school, a hospital, a market and 60 acres of parks inside the gates.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "12",
             "experience_label": "years of Greenfield",
             "points": [
@@ -634,7 +634,7 @@
           "data": {
             "heading": "Come and see Greenfield",
             "description": "Visit the experience centre any day of the week and tour the township with our team.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -654,7 +654,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Greenfield is a 240-acre integrated township on Wardha Road with homes, a school, a hospital and a market inside.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -663,8 +663,8 @@
             "eyebrow": "About Greenfield",
             "heading": "A neighbourhood planned for the long term",
             "description": "<p>Greenfield Township was planned in 2014 as a complete neighbourhood on 240 acres along Wardha Road.</p><p>Today more than 3,200 families live here, with a school, a hospital, a market and 60 acres of parks inside the gates.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "12",
             "experience_label": "years of Greenfield",
             "points": [
@@ -758,28 +758,28 @@
                 "name": "Vivek Agrawal",
                 "role": "Managing Director",
                 "bio": "Planned Greenfield from the first master plan.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Shilpa Bhagat",
                 "role": "Head of sales",
                 "bio": "Runs the experience centre and bookings.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Nitin Khare",
                 "role": "Township management",
                 "bio": "Utilities, security and gardens.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Pallavi Rane",
                 "role": "Customer relations",
                 "bio": "Possession and resident services.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -794,7 +794,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -929,7 +929,7 @@
           "data": {
             "heading": "Come and see Greenfield",
             "description": "Visit the experience centre any day of the week and tour the township with our team.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -949,7 +949,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "MahaRERA registered: P50500000000 (demo).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -963,28 +963,28 @@
                 "name": "Vivek Agrawal",
                 "role": "Managing Director",
                 "bio": "Planned Greenfield from the first master plan.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Shilpa Bhagat",
                 "role": "Head of sales",
                 "bio": "Runs the experience centre and bookings.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Nitin Khare",
                 "role": "Township management",
                 "bio": "Utilities, security and gardens.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Pallavi Rane",
                 "role": "Customer relations",
                 "bio": "Possession and resident services.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1026,7 +1026,7 @@
           "data": {
             "heading": "Come and see Greenfield",
             "description": "Visit the experience centre any day of the week and tour the township with our team.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1046,7 +1046,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Nagpur office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1071,7 +1071,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1092,7 +1092,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1113,7 +1113,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

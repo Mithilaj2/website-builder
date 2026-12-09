@@ -29,25 +29,25 @@
         "name": "Mobile apps",
         "slug": "mobile",
         "description": "iOS and Android apps.",
-        "image": "theme:images/cat-mobile.svg"
+        "image": "theme:images/cat-mobile.webp"
       },
       {
         "name": "Web apps",
         "slug": "web-apps",
         "description": "Dashboards and tools people use all day.",
-        "image": "theme:images/cat-web-apps.svg"
+        "image": "theme:images/cat-web-apps.webp"
       },
       {
         "name": "Websites",
         "slug": "websites",
         "description": "Marketing sites that explain clearly.",
-        "image": "theme:images/cat-websites.svg"
+        "image": "theme:images/cat-websites.webp"
       },
       {
         "name": "Design systems",
         "slug": "systems",
         "description": "Components and guidelines for growing teams.",
-        "image": "theme:images/cat-systems.svg"
+        "image": "theme:images/cat-systems.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "mobile",
         "location": "Paisa Pal",
         "price": null,
-        "image": "theme:images/work-paisa-pal.svg",
+        "image": "theme:images/work-paisa-pal.webp",
         "gallery": [
           "theme:images/work-paisa-pal-2.svg",
           "theme:images/work-paisa-pal-3.svg"
@@ -91,7 +91,7 @@
         "category": "mobile",
         "location": "CareCircle Health",
         "price": null,
-        "image": "theme:images/work-carecircle.svg",
+        "image": "theme:images/work-carecircle.webp",
         "gallery": [
           "theme:images/work-carecircle-2.svg",
           "theme:images/work-carecircle-3.svg"
@@ -123,7 +123,7 @@
         "category": "web-apps",
         "location": "Shiksha Labs",
         "price": null,
-        "image": "theme:images/work-shiksha-dashboard.svg",
+        "image": "theme:images/work-shiksha-dashboard.webp",
         "gallery": [
           "theme:images/work-shiksha-dashboard-2.svg",
           "theme:images/work-shiksha-dashboard-3.svg"
@@ -156,7 +156,7 @@
         "category": "mobile",
         "location": "Rozgar",
         "price": null,
-        "image": "theme:images/work-rozgar.svg",
+        "image": "theme:images/work-rozgar.webp",
         "gallery": [
           "theme:images/work-rozgar-2.svg",
           "theme:images/work-rozgar-3.svg"
@@ -188,7 +188,7 @@
         "category": "websites",
         "location": "Kirana Cloud",
         "price": null,
-        "image": "theme:images/work-kirana-cloud.svg",
+        "image": "theme:images/work-kirana-cloud.webp",
         "gallery": [
           "theme:images/work-kirana-cloud-2.svg",
           "theme:images/work-kirana-cloud-3.svg"
@@ -220,7 +220,7 @@
         "category": "systems",
         "location": "Ledger Finance",
         "price": null,
-        "image": "theme:images/work-ledger-system.svg",
+        "image": "theme:images/work-ledger-system.webp",
         "gallery": [
           "theme:images/work-ledger-system-2.svg",
           "theme:images/work-ledger-system-3.svg"
@@ -253,7 +253,7 @@
         "category": "web-apps",
         "location": "MetroMove",
         "price": null,
-        "image": "theme:images/work-metromove.svg",
+        "image": "theme:images/work-metromove.webp",
         "gallery": [
           "theme:images/work-metromove-2.svg",
           "theme:images/work-metromove-3.svg"
@@ -283,7 +283,7 @@
         "category": "systems",
         "location": "Open source",
         "price": null,
-        "image": "theme:images/work-hackathon-kit.svg",
+        "image": "theme:images/work-hackathon-kit.webp",
         "gallery": [
           "theme:images/work-hackathon-kit-2.svg",
           "theme:images/work-hackathon-kit-3.svg"
@@ -319,7 +319,7 @@
             "eyebrow": "Available from February 2027",
             "heading": "I design apps that people understand on the first try",
             "subheading": "Independent product designer for fintech, health and education startups — research, UX, interface design and design systems.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See my work",
@@ -376,8 +376,8 @@
             "eyebrow": "About me",
             "heading": "Hi, I’m Neha",
             "description": "<p>I have been designing apps for eleven years — first at two Bengaluru startups, and since 2020 on my own.</p><p>I work with a small group of trusted partners for research, illustration and front-end code.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "11",
             "experience_label": "years in product design",
             "points": [
@@ -569,7 +569,7 @@
           "data": {
             "heading": "Stuck on a tricky product problem?",
             "description": "Book a free 30-minute call and let’s talk it through.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -589,7 +589,7 @@
           "data": {
             "heading": "About",
             "subheading": "Independent product designer helping startups design apps people understand on the first try.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -598,8 +598,8 @@
             "eyebrow": "About me",
             "heading": "Hi, I’m Neha",
             "description": "<p>I have been designing apps for eleven years — first at two Bengaluru startups, and since 2020 on my own.</p><p>I work with a small group of trusted partners for research, illustration and front-end code.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "11",
             "experience_label": "years in product design",
             "points": [
@@ -662,28 +662,28 @@
                 "name": "Neha Rao",
                 "role": "Product designer",
                 "bio": "Designing apps since 2015, previously at two Bengaluru startups.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Arvind Menon",
                 "role": "Research partner",
                 "bio": "Runs field research with me on larger projects.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Sara Thomas",
                 "role": "Illustrator",
                 "bio": "Draws the illustrations for many of my projects.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Karthik Iyer",
                 "role": "Front-end partner",
                 "bio": "Builds prototypes and design-system code.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -728,7 +728,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -843,7 +843,7 @@
           "data": {
             "heading": "Stuck on a tricky product problem?",
             "description": "Book a free 30-minute call and let’s talk it through.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -863,7 +863,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book a free 30-minute call and let’s talk it through.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -888,7 +888,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

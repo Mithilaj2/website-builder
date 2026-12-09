@@ -30,25 +30,25 @@
         "name": "Ladakh",
         "slug": "ladakh",
         "description": "Khardung La, Pangong and Nubra.",
-        "image": "theme:images/dest-ladakh.svg"
+        "image": "theme:images/dest-ladakh.webp"
       },
       {
         "name": "Spiti",
         "slug": "spiti",
         "description": "Kunzum La, Chandratal and cliffside villages.",
-        "image": "theme:images/dest-spiti.svg"
+        "image": "theme:images/dest-spiti.webp"
       },
       {
         "name": "North-east",
         "slug": "north-east",
         "description": "Meghalaya, Arunachal and Sikkim.",
-        "image": "theme:images/dest-north-east.svg"
+        "image": "theme:images/dest-north-east.webp"
       },
       {
         "name": "Bhutan",
         "slug": "bhutan",
         "description": "Dzongs, passes and Paro valley.",
-        "image": "theme:images/dest-bhutan.svg"
+        "image": "theme:images/dest-bhutan.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Manali → Leh → Nubra → Pangong → Srinagar",
         "price": 5450000,
         "price_note": "per person",
-        "image": "theme:images/trip-manali-leh-srinagar.svg",
+        "image": "theme:images/trip-manali-leh-srinagar.webp",
         "gallery": [
-          "theme:images/scene-road.svg",
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-camp.svg"
+          "theme:images/scene-road.webp",
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-camp.webp"
         ],
         "attributes": {
           "duration": 12,
@@ -107,12 +107,12 @@
         "location": "Shimla → Kaza → Chandratal → Manali",
         "price": 3850000,
         "price_note": "per person",
-        "image": "theme:images/trip-spiti-circuit.svg",
+        "image": "theme:images/trip-spiti-circuit.webp",
         "gallery": [
-          "theme:images/scene-road.svg",
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-camp.svg"
+          "theme:images/scene-road.webp",
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-camp.webp"
         ],
         "attributes": {
           "duration": 9,
@@ -154,12 +154,12 @@
         "location": "Leh → Nubra → Pangong → Tso Moriri",
         "price": 4200000,
         "price_note": "per person",
-        "image": "theme:images/trip-ladakh-suv.svg",
+        "image": "theme:images/trip-ladakh-suv.webp",
         "gallery": [
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-road.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-camp.svg"
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-road.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-camp.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -202,12 +202,12 @@
         "location": "Guwahati → Shillong → Cherrapunji → Kaziranga",
         "price": 3650000,
         "price_note": "per person",
-        "image": "theme:images/trip-meghalaya-road-trip.svg",
+        "image": "theme:images/trip-meghalaya-road-trip.webp",
         "gallery": [
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-road.svg",
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-road.webp",
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -249,12 +249,12 @@
         "location": "Phuentsholing → Thimphu → Punakha → Paro",
         "price": 6450000,
         "price_note": "per person",
-        "image": "theme:images/trip-bhutan-motorcycle.svg",
+        "image": "theme:images/trip-bhutan-motorcycle.webp",
         "gallery": [
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-road.svg",
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-camp.svg"
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-road.webp",
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-camp.webp"
         ],
         "attributes": {
           "duration": 9,
@@ -296,12 +296,12 @@
         "location": "Manali → Kaza → Manali",
         "price": 3450000,
         "price_note": "per person",
-        "image": "theme:images/trip-women-riders-spiti.svg",
+        "image": "theme:images/trip-women-riders-spiti.webp",
         "gallery": [
-          "theme:images/scene-road.svg",
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-camp.svg"
+          "theme:images/scene-road.webp",
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-camp.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -344,12 +344,12 @@
         "location": "Kargil → Padum → Shinku La",
         "price": 7200000,
         "price_note": "per person",
-        "image": "theme:images/trip-zanskar-expedition.svg",
+        "image": "theme:images/trip-zanskar-expedition.webp",
         "gallery": [
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-road.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-camp.svg"
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-road.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-camp.webp"
         ],
         "attributes": {
           "duration": 11,
@@ -395,7 +395,7 @@
             "eyebrow": "Ladakh · Spiti · North-east · Bhutan",
             "heading": "The road is the destination",
             "subheading": "Guided motorcycle tours and self-drive road trips over the world’s highest passes — with a backup vehicle, a mechanic and a ride captain.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -533,23 +533,23 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-road.svg",
+                "image": "theme:images/scene-road.webp",
                 "caption": "Motorbike on a mountain road"
               },
               {
-                "image": "theme:images/scene-monastery.svg",
+                "image": "theme:images/scene-monastery.webp",
                 "caption": "Mountain monastery"
               },
               {
-                "image": "theme:images/scene-lake.svg",
+                "image": "theme:images/scene-lake.webp",
                 "caption": "Shikara on a mountain lake"
               },
               {
-                "image": "theme:images/scene-camp.svg",
+                "image": "theme:images/scene-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/scene-waterfall.svg",
+                "image": "theme:images/scene-waterfall.webp",
                 "caption": "Waterfall in the forest"
               }
             ]
@@ -591,7 +591,7 @@
           "data": {
             "heading": "The passes open in June",
             "description": "Book your seat now — Ladakh departures fill up by March.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book my seat",
               "url": "page:contact"
@@ -611,7 +611,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Highway Nomads runs motorcycle tours and self-drive road trips to Ladakh, Spiti, the North-east and Bhutan.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -620,8 +620,8 @@
             "eyebrow": "Our story",
             "heading": "Twelve years on the highest roads",
             "description": "<p>Highway Nomads started in 2014 when four friends rode to Ladakh and came back with a plan.</p><p>Today we run 120 rides a year, with a backup vehicle, a mechanic and a captain on every one.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "12",
             "experience_label": "years on the road",
             "points": [
@@ -684,28 +684,28 @@
                 "name": "Harpreet Gill",
                 "role": "Founder & ride captain",
                 "bio": "Has ridden to Ladakh 60 times.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Tsering Dorje",
                 "role": "Ladakh lead",
                 "bio": "Grew up in Leh.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Simran Kaur",
                 "role": "Women riders lead",
                 "bio": "Leads the women-only rides.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Bablu Thakur",
                 "role": "Chief mechanic",
                 "bio": "Can fix anything at 18,000 ft.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -748,7 +748,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -883,7 +883,7 @@
           "data": {
             "heading": "The passes open in June",
             "description": "Book your seat now — Ladakh departures fill up by March.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book my seat",
               "url": "page:contact"
@@ -903,7 +903,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -928,7 +928,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -949,7 +949,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -970,7 +970,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

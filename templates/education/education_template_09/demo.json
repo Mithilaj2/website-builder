@@ -36,7 +36,7 @@
             "eyebrow": "New batches every Monday",
             "heading": "Speak with confidence. Score with ease.",
             "subheading": "IELTS, PTE, spoken English, French and German taught by certified trainers — in Chandigarh or live online.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a free trial class",
@@ -134,7 +134,7 @@
                 "duration": "6 weeks",
                 "fee": "₹14,000",
                 "description": "All four modules with weekly mock tests and speaking practice.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -146,7 +146,7 @@
                 "duration": "4 weeks",
                 "fee": "₹12,000",
                 "description": "Computer-based test strategies and scored practice tests.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -158,7 +158,7 @@
                 "duration": "8 weeks",
                 "fee": "₹9,500",
                 "description": "Fluency, pronunciation and confidence for work and life.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -177,8 +177,8 @@
             "eyebrow": "About us",
             "heading": "Language skills that open doors",
             "description": "<p>LinguaBridge has helped 15,000 students reach the scores and language levels they need for study, work and migration since 2010.</p><p>Our trainers are certified and experienced, our batches are small and every student gets weekly mock tests with detailed feedback.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2010",
             "experience_label": "Teaching languages since",
             "points": [
@@ -275,7 +275,7 @@
                 "title": "Free IELTS mock test",
                 "location": "Sector 34 centre",
                 "description": "Full-length test with band scores and feedback the same day.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -287,7 +287,7 @@
                 "title": "Study abroad seminar",
                 "location": "Hotel Mountview, Chandigarh",
                 "description": "University representatives from Canada, the UK and Australia.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -299,7 +299,7 @@
                 "title": "French Culture Evening",
                 "location": "LinguaBridge centre",
                 "description": "Films, food and conversation with our French students.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -372,8 +372,8 @@
             "eyebrow": "About us",
             "heading": "Language skills that open doors",
             "description": "<p>LinguaBridge has helped 15,000 students reach the scores and language levels they need for study, work and migration since 2010.</p><p>Our trainers are certified and experienced, our batches are small and every student gets weekly mock tests with detailed feedback.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2010",
             "experience_label": "Teaching languages since",
             "points": [
@@ -433,28 +433,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Neelam Arora",
                 "role": "Founder & Head Trainer",
                 "bio": "Certified IELTS trainer with 18 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Marc Dubois",
                 "role": "French Trainer",
                 "bio": "Native speaker, DELF examiner.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Karan Sethi",
                 "role": "PTE Specialist",
                 "bio": "Has coached 3,000 PTE students.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Anke Weber",
                 "role": "German Trainer",
                 "bio": "Native speaker, Goethe-certified.",
@@ -519,7 +519,7 @@
                 "duration": "6 weeks",
                 "fee": "₹14,000",
                 "description": "All four modules with weekly mock tests and speaking practice.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -531,7 +531,7 @@
                 "duration": "4 weeks",
                 "fee": "₹12,000",
                 "description": "Computer-based test strategies and scored practice tests.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -543,7 +543,7 @@
                 "duration": "8 weeks",
                 "fee": "₹9,500",
                 "description": "Fluency, pronunciation and confidence for work and life.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -555,7 +555,7 @@
                 "duration": "10 weeks per level",
                 "fee": "₹16,000 / level",
                 "description": "Conversation, grammar and exam preparation.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -567,7 +567,7 @@
                 "duration": "10 weeks per level",
                 "fee": "₹18,000 / level",
                 "description": "For study, nursing and work in Germany.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -579,7 +579,7 @@
                 "duration": "6 weeks",
                 "fee": "₹11,000",
                 "description": "Emails, presentations and meetings in English.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -808,7 +808,7 @@
                 "title": "Free IELTS mock test",
                 "location": "Sector 34 centre",
                 "description": "Full-length test with band scores and feedback the same day.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -820,7 +820,7 @@
                 "title": "Study abroad seminar",
                 "location": "Hotel Mountview, Chandigarh",
                 "description": "University representatives from Canada, the UK and Australia.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -832,7 +832,7 @@
                 "title": "French Culture Evening",
                 "location": "LinguaBridge centre",
                 "description": "Films, food and conversation with our French students.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -909,15 +909,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Classroom"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Examination hall"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]
@@ -944,27 +944,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at LinguaBridge"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Language class"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Classroom"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Live online class"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Library"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]

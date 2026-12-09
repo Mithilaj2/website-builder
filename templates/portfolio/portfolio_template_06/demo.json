@@ -29,25 +29,25 @@
         "name": "Picture books",
         "slug": "books",
         "description": "Children’s books from cover to last page.",
-        "image": "theme:images/cat-books.svg"
+        "image": "theme:images/cat-books.webp"
       },
       {
         "name": "Editorial",
         "slug": "editorial",
         "description": "Magazine covers and illustrated articles.",
-        "image": "theme:images/cat-editorial.svg"
+        "image": "theme:images/cat-editorial.webp"
       },
       {
         "name": "Brands & packaging",
         "slug": "brands",
         "description": "Illustration for labels, boxes and campaigns.",
-        "image": "theme:images/cat-brands.svg"
+        "image": "theme:images/cat-brands.webp"
       },
       {
         "name": "Murals",
         "slug": "murals",
         "description": "Large walls for schools, cafés and cities.",
-        "image": "theme:images/cat-murals.svg"
+        "image": "theme:images/cat-murals.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "books",
         "location": "Tulsi Books",
         "price": null,
-        "image": "theme:images/work-monsoon-elephant.svg",
+        "image": "theme:images/work-monsoon-elephant.webp",
         "gallery": [
           "theme:images/work-monsoon-elephant-2.svg",
           "theme:images/work-monsoon-elephant-3.svg"
@@ -90,7 +90,7 @@
         "category": "brands",
         "location": "Kaveri Tea Co.",
         "price": null,
-        "image": "theme:images/work-kaveri-tea.svg",
+        "image": "theme:images/work-kaveri-tea.webp",
         "gallery": [
           "theme:images/work-kaveri-tea-2.svg",
           "theme:images/work-kaveri-tea-3.svg"
@@ -122,7 +122,7 @@
         "category": "editorial",
         "location": "Coast City Magazine",
         "price": null,
-        "image": "theme:images/work-city-magazine-cover.svg",
+        "image": "theme:images/work-city-magazine-cover.webp",
         "gallery": [
           "theme:images/work-city-magazine-cover-2.svg",
           "theme:images/work-city-magazine-cover-3.svg"
@@ -153,7 +153,7 @@
         "category": "murals",
         "location": "St. Mary’s Lower Primary School",
         "price": null,
-        "image": "theme:images/work-school-mural.svg",
+        "image": "theme:images/work-school-mural.webp",
         "gallery": [
           "theme:images/work-school-mural-2.svg",
           "theme:images/work-school-mural-3.svg"
@@ -185,7 +185,7 @@
         "category": "books",
         "location": "Spice Route Press",
         "price": null,
-        "image": "theme:images/work-grandmas-kitchen.svg",
+        "image": "theme:images/work-grandmas-kitchen.webp",
         "gallery": [
           "theme:images/work-grandmas-kitchen-2.svg",
           "theme:images/work-grandmas-kitchen-3.svg"
@@ -216,7 +216,7 @@
         "category": "editorial",
         "location": "Coastline Arts Festival",
         "price": null,
-        "image": "theme:images/work-festival-posters.svg",
+        "image": "theme:images/work-festival-posters.webp",
         "gallery": [
           "theme:images/work-festival-posters-2.svg",
           "theme:images/work-festival-posters-3.svg"
@@ -247,7 +247,7 @@
         "category": "murals",
         "location": "Café Pepper",
         "price": null,
-        "image": "theme:images/work-cafe-pepper-wall.svg",
+        "image": "theme:images/work-cafe-pepper-wall.webp",
         "gallery": [
           "theme:images/work-cafe-pepper-wall-2.svg",
           "theme:images/work-cafe-pepper-wall-3.svg"
@@ -276,7 +276,7 @@
         "category": "editorial",
         "location": "Self-published",
         "price": null,
-        "image": "theme:images/work-zine-club-2019.svg",
+        "image": "theme:images/work-zine-club-2019.webp",
         "gallery": [
           "theme:images/work-zine-club-2019-2.svg",
           "theme:images/work-zine-club-2019-3.svg"
@@ -312,7 +312,7 @@
             "eyebrow": "Illustration · Picture books · Murals",
             "heading": "Bright, joyful pictures that tell a story",
             "subheading": "I illustrate picture books, magazine covers, packaging and murals — full of colour, pattern and small details to find.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Browse the portfolio",
@@ -369,8 +369,8 @@
             "eyebrow": "Hello",
             "heading": "Colour, pattern and small things to find",
             "description": "<p>I grew up in Fort Kochi, drawing boats and fish on the back of my father’s ledgers.</p><p>Today I illustrate books, covers, packaging and walls from a small studio in Mattancherry.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "13",
             "experience_label": "years of illustration",
             "points": [
@@ -562,7 +562,7 @@
           "data": {
             "heading": "Have a story that needs pictures?",
             "description": "Send me a short brief and I will reply within three working days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -582,7 +582,7 @@
           "data": {
             "heading": "About",
             "subheading": "Bright, joyful illustration for books, magazines, brands and walls.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -591,8 +591,8 @@
             "eyebrow": "Hello",
             "heading": "Colour, pattern and small things to find",
             "description": "<p>I grew up in Fort Kochi, drawing boats and fish on the back of my father’s ledgers.</p><p>Today I illustrate books, covers, packaging and walls from a small studio in Mattancherry.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "13",
             "experience_label": "years of illustration",
             "points": [
@@ -655,28 +655,28 @@
                 "name": "Tara Joseph",
                 "role": "Illustrator",
                 "bio": "Drawing since she could hold a crayon; professionally since 2013.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Anu George",
                 "role": "Studio manager",
                 "bio": "Keeps the projects, invoices and deadlines in order.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Vivek Pillai",
                 "role": "Mural assistant",
                 "bio": "Paints the big walls with Tara.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Merin Thomas",
                 "role": "Lettering artist",
                 "bio": "Hand-letters many book covers.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -721,7 +721,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -836,7 +836,7 @@
           "data": {
             "heading": "Have a story that needs pictures?",
             "description": "Send me a short brief and I will reply within three working days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -856,7 +856,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Send me a short brief and I will reply within three working days.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -881,7 +881,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

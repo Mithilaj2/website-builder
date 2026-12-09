@@ -31,25 +31,25 @@
         "name": "Residential plots",
         "slug": "residential",
         "description": "DTCP-approved plots in gated layouts.",
-        "image": "theme:images/cat-residential.svg"
+        "image": "theme:images/cat-residential.webp"
       },
       {
         "name": "Villa plots",
         "slug": "villa-plots",
         "description": "Larger plots in premium layouts with clubhouses.",
-        "image": "theme:images/cat-villa-plots.svg"
+        "image": "theme:images/cat-villa-plots.webp"
       },
       {
         "name": "Farmland",
         "slug": "farmland",
         "description": "Managed farmland with fencing, water and a caretaker.",
-        "image": "theme:images/cat-farmland.svg"
+        "image": "theme:images/cat-farmland.webp"
       },
       {
         "name": "Commercial plots",
         "slug": "commercial",
         "description": "Road-facing plots for shops and offices.",
-        "image": "theme:images/cat-commercial.svg"
+        "image": "theme:images/cat-commercial.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "residential",
         "location": "Bogadi",
         "price": 324000000,
-        "image": "theme:images/prop-meadows-30x40.svg",
+        "image": "theme:images/prop-meadows-30x40.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -101,7 +101,7 @@
         "category": "residential",
         "location": "Bogadi",
         "price": 720000000,
-        "image": "theme:images/prop-meadows-40x60-corner.svg",
+        "image": "theme:images/prop-meadows-40x60-corner.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -143,7 +143,7 @@
         "category": "villa-plots",
         "location": "Nanjangud Road",
         "price": 960000000,
-        "image": "theme:images/prop-chamundi-enclave.svg",
+        "image": "theme:images/prop-chamundi-enclave.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -186,7 +186,7 @@
         "category": "farmland",
         "location": "Near H.D. Kote",
         "price": 280000000,
-        "image": "theme:images/prop-kabini-farmland.svg",
+        "image": "theme:images/prop-kabini-farmland.webp",
         "gallery": [
           "theme:images/room-garden.svg",
           "theme:images/room-road.svg",
@@ -230,7 +230,7 @@
         "category": "commercial",
         "location": "Hunsur Road",
         "price": 1550000000,
-        "image": "theme:images/prop-hunsur-road-commercial.svg",
+        "image": "theme:images/prop-hunsur-road-commercial.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -270,7 +270,7 @@
         "category": "residential",
         "location": "Srirangapatna Road",
         "price": 315000000,
-        "image": "theme:images/prop-orchards-30x50.svg",
+        "image": "theme:images/prop-orchards-30x50.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -313,7 +313,7 @@
         "category": "residential",
         "location": "Vijayanagar",
         "price": 840000000,
-        "image": "theme:images/prop-vijayanagar-40x60.svg",
+        "image": "theme:images/prop-vijayanagar-40x60.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-garden.svg",
@@ -359,7 +359,7 @@
             "eyebrow": "DTCP-approved plots around Mysuru",
             "heading": "Build your home on land you can trust",
             "subheading": "Approved residential plots with tar roads, underground drainage and power — and managed farmland for weekend homes.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -416,8 +416,8 @@
             "eyebrow": "About Bhoomi",
             "heading": "Two decades of approved layouts",
             "description": "<p>Bhoomi Layouts started in 2005 with a 60-plot layout in Bogadi. We have since developed 21 layouts and sold more than 3,400 plots.</p><p>We build roads, drainage and power before we sell a single plot — and we have never had a title dispute.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "21",
             "experience_label": "years of layouts",
             "points": [
@@ -619,7 +619,7 @@
           "data": {
             "heading": "See the plots for yourself",
             "description": "Free site visits every Saturday and Sunday, with pick-up from Mysuru city.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -639,7 +639,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Bhoomi Layouts develops approved residential plots and farmland around Mysuru, with roads, water and power in place.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -648,8 +648,8 @@
             "eyebrow": "About Bhoomi",
             "heading": "Two decades of approved layouts",
             "description": "<p>Bhoomi Layouts started in 2005 with a 60-plot layout in Bogadi. We have since developed 21 layouts and sold more than 3,400 plots.</p><p>We build roads, drainage and power before we sell a single plot — and we have never had a title dispute.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "21",
             "experience_label": "years of layouts",
             "points": [
@@ -743,28 +743,28 @@
                 "name": "Manjunath Swamy",
                 "role": "Founder",
                 "bio": "21 years developing layouts around Mysuru.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Deepa Kulkarni",
                 "role": "Head of sales",
                 "bio": "Runs site visits and plot bookings.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Ravi Shankar",
                 "role": "Projects",
                 "bio": "Roads, drainage and power across every layout.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Shruthi Bhat",
                 "role": "Legal & documentation",
                 "bio": "Titles, conversions and e-khata.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -779,7 +779,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -914,7 +914,7 @@
           "data": {
             "heading": "See the plots for yourself",
             "description": "Free site visits every Saturday and Sunday, with pick-up from Mysuru city.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -934,7 +934,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "Layouts registered with K-RERA (demo numbers).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -948,28 +948,28 @@
                 "name": "Manjunath Swamy",
                 "role": "Founder",
                 "bio": "21 years developing layouts around Mysuru.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Deepa Kulkarni",
                 "role": "Head of sales",
                 "bio": "Runs site visits and plot bookings.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Ravi Shankar",
                 "role": "Projects",
                 "bio": "Roads, drainage and power across every layout.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Shruthi Bhat",
                 "role": "Legal & documentation",
                 "bio": "Titles, conversions and e-khata.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1011,7 +1011,7 @@
           "data": {
             "heading": "See the plots for yourself",
             "description": "Free site visits every Saturday and Sunday, with pick-up from Mysuru city.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1031,7 +1031,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Mysuru office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1056,7 +1056,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1077,7 +1077,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1098,7 +1098,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

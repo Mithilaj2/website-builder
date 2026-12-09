@@ -34,8 +34,8 @@
             "eyebrow": "Wood-fired since 2017",
             "heading": "Pizza the slow way",
             "subheading": "Sourdough rested for 48 hours, fired at 450°C in a brick oven from Naples, topped with cheeses from Indian dairies.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "Reserve a table",
               "url": "page:reservations"
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "A brick oven, a sourdough starter and a dream",
             "description": "<p>Fornello began in 2017 when chef Marco came home from Naples with a sourdough starter and a plan for a brick oven.</p><p>Our dough still rests for 48 hours and every pizza is fired with mango wood.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "9",
             "experience_label": "years of pizza",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Chef’s special",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-pasta.svg"
+                "image": "theme:images/dish-pasta.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "House favourite",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "caption": "The terrace"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-salad.svg",
+                "image": "theme:images/dish-salad.webp",
                 "caption": "A salad bowl"
               },
               {
-                "image": "theme:images/dish-pizza.svg",
+                "image": "theme:images/dish-pizza.webp",
                 "caption": "A pizza"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Grazie! We will confirm your table within 30 minutes.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Throw a pizza party",
             "description": "Book the terrace for birthdays and team nights — or bring our wood-fired oven to your event.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Wood-fired pizza and house-made pasta.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Antipasti",
@@ -353,7 +353,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-bread.svg"
+                "image": "theme:images/dish-bread.webp"
               },
               {
                 "course": "Antipasti",
@@ -363,7 +363,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-prawns.svg"
+                "image": "theme:images/dish-prawns.webp"
               },
               {
                 "course": "Pizza",
@@ -373,7 +373,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Pizza",
@@ -383,7 +383,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Pizza",
@@ -393,7 +393,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Chef’s special",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Pizza",
@@ -403,7 +403,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-pizza.svg"
+                "image": "theme:images/dish-pizza.webp"
               },
               {
                 "course": "Pasta",
@@ -413,7 +413,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-pasta.svg"
+                "image": "theme:images/dish-pasta.webp"
               },
               {
                 "course": "Pasta",
@@ -423,7 +423,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-pasta.svg"
+                "image": "theme:images/dish-pasta.webp"
               },
               {
                 "course": "Pasta",
@@ -433,7 +433,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-pasta.svg"
+                "image": "theme:images/dish-pasta.webp"
               },
               {
                 "course": "Dolci",
@@ -443,7 +443,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "House favourite",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               },
               {
                 "course": "Dolci",
@@ -453,7 +453,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -468,7 +468,7 @@
           "data": {
             "heading": "Throw a pizza party",
             "description": "Book the terrace for birthdays and team nights — or bring our wood-fired oven to your event.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -488,7 +488,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A wood-fired pizzeria in Koregaon Park with 48-hour sourdough, house-made pasta and natural wines.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -497,8 +497,8 @@
             "eyebrow": "Our story",
             "heading": "A brick oven, a sourdough starter and a dream",
             "description": "<p>Fornello began in 2017 when chef Marco came home from Naples with a sourdough starter and a plan for a brick oven.</p><p>Our dough still rests for 48 hours and every pizza is fired with mango wood.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "9",
             "experience_label": "years of pizza",
             "points": [
@@ -561,21 +561,21 @@
                 "name": "Marco D’Souza",
                 "role": "Chef & founder",
                 "bio": "Trained in Naples; came home to open Fornello.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ritika Bhosale",
                 "role": "Pasta chef",
                 "bio": "Rolls every sheet of pasta by hand.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Sameer Khan",
                 "role": "Pizzaiolo",
                 "bio": "Fires 400 pizzas on a Saturday night.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -618,7 +618,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -631,7 +631,7 @@
             "items": [
               {
                 "icon": "bi-people",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Pizza parties",
                 "description": "Private terrace parties for up to 40 guests.",
                 "link": {
@@ -641,7 +641,7 @@
               },
               {
                 "icon": "bi-mortarboard",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Pizza-making classes",
                 "description": "Hands-on classes for adults and kids.",
                 "link": {
@@ -651,7 +651,7 @@
               },
               {
                 "icon": "bi-truck",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "title": "Oven on wheels",
                 "description": "Our mobile wood-fired oven for weddings and events.",
                 "link": {
@@ -676,7 +676,7 @@
                 "title": "Kids’ pizza class",
                 "location": "Terrace",
                 "description": "Little chefs stretch, top and bake their own pizza. ₹900 per child.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Book a spot",
                   "url": "page:reservations"
@@ -688,7 +688,7 @@
                 "title": "Christmas Eve feast",
                 "location": "Whole restaurant",
                 "description": "A five-course Italian Christmas menu. ₹2,800 per guest.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -700,7 +700,7 @@
                 "title": "Natural wine evening",
                 "location": "Bar",
                 "description": "Six natural wines paired with small plates.",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -714,7 +714,7 @@
           "data": {
             "heading": "Throw a pizza party",
             "description": "Book the terrace for birthdays and team nights — or bring our wood-fired oven to your event.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -734,7 +734,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Book for lunch or dinner; for tables of more than eight, please call us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -754,7 +754,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Grazie! We will confirm your table within 30 minutes.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -834,7 +834,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -884,7 +884,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -905,7 +905,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

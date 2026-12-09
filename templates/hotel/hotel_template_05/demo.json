@@ -30,19 +30,19 @@
         "name": "Heritage rooms",
         "slug": "heritage",
         "description": "Rooms in the original 1790s house.",
-        "image": "theme:images/cat-heritage.svg"
+        "image": "theme:images/cat-heritage.webp"
       },
       {
         "name": "Garden rooms",
         "slug": "garden",
         "description": "Newer rooms around the garden.",
-        "image": "theme:images/cat-garden.svg"
+        "image": "theme:images/cat-garden.webp"
       },
       {
         "name": "Suite",
         "slug": "suite",
         "description": "The upstairs suite with a balcony.",
-        "image": "theme:images/cat-suite.svg"
+        "image": "theme:images/cat-suite.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Original house",
         "price": 680000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-dutch-room.svg",
+        "image": "theme:images/room-dutch-room.webp",
         "gallery": [
-          "theme:images/room-portuguese-room.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-garden.svg"
+          "theme:images/room-portuguese-room.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-garden.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -95,11 +95,11 @@
         "location": "Original house",
         "price": 650000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-portuguese-room.svg",
+        "image": "theme:images/room-portuguese-room.webp",
         "gallery": [
-          "theme:images/room-dutch-room.svg",
-          "theme:images/amen-garden.svg",
-          "theme:images/amen-backwaters.svg"
+          "theme:images/room-dutch-room.webp",
+          "theme:images/amen-garden.webp",
+          "theme:images/amen-backwaters.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -135,11 +135,11 @@
         "location": "Original house",
         "price": 590000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-spice-room.svg",
+        "image": "theme:images/room-spice-room.webp",
         "gallery": [
-          "theme:images/room-dutch-room.svg",
-          "theme:images/amen-backwaters.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-dutch-room.webp",
+          "theme:images/amen-backwaters.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -175,11 +175,11 @@
         "location": "Garden",
         "price": 520000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-garden-room.svg",
+        "image": "theme:images/room-garden-room.webp",
         "gallery": [
-          "theme:images/room-family-garden-room.svg",
-          "theme:images/amen-spa.svg",
-          "theme:images/amen-oldtown.svg"
+          "theme:images/room-family-garden-room.webp",
+          "theme:images/amen-spa.webp",
+          "theme:images/amen-oldtown.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -216,11 +216,11 @@
         "location": "Garden",
         "price": 740000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-family-garden-room.svg",
+        "image": "theme:images/room-family-garden-room.webp",
         "gallery": [
-          "theme:images/room-garden-room.svg",
-          "theme:images/amen-oldtown.svg",
-          "theme:images/amen-yoga.svg"
+          "theme:images/room-garden-room.webp",
+          "theme:images/amen-oldtown.webp",
+          "theme:images/amen-yoga.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -256,11 +256,11 @@
         "location": "Upstairs",
         "price": 980000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-merchants-suite.svg",
+        "image": "theme:images/room-merchants-suite.webp",
         "gallery": [
-          "theme:images/amen-yoga.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-garden.svg"
+          "theme:images/amen-yoga.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-garden.webp"
         ],
         "attributes": {
           "guests": 3,
@@ -299,11 +299,11 @@
         "location": "Attic",
         "price": 480000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-attic-room.svg",
+        "image": "theme:images/room-attic-room.webp",
         "gallery": [
-          "theme:images/room-dutch-room.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-garden.svg"
+          "theme:images/room-dutch-room.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-garden.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -344,7 +344,7 @@
             "eyebrow": "A 1790s house in Fort Kochi",
             "heading": "Stay with a family, live with history",
             "subheading": "Seven rooms around a courtyard in a Dutch-Portuguese house, two streets from the Chinese fishing nets — with Kerala breakfasts and walks with our family.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -376,8 +376,8 @@
             "eyebrow": "Welcome",
             "heading": "A family home since 1790",
             "description": "<p>Casa Malabar was built by a Dutch merchant in the 1790s and has been in the Mathew family for four generations.</p><p>In 2012 we opened seven rooms to travellers — and we still cook every breakfast ourselves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years as a homestay",
             "points": [
@@ -432,7 +432,7 @@
             "items": [
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Kerala breakfast",
                 "description": "Appam, stew and puttu, cooked by our family.",
                 "link": {
@@ -442,7 +442,7 @@
               },
               {
                 "icon": "bi-flower2",
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "title": "The garden",
                 "description": "Mango trees, hammocks and a reading corner.",
                 "link": {
@@ -452,7 +452,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "title": "Backwater trips",
                 "description": "Day trips on a country boat.",
                 "link": {
@@ -462,7 +462,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Ayurveda",
                 "description": "Massages at a partner centre nearby.",
                 "link": {
@@ -472,7 +472,7 @@
               },
               {
                 "icon": "bi-signpost",
-                "image": "theme:images/amen-oldtown.svg",
+                "image": "theme:images/amen-oldtown.webp",
                 "title": "Heritage walks",
                 "description": "Walk Fort Kochi with our family.",
                 "link": {
@@ -482,7 +482,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Cooking class",
                 "description": "Learn three Kerala dishes in our kitchen.",
                 "link": {
@@ -534,27 +534,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "caption": "The gardens"
               },
               {
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-oldtown.svg",
+                "image": "theme:images/amen-oldtown.webp",
                 "caption": "Old town square"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               }
             ]
@@ -624,7 +624,7 @@
           "data": {
             "heading": "Come and stay with us",
             "description": "Book direct for the best rate and a heritage walk with our family.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -644,7 +644,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A seven-room heritage homestay in a 1790s Dutch-Portuguese house in Fort Kochi, with home-cooked Kerala breakfasts.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -653,8 +653,8 @@
             "eyebrow": "Welcome",
             "heading": "A family home since 1790",
             "description": "<p>Casa Malabar was built by a Dutch merchant in the 1790s and has been in the Mathew family for four generations.</p><p>In 2012 we opened seven rooms to travellers — and we still cook every breakfast ourselves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years as a homestay",
             "points": [
@@ -716,28 +716,28 @@
                 "name": "George & Anna Mathew",
                 "role": "Hosts",
                 "bio": "The fourth generation to live in the house.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Lissy",
                 "role": "Cook",
                 "bio": "Has cooked breakfast here for 14 years.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Thomas Mathew",
                 "role": "Heritage walks",
                 "bio": "Knows every story in Fort Kochi.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rani",
                 "role": "Housekeeping",
                 "bio": "Keeps every room spotless.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -780,7 +780,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -793,7 +793,7 @@
             "items": [
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Kerala breakfast",
                 "description": "Appam, stew and puttu, cooked by our family.",
                 "link": {
@@ -803,7 +803,7 @@
               },
               {
                 "icon": "bi-flower2",
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "title": "The garden",
                 "description": "Mango trees, hammocks and a reading corner.",
                 "link": {
@@ -813,7 +813,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "title": "Backwater trips",
                 "description": "Day trips on a country boat.",
                 "link": {
@@ -823,7 +823,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Ayurveda",
                 "description": "Massages at a partner centre nearby.",
                 "link": {
@@ -833,7 +833,7 @@
               },
               {
                 "icon": "bi-signpost",
-                "image": "theme:images/amen-oldtown.svg",
+                "image": "theme:images/amen-oldtown.webp",
                 "title": "Heritage walks",
                 "description": "Walk Fort Kochi with our family.",
                 "link": {
@@ -843,7 +843,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Cooking class",
                 "description": "Learn three Kerala dishes in our kitchen.",
                 "link": {
@@ -863,27 +863,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-garden.svg",
+                "image": "theme:images/amen-garden.webp",
                 "caption": "The gardens"
               },
               {
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-oldtown.svg",
+                "image": "theme:images/amen-oldtown.webp",
                 "caption": "Old town square"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               }
             ]
@@ -894,7 +894,7 @@
           "data": {
             "heading": "Come and stay with us",
             "description": "Book direct for the best rate and a heritage walk with our family.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -914,7 +914,7 @@
           "data": {
             "heading": "Small celebrations",
             "subheading": "Celebrate in the courtyard",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -923,7 +923,7 @@
             "eyebrow": "Celebrations",
             "heading": "Celebrate in the courtyard",
             "description": "<p>Intimate dinners, anniversaries and small family gatherings in our 1790s courtyard, with Kerala food from our kitchen.</p>",
-            "image": "theme:images/amen-dining.svg",
+            "image": "theme:images/amen-dining.webp",
             "image_2": "",
             "experience_number": "40",
             "experience_label": "Guests in the courtyard",
@@ -990,7 +990,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1066,7 +1066,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1087,7 +1087,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

@@ -36,7 +36,7 @@
             "eyebrow": "General contractors since 2002",
             "heading": "We build what we promise — on time and on budget.",
             "subheading": "Design-build and turnkey construction for commercial buildings, housing, hospitals and civil infrastructure across North India.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Discuss your project",
@@ -101,8 +101,8 @@
             "eyebrow": "Our company",
             "heading": "Two decades of building landmarks across Rajasthan",
             "description": "<p>Crestmark began with residential projects in Jaipur and has grown into a full-service contractor with 900 people and a fleet of modern equipment.</p><p>We manage design, procurement and construction under one contract, so our clients get one point of responsibility and fewer surprises.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2002",
             "experience_label": "Building since",
             "points": [
@@ -166,7 +166,7 @@
                 "icon": "bi-building",
                 "title": "Commercial construction",
                 "description": "Offices, malls and hotels built with modern formwork and strict quality control.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -176,7 +176,7 @@
                 "icon": "bi-house-door",
                 "title": "Residential projects",
                 "description": "Group housing, villas and townships for developers and owners.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -186,7 +186,7 @@
                 "icon": "bi-signpost-split",
                 "title": "Civil & infrastructure",
                 "description": "Roads, bridges, water works and industrial sheds.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -196,7 +196,7 @@
                 "icon": "bi-grid-1x2",
                 "title": "Interior fit-outs",
                 "description": "Turnkey interiors for offices, hospitals and hospitality.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -241,7 +241,7 @@
             "eyebrow": "Why us",
             "heading": "Why clients build with Crestmark",
             "description": "",
-            "image": "theme:images/svc-1.svg",
+            "image": "theme:images/svc-1.webp",
             "items": [
               {
                 "icon": "bi-cone-striped",
@@ -326,8 +326,8 @@
             "eyebrow": "Our company",
             "heading": "Two decades of building landmarks across Rajasthan",
             "description": "<p>Crestmark began with residential projects in Jaipur and has grown into a full-service contractor with 900 people and a fleet of modern equipment.</p><p>We manage design, procurement and construction under one contract, so our clients get one point of responsibility and fewer surprises.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2002",
             "experience_label": "Building since",
             "points": [
@@ -387,28 +387,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Mahendra Singh Rathore",
                 "role": "Chairman & MD",
                 "bio": "Civil engineer who founded Crestmark in 2002.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Pooja Agarwal",
                 "role": "Director, Projects",
                 "bio": "Leads planning and delivery of all major sites.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Faisal Khan",
                 "role": "Head of MEP",
                 "bio": "Twenty years in building services engineering.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Hemant Sharma",
                 "role": "Safety & Quality Head",
                 "bio": "NEBOSH-certified, runs our safety programme.",
@@ -626,27 +626,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Office tower, Tonk Road"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Group housing site"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Bridge construction"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Hospital fit-out"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Crane operations"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Handover day"
               }
             ]

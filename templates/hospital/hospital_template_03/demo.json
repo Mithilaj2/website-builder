@@ -37,7 +37,7 @@
             "eyebrow": "Painless, modern dentistry",
             "heading": "A healthier smile starts here.",
             "subheading": "Check-ups, cleaning, aligners, implants and cosmetic dentistry in a calm studio with digital X-rays and strict sterilisation.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a check-up",
@@ -173,8 +173,8 @@
             "eyebrow": "About us",
             "heading": "Gentle care from a team you can trust",
             "description": "<p>SmileCraft was founded by two dentists who wanted every visit to feel calm and comfortable. Our studio uses digital X-rays, intra-oral scanners and rotary root-canal systems to make treatment quicker and gentler.</p><p>We explain every option and its cost before we start, so there are no surprises.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2011",
             "experience_label": "Creating smiles since",
             "points": [
@@ -239,7 +239,7 @@
                 "specialty": "Cosmetic dentistry",
                 "experience": "16 years",
                 "timings": "Mon–Sat, 11 am – 7 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -251,7 +251,7 @@
                 "specialty": "Implants",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 10 am – 4 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -263,7 +263,7 @@
                 "specialty": "Aligners & braces",
                 "experience": "11 years",
                 "timings": "Tue–Sat, 2 – 8 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -275,7 +275,7 @@
                 "specialty": "Root canals",
                 "experience": "9 years",
                 "timings": "Mon–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -381,8 +381,8 @@
             "eyebrow": "About us",
             "heading": "Gentle care from a team you can trust",
             "description": "<p>SmileCraft was founded by two dentists who wanted every visit to feel calm and comfortable. Our studio uses digital X-rays, intra-oral scanners and rotary root-canal systems to make treatment quicker and gentler.</p><p>We explain every option and its cost before we start, so there are no surprises.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2011",
             "experience_label": "Creating smiles since",
             "points": [
@@ -473,28 +473,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Aditi Kulkarni",
                 "role": "Founder & Cosmetic Dentist",
                 "bio": "BDS, MDS; smile-design specialist.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Vikram Shah",
                 "role": "Co-founder & Implantologist",
                 "bio": "Over 2,000 implants placed.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ms. Priya Nair",
                 "role": "Practice Manager",
                 "bio": "Keeps appointments running on time.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Sana Khan",
                 "role": "Head Hygienist",
                 "bio": "Leads cleaning and preventive care.",
@@ -512,27 +512,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Dental chair"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Consultation room"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "X-ray and radiology"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Children’s ward"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Reception and help desk"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Vaccination"
               }
             ]
@@ -718,7 +718,7 @@
                 "specialty": "Cosmetic dentistry",
                 "experience": "16 years",
                 "timings": "Mon–Sat, 11 am – 7 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -730,7 +730,7 @@
                 "specialty": "Implants",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 10 am – 4 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -742,7 +742,7 @@
                 "specialty": "Aligners & braces",
                 "experience": "11 years",
                 "timings": "Tue–Sat, 2 – 8 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -754,7 +754,7 @@
                 "specialty": "Root canals",
                 "experience": "9 years",
                 "timings": "Mon–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -766,7 +766,7 @@
                 "specialty": "Children’s dentistry",
                 "experience": "8 years",
                 "timings": "Mon–Sat, 4 – 8 pm",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -778,7 +778,7 @@
                 "specialty": "Oral surgery",
                 "experience": "12 years",
                 "timings": "Wed & Sat, 11 am – 5 pm",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -790,7 +790,7 @@
                 "specialty": "General dentistry",
                 "experience": "6 years",
                 "timings": "Mon–Sat, 10 am – 6 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -802,7 +802,7 @@
                 "specialty": "Crowns & dentures",
                 "experience": "10 years",
                 "timings": "Mon–Fri, 3 – 8 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

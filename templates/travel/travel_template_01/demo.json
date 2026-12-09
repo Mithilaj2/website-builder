@@ -30,43 +30,43 @@
     "name": "Kerala",
     "slug": "kerala",
     "description": "Backwaters, tea hills and beaches.",
-    "image": "theme:images/kerala-backwaters.svg"
+    "image": "theme:images/kerala-backwaters.webp"
    },
    {
     "name": "Himalayas",
     "slug": "himachal",
     "description": "Himachal and Ladakh mountain trips.",
-    "image": "theme:images/himachal-mountains.svg"
+    "image": "theme:images/himachal-mountains.webp"
    },
    {
     "name": "Rajasthan",
     "slug": "rajasthan",
     "description": "Forts, palaces and the Thar desert.",
-    "image": "theme:images/rajasthan-desert.svg"
+    "image": "theme:images/rajasthan-desert.webp"
    },
    {
     "name": "Kashmir",
     "slug": "kashmir",
     "description": "Lakes, meadows and snow peaks.",
-    "image": "theme:images/kashmir-lake.svg"
+    "image": "theme:images/kashmir-lake.webp"
    },
    {
     "name": "International",
     "slug": "international",
     "description": "Bali, Dubai, the Maldives and more.",
-    "image": "theme:images/bali-terraces.svg"
+    "image": "theme:images/bali-terraces.webp"
    },
    {
     "name": "Andaman",
     "slug": "andaman",
     "description": "Island beaches and coral reefs.",
-    "image": "theme:images/andaman-island.svg"
+    "image": "theme:images/andaman-island.webp"
    },
    {
     "name": "Goa",
     "slug": "goa",
     "description": "Beach holidays and long weekends.",
-    "image": "theme:images/goa-beach.svg"
+    "image": "theme:images/goa-beach.webp"
    }
   ],
   "items": [
@@ -77,10 +77,10 @@
     "location": "Kochi → Munnar → Thekkady → Alleppey",
     "price": 2499900,
     "price_note": "per person",
-    "image": "theme:images/kerala-backwaters.svg",
+    "image": "theme:images/kerala-backwaters.webp",
     "gallery": [
-     "theme:images/himachal-mountains.svg",
-     "theme:images/goa-beach.svg"
+     "theme:images/himachal-mountains.webp",
+     "theme:images/goa-beach.webp"
     ],
     "attributes": {
      "duration": 6,
@@ -125,10 +125,10 @@
     "location": "Delhi → Manali → Solang → Kasol",
     "price": 1849900,
     "price_note": "per person",
-    "image": "theme:images/himachal-mountains.svg",
+    "image": "theme:images/himachal-mountains.webp",
     "gallery": [
-     "theme:images/paragliding.svg",
-     "theme:images/campfire.svg"
+     "theme:images/paragliding.webp",
+     "theme:images/campfire.webp"
     ],
     "attributes": {
      "duration": 5,
@@ -171,10 +171,10 @@
     "location": "Jaipur → Jodhpur → Jaisalmer → Udaipur",
     "price": 3899900,
     "price_note": "per person",
-    "image": "theme:images/rajasthan-desert.svg",
+    "image": "theme:images/rajasthan-desert.webp",
     "gallery": [
-     "theme:images/dubai-skyline.svg",
-     "theme:images/campfire.svg"
+     "theme:images/dubai-skyline.webp",
+     "theme:images/campfire.webp"
     ],
     "attributes": {
      "duration": 8,
@@ -217,9 +217,9 @@
     "location": "North Goa → South Goa",
     "price": 1399900,
     "price_note": "per person",
-    "image": "theme:images/goa-beach.svg",
+    "image": "theme:images/goa-beach.webp",
     "gallery": [
-     "theme:images/andaman-island.svg"
+     "theme:images/andaman-island.webp"
     ],
     "attributes": {
      "duration": 4,
@@ -261,10 +261,10 @@
     "location": "Port Blair → Havelock → Neil Island",
     "price": 3249900,
     "price_note": "per person, twin sharing",
-    "image": "theme:images/andaman-island.svg",
+    "image": "theme:images/andaman-island.webp",
     "gallery": [
-     "theme:images/goa-beach.svg",
-     "theme:images/maldives-villas.svg"
+     "theme:images/goa-beach.webp",
+     "theme:images/maldives-villas.webp"
     ],
     "attributes": {
      "duration": 6,
@@ -309,9 +309,9 @@
     "location": "Srinagar → Gulmarg → Pahalgam",
     "price": 2799900,
     "price_note": "per person",
-    "image": "theme:images/kashmir-lake.svg",
+    "image": "theme:images/kashmir-lake.webp",
     "gallery": [
-     "theme:images/himachal-mountains.svg"
+     "theme:images/himachal-mountains.webp"
     ],
     "attributes": {
      "duration": 6,
@@ -356,10 +356,10 @@
     "location": "Leh → Nubra → Pangong → Leh",
     "price": 4299900,
     "price_note": "per person",
-    "image": "theme:images/ladakh-monastery.svg",
+    "image": "theme:images/ladakh-monastery.webp",
     "gallery": [
-     "theme:images/himachal-mountains.svg",
-     "theme:images/campfire.svg"
+     "theme:images/himachal-mountains.webp",
+     "theme:images/campfire.webp"
     ],
     "attributes": {
      "duration": 7,
@@ -402,10 +402,10 @@
     "location": "Ubud → Kintamani → Seminyak",
     "price": 5499900,
     "price_note": "per person, twin sharing",
-    "image": "theme:images/bali-terraces.svg",
+    "image": "theme:images/bali-terraces.webp",
     "gallery": [
-     "theme:images/maldives-villas.svg",
-     "theme:images/andaman-island.svg"
+     "theme:images/maldives-villas.webp",
+     "theme:images/andaman-island.webp"
     ],
     "attributes": {
      "duration": 6,
@@ -448,9 +448,9 @@
     "location": "Dubai → Abu Dhabi",
     "price": 6299900,
     "price_note": "per person",
-    "image": "theme:images/dubai-skyline.svg",
+    "image": "theme:images/dubai-skyline.webp",
     "gallery": [
-     "theme:images/rajasthan-desert.svg"
+     "theme:images/rajasthan-desert.webp"
     ],
     "attributes": {
      "duration": 5,
@@ -492,9 +492,9 @@
     "location": "Malé → South Malé Atoll",
     "price": 8999900,
     "price_note": "per person",
-    "image": "theme:images/maldives-villas.svg",
+    "image": "theme:images/maldives-villas.webp",
     "gallery": [
-     "theme:images/andaman-island.svg"
+     "theme:images/andaman-island.webp"
     ],
     "attributes": {
      "duration": 4,
@@ -539,7 +539,7 @@
       "heading": "Go where the views are",
       "subheading": "Handcrafted holiday packages with stays, transfers and sightseeing sorted — so all you have to do is enjoy the trip.",
       "image": "",
-      "background_image": "theme:images/hero-lake.svg",
+      "background_image": "theme:images/hero-lake.webp",
       "primary_button": {
        "text": "Explore packages",
        "url": "page:listings"
@@ -676,27 +676,27 @@
       "columns": "3",
       "images": [
        {
-        "image": "theme:images/paragliding.svg",
+        "image": "theme:images/paragliding.webp",
         "caption": "Paragliding, Solang valley"
        },
        {
-        "image": "theme:images/campfire.svg",
+        "image": "theme:images/campfire.webp",
         "caption": "Camping in Kasol"
        },
        {
-        "image": "theme:images/kashmir-lake.svg",
+        "image": "theme:images/kashmir-lake.webp",
         "caption": "Dal Lake, Srinagar"
        },
        {
-        "image": "theme:images/ladakh-monastery.svg",
+        "image": "theme:images/ladakh-monastery.webp",
         "caption": "Thiksey, Ladakh"
        },
        {
-        "image": "theme:images/maldives-villas.svg",
+        "image": "theme:images/maldives-villas.webp",
         "caption": "South Malé Atoll"
        },
        {
-        "image": "theme:images/rajasthan-desert.svg",
+        "image": "theme:images/rajasthan-desert.webp",
         "caption": "Jaisalmer"
        }
       ]
@@ -738,7 +738,7 @@
      "data": {
       "heading": "Can’t find the trip you have in mind?",
       "description": "Tell us where, when and who’s travelling — we’ll design a custom itinerary and send you a quote within 24 hours.",
-      "background_image": "theme:images/banner-hills.svg",
+      "background_image": "theme:images/banner-hills.webp",
       "button": {
        "text": "Plan my trip",
        "url": "page:contact"
@@ -759,7 +759,7 @@
      "data": {
       "heading": "About Horizon Trails",
       "subheading": "Planning happy holidays since 2012.",
-      "background_image": "theme:images/banner-hills.svg"
+      "background_image": "theme:images/banner-hills.webp"
      }
     },
     {
@@ -768,7 +768,7 @@
       "eyebrow": "Our story",
       "heading": "We started as travellers, and we still are",
       "description": "<p>Horizon Trails began in 2012 when two friends from Kochi started organising weekend trips for their colleagues. Today a team of 25 trip planners sends more than 1,500 travellers on holiday every year.</p><p>We are a Ministry of Tourism–approved tour operator and a member of the TravelSure Network.</p>",
-      "image": "theme:images/about-map.svg",
+      "image": "theme:images/about-map.webp",
       "image_2": "",
       "experience_number": "14",
       "experience_label": "years of happy trips",
@@ -832,28 +832,28 @@
       "description": "Travellers first, planners second.",
       "members": [
        {
-        "photo": "theme:images/guide-1.svg",
+        "photo": "theme:images/guide-1.webp",
         "name": "Rohan Varghese",
         "role": "Founder",
         "bio": "Has led trips to 40 countries; still plans the Ladakh routes himself.",
         "linkedin": "https://www.linkedin.com/"
        },
        {
-        "photo": "theme:images/guide-2.svg",
+        "photo": "theme:images/guide-2.webp",
         "name": "Ananya Iyer",
         "role": "Honeymoons & international",
         "bio": "Bali, the Maldives and Europe specialist.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/guide-3.svg",
+        "photo": "theme:images/guide-3.webp",
         "name": "Tsering Dolma",
         "role": "Himalayan expeditions",
         "bio": "Born in Leh; leads our mountain and bike trips.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/guide-4.svg",
+        "photo": "theme:images/guide-4.webp",
         "name": "Joseph Mathew",
         "role": "Kerala & South India",
         "bio": "20 years of planning Kerala holidays.",
@@ -900,7 +900,7 @@
      "data": {
       "heading": "Our services",
       "subheading": "From the first idea to the trip home.",
-      "background_image": "theme:images/banner-hills.svg"
+      "background_image": "theme:images/banner-hills.webp"
      }
     },
     {
@@ -1035,7 +1035,7 @@
      "data": {
       "heading": "Can’t find the trip you have in mind?",
       "description": "Tell us where, when and who’s travelling — we’ll design a custom itinerary and send you a quote within 24 hours.",
-      "background_image": "theme:images/banner-hills.svg",
+      "background_image": "theme:images/banner-hills.webp",
       "button": {
        "text": "Plan my trip",
        "url": "page:contact"
@@ -1056,7 +1056,7 @@
      "data": {
       "heading": "Plan your trip",
       "subheading": "Tell us about your dream holiday — we reply within a few hours.",
-      "background_image": "theme:images/banner-hills.svg"
+      "background_image": "theme:images/banner-hills.webp"
      }
     },
     {
@@ -1081,7 +1081,7 @@
      "data": {
       "heading": "Privacy Policy",
       "subheading": "",
-      "background_image": "theme:images/banner-hills.svg"
+      "background_image": "theme:images/banner-hills.webp"
      }
     },
     {
@@ -1102,7 +1102,7 @@
      "data": {
       "heading": "Terms and Conditions",
       "subheading": "",
-      "background_image": "theme:images/banner-hills.svg"
+      "background_image": "theme:images/banner-hills.webp"
      }
     },
     {
@@ -1123,7 +1123,7 @@
      "data": {
       "heading": "Cancellation Policy",
       "subheading": "",
-      "background_image": "theme:images/banner-hills.svg"
+      "background_image": "theme:images/banner-hills.webp"
      }
     },
     {

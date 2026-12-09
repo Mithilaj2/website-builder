@@ -36,7 +36,7 @@
       "eyebrow": "Admissions open · 2026–27",
       "heading": "Where curious minds grow into confident leaders",
       "subheading": "A CBSE school and arts & science college on a 22-acre green campus — with small classes, caring teachers and every opportunity to discover what you love.",
-      "image": "theme:images/hero-campus.svg",
+      "image": "theme:images/hero-campus.webp",
       "background_image": "",
       "primary_button": {
        "text": "Apply for admission",
@@ -136,8 +136,8 @@
       "eyebrow": "About the academy",
       "heading": "Forty-five years of learning that lasts a lifetime",
       "description": "<p>Founded in 1981 by a group of teachers and parents, Evergreen Valley Academy has grown from a single classroom into a school and college of over 2,400 students — without losing the warmth of a small community.</p><p>We believe in learning by doing: labs, libraries, sports and the arts are part of every student's week, not extras.</p>",
-      "image": "theme:images/library.svg",
-      "image_2": "theme:images/classroom.svg",
+      "image": "theme:images/library.webp",
+      "image_2": "theme:images/classroom.webp",
       "experience_number": "45",
       "experience_label": "years of excellence",
       "points": [
@@ -168,7 +168,7 @@
       "description": "From kindergarten to degree, our programmes build strong foundations and real-world skills.",
       "items": [
        {
-        "image": "theme:images/science-lab.svg",
+        "image": "theme:images/science-lab.webp",
         "title": "B.Sc. Physics & Chemistry",
         "level": "Undergraduate",
         "duration": "3 years",
@@ -180,7 +180,7 @@
         }
        },
        {
-        "image": "theme:images/computer-lab.svg",
+        "image": "theme:images/computer-lab.webp",
         "title": "BCA — Computer Applications",
         "level": "Undergraduate",
         "duration": "3 years",
@@ -192,7 +192,7 @@
         }
        },
        {
-        "image": "theme:images/commerce.svg",
+        "image": "theme:images/commerce.webp",
         "title": "B.Com Finance & Taxation",
         "level": "Undergraduate",
         "duration": "3 years",
@@ -248,7 +248,7 @@
       "eyebrow": "Why Evergreen",
       "heading": "An education that looks after the whole child",
       "description": "",
-      "image": "theme:images/graduation.svg",
+      "image": "theme:images/graduation.webp",
       "items": [
        {
         "icon": "bi-mortarboard",
@@ -286,7 +286,7 @@
         "title": "Annual Science Exhibition",
         "location": "Main block & labs",
         "description": "Students from Class VI to degree present projects in physics, chemistry, biology and robotics.",
-        "image": "theme:images/science-lab.svg",
+        "image": "theme:images/science-lab.webp",
         "link": {
          "text": "",
          "url": ""
@@ -298,7 +298,7 @@
         "title": "Sports Day 2026",
         "location": "Academy grounds",
         "description": "Track and field events, house relays and the inter-house football final.",
-        "image": "theme:images/sports.svg",
+        "image": "theme:images/sports.webp",
         "link": {
          "text": "",
          "url": ""
@@ -310,7 +310,7 @@
         "title": "Annual Day & Prize Distribution",
         "location": "Open-air auditorium",
         "description": "An evening of music, dance and drama, with awards for academic and sports achievers.",
-        "image": "theme:images/arts.svg",
+        "image": "theme:images/arts.webp",
         "link": {
          "text": "",
          "url": ""
@@ -384,8 +384,8 @@
       "eyebrow": "Our story",
       "heading": "Built by teachers, shaped by our students",
       "description": "<p>What began as a small primary school with 60 children is today a CBSE senior secondary school and an arts & science college affiliated to the state university.</p><p>Our mission has never changed: to give every student a rigorous education, a strong sense of values and the confidence to make a difference.</p>",
-      "image": "theme:images/hero-campus.svg",
-      "image_2": "theme:images/library.svg",
+      "image": "theme:images/hero-campus.webp",
+      "image_2": "theme:images/library.webp",
       "experience_number": "45",
       "experience_label": "years of excellence",
       "points": [
@@ -445,28 +445,28 @@
       "description": "Experienced teachers and mentors who guide every student.",
       "members": [
        {
-        "photo": "theme:images/faculty-1.svg",
+        "photo": "theme:images/faculty-1.webp",
         "name": "Dr. Thomas Mathew",
         "role": "Principal",
         "bio": "Ph.D. in Physics, 28 years in teaching and school leadership.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/faculty-2.svg",
+        "photo": "theme:images/faculty-2.webp",
         "name": "Prof. Anjali Nair",
         "role": "Head, Computer Science",
         "bio": "M.Tech, leads the coding club and industry internships.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/faculty-3.svg",
+        "photo": "theme:images/faculty-3.webp",
         "name": "Mr. Faisal Rahman",
         "role": "Head, Commerce",
         "bio": "Chartered accountant who brings real business into the classroom.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/faculty-4.svg",
+        "photo": "theme:images/faculty-4.webp",
         "name": "Dr. Meera Krishnan",
         "role": "Head, Sciences",
         "bio": "Researcher in chemistry; mentors the science exhibition team.",
@@ -536,7 +536,7 @@
       "description": "",
       "items": [
        {
-        "image": "theme:images/classroom.svg",
+        "image": "theme:images/classroom.webp",
         "title": "School — LKG to Class X",
         "level": "School",
         "duration": "LKG – X",
@@ -548,7 +548,7 @@
         }
        },
        {
-        "image": "theme:images/science-lab.svg",
+        "image": "theme:images/science-lab.webp",
         "title": "Higher Secondary — Science",
         "level": "Class XI – XII",
         "duration": "2 years",
@@ -560,7 +560,7 @@
         }
        },
        {
-        "image": "theme:images/commerce.svg",
+        "image": "theme:images/commerce.webp",
         "title": "Higher Secondary — Commerce",
         "level": "Class XI – XII",
         "duration": "2 years",
@@ -572,7 +572,7 @@
         }
        },
        {
-        "image": "theme:images/science-lab.svg",
+        "image": "theme:images/science-lab.webp",
         "title": "B.Sc. Physics & Chemistry",
         "level": "Undergraduate",
         "duration": "3 years",
@@ -584,7 +584,7 @@
         }
        },
        {
-        "image": "theme:images/computer-lab.svg",
+        "image": "theme:images/computer-lab.webp",
         "title": "BCA — Computer Applications",
         "level": "Undergraduate",
         "duration": "3 years",
@@ -596,7 +596,7 @@
         }
        },
        {
-        "image": "theme:images/arts.svg",
+        "image": "theme:images/arts.webp",
         "title": "BA English & Communication",
         "level": "Undergraduate",
         "duration": "3 years",
@@ -825,7 +825,7 @@
         "title": "Annual Science Exhibition",
         "location": "Main block & labs",
         "description": "Students from Class VI to degree present projects in physics, chemistry, biology and robotics.",
-        "image": "theme:images/science-lab.svg",
+        "image": "theme:images/science-lab.webp",
         "link": {
          "text": "",
          "url": ""
@@ -837,7 +837,7 @@
         "title": "Sports Day 2026",
         "location": "Academy grounds",
         "description": "Track and field events, house relays and the inter-house football final.",
-        "image": "theme:images/sports.svg",
+        "image": "theme:images/sports.webp",
         "link": {
          "text": "",
          "url": ""
@@ -849,7 +849,7 @@
         "title": "Annual Day & Prize Distribution",
         "location": "Open-air auditorium",
         "description": "An evening of music, dance and drama, with awards for academic and sports achievers.",
-        "image": "theme:images/arts.svg",
+        "image": "theme:images/arts.webp",
         "link": {
          "text": "",
          "url": ""
@@ -861,7 +861,7 @@
         "title": "Alumni Meet 2027",
         "location": "College seminar hall",
         "description": "Reconnect with classmates and teachers; career talks by alumni.",
-        "image": "theme:images/graduation.svg",
+        "image": "theme:images/graduation.webp",
         "link": {
          "text": "",
          "url": ""
@@ -948,15 +948,15 @@
       "columns": "3",
       "images": [
        {
-        "image": "theme:images/graduation.svg",
+        "image": "theme:images/graduation.webp",
         "caption": "Graduation day"
        },
        {
-        "image": "theme:images/sports.svg",
+        "image": "theme:images/sports.webp",
         "caption": "Sports day"
        },
        {
-        "image": "theme:images/arts.svg",
+        "image": "theme:images/arts.webp",
         "caption": "Art studio"
        }
       ]
@@ -983,39 +983,39 @@
       "columns": "3",
       "images": [
        {
-        "image": "theme:images/hero-campus.svg",
+        "image": "theme:images/hero-campus.webp",
         "caption": "Main block"
        },
        {
-        "image": "theme:images/library.svg",
+        "image": "theme:images/library.webp",
         "caption": "Central library"
        },
        {
-        "image": "theme:images/science-lab.svg",
+        "image": "theme:images/science-lab.webp",
         "caption": "Chemistry lab"
        },
        {
-        "image": "theme:images/computer-lab.svg",
+        "image": "theme:images/computer-lab.webp",
         "caption": "Computer lab"
        },
        {
-        "image": "theme:images/sports.svg",
+        "image": "theme:images/sports.webp",
         "caption": "Football ground"
        },
        {
-        "image": "theme:images/arts.svg",
+        "image": "theme:images/arts.webp",
         "caption": "Art studio"
        },
        {
-        "image": "theme:images/classroom.svg",
+        "image": "theme:images/classroom.webp",
         "caption": "Smart classroom"
        },
        {
-        "image": "theme:images/graduation.svg",
+        "image": "theme:images/graduation.webp",
         "caption": "Graduation day"
        },
        {
-        "image": "theme:images/commerce.svg",
+        "image": "theme:images/commerce.webp",
         "caption": "Commerce lab"
        }
       ]

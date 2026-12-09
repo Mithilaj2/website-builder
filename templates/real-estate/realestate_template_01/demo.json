@@ -31,31 +31,31 @@
     "name": "Apartments",
     "slug": "apartments",
     "description": "Ready and under-construction flats from 1 to 4 BHK, and penthouses.",
-    "image": "theme:images/apartment-tower.svg"
+    "image": "theme:images/apartment-tower.webp"
    },
    {
     "name": "Villas & bungalows",
     "slug": "villas",
     "description": "Independent homes and gated villa communities.",
-    "image": "theme:images/villa-skyline.svg"
+    "image": "theme:images/villa-skyline.webp"
    },
    {
     "name": "Row houses",
     "slug": "row-houses",
     "description": "Low-rise homes with their own garden and terrace.",
-    "image": "theme:images/townhouses.svg"
+    "image": "theme:images/townhouses.webp"
    },
    {
     "name": "Plots",
     "slug": "plots",
     "description": "NA-approved residential plots with clear titles.",
-    "image": "theme:images/plot.svg"
+    "image": "theme:images/plot.webp"
    },
    {
     "name": "Commercial",
     "slug": "commercial",
     "description": "Offices, showrooms and shops to buy or lease.",
-    "image": "theme:images/office.svg"
+    "image": "theme:images/office.webp"
    }
   ],
   "items": [
@@ -65,7 +65,7 @@
     "category": "apartments",
     "location": "Baner, Pune",
     "price": 1850000000,
-    "image": "theme:images/apartment-tower.svg",
+    "image": "theme:images/apartment-tower.webp",
     "gallery": [
      "theme:images/interior-living.svg",
      "theme:images/interior-kitchen.svg",
@@ -112,9 +112,9 @@
     "category": "villas",
     "location": "Koregaon Park Annexe, Pune",
     "price": 5200000000,
-    "image": "theme:images/villa-skyline-pool.svg",
+    "image": "theme:images/villa-skyline-pool.webp",
     "gallery": [
-     "theme:images/villa-skyline.svg",
+     "theme:images/villa-skyline.webp",
      "theme:images/interior-living.svg",
      "theme:images/interior-bedroom.svg",
      "theme:images/interior-kitchen.svg"
@@ -156,7 +156,7 @@
     "category": "villas",
     "location": "Aundh, Pune",
     "price": 3450000000,
-    "image": "theme:images/bungalow.svg",
+    "image": "theme:images/bungalow.webp",
     "gallery": [
      "theme:images/bungalow-garden.svg",
      "theme:images/interior-living.svg",
@@ -195,7 +195,7 @@
     "category": "row-houses",
     "location": "Kharadi, Pune",
     "price": 2150000000,
-    "image": "theme:images/townhouses.svg",
+    "image": "theme:images/townhouses.webp",
     "gallery": [
      "theme:images/interior-living.svg",
      "theme:images/interior-bedroom.svg",
@@ -235,7 +235,7 @@
     "category": "apartments",
     "location": "Hinjewadi Phase 1, Pune",
     "price": 2950000000,
-    "image": "theme:images/penthouse.svg",
+    "image": "theme:images/penthouse.webp",
     "gallery": [
      "theme:images/interior-living.svg",
      "theme:images/interior-kitchen.svg",
@@ -275,7 +275,7 @@
     "category": "apartments",
     "location": "Wakad, Pune",
     "price": 3200000,
-    "image": "theme:images/apartment-dusk.svg",
+    "image": "theme:images/apartment-dusk.webp",
     "gallery": [
      "theme:images/interior-living.svg",
      "theme:images/interior-kitchen.svg"
@@ -313,7 +313,7 @@
     "category": "commercial",
     "location": "Viman Nagar, Pune",
     "price": 8500000000,
-    "image": "theme:images/office.svg",
+    "image": "theme:images/office.webp",
     "gallery": [
      "theme:images/interior-living.svg"
     ],
@@ -349,7 +349,7 @@
     "category": "commercial",
     "location": "FC Road, Pune",
     "price": 45000000,
-    "image": "theme:images/retail.svg",
+    "image": "theme:images/retail.webp",
     "gallery": [],
     "attributes": {
      "listing_for": "Rent",
@@ -380,9 +380,9 @@
     "category": "plots",
     "location": "Talegaon Dabhade, Pune",
     "price": 360000000,
-    "image": "theme:images/plot.svg",
+    "image": "theme:images/plot.webp",
     "gallery": [
-     "theme:images/plot-2.svg"
+     "theme:images/plot-2.webp"
     ],
     "attributes": {
      "listing_for": "Sale",
@@ -412,9 +412,9 @@
     "category": "plots",
     "location": "Chakan, Pune",
     "price": 540000000,
-    "image": "theme:images/plot-2.svg",
+    "image": "theme:images/plot-2.webp",
     "gallery": [
-     "theme:images/plot.svg"
+     "theme:images/plot.webp"
     ],
     "attributes": {
      "listing_for": "Sale",
@@ -437,7 +437,7 @@
     "category": "villas",
     "location": "Bavdhan, Pune",
     "price": 2400000000,
-    "image": "theme:images/villa-skyline.svg",
+    "image": "theme:images/villa-skyline.webp",
     "gallery": [
      "theme:images/bungalow-garden.svg",
      "theme:images/interior-living.svg"
@@ -479,7 +479,7 @@
       "heading": "Find a home that fits your life",
       "subheading": "Verified apartments, villas, plots and offices across Pune — with honest advice, home-loan help and site visits on your schedule.",
       "image": "",
-      "background_image": "theme:images/hero-villa.svg",
+      "background_image": "theme:images/hero-villa.webp",
       "primary_button": {
        "text": "Browse properties",
        "url": "page:listings"
@@ -535,7 +535,7 @@
       "eyebrow": "About Keystone",
       "heading": "Sixteen years of helping Pune find home",
       "description": "<p>Keystone Realty started in 2010 as a two-person office in Baner. Today our team of 30 advisors helps families buy, sell and rent homes across Pune, and helps companies find offices that fit.</p><p>We list only what we have visited and verified, and we tell you what we would tell a friend.</p>",
-      "image": "theme:images/about-office.svg",
+      "image": "theme:images/about-office.webp",
       "image_2": "",
       "experience_number": "16",
       "experience_label": "years of trusted advice",
@@ -741,7 +741,7 @@
      "data": {
       "heading": "Planning to buy, sell or rent?",
       "description": "Speak to a Keystone advisor today. We will shortlist homes that fit your budget and arrange site visits on your schedule.",
-      "background_image": "theme:images/cta-skyline.svg",
+      "background_image": "theme:images/cta-skyline.webp",
       "button": {
        "text": "Talk to an advisor",
        "url": "page:contact"
@@ -762,7 +762,7 @@
      "data": {
       "heading": "About Keystone Realty",
       "subheading": "Honest property advice in Pune since 2010.",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {
@@ -771,7 +771,7 @@
       "eyebrow": "Our story",
       "heading": "We would rather lose a deal than lose your trust",
       "description": "<p>Keystone Realty was founded by Aditya Deshmukh after a decade with a national developer. He saw buyers making the biggest purchase of their lives with little reliable information — so he started an advisory that puts the buyer first.</p><p>We are registered with MahaRERA, work with 45 reputed builders, and are a member of the local real-estate association.</p>",
-      "image": "theme:images/about-office.svg",
+      "image": "theme:images/about-office.webp",
       "image_2": "",
       "experience_number": "1,800+",
       "experience_label": "families moved in",
@@ -835,28 +835,28 @@
       "description": "RERA-registered agents who know every lane of the neighbourhoods they cover.",
       "members": [
        {
-        "photo": "theme:images/agent-1.svg",
+        "photo": "theme:images/agent-1.webp",
         "name": "Aditya Deshmukh",
         "role": "Founder & Director",
         "bio": "16 years in Pune residential real estate; MahaRERA agent A52100001234.",
         "linkedin": "https://www.linkedin.com/"
        },
        {
-        "photo": "theme:images/agent-2.svg",
+        "photo": "theme:images/agent-2.webp",
         "name": "Sneha Joshi",
         "role": "Senior advisor — West Pune",
         "bio": "Baner, Balewadi, Aundh and Bavdhan. Speaks Marathi, Hindi and English.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/agent-3.svg",
+        "photo": "theme:images/agent-3.webp",
         "name": "Rajiv Nair",
         "role": "Commercial leasing",
         "bio": "Offices and retail across Viman Nagar, Kharadi and the CBD.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/agent-4.svg",
+        "photo": "theme:images/agent-4.webp",
         "name": "Farah Shaikh",
         "role": "NRI & home loans desk",
         "bio": "Helps NRI buyers with video tours, documentation and loan approvals.",
@@ -906,7 +906,7 @@
      "data": {
       "heading": "Our services",
       "subheading": "Buying, selling, renting, loans and legal help — under one roof.",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {
@@ -1041,7 +1041,7 @@
      "data": {
       "heading": "Planning to buy, sell or rent?",
       "description": "Speak to a Keystone advisor today. We will shortlist homes that fit your budget and arrange site visits on your schedule.",
-      "background_image": "theme:images/cta-skyline.svg",
+      "background_image": "theme:images/cta-skyline.webp",
       "button": {
        "text": "Talk to an advisor",
        "url": "page:contact"
@@ -1062,7 +1062,7 @@
      "data": {
       "heading": "Our agents",
       "subheading": "Experienced, MahaRERA-registered advisors for every part of Pune.",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {
@@ -1073,28 +1073,28 @@
       "description": "RERA-registered agents who know every lane of the neighbourhoods they cover.",
       "members": [
        {
-        "photo": "theme:images/agent-1.svg",
+        "photo": "theme:images/agent-1.webp",
         "name": "Aditya Deshmukh",
         "role": "Founder & Director",
         "bio": "16 years in Pune residential real estate; MahaRERA agent A52100001234.",
         "linkedin": "https://www.linkedin.com/"
        },
        {
-        "photo": "theme:images/agent-2.svg",
+        "photo": "theme:images/agent-2.webp",
         "name": "Sneha Joshi",
         "role": "Senior advisor — West Pune",
         "bio": "Baner, Balewadi, Aundh and Bavdhan. Speaks Marathi, Hindi and English.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/agent-3.svg",
+        "photo": "theme:images/agent-3.webp",
         "name": "Rajiv Nair",
         "role": "Commercial leasing",
         "bio": "Offices and retail across Viman Nagar, Kharadi and the CBD.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/agent-4.svg",
+        "photo": "theme:images/agent-4.webp",
         "name": "Farah Shaikh",
         "role": "NRI & home loans desk",
         "bio": "Helps NRI buyers with video tours, documentation and loan approvals.",
@@ -1139,7 +1139,7 @@
      "data": {
       "heading": "Planning to buy, sell or rent?",
       "description": "Speak to a Keystone advisor today. We will shortlist homes that fit your budget and arrange site visits on your schedule.",
-      "background_image": "theme:images/cta-skyline.svg",
+      "background_image": "theme:images/cta-skyline.webp",
       "button": {
        "text": "Talk to an advisor",
        "url": "page:contact"
@@ -1160,7 +1160,7 @@
      "data": {
       "heading": "Contact us",
       "subheading": "Visit our Baner office or ask us to call you back.",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {
@@ -1185,7 +1185,7 @@
      "data": {
       "heading": "Privacy Policy",
       "subheading": "",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {
@@ -1206,7 +1206,7 @@
      "data": {
       "heading": "Terms and Conditions",
       "subheading": "",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {
@@ -1227,7 +1227,7 @@
      "data": {
       "heading": "Disclaimer",
       "subheading": "",
-      "background_image": "theme:images/banner-skyline.svg"
+      "background_image": "theme:images/banner-skyline.webp"
      }
     },
     {

@@ -29,19 +29,19 @@
         "name": "Servicing",
         "slug": "servicing",
         "description": "Periodic and full car service.",
-        "image": "theme:images/cat-servicing.svg"
+        "image": "theme:images/cat-servicing.webp"
       },
       {
         "name": "Repairs",
         "slug": "repairs",
         "description": "Brakes, AC, batteries and more.",
-        "image": "theme:images/cat-repairs.svg"
+        "image": "theme:images/cat-repairs.webp"
       },
       {
         "name": "Detailing",
         "slug": "detailing",
         "description": "Wash, polish and ceramic coating.",
-        "image": "theme:images/cat-detailing.svg"
+        "image": "theme:images/cat-detailing.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Every car, every 10,000 km",
         "price": 299900,
         "price_note": "hatchback",
-        "image": "theme:images/svc-periodic-service.svg",
+        "image": "theme:images/svc-periodic-service.webp",
         "gallery": [],
         "attributes": {
           "duration": "4–5 hours",
@@ -82,7 +82,7 @@
         "location": "Cars over 40,000 km",
         "price": 549900,
         "price_note": "hatchback",
-        "image": "theme:images/svc-comprehensive-service.svg",
+        "image": "theme:images/svc-comprehensive-service.webp",
         "gallery": [],
         "attributes": {
           "duration": "6–8 hours",
@@ -110,7 +110,7 @@
         "location": "Before the rains",
         "price": 99900,
         "price_note": "onwards",
-        "image": "theme:images/svc-monsoon-check.svg",
+        "image": "theme:images/svc-monsoon-check.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 hour",
@@ -137,7 +137,7 @@
         "location": "Weak cooling or bad smell",
         "price": 199900,
         "price_note": "onwards",
-        "image": "theme:images/svc-ac-repair.svg",
+        "image": "theme:images/svc-ac-repair.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–3 hours",
@@ -165,7 +165,7 @@
         "location": "Squeaking or soft brakes",
         "price": 149900,
         "price_note": "onwards",
-        "image": "theme:images/svc-brake-service.svg",
+        "image": "theme:images/svc-brake-service.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 hours",
@@ -192,7 +192,7 @@
         "location": "Cars that will not start",
         "price": 450000,
         "price_note": "onwards",
-        "image": "theme:images/svc-battery.svg",
+        "image": "theme:images/svc-battery.webp",
         "gallery": [],
         "attributes": {
           "duration": "30 minutes",
@@ -219,7 +219,7 @@
         "location": "New cars and fresh paint",
         "price": 1499900,
         "price_note": "hatchback",
-        "image": "theme:images/svc-ceramic-coating.svg",
+        "image": "theme:images/svc-ceramic-coating.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 days",
@@ -247,7 +247,7 @@
         "location": "Stains, smells and pet hair",
         "price": 249900,
         "price_note": "hatchback",
-        "image": "theme:images/svc-interior-cleaning.svg",
+        "image": "theme:images/svc-interior-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "4 hours",
@@ -275,7 +275,7 @@
         "location": "Busy car owners",
         "price": 59900,
         "price_note": "hatchback",
-        "image": "theme:images/svc-doorstep-wash.svg",
+        "image": "theme:images/svc-doorstep-wash.webp",
         "gallery": [],
         "attributes": {
           "duration": "45 minutes",
@@ -306,8 +306,8 @@
             "eyebrow": "Multi-brand workshop · Free pick-up & drop",
             "heading": "Your car, serviced properly, with prices upfront",
             "subheading": "Periodic service, repairs, AC, detailing and insurance claims for every brand — with free pick-up and drop across Kochi.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "See service prices",
               "url": "page:listings"
@@ -363,7 +363,7 @@
             "eyebrow": "Why Torque",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-truck",
@@ -523,7 +523,7 @@
           "data": {
             "heading": "Car due for a service?",
             "description": "Book online — we will pick it up and call you with an estimate.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a service",
               "url": "page:contact"
@@ -543,7 +543,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A multi-brand car workshop for servicing, repairs, detailing and insurance claims in Kochi.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -552,8 +552,8 @@
             "eyebrow": "About us",
             "heading": "A workshop that shows you everything",
             "description": "<p>Torque opened in 2014 with one bay and a promise to show customers every part we replace.</p><p>Today thirty mechanics look after more than two thousand cars a year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "12",
             "experience_label": "years in Kochi",
             "points": [
@@ -616,28 +616,28 @@
                 "name": "Joseph Mathew",
                 "role": "Founder & master mechanic",
                 "bio": "Twenty years with two big car brands before opening Torque.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Anitha Varghese",
                 "role": "Service advisor",
                 "bio": "Your first call for every booking.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rahul Menon",
                 "role": "Detailing lead",
                 "bio": "Trained in paint correction and coatings.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Shaji Kumar",
                 "role": "AC and electrical specialist",
                 "bio": "Fixes what others cannot find.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -685,7 +685,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Labour, oil and filter included. Other parts charged at MRP. GST extra.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -762,7 +762,7 @@
           "data": {
             "heading": "Car due for a service?",
             "description": "Book online — we will pick it up and call you with an estimate.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a service",
               "url": "page:contact"
@@ -782,7 +782,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book online — we will pick it up and call you with an estimate.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -843,7 +843,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -863,7 +863,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

@@ -37,7 +37,7 @@
             "eyebrow": "Move better. Live better.",
             "heading": "Get back to doing what you love.",
             "subheading": "One-to-one physiotherapy for back pain, sports injuries, post-surgery recovery and posture — at our clinic or at home.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book an assessment",
@@ -69,8 +69,8 @@
             "eyebrow": "About Revive",
             "heading": "Evidence-based care, one patient at a time",
             "description": "<p>Revive was started by physiotherapists who were tired of crowded clinics. Every session here is one-to-one, planned around your goals and progress.</p><p>We treat everyone from office workers with back pain to marathon runners and patients recovering from surgery.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2014",
             "experience_label": "Helping people move since",
             "points": [
@@ -102,7 +102,7 @@
                 "icon": "bi-person-arms-up",
                 "title": "Sports injury rehab",
                 "description": "ACL, shoulder and ankle injuries with return-to-sport plans.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -112,7 +112,7 @@
                 "icon": "bi-chat-heart",
                 "title": "Pain assessment",
                 "description": "Detailed assessment of pain, posture and movement.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -122,7 +122,7 @@
                 "icon": "bi-flower1",
                 "title": "Pilates & posture",
                 "description": "Clinical Pilates for core strength and posture correction.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -132,7 +132,7 @@
                 "icon": "bi-hospital",
                 "title": "Post-surgery rehab",
                 "description": "Recovery after knee, hip and spine surgery.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -216,7 +216,7 @@
                 "specialty": "Sports injuries",
                 "experience": "15 years",
                 "timings": "Mon–Sat, 7 – 11 am",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -228,7 +228,7 @@
                 "specialty": "Neuro rehab",
                 "experience": "15 years",
                 "timings": "Mon–Fri, 11 am – 4 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -240,7 +240,7 @@
                 "specialty": "Back & neck pain",
                 "experience": "10 years",
                 "timings": "Mon–Sat, 5 – 9 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -252,7 +252,7 @@
                 "specialty": "Children",
                 "experience": "8 years",
                 "timings": "Tue–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -329,7 +329,7 @@
           "data": {
             "heading": "In pain or recovering from an injury?",
             "description": "Book a one-hour assessment and get a clear recovery plan.",
-            "background_image": "theme:images/svc-3.svg",
+            "background_image": "theme:images/svc-3.webp",
             "button": {
               "text": "Book an assessment",
               "url": "page:appointment"
@@ -358,8 +358,8 @@
             "eyebrow": "About Revive",
             "heading": "Evidence-based care, one patient at a time",
             "description": "<p>Revive was started by physiotherapists who were tired of crowded clinics. Every session here is one-to-one, planned around your goals and progress.</p><p>We treat everyone from office workers with back pain to marathon runners and patients recovering from surgery.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2014",
             "experience_label": "Helping people move since",
             "points": [
@@ -450,28 +450,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Rahul Kulkarni (PT)",
                 "role": "Founder & Sports Physio",
                 "bio": "MPT Sports, former state team physio.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Shruti Jog (PT)",
                 "role": "Clinical Director",
                 "bio": "MPT Neuro, 15 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ms. Komal Shah",
                 "role": "Clinic Manager",
                 "bio": "Schedules sessions and home visits.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Mr. Aniket More",
                 "role": "Strength Coach",
                 "bio": "Certified strength and conditioning coach.",
@@ -489,27 +489,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Physiotherapy gym"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Consultation room"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Wellness and yoga"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Patient room"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Children’s ward"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "X-ray and radiology"
               }
             ]
@@ -539,7 +539,7 @@
                 "icon": "bi-person-arms-up",
                 "title": "Sports injury rehab",
                 "description": "ACL, shoulder and ankle injuries with return-to-sport plans.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -549,7 +549,7 @@
                 "icon": "bi-chat-heart",
                 "title": "Pain assessment",
                 "description": "Detailed assessment of pain, posture and movement.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -559,7 +559,7 @@
                 "icon": "bi-flower1",
                 "title": "Pilates & posture",
                 "description": "Clinical Pilates for core strength and posture correction.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -569,7 +569,7 @@
                 "icon": "bi-hospital",
                 "title": "Post-surgery rehab",
                 "description": "Recovery after knee, hip and spine surgery.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -579,7 +579,7 @@
                 "icon": "bi-emoji-smile",
                 "title": "Paediatric physio",
                 "description": "Developmental and neurological physiotherapy for children.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -589,7 +589,7 @@
                 "icon": "bi-heart-pulse",
                 "title": "Neuro rehab",
                 "description": "Stroke, Parkinson’s and balance rehabilitation.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -659,7 +659,7 @@
           "data": {
             "heading": "In pain or recovering from an injury?",
             "description": "Book a one-hour assessment and get a clear recovery plan.",
-            "background_image": "theme:images/svc-3.svg",
+            "background_image": "theme:images/svc-3.webp",
             "button": {
               "text": "Book an assessment",
               "url": "page:appointment"
@@ -695,7 +695,7 @@
                 "specialty": "Sports injuries",
                 "experience": "15 years",
                 "timings": "Mon–Sat, 7 – 11 am",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -707,7 +707,7 @@
                 "specialty": "Neuro rehab",
                 "experience": "15 years",
                 "timings": "Mon–Fri, 11 am – 4 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -719,7 +719,7 @@
                 "specialty": "Back & neck pain",
                 "experience": "10 years",
                 "timings": "Mon–Sat, 5 – 9 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -731,7 +731,7 @@
                 "specialty": "Children",
                 "experience": "8 years",
                 "timings": "Tue–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -743,7 +743,7 @@
                 "specialty": "Post-surgery",
                 "experience": "9 years",
                 "timings": "Mon–Sat, 8 am – 12 noon",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -755,7 +755,7 @@
                 "specialty": "Pilates & posture",
                 "experience": "7 years",
                 "timings": "Mon–Fri, 6 – 9 pm",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -767,7 +767,7 @@
                 "specialty": "Running injuries",
                 "experience": "6 years",
                 "timings": "Mon–Sat, 7 – 10 am",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -779,7 +779,7 @@
                 "specialty": "Cardiac rehab",
                 "experience": "9 years",
                 "timings": "Mon, Wed, Fri, 3 – 7 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -797,7 +797,7 @@
           "data": {
             "heading": "In pain or recovering from an injury?",
             "description": "Book a one-hour assessment and get a clear recovery plan.",
-            "background_image": "theme:images/svc-3.svg",
+            "background_image": "theme:images/svc-3.webp",
             "button": {
               "text": "Book an assessment",
               "url": "page:appointment"
@@ -894,7 +894,7 @@
           "data": {
             "heading": "In pain or recovering from an injury?",
             "description": "Book a one-hour assessment and get a clear recovery plan.",
-            "background_image": "theme:images/svc-3.svg",
+            "background_image": "theme:images/svc-3.webp",
             "button": {
               "text": "Book an assessment",
               "url": "page:appointment"

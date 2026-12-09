@@ -178,28 +178,51 @@ final class TemplateService
     }
 
     /**
-     * Templates registered before their folder had a preview image (e.g. the bundled templates,
-     * whose preview.jpg was added later) get it now. Cheap when nothing is missing.
-     * @return int number of previews added
+     * Keep each template's picture in step with its folder: a template registered without a picture
+     * (e.g. before the PHP 8.5 fix) gets it, and a newer preview.jpg in the folder (e.g. after the
+     * template files were updated) replaces the older copy. A picture uploaded in the builder after
+     * the folder's file is newer, so it is kept. Cheap when nothing changed.
+     * @return int number of pictures added or refreshed
      */
     public function fillMissingPreviews(?int $categoryId = null, int $limit = 30): int
     {
         $rows = Database::fetchAll(
-            'SELECT id, folder_path FROM wb_templates WHERE preview_image IS NULL' . ($categoryId ? ' AND category_id = ' . (int) $categoryId : '') . ' ORDER BY id LIMIT ' . max(1, $limit)
+            'SELECT id, folder_path, preview_image FROM wb_templates' . ($categoryId ? ' WHERE category_id = ' . (int) $categoryId : '') . ' ORDER BY id'
         );
-        $added = 0;
+        $done = 0;
         foreach ($rows as $r) {
-            try {
-                $preview = $this->importPreviewImage($this->absoluteFolder($r));
-            } catch (\Throwable) {
-                $preview = null;
+            if ($done >= $limit) {
+                break;
             }
+            try {
+                $folder = $this->absoluteFolder($r);
+            } catch (\Throwable) {
+                continue;
+            }
+            $source = null;
+            foreach (['preview.jpg', 'preview.jpeg', 'preview.png', 'preview.webp'] as $f) {
+                if (is_file("$folder/$f")) {
+                    $source = "$folder/$f";
+                    break;
+                }
+            }
+            if ($source === null) {
+                continue;
+            }
+            $current = $r['preview_image'] ? PUBLIC_PATH . '/' . $r['preview_image'] : null;
+            if ($current !== null && is_file($current) && filemtime($current) >= filemtime($source)) {
+                continue;
+            }
+            $preview = $this->importPreviewImage($folder);
             if ($preview) {
                 Database::update('wb_templates', ['preview_image' => $preview], (int) $r['id']);
-                $added++;
+                if ($current !== null && is_file($current) && str_starts_with(realpath($current) ?: '', realpath(PUBLIC_PATH . '/uploads') ?: "\0")) {
+                    @unlink($current);
+                }
+                $done++;
             }
         }
-        return $added;
+        return $done;
     }
 
     /** Write manifest.json back with changed keys (pretty-printed). */

@@ -29,19 +29,19 @@
         "name": "Hair",
         "slug": "hair",
         "description": "Cuts, colour and treatments.",
-        "image": "theme:images/cat-hair.svg"
+        "image": "theme:images/cat-hair.webp"
       },
       {
         "name": "Skin & nails",
         "slug": "skin-nails",
         "description": "Facials, clean-ups, manicures and pedicures.",
-        "image": "theme:images/cat-skin-nails.svg"
+        "image": "theme:images/cat-skin-nails.webp"
       },
       {
         "name": "Spa",
         "slug": "spa",
         "description": "Massages and body treatments.",
-        "image": "theme:images/cat-spa.svg"
+        "image": "theme:images/cat-spa.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Everyone",
         "price": 90000,
         "price_note": "onwards",
-        "image": "theme:images/svc-haircut.svg",
+        "image": "theme:images/svc-haircut.webp",
         "gallery": [],
         "attributes": {
           "duration": "45 minutes",
@@ -81,7 +81,7 @@
         "location": "Grey coverage and new looks",
         "price": 350000,
         "price_note": "onwards",
-        "image": "theme:images/svc-hair-colour.svg",
+        "image": "theme:images/svc-hair-colour.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 hours",
@@ -110,7 +110,7 @@
         "location": "Frizzy, unmanageable hair",
         "price": 650000,
         "price_note": "onwards",
-        "image": "theme:images/svc-keratin.svg",
+        "image": "theme:images/svc-keratin.webp",
         "gallery": [],
         "attributes": {
           "duration": "3 hours",
@@ -138,7 +138,7 @@
         "location": "Dull or tired skin",
         "price": 280000,
         "price_note": "per session",
-        "image": "theme:images/svc-signature-facial.svg",
+        "image": "theme:images/svc-signature-facial.webp",
         "gallery": [],
         "attributes": {
           "duration": "75 minutes",
@@ -166,7 +166,7 @@
         "location": "Hands and feet that need love",
         "price": 160000,
         "price_note": "per session",
-        "image": "theme:images/svc-mani-pedi.svg",
+        "image": "theme:images/svc-mani-pedi.webp",
         "gallery": [],
         "attributes": {
           "duration": "90 minutes",
@@ -195,7 +195,7 @@
         "location": "Brides and wedding guests",
         "price": 1800000,
         "price_note": "per package",
-        "image": "theme:images/svc-bridal-makeup.svg",
+        "image": "theme:images/svc-bridal-makeup.webp",
         "gallery": [],
         "attributes": {
           "duration": "3 hours",
@@ -225,7 +225,7 @@
         "location": "Tight shoulders and back pain",
         "price": 320000,
         "price_note": "per session",
-        "image": "theme:images/svc-deep-tissue.svg",
+        "image": "theme:images/svc-deep-tissue.webp",
         "gallery": [],
         "attributes": {
           "duration": "60 minutes",
@@ -254,7 +254,7 @@
         "location": "Stress and poor sleep",
         "price": 290000,
         "price_note": "per session",
-        "image": "theme:images/svc-aromatherapy.svg",
+        "image": "theme:images/svc-aromatherapy.webp",
         "gallery": [],
         "attributes": {
           "duration": "60 minutes",
@@ -281,7 +281,7 @@
         "location": "Couples and friends",
         "price": 950000,
         "price_note": "per package",
-        "image": "theme:images/svc-couples-spa.svg",
+        "image": "theme:images/svc-couples-spa.webp",
         "gallery": [],
         "attributes": {
           "duration": "3 hours",
@@ -313,7 +313,7 @@
             "eyebrow": "Hair · Skin · Nails · Spa",
             "heading": "Take an hour for yourself",
             "subheading": "Haircuts, colour, facials, manicures and massages in a calm space in Nungambakkam — with stylists who listen.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Browse treatments",
@@ -370,7 +370,7 @@
             "eyebrow": "Why Velvet",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-stars",
@@ -530,7 +530,7 @@
           "data": {
             "heading": "Ready for some time to yourself?",
             "description": "Book an appointment online or call us — we are open every day.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book an appointment",
               "url": "page:contact"
@@ -550,7 +550,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A calm salon and spa for hair, skin, nails and massage in the heart of Chennai.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -559,8 +559,8 @@
             "eyebrow": "About us",
             "heading": "A calm space in the middle of the city",
             "description": "<p>Velvet Lotus opened in 2013 in a quiet bungalow off Khader Nawaz Khan Road.</p><p>Today twenty-four stylists and therapists welcome guests every day of the week.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "13",
             "experience_label": "years of looking after Chennai",
             "points": [
@@ -623,28 +623,28 @@
                 "name": "Lakshmi Venkatesh",
                 "role": "Founder & creative director",
                 "bio": "Trained in London; opened Velvet Lotus in 2013.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Arjun Prakash",
                 "role": "Senior hair stylist",
                 "bio": "Our colour specialist.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Divya Raman",
                 "role": "Skin therapist",
                 "bio": "Certified in advanced facials.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Meera Joseph",
                 "role": "Spa manager",
                 "bio": "Leads our team of massage therapists.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -692,7 +692,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Save on the treatments you book every month. Prices include GST.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -769,7 +769,7 @@
           "data": {
             "heading": "Ready for some time to yourself?",
             "description": "Book an appointment online or call us — we are open every day.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book an appointment",
               "url": "page:contact"
@@ -789,7 +789,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book an appointment online or call us — we are open every day.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -850,7 +850,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -870,7 +870,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

@@ -36,7 +36,7 @@
             "eyebrow": "MBA 2027–29 applications open",
             "heading": "Lead with clarity in a changing world.",
             "subheading": "A rigorous, case-based MBA with live consulting projects, a global immersion and a placement record built over 25 years.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Start your application",
@@ -101,8 +101,8 @@
             "eyebrow": "About Westbridge",
             "heading": "Practical management education since 2001",
             "description": "<p>Westbridge was set up by industry leaders who wanted managers trained on real problems. Our MBA uses cases, simulations and live consulting projects from day one.</p><p>Faculty combine research with years of corporate experience, and 6,000 alumni open doors across consulting, finance and technology.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2001",
             "experience_label": "Developing leaders since",
             "points": [
@@ -167,7 +167,7 @@
                 "duration": "2 years",
                 "fee": "₹16,50,000 total",
                 "description": "Core management, electives in finance, marketing, analytics and strategy.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -179,7 +179,7 @@
                 "duration": "2 years",
                 "fee": "₹17,50,000 total",
                 "description": "Management with data science, AI and decision modelling.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -191,7 +191,7 @@
                 "duration": "15 months",
                 "fee": "₹12,00,000 total",
                 "description": "Weekend classes for working managers.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -203,7 +203,7 @@
                 "duration": "1 year",
                 "fee": "₹4,50,000",
                 "description": "HR strategy, analytics and labour law.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -222,7 +222,7 @@
             "eyebrow": "Why us",
             "heading": "The Westbridge difference",
             "description": "",
-            "image": "theme:images/svc-1.svg",
+            "image": "theme:images/svc-1.webp",
             "items": [
               {
                 "icon": "bi-briefcase",
@@ -370,8 +370,8 @@
             "eyebrow": "About Westbridge",
             "heading": "Practical management education since 2001",
             "description": "<p>Westbridge was set up by industry leaders who wanted managers trained on real problems. Our MBA uses cases, simulations and live consulting projects from day one.</p><p>Faculty combine research with years of corporate experience, and 6,000 alumni open doors across consulting, finance and technology.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2001",
             "experience_label": "Developing leaders since",
             "points": [
@@ -431,28 +431,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Prof. Anil Kapoor",
                 "role": "Director",
                 "bio": "Former consulting partner and strategy professor.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Prof. Ritu Sharma",
                 "role": "Dean, Programmes",
                 "bio": "Professor of Marketing.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Prof. Sameer Jain",
                 "role": "Chair, Analytics",
                 "bio": "Data scientist and author.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Kavita Arora",
                 "role": "Head, Career Services",
                 "bio": "Leads placements and corporate relations.",
@@ -467,7 +467,7 @@
             "eyebrow": "Why us",
             "heading": "The Westbridge difference",
             "description": "",
-            "image": "theme:images/svc-1.svg",
+            "image": "theme:images/svc-1.webp",
             "items": [
               {
                 "icon": "bi-briefcase",
@@ -517,7 +517,7 @@
                 "duration": "2 years",
                 "fee": "₹16,50,000 total",
                 "description": "Core management, electives in finance, marketing, analytics and strategy.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -529,7 +529,7 @@
                 "duration": "2 years",
                 "fee": "₹17,50,000 total",
                 "description": "Management with data science, AI and decision modelling.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -541,7 +541,7 @@
                 "duration": "15 months",
                 "fee": "₹12,00,000 total",
                 "description": "Weekend classes for working managers.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -553,7 +553,7 @@
                 "duration": "1 year",
                 "fee": "₹4,50,000",
                 "description": "HR strategy, analytics and labour law.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -565,7 +565,7 @@
                 "duration": "3 – 5 days",
                 "fee": "From ₹85,000",
                 "description": "Short open programmes for senior leaders.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -577,7 +577,7 @@
                 "duration": "12 weeks",
                 "fee": "₹65,000",
                 "description": "Live online classes with a capstone project.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -806,7 +806,7 @@
                 "title": "MBA Admissions Info Session",
                 "location": "Campus & online",
                 "description": "Meet faculty and students, and learn about the selection process.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -818,7 +818,7 @@
                 "title": "Westbridge Business Conclave",
                 "location": "Convention hall",
                 "description": "Leaders from consulting, finance and tech on the next decade of business.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -830,7 +830,7 @@
                 "title": "Convocation 2027",
                 "location": "Main lawn",
                 "description": "Graduation ceremony for the MBA and Executive MBA batches.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -907,15 +907,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Lecture hall"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Live online class"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Computer lab"
               }
             ]
@@ -942,27 +942,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at Westbridge"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Business analytics"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Lecture hall"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Library"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Graduation day"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Computer lab"
               }
             ]

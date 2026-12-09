@@ -31,25 +31,25 @@
         "name": "Grade-A offices",
         "slug": "offices",
         "description": "Bare-shell and warm-shell floors in LEED-certified towers.",
-        "image": "theme:images/cat-offices.svg"
+        "image": "theme:images/cat-offices.webp"
       },
       {
         "name": "Managed workspaces",
         "slug": "managed",
         "description": "Plug-and-play offices from 20 to 300 seats.",
-        "image": "theme:images/cat-managed.svg"
+        "image": "theme:images/cat-managed.webp"
       },
       {
         "name": "Retail & showrooms",
         "slug": "retail",
         "description": "High-street shops and mall units with frontage.",
-        "image": "theme:images/cat-retail.svg"
+        "image": "theme:images/cat-retail.webp"
       },
       {
         "name": "Warehouses",
         "slug": "warehouses",
         "description": "Grade-A warehousing on NH-48 and the KMP Expressway.",
-        "image": "theme:images/cat-warehouses.svg"
+        "image": "theme:images/cat-warehouses.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "offices",
         "location": "Golf Course Road",
         "price": 312000000,
-        "image": "theme:images/prop-horizon-tower-floor.svg",
+        "image": "theme:images/prop-horizon-tower-floor.webp",
         "gallery": [
           "theme:images/room-office.svg",
           "theme:images/room-cabin.svg",
@@ -101,7 +101,7 @@
         "category": "managed",
         "location": "Cyber City",
         "price": 96000000,
-        "image": "theme:images/prop-cyber-park-80.svg",
+        "image": "theme:images/prop-cyber-park-80.webp",
         "gallery": [
           "theme:images/room-office.svg",
           "theme:images/room-cabin.svg",
@@ -143,7 +143,7 @@
         "category": "retail",
         "location": "Sector 18, Noida",
         "price": 68000000,
-        "image": "theme:images/prop-sector-18-showroom.svg",
+        "image": "theme:images/prop-sector-18-showroom.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-office.svg",
@@ -183,7 +183,7 @@
         "category": "warehouses",
         "location": "Bilaspur, NH-48",
         "price": 264000000,
-        "image": "theme:images/prop-nh48-warehouse.svg",
+        "image": "theme:images/prop-nh48-warehouse.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-office.svg",
@@ -222,7 +222,7 @@
         "category": "offices",
         "location": "Udyog Vihar",
         "price": 6400000000,
-        "image": "theme:images/prop-udyog-vihar-office.svg",
+        "image": "theme:images/prop-udyog-vihar-office.webp",
         "gallery": [
           "theme:images/room-office.svg",
           "theme:images/room-cabin.svg",
@@ -264,7 +264,7 @@
         "category": "managed",
         "location": "Sohna Road",
         "price": 42000000,
-        "image": "theme:images/prop-sohna-road-40.svg",
+        "image": "theme:images/prop-sohna-road-40.webp",
         "gallery": [
           "theme:images/room-office.svg",
           "theme:images/room-cabin.svg",
@@ -305,7 +305,7 @@
         "category": "retail",
         "location": "Golf Course Extension Road",
         "price": 2650000000,
-        "image": "theme:images/prop-golf-course-retail.svg",
+        "image": "theme:images/prop-golf-course-retail.webp",
         "gallery": [
           "theme:images/room-road.svg",
           "theme:images/room-office.svg",
@@ -346,7 +346,7 @@
         "category": "offices",
         "location": "Cyber City",
         "price": 420000000,
-        "image": "theme:images/prop-cyber-city-campus.svg",
+        "image": "theme:images/prop-cyber-city-campus.webp",
         "gallery": [
           "theme:images/room-office.svg",
           "theme:images/room-cabin.svg",
@@ -393,7 +393,7 @@
             "eyebrow": "Commercial real estate · Delhi NCR",
             "heading": "Workspace that works as hard as you do",
             "subheading": "Grade-A offices, managed workspaces, high-street retail and warehouses on Golf Course Road, Cyber City, Noida and the NH-48 corridor.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -450,8 +450,8 @@
             "eyebrow": "About Meridian",
             "heading": "Independent advice for occupiers since 2009",
             "description": "<p>Meridian Spaces was founded to represent the tenant, not the building. We have since helped more than 380 companies lease, buy and fit out their workplaces across Delhi NCR.</p><p>Every shortlist compares the real cost of each option — rent, maintenance, fit-out and parking.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years in NCR",
             "points": [
@@ -653,7 +653,7 @@
           "data": {
             "heading": "Planning a move or expansion?",
             "description": "Share your headcount and timeline. We will come back with a costed shortlist within 48 hours.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -673,7 +673,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Meridian Spaces leases and sells offices, retail and warehouses across Delhi NCR for companies of every size.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -682,8 +682,8 @@
             "eyebrow": "About Meridian",
             "heading": "Independent advice for occupiers since 2009",
             "description": "<p>Meridian Spaces was founded to represent the tenant, not the building. We have since helped more than 380 companies lease, buy and fit out their workplaces across Delhi NCR.</p><p>Every shortlist compares the real cost of each option — rent, maintenance, fit-out and parking.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years in NCR",
             "points": [
@@ -777,28 +777,28 @@
                 "name": "Arjun Malhotra",
                 "role": "Managing Director",
                 "bio": "17 years in NCR commercial leasing.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Neha Kapoor",
                 "role": "Head of office leasing",
                 "bio": "Advises technology and consulting occupiers.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Sameer Gupta",
                 "role": "Retail & industrial",
                 "bio": "High-street, malls and warehousing.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Pooja Arora",
                 "role": "Fit-out projects",
                 "bio": "Has delivered 1.1 million sq ft of fit-outs.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -813,7 +813,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -948,7 +948,7 @@
           "data": {
             "heading": "Planning a move or expansion?",
             "description": "Share your headcount and timeline. We will come back with a costed shortlist within 48 hours.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -968,7 +968,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "HARERA Agent Reg. No. HRERA-PKL-REA-0000 (demo).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -982,28 +982,28 @@
                 "name": "Arjun Malhotra",
                 "role": "Managing Director",
                 "bio": "17 years in NCR commercial leasing.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Neha Kapoor",
                 "role": "Head of office leasing",
                 "bio": "Advises technology and consulting occupiers.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Sameer Gupta",
                 "role": "Retail & industrial",
                 "bio": "High-street, malls and warehousing.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Pooja Arora",
                 "role": "Fit-out projects",
                 "bio": "Has delivered 1.1 million sq ft of fit-outs.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1045,7 +1045,7 @@
           "data": {
             "heading": "Planning a move or expansion?",
             "description": "Share your headcount and timeline. We will come back with a costed shortlist within 48 hours.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1065,7 +1065,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Gurugram office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1090,7 +1090,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1111,7 +1111,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1132,7 +1132,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

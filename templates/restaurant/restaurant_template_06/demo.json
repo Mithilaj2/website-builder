@@ -34,7 +34,7 @@
             "eyebrow": "Dim sum · sushi · wok",
             "heading": "Asia, one small plate at a time",
             "subheading": "Hand-pleated dim sum, sushi from our counter and wok-tossed noodles — with a dim-sum brunch every Saturday and Sunday.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Reserve a table",
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "From one wok to forty kinds of dim sum",
             "description": "<p>Lotus Wok opened in 2015 with a single wok station and a menu of twelve dishes.</p><p>Today our dim-sum kitchen pleats nearly 3,000 dumplings a day.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "11",
             "experience_label": "years of wok",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-dimsum.svg"
+                "image": "theme:images/dish-dimsum.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "nonveg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-dimsum.svg"
+                "image": "theme:images/dish-dimsum.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-sushi.svg"
+                "image": "theme:images/dish-sushi.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "Chef’s special",
-                "image": "theme:images/dish-ramen.svg"
+                "image": "theme:images/dish-ramen.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "nonveg",
                 "spice": "3",
                 "tag": "",
-                "image": "theme:images/dish-noodles.svg"
+                "image": "theme:images/dish-noodles.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "caption": "The bar"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-dimsum.svg",
+                "image": "theme:images/dish-dimsum.webp",
                 "caption": "A basket of dim sum"
               },
               {
-                "image": "theme:images/dish-sushi.svg",
+                "image": "theme:images/dish-sushi.webp",
                 "caption": "Sushi rolls"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will confirm your table by SMS within 30 minutes.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Planning a party?",
             "description": "Book the private room or order dim-sum and sushi platters for your home party.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Dim sum, sushi, ramen and wok dishes.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-dimsum.svg"
+                "image": "theme:images/dish-dimsum.webp"
               },
               {
                 "course": "Dim sum",
@@ -353,7 +353,7 @@
                 "diet": "nonveg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-dimsum.svg"
+                "image": "theme:images/dish-dimsum.webp"
               },
               {
                 "course": "Dim sum",
@@ -363,7 +363,7 @@
                 "diet": "nonveg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-dimsum.svg"
+                "image": "theme:images/dish-dimsum.webp"
               },
               {
                 "course": "Sushi",
@@ -373,7 +373,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-sushi.svg"
+                "image": "theme:images/dish-sushi.webp"
               },
               {
                 "course": "Sushi",
@@ -383,7 +383,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-sushi.svg"
+                "image": "theme:images/dish-sushi.webp"
               },
               {
                 "course": "Sushi",
@@ -393,7 +393,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-sushi.svg"
+                "image": "theme:images/dish-sushi.webp"
               },
               {
                 "course": "Bowls & wok",
@@ -403,7 +403,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "Chef’s special",
-                "image": "theme:images/dish-ramen.svg"
+                "image": "theme:images/dish-ramen.webp"
               },
               {
                 "course": "Bowls & wok",
@@ -413,7 +413,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-noodles.svg"
+                "image": "theme:images/dish-noodles.webp"
               },
               {
                 "course": "Bowls & wok",
@@ -423,7 +423,7 @@
                 "diet": "veg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Bowls & wok",
@@ -433,7 +433,7 @@
                 "diet": "nonveg",
                 "spice": "3",
                 "tag": "",
-                "image": "theme:images/dish-noodles.svg"
+                "image": "theme:images/dish-noodles.webp"
               },
               {
                 "course": "Desserts",
@@ -443,7 +443,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cheesecake.svg"
+                "image": "theme:images/dish-cheesecake.webp"
               },
               {
                 "course": "Desserts",
@@ -453,7 +453,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -468,7 +468,7 @@
           "data": {
             "heading": "Planning a party?",
             "description": "Book the private room or order dim-sum and sushi platters for your home party.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -488,7 +488,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A pan-Asian kitchen and bar in Jubilee Hills: dim sum, sushi, ramen and wok dishes, with a weekend dim-sum brunch.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -497,8 +497,8 @@
             "eyebrow": "Our story",
             "heading": "From one wok to forty kinds of dim sum",
             "description": "<p>Lotus Wok opened in 2015 with a single wok station and a menu of twelve dishes.</p><p>Today our dim-sum kitchen pleats nearly 3,000 dumplings a day.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "11",
             "experience_label": "years of wok",
             "points": [
@@ -561,21 +561,21 @@
                 "name": "Chef Wong Li",
                 "role": "Head chef",
                 "bio": "Twenty years of dim sum in Hong Kong and Kolkata.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Arvind Rao",
                 "role": "Sushi chef",
                 "bio": "Runs the sushi counter.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Meera Shetty",
                 "role": "Bar manager",
                 "bio": "Creates our Asian cocktails.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -618,7 +618,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -631,7 +631,7 @@
             "items": [
               {
                 "icon": "bi-door-closed",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Private dining",
                 "description": "A room for 20 with a set menu.",
                 "link": {
@@ -641,7 +641,7 @@
               },
               {
                 "icon": "bi-briefcase",
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "title": "Corporate lunches",
                 "description": "Set lunches for teams.",
                 "link": {
@@ -651,7 +651,7 @@
               },
               {
                 "icon": "bi-truck",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Party platters",
                 "description": "Dim sum and sushi platters for home parties.",
                 "link": {
@@ -676,7 +676,7 @@
                 "title": "Festive dim-sum brunch",
                 "location": "Whole restaurant",
                 "description": "A special winter brunch with 30 kinds of dim sum.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Book brunch",
                   "url": "page:reservations"
@@ -688,7 +688,7 @@
                 "title": "Lunar New Year dinner",
                 "location": "Dining room",
                 "description": "A lucky eight-course menu with a lion dance.",
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "link": {
                   "text": "Reserve",
                   "url": "page:reservations"
@@ -700,7 +700,7 @@
                 "title": "Valentine’s omakase",
                 "location": "Sushi counter",
                 "description": "Ten courses at the sushi counter for couples.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Reserve",
                   "url": "page:reservations"
@@ -714,7 +714,7 @@
           "data": {
             "heading": "Planning a party?",
             "description": "Book the private room or order dim-sum and sushi platters for your home party.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -734,7 +734,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Book for lunch, dinner or the weekend dim-sum brunch.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -754,7 +754,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will confirm your table by SMS within 30 minutes.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -834,7 +834,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -884,7 +884,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -905,7 +905,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

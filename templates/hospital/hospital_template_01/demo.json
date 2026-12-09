@@ -37,7 +37,7 @@
       "eyebrow": "Trusted care since 1998",
       "heading": "Expert care for every member of your family",
       "subheading": "Specialist doctors, round-the-clock emergency care and modern diagnostics, all under one roof in the heart of Kochi.",
-      "image": "theme:images/hero-doctor.svg",
+      "image": "theme:images/hero-doctor.webp",
       "background_image": "",
       "primary_button": {
        "text": "Book an appointment",
@@ -164,8 +164,8 @@
       "eyebrow": "About CareLine",
       "heading": "Hospital care that feels personal",
       "description": "<p>For more than 25 years, CareLine has combined clinical excellence with the warmth of a family hospital. Our doctors take time to listen, explain and plan treatment with you.</p><p>Every department follows national quality and infection-control standards, so you can focus on getting better.</p>",
-      "image": "theme:images/hospital-building.svg",
-      "image_2": "theme:images/patient-room.svg",
+      "image": "theme:images/hospital-building.webp",
+      "image_2": "theme:images/patient-room.webp",
       "experience_number": "25+",
       "experience_label": "years of caring for Kochi",
       "points": [
@@ -228,7 +228,7 @@
       "description": "Experienced consultants who put patients first.",
       "items": [
        {
-        "photo": "theme:images/doctor-1.svg",
+        "photo": "theme:images/doctor-1.webp",
         "name": "Dr. Arun Nair",
         "qualification": "MBBS, MD, DM (Cardiology)",
         "specialty": "Cardiology",
@@ -240,7 +240,7 @@
         }
        },
        {
-        "photo": "theme:images/doctor-2.svg",
+        "photo": "theme:images/doctor-2.webp",
         "name": "Dr. Meera Pillai",
         "qualification": "MBBS, DGO, DNB (Obs & Gynae)",
         "specialty": "Gynaecology",
@@ -252,7 +252,7 @@
         }
        },
        {
-        "photo": "theme:images/doctor-3.svg",
+        "photo": "theme:images/doctor-3.webp",
         "name": "Dr. Thomas Mathew",
         "qualification": "MBBS, MS (Ortho), FRCS",
         "specialty": "Orthopaedics",
@@ -264,7 +264,7 @@
         }
        },
        {
-        "photo": "theme:images/doctor-4.svg",
+        "photo": "theme:images/doctor-4.webp",
         "name": "Dr. Fathima Rasheed",
         "qualification": "MBBS, MD (Paediatrics)",
         "specialty": "Paediatrics",
@@ -412,7 +412,7 @@
       "eyebrow": "Our story",
       "heading": "From a 30-bed clinic to a multi-speciality hospital",
       "description": "<p>CareLine began in 1998 as a small clinic founded by three doctors who wanted honest, high-quality care to be within reach of every family. Today we are a 220-bed hospital with more than 120 specialists, but our promise is the same.</p><p>We invest in technology and training so that treatments once available only in big cities are available close to home.</p>",
-      "image": "theme:images/reception.svg",
+      "image": "theme:images/reception.webp",
       "image_2": "",
       "experience_number": "1998",
       "experience_label": "serving families since",
@@ -474,7 +474,7 @@
       "eyebrow": "Why CareLine",
       "heading": "What makes us different",
       "description": "",
-      "image": "theme:images/consultation.svg",
+      "image": "theme:images/consultation.webp",
       "items": [
        {
         "icon": "bi-chat-heart",
@@ -507,14 +507,14 @@
       "description": "",
       "members": [
        {
-        "photo": "theme:images/doctor-3.svg",
+        "photo": "theme:images/doctor-3.webp",
         "name": "Dr. Thomas Mathew",
         "role": "Medical Director",
         "bio": "Orthopaedic surgeon and co-founder of CareLine.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/doctor-2.svg",
+        "photo": "theme:images/doctor-2.webp",
         "name": "Dr. Meera Pillai",
         "role": "Head of Clinical Quality",
         "bio": "Leads patient safety and accreditation.",
@@ -546,27 +546,27 @@
       "columns": "3",
       "images": [
        {
-        "image": "theme:images/hospital-building.svg",
+        "image": "theme:images/hospital-building.webp",
         "caption": "Main block, Edappally"
        },
        {
-        "image": "theme:images/reception.svg",
+        "image": "theme:images/reception.webp",
         "caption": "Patient help desk"
        },
        {
-        "image": "theme:images/patient-room.svg",
+        "image": "theme:images/patient-room.webp",
         "caption": "Private rooms"
        },
        {
-        "image": "theme:images/operation-theatre.svg",
+        "image": "theme:images/operation-theatre.webp",
         "caption": "Modular operation theatre"
        },
        {
-        "image": "theme:images/laboratory.svg",
+        "image": "theme:images/laboratory.webp",
         "caption": "Central laboratory"
        },
        {
-        "image": "theme:images/pharmacy.svg",
+        "image": "theme:images/pharmacy.webp",
         "caption": "24-hour pharmacy"
        }
       ]
@@ -767,7 +767,7 @@
       "description": "Consultation timings may change on public holidays. Please book in advance.",
       "items": [
        {
-        "photo": "theme:images/doctor-1.svg",
+        "photo": "theme:images/doctor-1.webp",
         "name": "Dr. Arun Nair",
         "qualification": "MBBS, MD, DM (Cardiology)",
         "specialty": "Cardiology",
@@ -779,7 +779,7 @@
         }
        },
        {
-        "photo": "theme:images/doctor-2.svg",
+        "photo": "theme:images/doctor-2.webp",
         "name": "Dr. Meera Pillai",
         "qualification": "MBBS, DGO, DNB (Obs & Gynae)",
         "specialty": "Gynaecology",
@@ -791,7 +791,7 @@
         }
        },
        {
-        "photo": "theme:images/doctor-3.svg",
+        "photo": "theme:images/doctor-3.webp",
         "name": "Dr. Thomas Mathew",
         "qualification": "MBBS, MS (Ortho), FRCS",
         "specialty": "Orthopaedics",
@@ -803,7 +803,7 @@
         }
        },
        {
-        "photo": "theme:images/doctor-4.svg",
+        "photo": "theme:images/doctor-4.webp",
         "name": "Dr. Fathima Rasheed",
         "qualification": "MBBS, MD (Paediatrics)",
         "specialty": "Paediatrics",

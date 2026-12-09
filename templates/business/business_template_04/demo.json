@@ -36,7 +36,7 @@
             "eyebrow": "Farm to port since 2011",
             "heading": "Fresh from Indian farms, delivered to the world.",
             "subheading": "Onions, grapes, pomegranates, spices and pulses — traceable to the farm, graded to export standards and shipped on schedule.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Request a price list",
@@ -68,8 +68,8 @@
             "eyebrow": "Our roots",
             "heading": "A fair, traceable supply chain from field to container",
             "description": "<p>Greenfield began as a cooperative of grape growers near Nashik. Today we work with 3,000 farmers in Gujarat and Maharashtra, paying fair prices and sharing agronomy support.</p><p>Our pack-houses grade, sort and pre-cool every lot, and our export desk handles phytosanitary paperwork, reefers and documentation for buyers abroad.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2011",
             "experience_label": "Exporting since",
             "points": [
@@ -101,7 +101,7 @@
                 "icon": "bi-flower1",
                 "title": "Produce sourcing",
                 "description": "Direct buying from partner farms with fair prices and agronomy support.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -111,7 +111,7 @@
                 "icon": "bi-box2",
                 "title": "Grading & packing",
                 "description": "Sorting, grading and branded packing in our pre-cooled pack-houses.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -121,7 +121,7 @@
                 "icon": "bi-tsunami",
                 "title": "Export shipping",
                 "description": "Reefer containers, phytosanitary certificates and port handling.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -131,7 +131,7 @@
                 "icon": "bi-patch-check",
                 "title": "Quality certification",
                 "description": "GLOBALG.A.P., residue testing and third-party inspections.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -301,7 +301,7 @@
           "data": {
             "heading": "Planning your next season’s buying?",
             "description": "Send your specifications and we will share availability and pricing within a day.",
-            "background_image": "theme:images/about-2.svg",
+            "background_image": "theme:images/about-2.webp",
             "button": {
               "text": "Request a price list",
               "url": "page:contact"
@@ -326,8 +326,8 @@
             "eyebrow": "Our roots",
             "heading": "A fair, traceable supply chain from field to container",
             "description": "<p>Greenfield began as a cooperative of grape growers near Nashik. Today we work with 3,000 farmers in Gujarat and Maharashtra, paying fair prices and sharing agronomy support.</p><p>Our pack-houses grade, sort and pre-cool every lot, and our export desk handles phytosanitary paperwork, reefers and documentation for buyers abroad.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2011",
             "experience_label": "Exporting since",
             "points": [
@@ -387,28 +387,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Harshad Patel",
                 "role": "Founder & CEO",
                 "bio": "Third-generation grower who built our farmer network.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Kavita Desai",
                 "role": "Head of Exports",
                 "bio": "Fifteen years in international fresh-produce trade.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Dr. Suresh Bhat",
                 "role": "Quality & Agronomy",
                 "bio": "Leads farm training and residue testing.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Nikhil Shah",
                 "role": "Logistics Manager",
                 "bio": "Books reefers and keeps shipments on schedule.",
@@ -422,7 +422,7 @@
           "data": {
             "heading": "Planning your next season’s buying?",
             "description": "Send your specifications and we will share availability and pricing within a day.",
-            "background_image": "theme:images/about-2.svg",
+            "background_image": "theme:images/about-2.webp",
             "button": {
               "text": "Request a price list",
               "url": "page:contact"
@@ -598,7 +598,7 @@
           "data": {
             "heading": "Planning your next season’s buying?",
             "description": "Send your specifications and we will share availability and pricing within a day.",
-            "background_image": "theme:images/about-2.svg",
+            "background_image": "theme:images/about-2.webp",
             "button": {
               "text": "Request a price list",
               "url": "page:contact"
@@ -626,27 +626,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Grape harvest near Nashik"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Pack-house grading line"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Container loading"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Farmer training day"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Spice cleaning unit"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Quality lab"
               }
             ]
@@ -657,7 +657,7 @@
           "data": {
             "heading": "Planning your next season’s buying?",
             "description": "Send your specifications and we will share availability and pricing within a day.",
-            "background_image": "theme:images/about-2.svg",
+            "background_image": "theme:images/about-2.webp",
             "button": {
               "text": "Request a price list",
               "url": "page:contact"

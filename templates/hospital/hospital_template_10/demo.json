@@ -37,7 +37,7 @@
             "eyebrow": "24×7 heart attack care",
             "heading": "Every heartbeat matters.",
             "subheading": "Rapid heart-attack treatment, advanced cath labs, bypass and valve surgery, and cardiac rehab — from a team that does nothing but hearts.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a heart check",
@@ -172,8 +172,8 @@
             "eyebrow": "About Cardia",
             "heading": "Two decades devoted to the heart",
             "description": "<p>Cardia Heart Institute was founded in 2003 as one of the first dedicated heart hospitals in Chennai. Our cardiologists and surgeons have performed more than 25,000 procedures.</p><p>A heart-attack team is on duty around the clock, and we publish our treatment outcomes every year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2003",
             "experience_label": "Caring for hearts since",
             "points": [
@@ -206,7 +206,7 @@
                 "specialty": "Interventional",
                 "experience": "30 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -218,7 +218,7 @@
                 "specialty": "Cardiac surgery",
                 "experience": "25 years",
                 "timings": "Tue & Thu, 4 – 7 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -230,7 +230,7 @@
                 "specialty": "Heart failure",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 10 am – 2 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -242,7 +242,7 @@
                 "specialty": "Heart rhythm",
                 "experience": "12 years",
                 "timings": "Mon–Sat, 2 – 6 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -348,8 +348,8 @@
             "eyebrow": "About Cardia",
             "heading": "Two decades devoted to the heart",
             "description": "<p>Cardia Heart Institute was founded in 2003 as one of the first dedicated heart hospitals in Chennai. Our cardiologists and surgeons have performed more than 25,000 procedures.</p><p>A heart-attack team is on duty around the clock, and we publish our treatment outcomes every year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2003",
             "experience_label": "Caring for hearts since",
             "points": [
@@ -440,28 +440,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. V. Srinivasan",
                 "role": "Founder & Chief Cardiologist",
                 "bio": "Thirty years in interventional cardiology.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Anand Rajan",
                 "role": "Chief Cardiac Surgeon",
                 "bio": "Over 8,000 heart operations.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ms. Revathy Sekar",
                 "role": "Chief Executive",
                 "bio": "Runs hospital operations.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Agnes Paul",
                 "role": "Head of Cardiac Nursing",
                 "bio": "Leads ICU and ward nursing.",
@@ -479,27 +479,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Cardiac care"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Operation theatre"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Imaging suite"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Emergency and ambulance"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Patient room"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Laboratory"
               }
             ]
@@ -685,7 +685,7 @@
                 "specialty": "Interventional",
                 "experience": "30 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -697,7 +697,7 @@
                 "specialty": "Cardiac surgery",
                 "experience": "25 years",
                 "timings": "Tue & Thu, 4 – 7 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -709,7 +709,7 @@
                 "specialty": "Heart failure",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 10 am – 2 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -721,7 +721,7 @@
                 "specialty": "Heart rhythm",
                 "experience": "12 years",
                 "timings": "Mon–Sat, 2 – 6 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -733,7 +733,7 @@
                 "specialty": "Imaging & echo",
                 "experience": "11 years",
                 "timings": "Daily, 8 am – 12 noon",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -745,7 +745,7 @@
                 "specialty": "Valve surgery",
                 "experience": "16 years",
                 "timings": "Mon & Wed, 10 am – 1 pm",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -757,7 +757,7 @@
                 "specialty": "Children’s hearts",
                 "experience": "10 years",
                 "timings": "Fri & Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -769,7 +769,7 @@
                 "specialty": "Cardiac ICU",
                 "experience": "13 years",
                 "timings": "On call 24×7",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

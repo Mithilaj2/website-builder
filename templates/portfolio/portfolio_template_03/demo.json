@@ -29,25 +29,25 @@
         "name": "Homes",
         "slug": "homes",
         "description": "Houses and villas, from compact plots to estates.",
-        "image": "theme:images/cat-homes.svg"
+        "image": "theme:images/cat-homes.webp"
       },
       {
         "name": "Workplaces",
         "slug": "workplaces",
         "description": "Offices and studios with daylight and air.",
-        "image": "theme:images/cat-workplaces.svg"
+        "image": "theme:images/cat-workplaces.webp"
       },
       {
         "name": "Hospitality",
         "slug": "hospitality",
         "description": "Boutique hotels, cafés and retreats.",
-        "image": "theme:images/cat-hospitality.svg"
+        "image": "theme:images/cat-hospitality.webp"
       },
       {
         "name": "Public & cultural",
         "slug": "public",
         "description": "Schools, libraries and community buildings.",
-        "image": "theme:images/cat-public.svg"
+        "image": "theme:images/cat-public.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "homes",
         "location": "Assagao, Goa",
         "price": null,
-        "image": "theme:images/work-casa-varanda.svg",
+        "image": "theme:images/work-casa-varanda.webp",
         "gallery": [
           "theme:images/work-casa-varanda-2.svg",
           "theme:images/work-casa-varanda-3.svg"
@@ -91,7 +91,7 @@
         "category": "workplaces",
         "location": "Porvorim, Goa",
         "price": null,
-        "image": "theme:images/work-tideline-workspace.svg",
+        "image": "theme:images/work-tideline-workspace.webp",
         "gallery": [
           "theme:images/work-tideline-workspace-2.svg",
           "theme:images/work-tideline-workspace-3.svg"
@@ -124,7 +124,7 @@
         "category": "hospitality",
         "location": "Morjim, Goa",
         "price": null,
-        "image": "theme:images/work-salt-house.svg",
+        "image": "theme:images/work-salt-house.webp",
         "gallery": [
           "theme:images/work-salt-house-2.svg",
           "theme:images/work-salt-house-3.svg"
@@ -158,7 +158,7 @@
         "category": "public",
         "location": "Mapusa, Goa",
         "price": null,
-        "image": "theme:images/work-riverside-library.svg",
+        "image": "theme:images/work-riverside-library.webp",
         "gallery": [
           "theme:images/work-riverside-library-2.svg",
           "theme:images/work-riverside-library-3.svg"
@@ -191,7 +191,7 @@
         "category": "workplaces",
         "location": "Aldona, Goa",
         "price": null,
-        "image": "theme:images/work-monsoon-studio.svg",
+        "image": "theme:images/work-monsoon-studio.webp",
         "gallery": [
           "theme:images/work-monsoon-studio-2.svg",
           "theme:images/work-monsoon-studio-3.svg"
@@ -223,7 +223,7 @@
         "category": "homes",
         "location": "Panaji, Goa",
         "price": null,
-        "image": "theme:images/work-fontainhas-townhouse.svg",
+        "image": "theme:images/work-fontainhas-townhouse.webp",
         "gallery": [
           "theme:images/work-fontainhas-townhouse-2.svg",
           "theme:images/work-fontainhas-townhouse-3.svg"
@@ -255,7 +255,7 @@
         "category": "hospitality",
         "location": "Canacona, Goa",
         "price": null,
-        "image": "theme:images/work-cashew-hill.svg",
+        "image": "theme:images/work-cashew-hill.webp",
         "gallery": [
           "theme:images/work-cashew-hill-2.svg",
           "theme:images/work-cashew-hill-3.svg"
@@ -287,7 +287,7 @@
         "category": "public",
         "location": "Vasco da Gama, Goa",
         "price": null,
-        "image": "theme:images/work-harbour-market.svg",
+        "image": "theme:images/work-harbour-market.webp",
         "gallery": [
           "theme:images/work-harbour-market-2.svg",
           "theme:images/work-harbour-market-3.svg"
@@ -324,7 +324,7 @@
             "eyebrow": "Architecture · Interiors · Landscape",
             "heading": "Buildings that belong to their place",
             "subheading": "We design homes, workplaces and hotels on the western coast — built from local stone, shaded by deep verandas and cooled by the sea breeze.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "View projects",
@@ -381,8 +381,8 @@
             "eyebrow": "The practice",
             "heading": "A small practice that builds for the climate",
             "description": "<p>Laterite Architects started in 2009 in a rented room in Fontainhas.</p><p>Today we are fourteen architects, interior and landscape designers, still in the Latin Quarter and still visiting every site ourselves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years of building in Goa",
             "points": [
@@ -574,7 +574,7 @@
           "data": {
             "heading": "Have a site? Let’s walk it together.",
             "description": "Send us the location and a few lines about what you would like to build.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -594,7 +594,7 @@
           "data": {
             "heading": "About",
             "subheading": "An architecture practice in Goa designing homes, workplaces and hotels that belong to their climate.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -603,8 +603,8 @@
             "eyebrow": "The practice",
             "heading": "A small practice that builds for the climate",
             "description": "<p>Laterite Architects started in 2009 in a rented room in Fontainhas.</p><p>Today we are fourteen architects, interior and landscape designers, still in the Latin Quarter and still visiting every site ourselves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years of building in Goa",
             "points": [
@@ -667,28 +667,28 @@
                 "name": "Rohan D’Souza",
                 "role": "Principal architect",
                 "bio": "Founded the practice in 2009 after a decade in Mumbai and Lisbon.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ishita Kamat",
                 "role": "Partner, architecture",
                 "bio": "Leads our hospitality and public projects.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Francis Pereira",
                 "role": "Conservation architect",
                 "bio": "Has restored more than twenty Goan houses.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Asha Naik",
                 "role": "Landscape designer",
                 "bio": "Designs gardens with native plants and lots of shade.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -733,7 +733,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -848,7 +848,7 @@
           "data": {
             "heading": "Have a site? Let’s walk it together.",
             "description": "Send us the location and a few lines about what you would like to build.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -868,7 +868,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Send us the location and a few lines about what you would like to build.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -893,7 +893,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

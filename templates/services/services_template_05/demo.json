@@ -29,19 +29,19 @@
         "name": "Plumbing",
         "slug": "plumbing",
         "description": "Leaks, taps, tanks and blockages.",
-        "image": "theme:images/cat-plumbing.svg"
+        "image": "theme:images/cat-plumbing.webp"
       },
       {
         "name": "Electrical",
         "slug": "electrical",
         "description": "Wiring, switches, fans and lights.",
-        "image": "theme:images/cat-electrical.svg"
+        "image": "theme:images/cat-electrical.webp"
       },
       {
         "name": "Appliances & AC",
         "slug": "appliances",
         "description": "AC service, water purifiers and more.",
-        "image": "theme:images/cat-appliances.svg"
+        "image": "theme:images/cat-appliances.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Dripping taps and leaking pipes",
         "price": 24900,
         "price_note": "visit + parts",
-        "image": "theme:images/svc-leak-repair.svg",
+        "image": "theme:images/svc-leak-repair.webp",
         "gallery": [],
         "attributes": {
           "duration": "30–60 minutes",
@@ -81,7 +81,7 @@
         "location": "Slow sinks and blocked toilets",
         "price": 49900,
         "price_note": "visit + parts",
-        "image": "theme:images/svc-drain-cleaning.svg",
+        "image": "theme:images/svc-drain-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 hour",
@@ -108,7 +108,7 @@
         "location": "Overhead and underground tanks",
         "price": 129900,
         "price_note": "per tank",
-        "image": "theme:images/svc-tank-cleaning.svg",
+        "image": "theme:images/svc-tank-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–3 hours",
@@ -135,7 +135,7 @@
         "location": "Faulty switches, sockets and fans",
         "price": 19900,
         "price_note": "per point",
-        "image": "theme:images/svc-switch-fan.svg",
+        "image": "theme:images/svc-switch-fan.webp",
         "gallery": [],
         "attributes": {
           "duration": "30 minutes",
@@ -162,7 +162,7 @@
         "location": "Older homes and new purchases",
         "price": 79900,
         "price_note": "per visit",
-        "image": "theme:images/svc-wiring-check.svg",
+        "image": "theme:images/svc-wiring-check.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 hours",
@@ -190,7 +190,7 @@
         "location": "New lights, chandeliers and geysers",
         "price": 29900,
         "price_note": "per unit",
-        "image": "theme:images/svc-light-installation.svg",
+        "image": "theme:images/svc-light-installation.webp",
         "gallery": [],
         "attributes": {
           "duration": "30–90 minutes",
@@ -217,7 +217,7 @@
         "location": "Split and window ACs",
         "price": 59900,
         "price_note": "per unit",
-        "image": "theme:images/svc-ac-service.svg",
+        "image": "theme:images/svc-ac-service.webp",
         "gallery": [],
         "attributes": {
           "duration": "45–60 minutes",
@@ -247,7 +247,7 @@
         "location": "RO and UV purifiers of all brands",
         "price": 39900,
         "price_note": "visit + parts",
-        "image": "theme:images/svc-ro-service.svg",
+        "image": "theme:images/svc-ro-service.webp",
         "gallery": [],
         "attributes": {
           "duration": "45 minutes",
@@ -274,7 +274,7 @@
         "location": "Front and top loaders",
         "price": 34900,
         "price_note": "visit + parts",
-        "image": "theme:images/svc-washing-machine.svg",
+        "image": "theme:images/svc-washing-machine.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 hour",
@@ -305,7 +305,7 @@
             "eyebrow": "At your door in 90 minutes",
             "heading": "Something broken? We will fix it today",
             "subheading": "Plumbers, electricians, carpenters and AC technicians across Hyderabad — upfront prices and a 30-day repair warranty.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See all repairs",
@@ -362,7 +362,7 @@
             "eyebrow": "Why FixRight",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-lightning-charge",
@@ -522,7 +522,7 @@
           "data": {
             "heading": "Something broken right now?",
             "description": "Call us or book online — a technician can be with you within 90 minutes.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a technician",
               "url": "page:contact"
@@ -542,7 +542,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Verified plumbers, electricians, carpenters and AC technicians at your door in Hyderabad, usually within 90 minutes.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -551,8 +551,8 @@
             "eyebrow": "About us",
             "heading": "Honest repairs, at honest prices",
             "description": "<p>FixRight started in 2016 with three technicians and one rule: tell the customer the price before starting.</p><p>Today eighty-five technicians cover all of Hyderabad, seven days a week.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of repairs",
             "points": [
@@ -615,28 +615,28 @@
                 "name": "Venkat Reddy",
                 "role": "Founder",
                 "bio": "An electrician for twelve years before starting FixRight.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Shabana Begum",
                 "role": "Customer care head",
                 "bio": "Makes sure every call is answered.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Prakash Rao",
                 "role": "Head plumber",
                 "bio": "Trains our plumbing team.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Imran Ahmed",
                 "role": "AC lead",
                 "bio": "Has serviced more than 10,000 ACs.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -684,7 +684,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Pay once, and your regular servicing is taken care of. Prices include GST.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -761,7 +761,7 @@
           "data": {
             "heading": "Something broken right now?",
             "description": "Call us or book online — a technician can be with you within 90 minutes.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a technician",
               "url": "page:contact"
@@ -781,7 +781,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Call us or book online — a technician can be with you within 90 minutes.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -842,7 +842,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -862,7 +862,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

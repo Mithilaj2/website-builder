@@ -34,7 +34,7 @@
             "eyebrow": "Patisserie · tea room · cakes",
             "heading": "Life is short. Eat the pastry.",
             "subheading": "Croissants laminated for three days, entremets built layer by layer and celebration cakes made to order — with afternoon tea in our garden room.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book afternoon tea",
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "A little Paris on Pali Hill",
             "description": "<p>Butter & Bloom opened in 2016 in a cottage on Pali Hill, after our founder came home from culinary school in Paris.</p><p>Every croissant is laminated by hand over three days, and every cake can be made eggless.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of baking",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-croissant.svg"
+                "image": "theme:images/dish-croissant.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cheesecake.svg"
+                "image": "theme:images/dish-cheesecake.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Daily 3–6 pm",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Signature",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-cafe.svg",
+                "image": "theme:images/room-cafe.webp",
                 "caption": "The counter"
               },
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-croissant.svg",
+                "image": "theme:images/dish-croissant.webp",
                 "caption": "A croissant"
               },
               {
-                "image": "theme:images/dish-cake.svg",
+                "image": "theme:images/dish-cake.webp",
                 "caption": "A slice of chocolate cake"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Merci! We will confirm your booking on WhatsApp shortly.",
-            "image": "theme:images/room-cafe.svg",
+            "image": "theme:images/room-cafe.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Order a celebration cake",
             "description": "Tell us about your celebration and we will design a cake for it — eggless if you like.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Viennoiserie, entremets and afternoon tea.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-croissant.svg"
+                "image": "theme:images/dish-croissant.webp"
               },
               {
                 "course": "Viennoiserie",
@@ -353,7 +353,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-croissant.svg"
+                "image": "theme:images/dish-croissant.webp"
               },
               {
                 "course": "Viennoiserie",
@@ -363,7 +363,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-croissant.svg"
+                "image": "theme:images/dish-croissant.webp"
               },
               {
                 "course": "Entremets",
@@ -373,7 +373,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               },
               {
                 "course": "Entremets",
@@ -383,7 +383,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cheesecake.svg"
+                "image": "theme:images/dish-cheesecake.webp"
               },
               {
                 "course": "Entremets",
@@ -393,7 +393,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Eggless",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               },
               {
                 "course": "Afternoon tea",
@@ -403,7 +403,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Daily 3–6 pm",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               },
               {
                 "course": "Afternoon tea",
@@ -413,7 +413,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-bread.svg"
+                "image": "theme:images/dish-bread.webp"
               },
               {
                 "course": "Drinks",
@@ -423,7 +423,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               },
               {
                 "course": "Drinks",
@@ -433,7 +433,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Signature",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               },
               {
                 "course": "Drinks",
@@ -443,7 +443,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -458,7 +458,7 @@
           "data": {
             "heading": "Order a celebration cake",
             "description": "Tell us about your celebration and we will design a cake for it — eggless if you like.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -478,7 +478,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A French-style patisserie and tea room in Bandra: viennoiserie, entremets, celebration cakes and afternoon tea.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -487,8 +487,8 @@
             "eyebrow": "Our story",
             "heading": "A little Paris on Pali Hill",
             "description": "<p>Butter & Bloom opened in 2016 in a cottage on Pali Hill, after our founder came home from culinary school in Paris.</p><p>Every croissant is laminated by hand over three days, and every cake can be made eggless.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of baking",
             "points": [
@@ -551,21 +551,21 @@
                 "name": "Anaïs Mehta",
                 "role": "Founder & pastry chef",
                 "bio": "Trained in Paris and Lyon.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rohan Pinto",
                 "role": "Head baker",
                 "bio": "Laminates 600 croissants a day.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Shirin Batliwala",
                 "role": "Cake designer",
                 "bio": "Sketches every custom cake.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -608,7 +608,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -621,7 +621,7 @@
             "items": [
               {
                 "icon": "bi-cake",
-                "image": "theme:images/room-cafe.svg",
+                "image": "theme:images/room-cafe.webp",
                 "title": "Celebration cakes",
                 "description": "Birthday, anniversary and wedding cakes designed with you.",
                 "link": {
@@ -631,7 +631,7 @@
               },
               {
                 "icon": "bi-gift",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Hampers",
                 "description": "Festive and corporate hampers.",
                 "link": {
@@ -641,7 +641,7 @@
               },
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Private tea parties",
                 "description": "The garden room for up to 25 guests.",
                 "link": {
@@ -666,7 +666,7 @@
                 "title": "Croissant masterclass",
                 "location": "Pastry kitchen",
                 "description": "Laminate, shape and bake your own croissants. ₹3,500 per person.",
-                "image": "theme:images/room-cafe.svg",
+                "image": "theme:images/room-cafe.webp",
                 "link": {
                   "text": "Book a seat",
                   "url": "page:reservations"
@@ -678,7 +678,7 @@
                 "title": "Christmas afternoon tea",
                 "location": "Garden room",
                 "description": "Festive scones, mince pies and bûche de Noël.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Book tea",
                   "url": "page:reservations"
@@ -690,7 +690,7 @@
                 "title": "Valentine’s macaron workshop",
                 "location": "Pastry kitchen",
                 "description": "Make macarons together — for couples.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Book a seat",
                   "url": "page:reservations"
@@ -704,7 +704,7 @@
           "data": {
             "heading": "Order a celebration cake",
             "description": "Tell us about your celebration and we will design a cake for it — eggless if you like.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -724,7 +724,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Book afternoon tea a day ahead; tables in the garden room fill up at weekends.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -744,7 +744,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Merci! We will confirm your booking on WhatsApp shortly.",
-            "image": "theme:images/room-cafe.svg",
+            "image": "theme:images/room-cafe.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -824,7 +824,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -874,7 +874,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -895,7 +895,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

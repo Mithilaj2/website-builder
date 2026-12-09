@@ -34,7 +34,7 @@
             "eyebrow": "Today’s catch, coastal recipes",
             "heading": "From the boat to your banana leaf",
             "subheading": "Kane rava fry, prawn ghee roast and fish thalis cooked with coconut, kokum and our own masalas — the catch changes every morning.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Reserve a table",
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "Grandmother’s recipes, today’s catch",
             "description": "<p>Konkan Catch opened in 2010 with eight tables and a menu written on a blackboard each morning.</p><p>We still buy fish at the harbour at dawn and grind every masala ourselves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "16",
             "experience_label": "years by the coast",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Signature",
-                "image": "theme:images/dish-prawns.svg"
+                "image": "theme:images/dish-prawns.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-fish.svg"
+                "image": "theme:images/dish-fish.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Lunch",
-                "image": "theme:images/dish-thali.svg"
+                "image": "theme:images/dish-thali.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-biryani.svg"
+                "image": "theme:images/dish-biryani.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Must try",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "caption": "The terrace"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-prawns.svg",
+                "image": "theme:images/dish-prawns.webp",
                 "caption": "A bowl of prawns"
               },
               {
-                "image": "theme:images/dish-fish.svg",
+                "image": "theme:images/dish-fish.webp",
                 "caption": "A whole grilled fish"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will call you to confirm your table.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Celebrate on the terrace",
             "description": "Book the terrace or our family hall for birthdays, reunions and anniversaries.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Today’s catch, cooked the coastal way.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Signature",
-                "image": "theme:images/dish-prawns.svg"
+                "image": "theme:images/dish-prawns.webp"
               },
               {
                 "course": "Starters",
@@ -353,7 +353,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-fish.svg"
+                "image": "theme:images/dish-fish.webp"
               },
               {
                 "course": "Starters",
@@ -363,7 +363,7 @@
                 "diet": "veg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Curries",
@@ -373,7 +373,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Curries",
@@ -383,7 +383,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Curries",
@@ -393,7 +393,7 @@
                 "diet": "nonveg",
                 "spice": "3",
                 "tag": "",
-                "image": "theme:images/dish-prawns.svg"
+                "image": "theme:images/dish-prawns.webp"
               },
               {
                 "course": "Thalis",
@@ -403,7 +403,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Lunch",
-                "image": "theme:images/dish-thali.svg"
+                "image": "theme:images/dish-thali.webp"
               },
               {
                 "course": "Thalis",
@@ -413,7 +413,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-thali.svg"
+                "image": "theme:images/dish-thali.webp"
               },
               {
                 "course": "Rice & sweets",
@@ -423,7 +423,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-biryani.svg"
+                "image": "theme:images/dish-biryani.webp"
               },
               {
                 "course": "Rice & sweets",
@@ -433,7 +433,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-dosa.svg"
+                "image": "theme:images/dish-dosa.webp"
               },
               {
                 "course": "Rice & sweets",
@@ -443,7 +443,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Must try",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -458,7 +458,7 @@
           "data": {
             "heading": "Celebrate on the terrace",
             "description": "Book the terrace or our family hall for birthdays, reunions and anniversaries.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -478,7 +478,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A coastal seafood restaurant in Mangaluru cooking the day’s catch in Mangalorean, Goan and Malvani styles.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -487,8 +487,8 @@
             "eyebrow": "Our story",
             "heading": "Grandmother’s recipes, today’s catch",
             "description": "<p>Konkan Catch opened in 2010 with eight tables and a menu written on a blackboard each morning.</p><p>We still buy fish at the harbour at dawn and grind every masala ourselves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "16",
             "experience_label": "years by the coast",
             "points": [
@@ -551,21 +551,21 @@
                 "name": "Rekha Shetty",
                 "role": "Founder & head cook",
                 "bio": "Cooks from her grandmother’s Udupi recipes.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Prashanth Poojary",
                 "role": "Fish buyer",
                 "bio": "At the harbour every morning at six.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Joel Lobo",
                 "role": "Head chef",
                 "bio": "Twenty years of coastal kitchens.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -608,7 +608,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -621,7 +621,7 @@
             "items": [
               {
                 "icon": "bi-house",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Family hall",
                 "description": "A first-floor hall for up to 60 guests.",
                 "link": {
@@ -631,7 +631,7 @@
               },
               {
                 "icon": "bi-truck",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Coastal catering",
                 "description": "Mangalorean menus for weddings and functions.",
                 "link": {
@@ -641,7 +641,7 @@
               },
               {
                 "icon": "bi-basket",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "title": "Masalas to take home",
                 "description": "Our ghee roast and gassi masalas in jars.",
                 "link": {
@@ -666,7 +666,7 @@
                 "title": "Monsoon catch festival",
                 "location": "Terrace",
                 "description": "Twelve kinds of seafood, cooked six ways.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -678,7 +678,7 @@
                 "title": "Tulu Nadu Sunday lunch",
                 "location": "Dining room",
                 "description": "A traditional Tuluva meal on banana leaf.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -690,7 +690,7 @@
                 "title": "Crab night",
                 "location": "Terrace",
                 "description": "Mud crab in butter garlic, ghee roast and masala.",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -704,7 +704,7 @@
           "data": {
             "heading": "Celebrate on the terrace",
             "description": "Book the terrace or our family hall for birthdays, reunions and anniversaries.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -724,7 +724,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Book for lunch or dinner; ask about the day’s catch when you call.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -744,7 +744,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will call you to confirm your table.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -824,7 +824,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -874,7 +874,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -895,7 +895,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

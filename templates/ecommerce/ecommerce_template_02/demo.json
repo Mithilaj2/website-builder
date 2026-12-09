@@ -50,25 +50,25 @@
         "name": "Kurtas",
         "slug": "kurtas",
         "description": "Cotton kurtas in handblock prints for every day and every celebration.",
-        "image": "theme:images/cat-kurtas.svg"
+        "image": "theme:images/cat-kurtas.webp"
       },
       {
         "name": "Sarees",
         "slug": "sarees",
         "description": "Soft mulmul and cotton sarees with printed borders.",
-        "image": "theme:images/cat-sarees.svg"
+        "image": "theme:images/cat-sarees.webp"
       },
       {
         "name": "Bags",
         "slug": "bags",
         "description": "Printed totes and slings, lined and built to last.",
-        "image": "theme:images/cat-bags.svg"
+        "image": "theme:images/cat-bags.webp"
       },
       {
         "name": "Footwear",
         "slug": "footwear",
         "description": "Handcrafted juttis with soft cushioned soles.",
-        "image": "theme:images/cat-footwear.svg"
+        "image": "theme:images/cat-footwear.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "indigo-daabu-kurta",
         "category": "kurtas",
         "price": 189000,
-        "image": "theme:images/product-indigo-daabu-kurta.svg",
+        "image": "theme:images/product-indigo-daabu-kurta.webp",
         "gallery": [
           "theme:images/product-indigo-daabu-kurta-2.svg"
         ],
@@ -123,7 +123,7 @@
         "slug": "saffron-bagru-kurta",
         "category": "kurtas",
         "price": 169000,
-        "image": "theme:images/product-saffron-bagru-kurta.svg",
+        "image": "theme:images/product-saffron-bagru-kurta.webp",
         "gallery": [
           "theme:images/product-saffron-bagru-kurta-2.svg"
         ],
@@ -167,7 +167,7 @@
         "slug": "rose-butti-kurta",
         "category": "kurtas",
         "price": 159000,
-        "image": "theme:images/product-rose-butti-kurta.svg",
+        "image": "theme:images/product-rose-butti-kurta.webp",
         "gallery": [
           "theme:images/product-rose-butti-kurta-2.svg"
         ],
@@ -184,7 +184,7 @@
         "slug": "sage-leaf-kurta",
         "category": "kurtas",
         "price": 175000,
-        "image": "theme:images/product-sage-leaf-kurta.svg",
+        "image": "theme:images/product-sage-leaf-kurta.webp",
         "gallery": [
           "theme:images/product-sage-leaf-kurta-2.svg"
         ],
@@ -201,7 +201,7 @@
         "slug": "mulmul-saree-marigold",
         "category": "sarees",
         "price": 329000,
-        "image": "theme:images/product-mulmul-saree-marigold.svg",
+        "image": "theme:images/product-mulmul-saree-marigold.webp",
         "gallery": [
           "theme:images/product-mulmul-saree-marigold-2.svg"
         ],
@@ -220,7 +220,7 @@
         "slug": "mulmul-saree-indigo",
         "category": "sarees",
         "price": 349000,
-        "image": "theme:images/product-mulmul-saree-indigo.svg",
+        "image": "theme:images/product-mulmul-saree-indigo.webp",
         "gallery": [
           "theme:images/product-mulmul-saree-indigo-2.svg"
         ],
@@ -237,7 +237,7 @@
         "slug": "cotton-saree-leheriya",
         "category": "sarees",
         "price": 279000,
-        "image": "theme:images/product-cotton-saree-leheriya.svg",
+        "image": "theme:images/product-cotton-saree-leheriya.webp",
         "gallery": [
           "theme:images/product-cotton-saree-leheriya-2.svg"
         ],
@@ -255,7 +255,7 @@
         "slug": "block-print-tote",
         "category": "bags",
         "price": 99000,
-        "image": "theme:images/product-block-print-tote.svg",
+        "image": "theme:images/product-block-print-tote.webp",
         "gallery": [
           "theme:images/product-block-print-tote-2.svg"
         ],
@@ -273,7 +273,7 @@
         "slug": "indigo-sling-bag",
         "category": "bags",
         "price": 119000,
-        "image": "theme:images/product-indigo-sling-bag.svg",
+        "image": "theme:images/product-indigo-sling-bag.webp",
         "gallery": [
           "theme:images/product-indigo-sling-bag-2.svg"
         ],
@@ -290,7 +290,7 @@
         "slug": "mirror-work-clutch",
         "category": "bags",
         "price": 149000,
-        "image": "theme:images/product-mirror-work-clutch.svg",
+        "image": "theme:images/product-mirror-work-clutch.webp",
         "gallery": [
           "theme:images/product-mirror-work-clutch-2.svg"
         ],
@@ -307,7 +307,7 @@
         "slug": "gold-embroidered-jutti",
         "category": "footwear",
         "price": 169000,
-        "image": "theme:images/product-gold-embroidered-jutti.svg",
+        "image": "theme:images/product-gold-embroidered-jutti.webp",
         "gallery": [
           "theme:images/product-gold-embroidered-jutti-2.svg"
         ],
@@ -351,7 +351,7 @@
         "slug": "classic-tan-jutti",
         "category": "footwear",
         "price": 139000,
-        "image": "theme:images/product-classic-tan-jutti.svg",
+        "image": "theme:images/product-classic-tan-jutti.webp",
         "gallery": [
           "theme:images/product-classic-tan-jutti-2.svg"
         ],
@@ -393,7 +393,7 @@
             "eyebrow": "New: the festive edit",
             "heading": "Heritage prints, made for today.",
             "subheading": "Handblock-printed kurtas, cotton sarees and handcrafted accessories — made in small batches by Jaipur artisans.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -451,8 +451,8 @@
             "eyebrow": "Our story",
             "heading": "Printed by hand, one block at a time",
             "description": "<p>Kesar Threads began in 2014 with a single printing table in Sanganer. Today we work with 40 artisan families who carve the blocks, mix natural dyes and print every metre of fabric by hand.</p><p>We design pieces that feel easy to wear every day and special enough for celebrations — and we pay our makers fairly for their craft.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2014",
             "experience_label": "Printing by hand since",
             "points": [
@@ -554,7 +554,7 @@
           "data": {
             "heading": "Get 10% off your first order",
             "description": "Use FIRST10 at checkout on orders above ₹1,499.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -583,8 +583,8 @@
             "eyebrow": "Our story",
             "heading": "Printed by hand, one block at a time",
             "description": "<p>Kesar Threads began in 2014 with a single printing table in Sanganer. Today we work with 40 artisan families who carve the blocks, mix natural dyes and print every metre of fabric by hand.</p><p>We design pieces that feel easy to wear every day and special enough for celebrations — and we pay our makers fairly for their craft.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2014",
             "experience_label": "Printing by hand since",
             "points": [
@@ -645,15 +645,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-kurtas.svg",
+                "image": "theme:images/cat-kurtas.webp",
                 "caption": "Kurtas"
               },
               {
-                "image": "theme:images/cat-sarees.svg",
+                "image": "theme:images/cat-sarees.webp",
                 "caption": "Sarees"
               },
               {
-                "image": "theme:images/cat-bags.svg",
+                "image": "theme:images/cat-bags.webp",
                 "caption": "Bags"
               }
             ]
@@ -710,7 +710,7 @@
           "data": {
             "heading": "Get 10% off your first order",
             "description": "Use FIRST10 at checkout on orders above ₹1,499.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

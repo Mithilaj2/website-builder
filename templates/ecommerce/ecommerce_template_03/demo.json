@@ -50,25 +50,25 @@
         "name": "Audio",
         "slug": "audio",
         "description": "Headphones, earbuds and speakers for every budget.",
-        "image": "theme:images/cat-audio.svg"
+        "image": "theme:images/cat-audio.webp"
       },
       {
         "name": "Wearables",
         "slug": "wearables",
         "description": "Smartwatches with health tracking and long battery life.",
-        "image": "theme:images/cat-wearables.svg"
+        "image": "theme:images/cat-wearables.webp"
       },
       {
         "name": "Phones",
         "slug": "phones",
         "description": "Unlocked smartphones with great cameras.",
-        "image": "theme:images/cat-phones.svg"
+        "image": "theme:images/cat-phones.webp"
       },
       {
         "name": "Power",
         "slug": "power",
         "description": "Power banks and chargers that charge fast and stay cool.",
-        "image": "theme:images/cat-power.svg"
+        "image": "theme:images/cat-power.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "pulse-anc-headphones",
         "category": "audio",
         "price": 599900,
-        "image": "theme:images/product-pulse-anc-headphones.svg",
+        "image": "theme:images/product-pulse-anc-headphones.webp",
         "gallery": [
           "theme:images/product-pulse-anc-headphones-2.svg"
         ],
@@ -111,7 +111,7 @@
         "slug": "airlite-earbuds",
         "category": "audio",
         "price": 249900,
-        "image": "theme:images/product-airlite-earbuds.svg",
+        "image": "theme:images/product-airlite-earbuds.webp",
         "gallery": [
           "theme:images/product-airlite-earbuds-2.svg"
         ],
@@ -129,7 +129,7 @@
         "slug": "boom-mini-speaker",
         "category": "audio",
         "price": 199900,
-        "image": "theme:images/product-boom-mini-speaker.svg",
+        "image": "theme:images/product-boom-mini-speaker.webp",
         "gallery": [
           "theme:images/product-boom-mini-speaker-2.svg"
         ],
@@ -146,7 +146,7 @@
         "slug": "studio-pro-headphones",
         "category": "audio",
         "price": 949900,
-        "image": "theme:images/product-studio-pro-headphones.svg",
+        "image": "theme:images/product-studio-pro-headphones.webp",
         "gallery": [
           "theme:images/product-studio-pro-headphones-2.svg"
         ],
@@ -163,7 +163,7 @@
         "slug": "fitpulse-watch-2",
         "category": "wearables",
         "price": 399900,
-        "image": "theme:images/product-fitpulse-watch-2.svg",
+        "image": "theme:images/product-fitpulse-watch-2.webp",
         "gallery": [
           "theme:images/product-fitpulse-watch-2-2.svg"
         ],
@@ -182,7 +182,7 @@
         "slug": "fitpulse-watch-lite",
         "category": "wearables",
         "price": 229900,
-        "image": "theme:images/product-fitpulse-watch-lite.svg",
+        "image": "theme:images/product-fitpulse-watch-lite.webp",
         "gallery": [
           "theme:images/product-fitpulse-watch-lite-2.svg"
         ],
@@ -199,7 +199,7 @@
         "slug": "nova-5g-phone",
         "category": "phones",
         "price": 1899900,
-        "image": "theme:images/product-nova-5g-phone.svg",
+        "image": "theme:images/product-nova-5g-phone.webp",
         "gallery": [
           "theme:images/product-nova-5g-phone-2.svg"
         ],
@@ -232,7 +232,7 @@
         "slug": "nova-lite-phone",
         "category": "phones",
         "price": 1199900,
-        "image": "theme:images/product-nova-lite-phone.svg",
+        "image": "theme:images/product-nova-lite-phone.webp",
         "gallery": [
           "theme:images/product-nova-lite-phone-2.svg"
         ],
@@ -249,7 +249,7 @@
         "slug": "volt-20k-power-bank",
         "category": "power",
         "price": 179900,
-        "image": "theme:images/product-volt-20k-power-bank.svg",
+        "image": "theme:images/product-volt-20k-power-bank.webp",
         "gallery": [
           "theme:images/product-volt-20k-power-bank-2.svg"
         ],
@@ -267,7 +267,7 @@
         "slug": "volt-10k-slim",
         "category": "power",
         "price": 119900,
-        "image": "theme:images/product-volt-10k-slim.svg",
+        "image": "theme:images/product-volt-10k-slim.webp",
         "gallery": [
           "theme:images/product-volt-10k-slim-2.svg"
         ],
@@ -284,7 +284,7 @@
         "slug": "pulse-kids-headphones",
         "category": "audio",
         "price": 149900,
-        "image": "theme:images/product-pulse-kids-headphones.svg",
+        "image": "theme:images/product-pulse-kids-headphones.webp",
         "gallery": [
           "theme:images/product-pulse-kids-headphones-2.svg"
         ],
@@ -302,7 +302,7 @@
         "slug": "airlite-pro-earbuds",
         "category": "audio",
         "price": 399900,
-        "image": "theme:images/product-airlite-pro-earbuds.svg",
+        "image": "theme:images/product-airlite-pro-earbuds.webp",
         "gallery": [
           "theme:images/product-airlite-pro-earbuds-2.svg"
         ],
@@ -344,7 +344,7 @@
             "eyebrow": "Big Sound Sale — up to 30% off",
             "heading": "Gear that keeps up with you.",
             "subheading": "Wireless audio, smartwatches and fast chargers with 1-year warranty, GST invoices and doorstep replacement.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -510,7 +510,7 @@
           "data": {
             "heading": "Save 10% on your next upgrade",
             "description": "Use VOLT10 on orders above ₹2,999.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -539,8 +539,8 @@
             "eyebrow": "About Voltbay",
             "heading": "Tested before it reaches your hands",
             "description": "<p>Voltbay started in 2017 to bring honest, well-built accessories to Indian buyers. Every product we sell is tested in our Bengaluru lab for battery life, sound and durability.</p><p>We back everything with a 1-year warranty and a service team that answers in hours, not days.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2017",
             "experience_label": "Powering gadgets since",
             "points": [
@@ -601,15 +601,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-audio.svg",
+                "image": "theme:images/cat-audio.webp",
                 "caption": "Audio"
               },
               {
-                "image": "theme:images/cat-wearables.svg",
+                "image": "theme:images/cat-wearables.webp",
                 "caption": "Wearables"
               },
               {
-                "image": "theme:images/cat-phones.svg",
+                "image": "theme:images/cat-phones.webp",
                 "caption": "Phones"
               }
             ]
@@ -666,7 +666,7 @@
           "data": {
             "heading": "Save 10% on your next upgrade",
             "description": "Use VOLT10 on orders above ₹2,999.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

@@ -29,25 +29,25 @@
         "name": "Weddings",
         "slug": "weddings",
         "description": "Full wedding days, from haldi to vidaai.",
-        "image": "theme:images/cat-weddings.svg"
+        "image": "theme:images/cat-weddings.webp"
       },
       {
         "name": "Pre-wedding",
         "slug": "pre-wedding",
         "description": "Relaxed shoots in places that mean something to you.",
-        "image": "theme:images/cat-pre-wedding.svg"
+        "image": "theme:images/cat-pre-wedding.webp"
       },
       {
         "name": "Portraits",
         "slug": "portraits",
         "description": "Family, maternity and personal portraits.",
-        "image": "theme:images/cat-portraits.svg"
+        "image": "theme:images/cat-portraits.webp"
       },
       {
         "name": "Commercial",
         "slug": "commercial",
         "description": "Hotels, designers and brands.",
-        "image": "theme:images/cat-commercial.svg"
+        "image": "theme:images/cat-commercial.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "weddings",
         "location": "Ananya & Kabir",
         "price": null,
-        "image": "theme:images/work-ananya-kabir.svg",
+        "image": "theme:images/work-ananya-kabir.webp",
         "gallery": [
           "theme:images/work-ananya-kabir-2.svg",
           "theme:images/work-ananya-kabir-3.svg"
@@ -91,7 +91,7 @@
         "category": "pre-wedding",
         "location": "Meera & Dev",
         "price": null,
-        "image": "theme:images/work-meera-dev.svg",
+        "image": "theme:images/work-meera-dev.webp",
         "gallery": [
           "theme:images/work-meera-dev-2.svg",
           "theme:images/work-meera-dev-3.svg"
@@ -124,7 +124,7 @@
         "category": "weddings",
         "location": "Riya & Arjun",
         "price": null,
-        "image": "theme:images/work-riya-arjun.svg",
+        "image": "theme:images/work-riya-arjun.webp",
         "gallery": [
           "theme:images/work-riya-arjun-2.svg",
           "theme:images/work-riya-arjun-3.svg"
@@ -157,7 +157,7 @@
         "category": "portraits",
         "location": "The Sharma family",
         "price": null,
-        "image": "theme:images/work-sharma-family.svg",
+        "image": "theme:images/work-sharma-family.webp",
         "gallery": [
           "theme:images/work-sharma-family-2.svg",
           "theme:images/work-sharma-family-3.svg"
@@ -190,7 +190,7 @@
         "category": "pre-wedding",
         "location": "Nila & Sam",
         "price": null,
-        "image": "theme:images/work-nila-sam.svg",
+        "image": "theme:images/work-nila-sam.webp",
         "gallery": [
           "theme:images/work-nila-sam-2.svg",
           "theme:images/work-nila-sam-3.svg"
@@ -223,7 +223,7 @@
         "category": "commercial",
         "location": "Haveli Suryagarh",
         "price": null,
-        "image": "theme:images/work-haveli-suryagarh.svg",
+        "image": "theme:images/work-haveli-suryagarh.webp",
         "gallery": [
           "theme:images/work-haveli-suryagarh-2.svg",
           "theme:images/work-haveli-suryagarh-3.svg"
@@ -256,7 +256,7 @@
         "category": "portraits",
         "location": "Saanvi",
         "price": null,
-        "image": "theme:images/work-saanvi-maternity.svg",
+        "image": "theme:images/work-saanvi-maternity.webp",
         "gallery": [
           "theme:images/work-saanvi-maternity-2.svg",
           "theme:images/work-saanvi-maternity-3.svg"
@@ -289,7 +289,7 @@
         "category": "commercial",
         "location": "Jaipur Craft Week",
         "price": null,
-        "image": "theme:images/work-craft-week-2023.svg",
+        "image": "theme:images/work-craft-week-2023.webp",
         "gallery": [
           "theme:images/work-craft-week-2023-2.svg",
           "theme:images/work-craft-week-2023-3.svg"
@@ -328,8 +328,8 @@
             "eyebrow": "Booking weddings for winter 2027",
             "heading": "Honest photographs of the days you never want to forget",
             "subheading": "We photograph weddings, pre-wedding shoots and family portraits across Rajasthan and beyond — quietly, warmly and in natural light.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "See the stories",
               "url": "page:listings"
@@ -385,8 +385,8 @@
             "eyebrow": "About",
             "heading": "Two photographers who love a good wedding",
             "description": "<p>Kesar Frames started in 2014 with one camera and a cousin’s wedding in Jaipur.</p><p>Today we are a team of four photographers and an album designer, still based in the Pink City and still travelling for every story we can.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "12",
             "experience_label": "years of weddings",
             "points": [
@@ -578,7 +578,7 @@
           "data": {
             "heading": "Getting married? Let’s talk about your day.",
             "description": "Send us your date and we will tell you within a day if we are free.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Check your date",
               "url": "page:contact"
@@ -598,7 +598,7 @@
           "data": {
             "heading": "About",
             "subheading": "Wedding, pre-wedding and portrait photographers based in Jaipur, travelling across India.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -607,8 +607,8 @@
             "eyebrow": "About",
             "heading": "Two photographers who love a good wedding",
             "description": "<p>Kesar Frames started in 2014 with one camera and a cousin’s wedding in Jaipur.</p><p>Today we are a team of four photographers and an album designer, still based in the Pink City and still travelling for every story we can.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "12",
             "experience_label": "years of weddings",
             "points": [
@@ -671,28 +671,28 @@
                 "name": "Kavya Rathore",
                 "role": "Lead photographer & founder",
                 "bio": "Has photographed weddings since 2012 and still cries at most of them.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Imran Qureshi",
                 "role": "Photographer",
                 "bio": "Candid specialist and our night-time light expert.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Pooja Mathur",
                 "role": "Album designer",
                 "bio": "Lays out every album by hand.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rahul Saini",
                 "role": "Assistant & second shooter",
                 "bio": "Carries the bags and finds the best angles.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -737,7 +737,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -852,7 +852,7 @@
           "data": {
             "heading": "Getting married? Let’s talk about your day.",
             "description": "Send us your date and we will tell you within a day if we are free.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Check your date",
               "url": "page:contact"
@@ -872,7 +872,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Send us your date and we will tell you within a day if we are free.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -897,7 +897,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

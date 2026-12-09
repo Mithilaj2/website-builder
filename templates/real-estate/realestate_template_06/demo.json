@@ -31,25 +31,25 @@
         "name": "Apartments",
         "slug": "apartments",
         "description": "1 to 3 BHK flats in gated communities.",
-        "image": "theme:images/cat-apartments.svg"
+        "image": "theme:images/cat-apartments.webp"
       },
       {
         "name": "Independent houses",
         "slug": "houses",
         "description": "Houses and floors with terraces in quiet layouts.",
-        "image": "theme:images/cat-houses.svg"
+        "image": "theme:images/cat-houses.webp"
       },
       {
         "name": "Studios",
         "slug": "studios",
         "description": "Furnished studios for professionals.",
-        "image": "theme:images/cat-studios.svg"
+        "image": "theme:images/cat-studios.webp"
       },
       {
         "name": "Homes for sale",
         "slug": "for-sale",
         "description": "Owner-managed homes now on sale.",
-        "image": "theme:images/cat-for-sale.svg"
+        "image": "theme:images/cat-for-sale.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "apartments",
         "location": "HSR Layout",
         "price": 3800000,
-        "image": "theme:images/prop-hsr-2bhk.svg",
+        "image": "theme:images/prop-hsr-2bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -107,7 +107,7 @@
         "category": "apartments",
         "location": "Whitefield",
         "price": 5200000,
-        "image": "theme:images/prop-whitefield-3bhk.svg",
+        "image": "theme:images/prop-whitefield-3bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -155,7 +155,7 @@
         "category": "houses",
         "location": "Indiranagar",
         "price": 9500000,
-        "image": "theme:images/prop-indiranagar-house.svg",
+        "image": "theme:images/prop-indiranagar-house.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-bedroom.svg",
@@ -201,7 +201,7 @@
         "category": "studios",
         "location": "Koramangala",
         "price": 2200000,
-        "image": "theme:images/prop-koramangala-studio.svg",
+        "image": "theme:images/prop-koramangala-studio.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -248,7 +248,7 @@
         "category": "apartments",
         "location": "Electronic City",
         "price": 1600000,
-        "image": "theme:images/prop-ecity-1bhk.svg",
+        "image": "theme:images/prop-ecity-1bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -295,7 +295,7 @@
         "category": "for-sale",
         "location": "Sarjapur Road",
         "price": 1650000000,
-        "image": "theme:images/prop-sarjapur-3bhk-sale.svg",
+        "image": "theme:images/prop-sarjapur-3bhk-sale.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-balcony.svg",
@@ -340,7 +340,7 @@
         "category": "apartments",
         "location": "Bellandur",
         "price": 4100000,
-        "image": "theme:images/prop-bellandur-2bhk.svg",
+        "image": "theme:images/prop-bellandur-2bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -393,7 +393,7 @@
             "eyebrow": "Verified rentals · zero brokerage for tenants",
             "heading": "Rent a home you’ll love coming back to",
             "subheading": "Verified, well-kept flats and independent houses in Koramangala, HSR Layout, Whitefield and Indiranagar — with repairs handled by us.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -450,8 +450,8 @@
             "eyebrow": "About HomeHive",
             "heading": "Renting in Bengaluru, without the stress",
             "description": "<p>HomeHive started in 2016 with 12 flats in Koramangala. Today we manage more than 1,100 homes for owners across the city.</p><p>Tenants get verified homes and quick repairs; owners get reliable rent and a home that is looked after.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years in Bengaluru",
             "points": [
@@ -653,7 +653,7 @@
           "data": {
             "heading": "Own a home in Bengaluru?",
             "description": "Let HomeHive find a tenant and look after it. Most homes are let within 21 days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -673,7 +673,7 @@
           "data": {
             "heading": "About us",
             "subheading": "HomeHive rents verified homes to families and professionals, and manages 1,100 homes for owners across Bengaluru.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -682,8 +682,8 @@
             "eyebrow": "About HomeHive",
             "heading": "Renting in Bengaluru, without the stress",
             "description": "<p>HomeHive started in 2016 with 12 flats in Koramangala. Today we manage more than 1,100 homes for owners across the city.</p><p>Tenants get verified homes and quick repairs; owners get reliable rent and a home that is looked after.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years in Bengaluru",
             "points": [
@@ -777,28 +777,28 @@
                 "name": "Rahul Menon",
                 "role": "Co-founder",
                 "bio": "Started HomeHive in 2016 after a bad rental experience of his own.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Divya Krishnan",
                 "role": "Co-founder, Operations",
                 "bio": "Runs the maintenance and inspection teams.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Imran Sheikh",
                 "role": "Leasing manager — East",
                 "bio": "Whitefield, Marathahalli and Bellandur.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Ananya Reddy",
                 "role": "Owner relations",
                 "bio": "Looks after 400 owners living abroad.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -813,7 +813,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -948,7 +948,7 @@
           "data": {
             "heading": "Own a home in Bengaluru?",
             "description": "Let HomeHive find a tenant and look after it. Most homes are let within 21 days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -968,7 +968,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "K-RERA Agent Reg. No. PRM/KA/RERA/1251/309/AG/000000 (demo).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -982,28 +982,28 @@
                 "name": "Rahul Menon",
                 "role": "Co-founder",
                 "bio": "Started HomeHive in 2016 after a bad rental experience of his own.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Divya Krishnan",
                 "role": "Co-founder, Operations",
                 "bio": "Runs the maintenance and inspection teams.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Imran Sheikh",
                 "role": "Leasing manager — East",
                 "bio": "Whitefield, Marathahalli and Bellandur.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Ananya Reddy",
                 "role": "Owner relations",
                 "bio": "Looks after 400 owners living abroad.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1045,7 +1045,7 @@
           "data": {
             "heading": "Own a home in Bengaluru?",
             "description": "Let HomeHive find a tenant and look after it. Most homes are let within 21 days.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1065,7 +1065,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Bengaluru office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1090,7 +1090,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1111,7 +1111,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1132,7 +1132,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

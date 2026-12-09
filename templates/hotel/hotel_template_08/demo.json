@@ -30,19 +30,19 @@
         "name": "Dorms",
         "slug": "dorms",
         "description": "Four-, six- and eight-bed dorms.",
-        "image": "theme:images/cat-dorms.svg"
+        "image": "theme:images/cat-dorms.webp"
       },
       {
         "name": "Private rooms",
         "slug": "private",
         "description": "Private rooms for one or two.",
-        "image": "theme:images/cat-private.svg"
+        "image": "theme:images/cat-private.webp"
       },
       {
         "name": "Long stays",
         "slug": "long-stays",
         "description": "Weekly rates for yoga students.",
-        "image": "theme:images/cat-long-stays.svg"
+        "image": "theme:images/cat-long-stays.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Main building",
         "price": 65000,
         "price_note": "per bed",
-        "image": "theme:images/room-six-bed-dorm.svg",
+        "image": "theme:images/room-six-bed-dorm.webp",
         "gallery": [
-          "theme:images/room-female-dorm.svg",
-          "theme:images/amen-cafe.svg",
-          "theme:images/amen-yoga.svg"
+          "theme:images/room-female-dorm.webp",
+          "theme:images/amen-cafe.webp",
+          "theme:images/amen-yoga.webp"
         ],
         "attributes": {
           "guests": 1,
@@ -96,11 +96,11 @@
         "location": "Main building",
         "price": 75000,
         "price_note": "per bed",
-        "image": "theme:images/room-female-dorm.svg",
+        "image": "theme:images/room-female-dorm.webp",
         "gallery": [
-          "theme:images/room-six-bed-dorm.svg",
-          "theme:images/amen-yoga.svg",
-          "theme:images/amen-mountains.svg"
+          "theme:images/room-six-bed-dorm.webp",
+          "theme:images/amen-yoga.webp",
+          "theme:images/amen-mountains.webp"
         ],
         "attributes": {
           "guests": 1,
@@ -138,11 +138,11 @@
         "location": "Annexe",
         "price": 55000,
         "price_note": "per bed",
-        "image": "theme:images/room-eight-bed-dorm.svg",
+        "image": "theme:images/room-eight-bed-dorm.webp",
         "gallery": [
-          "theme:images/room-six-bed-dorm.svg",
-          "theme:images/amen-mountains.svg",
-          "theme:images/amen-bonfire.svg"
+          "theme:images/room-six-bed-dorm.webp",
+          "theme:images/amen-mountains.webp",
+          "theme:images/amen-bonfire.webp"
         ],
         "attributes": {
           "guests": 1,
@@ -178,11 +178,11 @@
         "location": "Main building",
         "price": 220000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-private-double.svg",
+        "image": "theme:images/room-private-double.webp",
         "gallery": [
-          "theme:images/room-private-twin.svg",
-          "theme:images/amen-bonfire.svg",
-          "theme:images/amen-camp.svg"
+          "theme:images/room-private-twin.webp",
+          "theme:images/amen-bonfire.webp",
+          "theme:images/amen-camp.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -220,11 +220,11 @@
         "location": "Main building",
         "price": 200000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-private-twin.svg",
+        "image": "theme:images/room-private-twin.webp",
         "gallery": [
-          "theme:images/room-private-double.svg",
-          "theme:images/amen-camp.svg",
-          "theme:images/amen-balcony.svg"
+          "theme:images/room-private-double.webp",
+          "theme:images/amen-camp.webp",
+          "theme:images/amen-balcony.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -260,11 +260,11 @@
         "location": "Rooftop",
         "price": 320000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-river-view-room.svg",
+        "image": "theme:images/room-river-view-room.webp",
         "gallery": [
-          "theme:images/room-private-double.svg",
-          "theme:images/amen-balcony.svg",
-          "theme:images/amen-cafe.svg"
+          "theme:images/room-private-double.webp",
+          "theme:images/amen-balcony.webp",
+          "theme:images/amen-cafe.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -301,11 +301,11 @@
         "location": "Annexe",
         "price": 1200000,
         "price_note": "per month",
-        "image": "theme:images/room-monthly-bed.svg",
+        "image": "theme:images/room-monthly-bed.webp",
         "gallery": [
-          "theme:images/amen-cafe.svg",
-          "theme:images/amen-yoga.svg",
-          "theme:images/amen-mountains.svg"
+          "theme:images/amen-cafe.webp",
+          "theme:images/amen-yoga.webp",
+          "theme:images/amen-mountains.webp"
         ],
         "attributes": {
           "guests": 1,
@@ -346,7 +346,7 @@
             "eyebrow": "Dorms · private rooms · rooftop café",
             "heading": "Make friends by the Ganga",
             "subheading": "Clean dorms and private rooms in Tapovan with a rooftop café, morning yoga, rafting trips and the best sunset view in Rishikesh.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -378,8 +378,8 @@
             "eyebrow": "Welcome",
             "heading": "A hostel built by backpackers",
             "description": "<p>Ganga Nomad opened in 2017, built by a backpacker who wanted the hostel he had always looked for.</p><p>Today guests from 120 countries have shared our rooftop, our chai and the sunset over the Ganga.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "9",
             "experience_label": "years in Tapovan",
             "points": [
@@ -434,7 +434,7 @@
             "items": [
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/amen-cafe.svg",
+                "image": "theme:images/amen-cafe.webp",
                 "title": "Rooftop café",
                 "description": "Shakshuka, smoothie bowls and chai facing the river.",
                 "link": {
@@ -444,7 +444,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Free morning yoga",
                 "description": "Every day at 7 am on the rooftop.",
                 "link": {
@@ -454,7 +454,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "title": "River rafting",
                 "description": "16 km and 26 km rafting trips.",
                 "link": {
@@ -464,7 +464,7 @@
               },
               {
                 "icon": "bi-music-note-beamed",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Jam nights",
                 "description": "Guitar circles every Wednesday and Saturday.",
                 "link": {
@@ -474,7 +474,7 @@
               },
               {
                 "icon": "bi-tree",
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "title": "Waterfall treks",
                 "description": "Day treks to Neer Garh and beyond.",
                 "link": {
@@ -484,7 +484,7 @@
               },
               {
                 "icon": "bi-people",
-                "image": "theme:images/amen-balcony.svg",
+                "image": "theme:images/amen-balcony.webp",
                 "title": "Co-working corner",
                 "description": "Fast Wi-Fi and desks for digital nomads.",
                 "link": {
@@ -536,27 +536,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-cafe.svg",
+                "image": "theme:images/amen-cafe.webp",
                 "caption": "The café"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               },
               {
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/amen-balcony.svg",
+                "image": "theme:images/amen-balcony.webp",
                 "caption": "Balcony view"
               }
             ]
@@ -626,7 +626,7 @@
           "data": {
             "heading": "Your bed by the Ganga",
             "description": "Book direct for the lowest price, free yoga and a welcome chai.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -646,7 +646,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A social backpacker hostel in Tapovan with dorms, private rooms, a rooftop café facing the Ganga, yoga and rafting trips.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -655,8 +655,8 @@
             "eyebrow": "Welcome",
             "heading": "A hostel built by backpackers",
             "description": "<p>Ganga Nomad opened in 2017, built by a backpacker who wanted the hostel he had always looked for.</p><p>Today guests from 120 countries have shared our rooftop, our chai and the sunset over the Ganga.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "9",
             "experience_label": "years in Tapovan",
             "points": [
@@ -718,28 +718,28 @@
                 "name": "Aditya Rawat",
                 "role": "Founder",
                 "bio": "Backpacked 40 countries before opening the hostel.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Sana Qureshi",
                 "role": "Hostel manager",
                 "bio": "Knows every guest by name.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Mohit",
                 "role": "Café chef",
                 "bio": "Makes the famous shakshuka.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Devika",
                 "role": "Yoga teacher",
                 "bio": "Leads the 7 am class.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -782,7 +782,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -795,7 +795,7 @@
             "items": [
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/amen-cafe.svg",
+                "image": "theme:images/amen-cafe.webp",
                 "title": "Rooftop café",
                 "description": "Shakshuka, smoothie bowls and chai facing the river.",
                 "link": {
@@ -805,7 +805,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Free morning yoga",
                 "description": "Every day at 7 am on the rooftop.",
                 "link": {
@@ -815,7 +815,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "title": "River rafting",
                 "description": "16 km and 26 km rafting trips.",
                 "link": {
@@ -825,7 +825,7 @@
               },
               {
                 "icon": "bi-music-note-beamed",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Jam nights",
                 "description": "Guitar circles every Wednesday and Saturday.",
                 "link": {
@@ -835,7 +835,7 @@
               },
               {
                 "icon": "bi-tree",
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "title": "Waterfall treks",
                 "description": "Day treks to Neer Garh and beyond.",
                 "link": {
@@ -845,7 +845,7 @@
               },
               {
                 "icon": "bi-people",
-                "image": "theme:images/amen-balcony.svg",
+                "image": "theme:images/amen-balcony.webp",
                 "title": "Co-working corner",
                 "description": "Fast Wi-Fi and desks for digital nomads.",
                 "link": {
@@ -865,27 +865,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-cafe.svg",
+                "image": "theme:images/amen-cafe.webp",
                 "caption": "The café"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               },
               {
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/amen-balcony.svg",
+                "image": "theme:images/amen-balcony.webp",
                 "caption": "Balcony view"
               }
             ]
@@ -896,7 +896,7 @@
           "data": {
             "heading": "Your bed by the Ganga",
             "description": "Book direct for the lowest price, free yoga and a welcome chai.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -916,7 +916,7 @@
           "data": {
             "heading": "Groups & retreats",
             "subheading": "Bring your group",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -925,7 +925,7 @@
             "eyebrow": "Celebrations",
             "heading": "Bring your group",
             "description": "<p>Yoga retreats, college trips and friends’ getaways — book the whole annexe for up to 30 people, with meals from our café.</p>",
-            "image": "theme:images/amen-cafe.svg",
+            "image": "theme:images/amen-cafe.webp",
             "image_2": "",
             "experience_number": "30",
             "experience_label": "Guests in the annexe",
@@ -992,7 +992,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1068,7 +1068,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1089,7 +1089,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

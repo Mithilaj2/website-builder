@@ -31,25 +31,25 @@
         "name": "Apartments",
         "slug": "apartments",
         "description": "2 and 3 BHK homes in gated towers with clubhouses.",
-        "image": "theme:images/cat-apartments.svg"
+        "image": "theme:images/cat-apartments.webp"
       },
       {
         "name": "Luxury residences",
         "slug": "luxury",
         "description": "4 BHK residences and penthouses with private decks.",
-        "image": "theme:images/cat-luxury.svg"
+        "image": "theme:images/cat-luxury.webp"
       },
       {
         "name": "Row houses",
         "slug": "row-houses",
         "description": "Independent duplex row houses in gated societies.",
-        "image": "theme:images/cat-row-houses.svg"
+        "image": "theme:images/cat-row-houses.webp"
       },
       {
         "name": "Commercial",
         "slug": "commercial",
         "description": "Showrooms and offices in our mixed-use projects.",
-        "image": "theme:images/cat-commercial.svg"
+        "image": "theme:images/cat-commercial.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "apartments",
         "location": "Shela",
         "price": 890000000,
-        "image": "theme:images/prop-navkar-skyline-3bhk.svg",
+        "image": "theme:images/prop-navkar-skyline-3bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -108,7 +108,7 @@
         "category": "apartments",
         "location": "Gota",
         "price": 545000000,
-        "image": "theme:images/prop-navkar-greens-2bhk.svg",
+        "image": "theme:images/prop-navkar-greens-2bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -157,7 +157,7 @@
         "category": "luxury",
         "location": "Sindhu Bhavan Road",
         "price": 3150000000,
-        "image": "theme:images/prop-navkar-elysium.svg",
+        "image": "theme:images/prop-navkar-elysium.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-balcony.svg",
@@ -205,7 +205,7 @@
         "category": "row-houses",
         "location": "South Bopal",
         "price": 1650000000,
-        "image": "theme:images/prop-navkar-villas.svg",
+        "image": "theme:images/prop-navkar-villas.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -250,7 +250,7 @@
         "category": "commercial",
         "location": "Science City Road",
         "price": 1250000000,
-        "image": "theme:images/prop-navkar-square.svg",
+        "image": "theme:images/prop-navkar-square.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -291,7 +291,7 @@
         "category": "apartments",
         "location": "Kudasan, Gandhinagar",
         "price": 460000000,
-        "image": "theme:images/prop-navkar-aangan.svg",
+        "image": "theme:images/prop-navkar-aangan.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -340,7 +340,7 @@
         "category": "apartments",
         "location": "Vastrapur",
         "price": 980000000,
-        "image": "theme:images/prop-navkar-heights.svg",
+        "image": "theme:images/prop-navkar-heights.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -393,7 +393,7 @@
             "eyebrow": "GujRERA-registered projects",
             "heading": "Homes built to last, by Navkar",
             "subheading": "Ready and under-construction 2, 3 and 4 BHK homes in Shela, Gota, South Bopal and Gandhinagar — with sample flats open every day.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -450,8 +450,8 @@
             "eyebrow": "About Navkar",
             "heading": "Building Ahmedabad’s homes since 1998",
             "description": "<p>Navkar Developers began with a 24-flat building in Navrangpura. Twenty-eight years later we have delivered 64 projects and more than 6,000 homes.</p><p>We publish our construction progress every month and have delivered every project on time since 2012.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "28",
             "experience_label": "years of building",
             "points": [
@@ -653,7 +653,7 @@
           "data": {
             "heading": "Visit a sample flat this weekend",
             "description": "Sample flats are open every day from 10 am. Book a visit and we will reserve a time for you.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -673,7 +673,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Navkar Developers has built over 6,000 homes across Ahmedabad and Gandhinagar since 1998.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -682,8 +682,8 @@
             "eyebrow": "About Navkar",
             "heading": "Building Ahmedabad’s homes since 1998",
             "description": "<p>Navkar Developers began with a 24-flat building in Navrangpura. Twenty-eight years later we have delivered 64 projects and more than 6,000 homes.</p><p>We publish our construction progress every month and have delivered every project on time since 2012.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "28",
             "experience_label": "years of building",
             "points": [
@@ -777,28 +777,28 @@
                 "name": "Bharat Mehta",
                 "role": "Chairman",
                 "bio": "Founded Navkar in 1998; 64 projects delivered.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Riya Mehta",
                 "role": "Director, Projects",
                 "bio": "Leads design and construction across all sites.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Jignesh Parikh",
                 "role": "Head of sales",
                 "bio": "Runs the sample flats and the loan desk.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Nisha Trivedi",
                 "role": "Customer care",
                 "bio": "Handles possession and after-sales service.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -813,7 +813,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -948,7 +948,7 @@
           "data": {
             "heading": "Visit a sample flat this weekend",
             "description": "Sample flats are open every day from 10 am. Book a visit and we will reserve a time for you.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -968,7 +968,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "All projects registered with GujRERA (demo numbers).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -982,28 +982,28 @@
                 "name": "Bharat Mehta",
                 "role": "Chairman",
                 "bio": "Founded Navkar in 1998; 64 projects delivered.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Riya Mehta",
                 "role": "Director, Projects",
                 "bio": "Leads design and construction across all sites.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Jignesh Parikh",
                 "role": "Head of sales",
                 "bio": "Runs the sample flats and the loan desk.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Nisha Trivedi",
                 "role": "Customer care",
                 "bio": "Handles possession and after-sales service.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1045,7 +1045,7 @@
           "data": {
             "heading": "Visit a sample flat this weekend",
             "description": "Sample flats are open every day from 10 am. Book a visit and we will reserve a time for you.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1065,7 +1065,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Ahmedabad office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1090,7 +1090,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1111,7 +1111,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1132,7 +1132,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
