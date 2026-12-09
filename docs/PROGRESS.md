@@ -21,23 +21,35 @@ Generated websites on the builder server ask for the QA password. Channel Softec
   - **Everyone with the link** opens with no password. The card shows the link, with Copy and WhatsApp.
   - **Let Google and other search engines list it** is optional and off by default.
   - The website's link line shows **Public — no password** instead of the QA login.
-- **How it works:** the builder lists public websites in `generated_websites/.htaccess`, one `Require expr "%{REQUEST_FILENAME} =~ m#/<folder>(/|$)#"` line each, next to `Require valid-user`.
-  - The match is on the file Apache resolved, so `../`, `%2e%2e` and query-string tricks cannot reach another website.
-  - Nothing inside the website changes, so exports and regeneration are unaffected.
-- **Search engines:** every generated website on the builder server now sends `X-Robots-Tag: noindex, nofollow` (when mod_headers is available). A public website allowed to be listed is the only exception.
-- **Archiving and deleting:** archiving takes a website off the public list and restoring puts it back. Deleting removes it.
-- **Who can change it:** people with `websites.manage` (Admins and Super Admins). Changes are logged in the Activity Log.
+- **Check after saving:** the builder opens the link without a password, the way a visitor would, and says on the card whether it opened or still asked for a password.
+- **Protection now sits in each website's own `.htaccess`.**
+  - **Why it moved:** the first version kept one password rule on `generated_websites/` and listed exceptions with `Require expr`. Channel Softech's host runs **LiteSpeed**, which ignores those exceptions, so the client was still asked for the password.
+  - **Team-only websites:** each one starts its `.htaccess` with a builder-managed block (`# BEGIN Channel Softech QA` … `# END Channel Softech QA`) holding the Basic Auth rules and `X-Robots-Tag: noindex, nofollow`.
+  - **Public websites:** the block only keeps them out of search engines. A public website allowed to be listed has no block at all.
+  - **`generated_websites/.htaccess`:** now only blocks folder listings.
+  - **Why this works on both servers:** each website's protection is path-based, so it needs no override support from the server.
+- **Generation:** the block is written into the new code before the swap, so a team-only website is never briefly open.
+- **Exports and update packages** remove the block, so an installed website never asks for the QA password.
+- **After an upgrade:** opening any website's page in the builder moves the old single rule into the websites automatically.
+- **Archiving and deleting:** archiving takes a website back to team only, restoring makes it public again, and deleting removes the entry.
+- **Who can change it:** people with `websites.manage`. Changes are logged in the Activity Log.
 - **Database:** migration `004_website_access.sql` (`wb_website_access`) is applied automatically.
 
 ### Tests
-- New `tests/public_websites_test.php`: 21 checks, run on **Apache 2.4 with mod_php**, since Basic Auth needs Apache. They cover:
+- New `tests/public_websites_test.php`: 27 checks, run on **Apache 2.4 with mod_php**. They cover:
   - the default (401 and noindex), and a public website with its pages (200);
-  - other websites still asking for the password, also through the public website's address via `../`, `%2e%2e` and a query string;
+  - the block in each website and the folder above;
+  - the check after saving reporting "opens", and later "asks for the password";
+  - other websites still asking for the password, also via `../`, `%2e%2e` and a query string;
   - no folder listing, and the QA login still working;
-  - allowing search engines, which affects only that website;
-  - team only again, archive, restore, and the login needed to change access.
-- Payment webhooks still reach protected websites, as before.
-- Phase 3 (79 checks) passes, and the card was checked in a browser.
+  - allowing search engines;
+  - exports without the block;
+  - archive and restore;
+  - moving the old layout after an upgrade;
+  - regeneration keeping a team-only website protected, with its website checks passing through Apache with the QA login.
+- Phase 3 passes (79 checks), with the website checks run through Apache.
+- Phase 6 passes (53 checks): export, install on a separate folder and database (a second account), and update. The installed website opens with no password.
+- LiteSpeed itself could not be run here. Its support for per-folder Basic Auth is standard, and the check after saving reports the real result on the server.
 
 ## Sharing designs with clients (share links)
 

@@ -51,7 +51,18 @@ final class QaAccess
         return $plain;
     }
 
-    /** (Re)write the .htpasswd and the Basic Auth .htaccess for generated_websites/. */
+    /** Marks the builder-managed block at the top of each generated website's .htaccess. */
+    private const BEGIN = '# BEGIN Channel Softech QA';
+    private const END = '# END Channel Softech QA';
+    /** Version of the protection layout written to generated_websites/.htaccess. */
+    private const LAYOUT = '# qa-layout: 2';
+
+    /**
+     * (Re)write the .htpasswd, generated_websites/.htaccess (no folder listing) and the QA block in
+     * every generated website's own .htaccess. Each website carries its own protection, so a public
+     * website simply has none: this works on Apache and on LiteSpeed, which does not support
+     * "Require expr" exceptions in a parent folder.
+     */
     public static function writeFiles(?string $plain = null): void
     {
         $plain ??= self::password();
@@ -61,21 +72,95 @@ final class QaAccess
         }
         file_put_contents($dir . '/.htpasswd', self::USER . ':' . password_hash($plain, PASSWORD_BCRYPT) . "\n", LOCK_EX);
         @chmod($dir . '/.htpasswd', 0644);
-        $htpasswd = realpath($dir . '/.htpasswd') ?: $dir . '/.htpasswd';
-        $ht = "# Written by the builder (Settings). QA copies of generated websites: team access only.\n"
-            . "Options -Indexes\n"
-            . "AuthType Basic\n"
-            . "AuthName \"Channel Softech QA\"\n"
-            . 'AuthUserFile "' . str_replace('"', '', $htpasswd) . "\"\n"
-            // Payment gateway webhooks must reach QA websites without the password; they carry their own signatures.
-            . "<RequireAny>\n"
-            // THE_REQUEST (the original request line), because the website's front controller rewrites the URI to index.php.
-            . "    Require expr \"%{THE_REQUEST} =~ m#^POST /[^ ?]*/pay/webhook/[a-z]+(\\\\?[^ ]*)? HTTP/#\"\n"
-            . self::publicRules()
-            . "    Require valid-user\n"
-            . "</RequireAny>\n"
-            . self::robotsRules();
-        file_put_contents(SITES_PATH . '/.htaccess', $ht, LOCK_EX);
+        $ht = "# Written by the builder. QA copies of generated websites: each website's own .htaccess\n"
+            . "# asks for the QA password unless the website was made public (Review & generate).\n"
+            . self::LAYOUT . "\n"
+            . "Options -Indexes\n";
+        if (@file_put_contents(SITES_PATH . '/.htaccess', $ht, LOCK_EX) === false) {
+            throw new \RuntimeException('Cannot write generated_websites/.htaccess. Check that the folder is writable.');
+        }
+        $public = self::publicSites();
+        foreach (glob(SITES_PATH . '/site_*', GLOB_ONLYDIR) ?: [] as $site) {
+            if (is_file("$site/.htaccess")) {
+                self::protect($site, $public[basename($site)] ?? null);
+            }
+        }
+    }
+
+    /** Rewrite the files once after an upgrade from the old layout (one parent-folder rule). */
+    public static function ensureCurrent(): void
+    {
+        $f = SITES_PATH . '/.htaccess';
+        if (!is_file($f) || !str_contains((string) file_get_contents($f), self::LAYOUT)) {
+            try {
+                self::writeFiles();
+            } catch (\Throwable $e) {
+                \App\Core\Logger::error('QA files not updated: ' . $e->getMessage());
+            }
+        }
+    }
+
+    /**
+     * Put the right block at the top of one website's .htaccess.
+     * $public: null = team only (password); false = public, kept out of search engines; true = public and listed.
+     */
+    public static function protect(string $siteDir, ?bool $public): void
+    {
+        $file = "$siteDir/.htaccess";
+        $body = self::strip((string) @file_get_contents($file));
+        $block = '';
+        if ($public === null) {
+            $htpasswd = realpath(STORAGE_PATH . '/qa/.htpasswd') ?: STORAGE_PATH . '/qa/.htpasswd';
+            $block = self::BEGIN . " (managed by the builder: QA copy, team only; never part of an export)\n"
+                . "AuthType Basic\n"
+                . "AuthName \"Channel Softech QA\"\n"
+                . 'AuthUserFile "' . str_replace('"', '', $htpasswd) . "\"\n"
+                // Payment gateway webhooks must reach QA websites without the password; they carry their own signatures.
+                . "<RequireAny>\n"
+                // THE_REQUEST (the original request line), because the front controller rewrites the URI to index.php.
+                . "    Require expr \"%{THE_REQUEST} =~ m#^POST /[^ ?]*/pay/webhook/[a-z]+(\\\\?[^ ]*)? HTTP/#\"\n"
+                . "    Require valid-user\n"
+                . "</RequireAny>\n"
+                . self::noindex()
+                . self::END . "\n";
+        } elseif ($public === false) {
+            $block = self::BEGIN . " (managed by the builder: public QA copy, kept out of search engines; never part of an export)\n"
+                . self::noindex()
+                . self::END . "\n";
+        }
+        $new = $block . $body;
+        if ($new !== (string) @file_get_contents($file)) {
+            file_put_contents($file, $new, LOCK_EX);
+        }
+    }
+
+    /** A website's .htaccess without the builder's QA block (for exports and update packages). */
+    public static function strip(string $htaccess): string
+    {
+        return (string) preg_replace('/^' . preg_quote(self::BEGIN, '/') . '.*?^' . preg_quote(self::END, '/') . '\R?/ms', '', $htaccess);
+    }
+
+    /**
+     * Open the website's link without the password, the way a client would.
+     * @return array{status:int, open:bool|null} open = null when the check could not run
+     */
+    public static function check(array $website): array
+    {
+        $url = self::siteUrl($website);
+        if (!function_exists('curl_init')) {
+            return ['status' => 0, 'open' => null];
+        }
+        $ch = curl_init($url);
+        curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 12, CURLOPT_CONNECTTIMEOUT => 6, CURLOPT_FOLLOWLOCATION => false, CURLOPT_USERAGENT => 'ChannelSoftech-Builder-AccessCheck']);
+        curl_exec($ch);
+        $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+        unset($ch);
+        return ['status' => $status, 'open' => $status === 0 ? null : $status !== 401];
+    }
+
+    private static function noindex(): string
+    {
+        return "<IfModule mod_headers.c>\n    Header always set X-Robots-Tag \"noindex, nofollow\"\n</IfModule>\n";
     }
 
     /** Is this website open to everyone on the builder server? Returns ['public' => bool, 'indexing' => bool]. */
@@ -89,8 +174,8 @@ final class QaAccess
         return ['public' => (bool) ($a['is_public'] ?? false), 'indexing' => (bool) ($a['is_public'] ?? false) && (bool) ($a['allow_indexing'] ?? false)];
     }
 
-    /** Folders of public websites (not archived), with whether search engines may list them. */
-    private static function publicSites(): array
+    /** Folders of public websites (not archived) => whether search engines may list them. */
+    public static function publicSites(): array
     {
         try {
             $rows = Database::fetchAll(
@@ -102,35 +187,8 @@ final class QaAccess
         }
         $out = [];
         foreach ($rows as $r) {
-            $folder = basename((string) $r['folder_path']);
-            if (preg_match('/^site_[0-9]+_[a-z0-9-]+$/', $folder)) { // only names that are safe in a pattern
-                $out[$folder] = (bool) $r['allow_indexing'];
-            }
+            $out[basename((string) $r['folder_path'])] = (bool) $r['allow_indexing'];
         }
         return $out;
-    }
-
-    /** One line per public website: the request maps to a file inside its folder (after Apache resolved the path). */
-    private static function publicRules(): string
-    {
-        $out = '';
-        foreach (array_keys(self::publicSites()) as $folder) {
-            $out .= "    Require expr \"%{REQUEST_FILENAME} =~ m#/{$folder}(/|\$)#\"\n";
-        }
-        return $out;
-    }
-
-    /** Keep generated websites out of search engines, except public ones allowed to be listed. */
-    private static function robotsRules(): string
-    {
-        $listed = array_keys(array_filter(self::publicSites()));
-        $out = "<IfModule mod_headers.c>\n"
-            . "    Header always set X-Robots-Tag \"noindex, nofollow\"\n";
-        if ($listed) {
-            $out .= "    <If \"%{REQUEST_FILENAME} =~ m#/(" . implode('|', $listed) . ")(/|\$)#\">\n"
-                . "        Header always unset X-Robots-Tag\n"
-                . "    </If>\n";
-        }
-        return $out . "</IfModule>\n";
     }
 }

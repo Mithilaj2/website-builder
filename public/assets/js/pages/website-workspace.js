@@ -788,6 +788,19 @@ $(function () {
   $f.on('wb:saved', function (e, res) {
     $('#accessBadge').text(res.public ? 'Public' : 'Team only').toggleClass('text-bg-success', res.public).toggleClass('text-bg-secondary', !res.public);
     $('#accessLink').toggleClass('d-none', !res.public);
+    // The builder opened the link without a password, as a visitor would
+    const c = res.check || {}, $c = $('#accessCheck').removeClass('d-none text-success text-danger text-muted');
+    if (c.open === null || c.open === undefined) {
+      $c.addClass('text-muted').text('Could not check the link from the server. Open it in a private browser window to confirm.');
+    } else if (res.public && c.open) {
+      $c.addClass('text-success').html('<i class="bi bi-check-circle-fill me-1"></i>Checked: the link opens without a password.');
+    } else if (res.public) {
+      $c.addClass('text-danger').html('<i class="bi bi-exclamation-octagon-fill me-1"></i>Your server still asks for a password at this link (HTTP ' + c.status + '). Send this message to support so we can check the server settings.');
+    } else if (!c.open) {
+      $c.addClass('text-success').html('<i class="bi bi-lock-fill me-1"></i>Checked: the link asks for the QA password.');
+    } else {
+      $c.addClass('text-danger').html('<i class="bi bi-exclamation-octagon-fill me-1"></i>The link still opens without a password (HTTP ' + c.status + ').');
+    }
     if (typeof window.wbLoadGenerations === 'function') window.wbLoadGenerations();
   });
   $('#accessCopy').on('click', function () {

@@ -154,6 +154,7 @@ final class WebsiteController extends SiteController
         if ($step < 1 || $step > 8) {
             $step = in_array($w['status'], ['draft'], true) ? max(1, min(8, (int) $w['wizard_step'])) : 8;
         }
+        QaAccess::ensureCurrent(); // after an upgrade: move QA protection into each website's .htaccess
         View::render('websites/show', [
             'title' => $w['name'],
             'active' => 'websites',
@@ -283,10 +284,11 @@ final class WebsiteController extends SiteController
             [$svc->id(), $public ? 1 : 0, $indexing ? 1 : 0, Auth::id(), now()]
         );
         QaAccess::writeFiles();
+        $check = QaAccess::check($w);
         Activity::log($public ? 'website.made_public' : 'website.made_private', 'website', $svc->id(), $w['name'] . ($public ? ($indexing ? ' (search engines allowed)' : ' (hidden from search engines)') : ''));
         Response::ok(
             $public ? 'Anyone with the link can now open the website' . ($indexing ? ', and search engines may list it.' : '.') : 'Only the team can open the website now (QA password).',
-            ['public' => $public, 'indexing' => $indexing, 'url' => QaAccess::siteUrl($w)]
+            ['public' => $public, 'indexing' => $indexing, 'url' => QaAccess::siteUrl($w), 'check' => $check]
         );
     }
 

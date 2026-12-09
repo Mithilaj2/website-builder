@@ -284,7 +284,8 @@ $steps = [1 => ['Client & website', 'bi-person-vcard'], 2 => ['Template', 'bi-la
                   <label class="form-check-label small" for="accessIndexing">Let Google and other search engines list it <span class="text-muted">(only when this is the client's real, finished website)</span></label>
                 </div>
                 <div class="alert alert-warning small py-2 mt-3 mb-2 <?= $access['public'] ? '' : 'd-none' ?>" id="accessWarn">Anyone with the link can see everything on the website, including demo text and images still in place. Forms on it send real enquiries.</div>
-                <button class="btn btn-sm btn-primary mt-2" type="submit" data-busy-text="Saving…">Save</button>
+                <button class="btn btn-sm btn-primary mt-2" type="submit" data-busy-text="Saving and checking…">Save</button>
+                <div class="small mt-2 d-none" id="accessCheck" role="status"></div>
               </form>
             <?php elseif (!$generatedOk): ?>
               <div class="small text-muted">Generate the website first.</div>

@@ -7,6 +7,7 @@ use App\Core\Activity;
 use App\Core\Auth;
 use App\Core\Database;
 use App\Core\Logger;
+use App\Modules\Generator\QaAccess;
 use App\Modules\Websites\SiteService;
 use RuntimeException;
 use Throwable;
@@ -285,7 +286,11 @@ final class Exporter
         $n = 0;
         foreach (self::CODE as $entry) {
             $path = "$src/$entry";
-            if (is_file($path)) {
+            if ($entry === '.htaccess' && is_file($path)) {
+                // Without the builder's QA block: an installed website never asks for the QA password.
+                $z->addFromString($entry, QaAccess::strip((string) file_get_contents($path)));
+                $n++;
+            } elseif (is_file($path)) {
                 $z->addFile($path, $entry);
                 $n++;
             } elseif (is_dir($path)) {
