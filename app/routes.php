@@ -104,6 +104,7 @@ return static function (Router $r): void {
     $r->post('websites/{id}/generations/{run}/step', [GeneratorController::class, 'step'], 'websites.manage');
     $r->post('websites/{id}/generations/{run}/retry', [GeneratorController::class, 'retry'], 'websites.manage');
     $r->get('websites/{id}/preview', [PreviewController::class, 'website'], 'websites.view');
+    $r->post('websites/{id}/access', [WebsiteController::class, 'access'], 'websites.manage');
     $r->get('websites/{id}/export', [ExportController::class, 'page'], 'websites.view');
     $r->get('websites/{id}/exports', [ExportController::class, 'history'], 'websites.view');
     $r->post('websites/{id}/exports', [ExportController::class, 'start'], 'websites.manage');

@@ -652,6 +652,7 @@ $(function () {
   $('#checklistReload').on('click', loadChecklist);
 
   function loadHistory() {
+    window.wbLoadGenerations = loadHistory;
     $.getJSON(U('generations')).done(function (res) {
       const $h = $('#genHistory').empty();
       if (!res.runs.length) { $h.html('<div class="p-3 text-muted">Not generated yet.</div>'); }
@@ -666,7 +667,8 @@ $(function () {
       const generated = ['generated', 'testing', 'ready', 'deployed'].indexOf(cfg.status) >= 0 || res.runs.some(r => r.status === 'success');
       $('#qaInfo').html(generated
         ? '<i class="bi bi-globe2 me-1"></i>Generated website: <a href="' + WB.esc(res.site_url) + '" target="_blank" rel="noopener">' + WB.esc(res.site_url) + '</a>' +
-          (res.qa_password ? '<span class="text-muted ms-2">QA login: <code>' + WB.esc(res.qa_user) + '</code> / <code data-qa-pw>••••••••</code>' +
+          (res.public ? '<span class="badge text-bg-success ms-2">Public — no password</span>' : '') +
+          (res.qa_password && !res.public ? '<span class="text-muted ms-2">QA login: <code>' + WB.esc(res.qa_user) + '</code> / <code data-qa-pw>••••••••</code>' +
             ' <button type="button" class="btn btn-link btn-sm p-0 ms-1 align-baseline" data-qa-show aria-pressed="false">Show</button>' +
             ' <button type="button" class="btn btn-link btn-sm p-0 ms-1 align-baseline" data-qa-copy>Copy</button></span>' : '')
         : '<span class="text-muted">The preview above is rendered by the builder. After generation, the standalone website address appears here.</span>');
@@ -771,4 +773,27 @@ $(function () {
   if ($('#mediaManager').length && !$('[data-panel="media"]').length) mediaManager = new MediaBrowser($('#mediaManager'), { mode: 'manage' });
   if ($('#previewFrame').length && !$('[data-panel]').length) loadPreview();
   if (cfg.step) goStep(cfg.step);
+});
+
+/* Review & generate: who can open the generated website */
+$(function () {
+  const $f = $('#accessForm');
+  if (!$f.length) return;
+  function sync() {
+    const pub = $f.find('[name=public]:checked').val() === '1';
+    $('#accessIndexingWrap, #accessWarn').toggleClass('d-none', !pub);
+    if (!pub) $('#accessIndexing').prop('checked', false);
+  }
+  $f.on('change', '[name=public]', sync);
+  $f.on('wb:saved', function (e, res) {
+    $('#accessBadge').text(res.public ? 'Public' : 'Team only').toggleClass('text-bg-success', res.public).toggleClass('text-bg-secondary', !res.public);
+    $('#accessLink').toggleClass('d-none', !res.public);
+    if (typeof window.wbLoadGenerations === 'function') window.wbLoadGenerations();
+  });
+  $('#accessCopy').on('click', function () {
+    const v = $('#accessUrl').val();
+    const ok = () => WB.toast('Link copied.');
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(v).then(ok, () => WB.toast('Copy failed. Select the link and copy it.', 'warning'));
+    else { const $t = $('<textarea class="visually-hidden">').val(v).appendTo('body'); $t[0].select(); document.execCommand('copy'); $t.remove(); ok(); }
+  });
 });

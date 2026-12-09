@@ -68,6 +68,23 @@ Each website has its own admin at `<website address>/admin`. In the builder, ope
 
 For enquiry emails, the client (or you) should set **Settings → Email → SMTP** in the website admin, with a mailbox on the client's domain (cPanel → Email Accounts → Connect Devices shows the SMTP server and port).
 
+## Making a generated website public
+
+Generated websites on the builder server ask for the QA username and password, so only your team sees them. Never give that login to a client: it is the same for every website.
+
+**To let a client (or anyone) open one website:**
+1. Open the website, go to **Review & generate**, and find **Who can open the website**.
+2. Choose **Everyone with the link** and click **Save**.
+3. Copy the link, or send it on WhatsApp. It opens with no password.
+
+**What stays protected:** all other websites keep asking for the password.
+
+**Search engines:** public websites are still kept out of Google unless you tick **Let Google and other search engines list it**. Only tick it when this is the client's real, finished website and it will stay on this server.
+
+**Back to team only:** choose **Team only** and save. Archiving a website also takes it off.
+
+**Hosting:** this changes nothing inside the website. An exported website installed on the client's own hosting is public anyway, with no QA password.
+
 ## Sharing designs with a client
 
 When a client asks to see what you offer, send them a link instead of a builder login.

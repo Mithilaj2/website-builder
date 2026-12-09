@@ -261,6 +261,43 @@ $steps = [1 => ['Client & website', 'bi-person-vcard'], 2 => ['Template', 'bi-la
             </div>
           </div>
         </div>
+        <?php $generatedOk = is_file(BASE_PATH . '/' . $w['folder_path'] . '/generation.json'); ?>
+        <div class="card mb-3" id="accessCard">
+          <div class="card-header d-flex align-items-center"><i class="bi bi-globe2 me-2"></i>Who can open the website
+            <span class="badge ms-auto <?= $access['public'] ? 'text-bg-success' : 'text-bg-secondary' ?>" id="accessBadge"><?= $access['public'] ? 'Public' : 'Team only' ?></span>
+          </div>
+          <div class="card-body">
+            <p class="small text-muted mb-3">On this server, generated websites need the QA password so only your team sees them. Make a website public to share it with the client or anyone else: they open the link with no password.</p>
+            <?php if (can('websites.manage') && $generatedOk && $w['status'] !== 'archived'): ?>
+              <form data-ajax action="<?= e(url('websites/' . $w['id'] . '/access')) ?>" id="accessForm" novalidate>
+                <?= csrf_field() ?>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="public" id="accessTeam" value="0" <?= $access['public'] ? '' : 'checked' ?>>
+                  <label class="form-check-label" for="accessTeam"><strong>Team only</strong> <span class="text-muted small">— asks for the QA username and password</span></label>
+                </div>
+                <div class="form-check mt-1">
+                  <input class="form-check-input" type="radio" name="public" id="accessPublic" value="1" <?= $access['public'] ? 'checked' : '' ?>>
+                  <label class="form-check-label" for="accessPublic"><strong>Everyone with the link</strong> <span class="text-muted small">— no password</span></label>
+                </div>
+                <div class="form-check ms-4 mt-1 <?= $access['public'] ? '' : 'd-none' ?>" id="accessIndexingWrap">
+                  <input class="form-check-input" type="checkbox" name="indexing" id="accessIndexing" value="1" <?= $access['indexing'] ? 'checked' : '' ?>>
+                  <label class="form-check-label small" for="accessIndexing">Let Google and other search engines list it <span class="text-muted">(only when this is the client's real, finished website)</span></label>
+                </div>
+                <div class="alert alert-warning small py-2 mt-3 mb-2 <?= $access['public'] ? '' : 'd-none' ?>" id="accessWarn">Anyone with the link can see everything on the website, including demo text and images still in place. Forms on it send real enquiries.</div>
+                <button class="btn btn-sm btn-primary mt-2" type="submit" data-busy-text="Saving…">Save</button>
+              </form>
+            <?php elseif (!$generatedOk): ?>
+              <div class="small text-muted">Generate the website first.</div>
+            <?php else: ?>
+              <div class="small"><?= $access['public'] ? 'Anyone with the link can open it.' : 'Only the team can open it (QA password).' ?></div>
+            <?php endif; ?>
+            <div class="input-group input-group-sm mt-3 <?= $access['public'] ? '' : 'd-none' ?>" id="accessLink">
+              <input class="form-control font-monospace" value="<?= e($siteUrl) ?>" readonly aria-label="Public link" id="accessUrl">
+              <button class="btn btn-outline-secondary" type="button" id="accessCopy"><i class="bi bi-clipboard me-1"></i>Copy</button>
+              <a class="btn btn-outline-success" target="_blank" rel="noopener" href="https://wa.me/?text=<?= rawurlencode($w['name'] . ': ' . $siteUrl) ?>"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+            </div>
+          </div>
+        </div>
         <div class="card mb-3" id="adminAccountCard">
           <div class="card-header d-flex align-items-center"><i class="bi bi-person-lock me-2"></i>Website admin</div>
           <div class="card-body">

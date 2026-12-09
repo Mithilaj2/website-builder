@@ -11,6 +11,34 @@
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
+## Public generated websites
+
+Generated websites on the builder server ask for the QA password. Channel Softech wanted to open one to a client without sharing that password, which is the same for every website.
+
+### What changed
+- **Review & generate → Who can open the website:**
+  - **Team only** (the default) keeps the QA password.
+  - **Everyone with the link** opens with no password. The card shows the link, with Copy and WhatsApp.
+  - **Let Google and other search engines list it** is optional and off by default.
+  - The website's link line shows **Public — no password** instead of the QA login.
+- **How it works:** the builder lists public websites in `generated_websites/.htaccess`, one `Require expr "%{REQUEST_FILENAME} =~ m#/<folder>(/|$)#"` line each, next to `Require valid-user`.
+  - The match is on the file Apache resolved, so `../`, `%2e%2e` and query-string tricks cannot reach another website.
+  - Nothing inside the website changes, so exports and regeneration are unaffected.
+- **Search engines:** every generated website on the builder server now sends `X-Robots-Tag: noindex, nofollow` (when mod_headers is available). A public website allowed to be listed is the only exception.
+- **Archiving and deleting:** archiving takes a website off the public list and restoring puts it back. Deleting removes it.
+- **Who can change it:** people with `websites.manage` (Admins and Super Admins). Changes are logged in the Activity Log.
+- **Database:** migration `004_website_access.sql` (`wb_website_access`) is applied automatically.
+
+### Tests
+- New `tests/public_websites_test.php`: 21 checks, run on **Apache 2.4 with mod_php**, since Basic Auth needs Apache. They cover:
+  - the default (401 and noindex), and a public website with its pages (200);
+  - other websites still asking for the password, also through the public website's address via `../`, `%2e%2e` and a query string;
+  - no folder listing, and the QA login still working;
+  - allowing search engines, which affects only that website;
+  - team only again, archive, restore, and the login needed to change access.
+- Payment webhooks still reach protected websites, as before.
+- Phase 3 (79 checks) passes, and the card was checked in a browser.
+
 ## Sharing designs with clients (share links)
 
 Clients often ask to see all the designs for their business before choosing. The builder now makes a link for that.
