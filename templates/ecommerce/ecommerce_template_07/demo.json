@@ -50,25 +50,25 @@
         "name": "Wooden Toys",
         "slug": "wooden",
         "description": "Blocks, puzzles and stacking toys.",
-        "image": "theme:images/cat-wooden.svg"
+        "image": "theme:images/cat-wooden.webp"
       },
       {
         "name": "Plush",
         "slug": "plush",
         "description": "Soft, cuddly friends.",
-        "image": "theme:images/cat-plush.svg"
+        "image": "theme:images/cat-plush.webp"
       },
       {
         "name": "Music",
         "slug": "music",
         "description": "Xylophones, drums and shakers.",
-        "image": "theme:images/cat-music.svg"
+        "image": "theme:images/cat-music.webp"
       },
       {
         "name": "Vehicles & STEM",
         "slug": "stem",
         "description": "Cars, rockets and building kits.",
-        "image": "theme:images/cat-stem.svg"
+        "image": "theme:images/cat-stem.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "abc-stacking-blocks",
         "category": "wooden",
         "price": 89900,
-        "image": "theme:images/product-abc-stacking-blocks.svg",
+        "image": "theme:images/product-abc-stacking-blocks.webp",
         "gallery": [
           "theme:images/product-abc-stacking-blocks-2.svg"
         ],
@@ -96,7 +96,7 @@
         "slug": "pastel-block-set",
         "category": "wooden",
         "price": 99900,
-        "image": "theme:images/product-pastel-block-set.svg",
+        "image": "theme:images/product-pastel-block-set.webp",
         "gallery": [
           "theme:images/product-pastel-block-set-2.svg"
         ],
@@ -113,7 +113,7 @@
         "slug": "rainbow-number-blocks",
         "category": "wooden",
         "price": 79900,
-        "image": "theme:images/product-rainbow-number-blocks.svg",
+        "image": "theme:images/product-rainbow-number-blocks.webp",
         "gallery": [
           "theme:images/product-rainbow-number-blocks-2.svg"
         ],
@@ -130,7 +130,7 @@
         "slug": "cuddly-bear-honey",
         "category": "plush",
         "price": 119900,
-        "image": "theme:images/product-cuddly-bear-honey.svg",
+        "image": "theme:images/product-cuddly-bear-honey.webp",
         "gallery": [
           "theme:images/product-cuddly-bear-honey-2.svg"
         ],
@@ -163,7 +163,7 @@
         "slug": "cuddly-bear-cocoa",
         "category": "plush",
         "price": 119900,
-        "image": "theme:images/product-cuddly-bear-cocoa.svg",
+        "image": "theme:images/product-cuddly-bear-cocoa.webp",
         "gallery": [
           "theme:images/product-cuddly-bear-cocoa-2.svg"
         ],
@@ -180,7 +180,7 @@
         "slug": "cuddly-bear-snow",
         "category": "plush",
         "price": 129900,
-        "image": "theme:images/product-cuddly-bear-snow.svg",
+        "image": "theme:images/product-cuddly-bear-snow.webp",
         "gallery": [
           "theme:images/product-cuddly-bear-snow-2.svg"
         ],
@@ -197,7 +197,7 @@
         "slug": "rainbow-xylophone",
         "category": "music",
         "price": 109900,
-        "image": "theme:images/product-rainbow-xylophone.svg",
+        "image": "theme:images/product-rainbow-xylophone.webp",
         "gallery": [
           "theme:images/product-rainbow-xylophone-2.svg"
         ],
@@ -215,7 +215,7 @@
         "slug": "junior-xylophone",
         "category": "music",
         "price": 89900,
-        "image": "theme:images/product-junior-xylophone.svg",
+        "image": "theme:images/product-junior-xylophone.webp",
         "gallery": [
           "theme:images/product-junior-xylophone-2.svg"
         ],
@@ -232,7 +232,7 @@
         "slug": "wooden-race-car",
         "category": "stem",
         "price": 69900,
-        "image": "theme:images/product-wooden-race-car.svg",
+        "image": "theme:images/product-wooden-race-car.webp",
         "gallery": [
           "theme:images/product-wooden-race-car-2.svg"
         ],
@@ -250,7 +250,7 @@
         "slug": "blue-roadster",
         "category": "stem",
         "price": 69900,
-        "image": "theme:images/product-blue-roadster.svg",
+        "image": "theme:images/product-blue-roadster.webp",
         "gallery": [
           "theme:images/product-blue-roadster-2.svg"
         ],
@@ -267,7 +267,7 @@
         "slug": "space-rocket-kit",
         "category": "stem",
         "price": 149900,
-        "image": "theme:images/product-space-rocket-kit.svg",
+        "image": "theme:images/product-space-rocket-kit.webp",
         "gallery": [
           "theme:images/product-space-rocket-kit-2.svg"
         ],
@@ -284,7 +284,7 @@
         "slug": "moon-rocket-kit",
         "category": "stem",
         "price": 149900,
-        "image": "theme:images/product-moon-rocket-kit.svg",
+        "image": "theme:images/product-moon-rocket-kit.webp",
         "gallery": [
           "theme:images/product-moon-rocket-kit-2.svg"
         ],
@@ -326,7 +326,7 @@
             "eyebrow": "Safe · Non-toxic · Made in India",
             "heading": "Toys that grow with curious minds.",
             "subheading": "Wooden blocks, plush friends, music toys and STEM kits — made with child-safe paints and designed with educators.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -415,8 +415,8 @@
             "eyebrow": "Our story",
             "heading": "Made for play, made to last",
             "description": "<p>Tiny Tales was started by two parents tired of plastic toys that broke in a week. We work with wood-turners in Channapatna and educators to design toys that last and teach.</p><p>Every toy is tested for safety and finished with lacquer and vegetable dyes.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2016",
             "experience_label": "Making toys since",
             "points": [
@@ -487,7 +487,7 @@
           "data": {
             "heading": "Gift a little wonder",
             "description": "Use PLAY10 for 10% off orders above ₹999.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -516,8 +516,8 @@
             "eyebrow": "Our story",
             "heading": "Made for play, made to last",
             "description": "<p>Tiny Tales was started by two parents tired of plastic toys that broke in a week. We work with wood-turners in Channapatna and educators to design toys that last and teach.</p><p>Every toy is tested for safety and finished with lacquer and vegetable dyes.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2016",
             "experience_label": "Making toys since",
             "points": [
@@ -578,15 +578,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-wooden.svg",
+                "image": "theme:images/cat-wooden.webp",
                 "caption": "Wooden Toys"
               },
               {
-                "image": "theme:images/cat-plush.svg",
+                "image": "theme:images/cat-plush.webp",
                 "caption": "Plush"
               },
               {
-                "image": "theme:images/cat-music.svg",
+                "image": "theme:images/cat-music.webp",
                 "caption": "Music"
               }
             ]
@@ -643,7 +643,7 @@
           "data": {
             "heading": "Gift a little wonder",
             "description": "Use PLAY10 for 10% off orders above ₹999.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

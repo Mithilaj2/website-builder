@@ -37,7 +37,7 @@
             "eyebrow": "Cataract · LASIK · Retina",
             "heading": "See life clearly again.",
             "subheading": "Advanced cataract and refractive surgery, retina and glaucoma care, and children’s eye clinics — all under one roof.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book an eye check-up",
@@ -172,8 +172,8 @@
             "eyebrow": "About ClearSight",
             "heading": "Restoring sight for over 25 years",
             "description": "<p>ClearSight began as a small cataract clinic in 1998. Today we are a 60-bed eye hospital with specialists in every area of eye care and more than 1.5 lakh surgeries behind us.</p><p>We use the latest diagnostic and laser systems, and offer free screening camps in villages around Madurai every month.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1998",
             "experience_label": "Restoring sight since",
             "points": [
@@ -206,7 +206,7 @@
                 "specialty": "Cataract",
                 "experience": "35 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -218,7 +218,7 @@
                 "specialty": "LASIK",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 10 am – 4 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -230,7 +230,7 @@
                 "specialty": "Retina",
                 "experience": "16 years",
                 "timings": "Mon–Sat, 2 – 6 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -242,7 +242,7 @@
                 "specialty": "Glaucoma",
                 "experience": "25 years",
                 "timings": "Tue–Sat, 9 am – 12 noon",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -319,7 +319,7 @@
           "data": {
             "heading": "Is your vision blurry or cloudy?",
             "description": "Book a complete eye check-up — it takes about an hour.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Book an eye check-up",
               "url": "page:appointment"
@@ -348,8 +348,8 @@
             "eyebrow": "About ClearSight",
             "heading": "Restoring sight for over 25 years",
             "description": "<p>ClearSight began as a small cataract clinic in 1998. Today we are a 60-bed eye hospital with specialists in every area of eye care and more than 1.5 lakh surgeries behind us.</p><p>We use the latest diagnostic and laser systems, and offer free screening camps in villages around Madurai every month.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1998",
             "experience_label": "Restoring sight since",
             "points": [
@@ -440,28 +440,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. S. Raghavan",
                 "role": "Founder & Chairman",
                 "bio": "Cataract surgeon, 35 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Malathi Raghavan",
                 "role": "Medical Director",
                 "bio": "Glaucoma specialist.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Mr. Ashok Pandian",
                 "role": "Chief Operating Officer",
                 "bio": "Runs hospital operations and camps.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Jennifer Paul",
                 "role": "Head of Nursing",
                 "bio": "Leads our theatre and ward nurses.",
@@ -479,27 +479,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Eye examination"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Consultation room"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Operation theatre"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Children’s ward"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Imaging suite"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Pharmacy"
               }
             ]
@@ -649,7 +649,7 @@
           "data": {
             "heading": "Is your vision blurry or cloudy?",
             "description": "Book a complete eye check-up — it takes about an hour.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Book an eye check-up",
               "url": "page:appointment"
@@ -685,7 +685,7 @@
                 "specialty": "Cataract",
                 "experience": "35 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -697,7 +697,7 @@
                 "specialty": "LASIK",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 10 am – 4 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -709,7 +709,7 @@
                 "specialty": "Retina",
                 "experience": "16 years",
                 "timings": "Mon–Sat, 2 – 6 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -721,7 +721,7 @@
                 "specialty": "Glaucoma",
                 "experience": "25 years",
                 "timings": "Tue–Sat, 9 am – 12 noon",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -733,7 +733,7 @@
                 "specialty": "Children’s eyes",
                 "experience": "9 years",
                 "timings": "Mon–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -745,7 +745,7 @@
                 "specialty": "Oculoplasty",
                 "experience": "11 years",
                 "timings": "Wed & Sat, 10 am – 4 pm",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -757,7 +757,7 @@
                 "specialty": "Cornea",
                 "experience": "10 years",
                 "timings": "Mon–Fri, 3 – 7 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -769,7 +769,7 @@
                 "specialty": "General ophthalmology",
                 "experience": "8 years",
                 "timings": "Daily, 8 am – 2 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -787,7 +787,7 @@
           "data": {
             "heading": "Is your vision blurry or cloudy?",
             "description": "Book a complete eye check-up — it takes about an hour.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Book an eye check-up",
               "url": "page:appointment"
@@ -884,7 +884,7 @@
           "data": {
             "heading": "Is your vision blurry or cloudy?",
             "description": "Book a complete eye check-up — it takes about an hour.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Book an eye check-up",
               "url": "page:appointment"

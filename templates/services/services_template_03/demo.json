@@ -29,19 +29,19 @@
         "name": "Deep cleaning",
         "slug": "deep-cleaning",
         "description": "Whole homes, kitchens and bathrooms.",
-        "image": "theme:images/cat-deep-cleaning.svg"
+        "image": "theme:images/cat-deep-cleaning.webp"
       },
       {
         "name": "Upholstery & carpets",
         "slug": "upholstery",
         "description": "Sofas, mattresses, carpets and curtains.",
-        "image": "theme:images/cat-upholstery.svg"
+        "image": "theme:images/cat-upholstery.webp"
       },
       {
         "name": "Pest control",
         "slug": "pest-control",
         "description": "Cockroaches, termites, bed bugs and more.",
-        "image": "theme:images/cat-pest-control.svg"
+        "image": "theme:images/cat-pest-control.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Move-ins, festivals and once-a-year cleans",
         "price": 399900,
         "price_note": "per BHK",
-        "image": "theme:images/svc-home-deep-cleaning.svg",
+        "image": "theme:images/svc-home-deep-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "6–8 hours",
@@ -82,7 +82,7 @@
         "location": "Kitchens with grease build-up",
         "price": 199900,
         "price_note": "per visit",
-        "image": "theme:images/svc-kitchen-cleaning.svg",
+        "image": "theme:images/svc-kitchen-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–4 hours",
@@ -110,7 +110,7 @@
         "location": "Hard-water stains and mould",
         "price": 79900,
         "price_note": "per bathroom",
-        "image": "theme:images/svc-bathroom-cleaning.svg",
+        "image": "theme:images/svc-bathroom-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 hours",
@@ -138,7 +138,7 @@
         "location": "Fabric sofas and chairs",
         "price": 44900,
         "price_note": "per seat",
-        "image": "theme:images/svc-sofa-shampooing.svg",
+        "image": "theme:images/svc-sofa-shampooing.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 hours",
@@ -167,7 +167,7 @@
         "location": "Allergies and dust mites",
         "price": 89900,
         "price_note": "per mattress",
-        "image": "theme:images/svc-mattress-cleaning.svg",
+        "image": "theme:images/svc-mattress-cleaning.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 hour",
@@ -195,7 +195,7 @@
         "location": "Rugs, carpets and curtains",
         "price": 2500,
         "price_note": "per sq ft",
-        "image": "theme:images/svc-carpet-curtains.svg",
+        "image": "theme:images/svc-carpet-curtains.webp",
         "gallery": [],
         "attributes": {
           "duration": "Same day",
@@ -222,7 +222,7 @@
         "location": "Kitchens and bathrooms",
         "price": 99900,
         "price_note": "per BHK",
-        "image": "theme:images/svc-cockroach-control.svg",
+        "image": "theme:images/svc-cockroach-control.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 hour",
@@ -250,7 +250,7 @@
         "location": "Wooden furniture and doors",
         "price": 499900,
         "price_note": "per BHK",
-        "image": "theme:images/svc-termite-treatment.svg",
+        "image": "theme:images/svc-termite-treatment.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–4 hours",
@@ -278,7 +278,7 @@
         "location": "Bedrooms and hostels",
         "price": 149900,
         "price_note": "per room",
-        "image": "theme:images/svc-bed-bugs.svg",
+        "image": "theme:images/svc-bed-bugs.webp",
         "gallery": [],
         "attributes": {
           "duration": "2 hours",
@@ -308,7 +308,7 @@
             "eyebrow": "Trusted in 18,000+ Pune homes",
             "heading": "A spotless home, without lifting a finger",
             "subheading": "Deep cleaning, sofa shampooing, kitchen degreasing and safe pest control by trained, background-checked teams.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a cleaning",
@@ -365,7 +365,7 @@
             "eyebrow": "Why SparkleNest",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-shield-check",
@@ -525,7 +525,7 @@
           "data": {
             "heading": "Ready for a spotless home?",
             "description": "Book a slot online — we will confirm within an hour.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See prices",
               "url": "page:contact"
@@ -545,7 +545,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Trained, background-checked teams for deep cleaning, sofa and carpet cleaning and pest control in Pune.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -554,8 +554,8 @@
             "eyebrow": "About us",
             "heading": "Cleaning you can trust",
             "description": "<p>SparkleNest started in 2017 with two cleaners and one van.</p><p>Today 120 trained professionals clean homes, offices and cafés across Pune every day.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "9",
             "experience_label": "years in Pune homes",
             "points": [
@@ -618,28 +618,28 @@
                 "name": "Sneha Kulkarni",
                 "role": "Founder",
                 "bio": "Started SparkleNest after a frustrating search for a reliable cleaner.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Rajesh Pawar",
                 "role": "Operations head",
                 "bio": "Plans 200 visits a day across Pune.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Meena Jadhav",
                 "role": "Training lead",
                 "bio": "Trains every new professional for two weeks.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Amit Shinde",
                 "role": "Pest control lead",
                 "bio": "Licensed pest control operator.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -687,7 +687,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Save with a regular plan. Prices include GST and all materials.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -764,7 +764,7 @@
           "data": {
             "heading": "Ready for a spotless home?",
             "description": "Book a slot online — we will confirm within an hour.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See prices",
               "url": "page:contact"
@@ -784,7 +784,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book a slot online — we will confirm within an hour.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -845,7 +845,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -865,7 +865,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

@@ -34,7 +34,7 @@
             "eyebrow": "On the GT Road since 1988",
             "heading": "Punjab da swaad, dil se",
             "subheading": "Amritsari kulchas from the clay tandoor, dal makhani simmered overnight and lassi in tall steel glasses — the way it has been since 1988.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a family table",
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "One tandoor, thirty-eight years",
             "description": "<p>Sardar Kulwant Singh lit the first tandoor on the GT Road in 1988, serving kulchas to truckers and pilgrims.</p><p>Today his son runs the dhaba — the kulchas, the ghee and the welcome are unchanged.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "38",
             "experience_label": "years on the GT Road",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "Famous",
-                "image": "theme:images/dish-naan.svg"
+                "image": "theme:images/dish-naan.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-tandoori.svg"
+                "image": "theme:images/dish-tandoori.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-paneer.svg"
+                "image": "theme:images/dish-paneer.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "Since 1988",
-                "image": "theme:images/dish-dal.svg"
+                "image": "theme:images/dish-dal.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Must try",
-                "image": "theme:images/dish-lassi.svg"
+                "image": "theme:images/dish-lassi.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "caption": "The terrace"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-naan.svg",
+                "image": "theme:images/dish-naan.webp",
                 "caption": "Naan bread"
               },
               {
-                "image": "theme:images/dish-tandoori.svg",
+                "image": "theme:images/dish-tandoori.webp",
                 "caption": "Tandoori chicken"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you ji! We will call you to confirm your table.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Celebrating with family?",
             "description": "Book the family hall or let us cater your function with a Punjabi feast.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Kulchas, curries and lassi since 1988.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "Famous",
-                "image": "theme:images/dish-naan.svg"
+                "image": "theme:images/dish-naan.webp"
               },
               {
                 "course": "Breakfast",
@@ -353,7 +353,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-naan.svg"
+                "image": "theme:images/dish-naan.webp"
               },
               {
                 "course": "Breakfast",
@@ -363,7 +363,7 @@
                 "diet": "veg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Tandoor",
@@ -373,7 +373,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-tandoori.svg"
+                "image": "theme:images/dish-tandoori.webp"
               },
               {
                 "course": "Tandoor",
@@ -383,7 +383,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-paneer.svg"
+                "image": "theme:images/dish-paneer.webp"
               },
               {
                 "course": "Tandoor",
@@ -393,7 +393,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-fish.svg"
+                "image": "theme:images/dish-fish.webp"
               },
               {
                 "course": "Curries",
@@ -403,7 +403,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "Since 1988",
-                "image": "theme:images/dish-dal.svg"
+                "image": "theme:images/dish-dal.webp"
               },
               {
                 "course": "Curries",
@@ -413,7 +413,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Curries",
@@ -423,7 +423,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "Winter special",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Drinks & sweets",
@@ -433,7 +433,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "Must try",
-                "image": "theme:images/dish-lassi.svg"
+                "image": "theme:images/dish-lassi.webp"
               },
               {
                 "course": "Drinks & sweets",
@@ -443,7 +443,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               },
               {
                 "course": "Drinks & sweets",
@@ -453,7 +453,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -468,7 +468,7 @@
           "data": {
             "heading": "Celebrating with family?",
             "description": "Book the family hall or let us cater your function with a Punjabi feast.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -488,7 +488,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A Punjabi dhaba on the GT Road serving amritsari kulcha, dal makhani, butter chicken and lassi since 1988.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -497,8 +497,8 @@
             "eyebrow": "Our story",
             "heading": "One tandoor, thirty-eight years",
             "description": "<p>Sardar Kulwant Singh lit the first tandoor on the GT Road in 1988, serving kulchas to truckers and pilgrims.</p><p>Today his son runs the dhaba — the kulchas, the ghee and the welcome are unchanged.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "38",
             "experience_label": "years on the GT Road",
             "points": [
@@ -561,21 +561,21 @@
                 "name": "Sardar Kulwant Singh",
                 "role": "Founder",
                 "bio": "Started the dhaba with one tandoor in 1988.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Manpreet Singh",
                 "role": "Owner, second generation",
                 "bio": "Runs the dhaba and the catering.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Balwinder",
                 "role": "Tandoor master",
                 "bio": "Has baked kulchas here for 30 years.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -618,7 +618,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -631,7 +631,7 @@
             "items": [
               {
                 "icon": "bi-house",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Family hall",
                 "description": "A hall for up to 80 guests.",
                 "link": {
@@ -641,7 +641,7 @@
               },
               {
                 "icon": "bi-truck",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Punjabi catering",
                 "description": "Weddings, akhand paths and functions.",
                 "link": {
@@ -651,7 +651,7 @@
               },
               {
                 "icon": "bi-bus-front",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "title": "Tour groups",
                 "description": "Set meals for tour buses with prior booking.",
                 "link": {
@@ -676,7 +676,7 @@
                 "title": "Sarson da saag season opens",
                 "location": "All of the dhaba",
                 "description": "Saag and makki di roti until February.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Visit us",
                   "url": "page:reservations"
@@ -688,7 +688,7 @@
                 "title": "Lohri night",
                 "location": "Courtyard",
                 "description": "Bonfire, bhangra and a festive thali.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -700,7 +700,7 @@
                 "title": "Holi lunch",
                 "location": "Courtyard",
                 "description": "Thandai, gujiya and a festive lunch.",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -714,7 +714,7 @@
           "data": {
             "heading": "Celebrating with family?",
             "description": "Book the family hall or let us cater your function with a Punjabi feast.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -734,7 +734,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Walk in any time; book ahead for large families and weekend dinners.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -754,7 +754,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you ji! We will call you to confirm your table.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -834,7 +834,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -884,7 +884,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -905,7 +905,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

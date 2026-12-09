@@ -34,7 +34,7 @@
             "eyebrow": "Coffee · brunch · bakes",
             "heading": "Slow mornings start here",
             "subheading": "Single-estate pour-overs, sourdough toasts and pastries out of the oven every hour — in a sunlit room with plenty of plug points.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Reserve a table",
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "A neighbourhood café, since 2018",
             "description": "<p>Morning Ritual opened in a corner bungalow in Indiranagar with one espresso machine and a small oven.</p><p>Today we roast beans from three Chikmagalur estates and bake everything in-house — but the garden is still the best seat.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "8",
             "experience_label": "years of good mornings",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "Barista’s pick",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "egg",
                 "spice": "1",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-bread.svg"
+                "image": "theme:images/dish-bread.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-waffle.svg"
+                "image": "theme:images/dish-waffle.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "Vegan",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-burger.svg"
+                "image": "theme:images/dish-burger.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "From our oven",
-                "image": "theme:images/dish-croissant.svg"
+                "image": "theme:images/dish-croissant.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-cafe.svg",
+                "image": "theme:images/room-cafe.webp",
                 "caption": "The counter"
               },
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "caption": "The terrace"
               },
               {
-                "image": "theme:images/dish-coffee.svg",
+                "image": "theme:images/dish-coffee.webp",
                 "caption": "A cup of coffee"
               },
               {
-                "image": "theme:images/dish-bread.svg",
+                "image": "theme:images/dish-bread.webp",
                 "caption": "A loaf of bread"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will confirm your table on WhatsApp shortly.",
-            "image": "theme:images/room-cafe.svg",
+            "image": "theme:images/room-cafe.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Planning a birthday or team brunch?",
             "description": "Our garden seats 30 and we bake celebration cakes to order.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Coffee, brunch plates and bakes — all made in-house.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "Barista’s pick",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               },
               {
                 "course": "Coffee",
@@ -353,7 +353,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-coffee.svg"
+                "image": "theme:images/dish-coffee.webp"
               },
               {
                 "course": "Coffee",
@@ -363,7 +363,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               },
               {
                 "course": "Coffee",
@@ -373,7 +373,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "New",
-                "image": "theme:images/dish-lassi.svg"
+                "image": "theme:images/dish-lassi.webp"
               },
               {
                 "course": "Brunch",
@@ -383,7 +383,7 @@
                 "diet": "egg",
                 "spice": "1",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-bread.svg"
+                "image": "theme:images/dish-bread.webp"
               },
               {
                 "course": "Brunch",
@@ -393,7 +393,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-waffle.svg"
+                "image": "theme:images/dish-waffle.webp"
               },
               {
                 "course": "Brunch",
@@ -403,7 +403,7 @@
                 "diet": "egg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-bread.svg"
+                "image": "theme:images/dish-bread.webp"
               },
               {
                 "course": "Brunch",
@@ -413,7 +413,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "Vegan",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Mains",
@@ -423,7 +423,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-pasta.svg"
+                "image": "theme:images/dish-pasta.webp"
               },
               {
                 "course": "Mains",
@@ -433,7 +433,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-burger.svg"
+                "image": "theme:images/dish-burger.webp"
               },
               {
                 "course": "Mains",
@@ -443,7 +443,7 @@
                 "diet": "vegan",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Bakes",
@@ -453,7 +453,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "From our oven",
-                "image": "theme:images/dish-croissant.svg"
+                "image": "theme:images/dish-croissant.webp"
               },
               {
                 "course": "Bakes",
@@ -463,7 +463,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cheesecake.svg"
+                "image": "theme:images/dish-cheesecake.webp"
               },
               {
                 "course": "Bakes",
@@ -473,7 +473,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -488,7 +488,7 @@
           "data": {
             "heading": "Planning a birthday or team brunch?",
             "description": "Our garden seats 30 and we bake celebration cakes to order.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -508,7 +508,7 @@
           "data": {
             "heading": "About us",
             "subheading": "An all-day café in Indiranagar serving single-estate coffee, brunch plates and bakes from our own oven.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -517,8 +517,8 @@
             "eyebrow": "Our story",
             "heading": "A neighbourhood café, since 2018",
             "description": "<p>Morning Ritual opened in a corner bungalow in Indiranagar with one espresso machine and a small oven.</p><p>Today we roast beans from three Chikmagalur estates and bake everything in-house — but the garden is still the best seat.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "8",
             "experience_label": "years of good mornings",
             "points": [
@@ -581,21 +581,21 @@
                 "name": "Ira Kamath",
                 "role": "Founder & head barista",
                 "bio": "Started the café after ten years in coffee trading.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Joel Fernandes",
                 "role": "Head baker",
                 "bio": "Laminates every croissant by hand.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Meghna Sinha",
                 "role": "Kitchen lead",
                 "bio": "Builds our brunch menu every season.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -638,7 +638,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -651,7 +651,7 @@
             "items": [
               {
                 "icon": "bi-cake2",
-                "image": "theme:images/room-cafe.svg",
+                "image": "theme:images/room-cafe.webp",
                 "title": "Celebration cakes",
                 "description": "Custom cakes with two days’ notice.",
                 "link": {
@@ -661,7 +661,7 @@
               },
               {
                 "icon": "bi-people",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Private brunches",
                 "description": "The garden for up to 30 guests on weekday mornings.",
                 "link": {
@@ -671,7 +671,7 @@
               },
               {
                 "icon": "bi-box-seam",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Office coffee",
                 "description": "Beans, brewers and pastries delivered to your office.",
                 "link": {
@@ -696,7 +696,7 @@
                 "title": "Latte art workshop",
                 "location": "Coffee bar",
                 "description": "Learn to pour hearts and rosettas with our head barista. ₹1,200 per person, coffee included.",
-                "image": "theme:images/room-cafe.svg",
+                "image": "theme:images/room-cafe.webp",
                 "link": {
                   "text": "Reserve a spot",
                   "url": "page:reservations"
@@ -708,7 +708,7 @@
                 "title": "Christmas bake sale",
                 "location": "Garden",
                 "description": "Stollen, plum cake and cookies, with proceeds to a local shelter.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Visit us",
                   "url": "page:reservations"
@@ -720,7 +720,7 @@
                 "title": "Sunday run & brunch",
                 "location": "Starts at the café",
                 "description": "A 5 km run around Indiranagar, then brunch at the café.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Sign up",
                   "url": "page:reservations"
@@ -734,7 +734,7 @@
           "data": {
             "heading": "Planning a birthday or team brunch?",
             "description": "Our garden seats 30 and we bake celebration cakes to order.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -754,7 +754,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Walk-ins are always welcome; book for groups of four or more, or for weekend brunch.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -774,7 +774,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will confirm your table on WhatsApp shortly.",
-            "image": "theme:images/room-cafe.svg",
+            "image": "theme:images/room-cafe.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -854,7 +854,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -904,7 +904,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -925,7 +925,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

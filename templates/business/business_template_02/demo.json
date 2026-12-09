@@ -36,7 +36,7 @@
             "eyebrow": "Pan-India freight since 2006",
             "heading": "Freight that moves when your business does.",
             "subheading": "Full-truckload, part-load and container freight with live tracking, GST-ready billing and warehouses in seven cities.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Get a freight quote",
@@ -107,7 +107,7 @@
                 "icon": "bi-truck",
                 "title": "Road freight",
                 "description": "Full-truckload and part-load services across 22 states, with tracking on every trip.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -117,7 +117,7 @@
                 "icon": "bi-tsunami",
                 "title": "Sea & container freight",
                 "description": "Port-to-door container movement, customs coordination and coastal shipping.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -127,7 +127,7 @@
                 "icon": "bi-box-seam",
                 "title": "Warehousing",
                 "description": "Bonded and GST-registered warehouses with WMS, pick-pack and cycle counts.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -137,7 +137,7 @@
                 "icon": "bi-geo-alt",
                 "title": "Track & trace",
                 "description": "A live dashboard and SMS alerts for every consignment, from pickup to proof of delivery.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -152,8 +152,8 @@
             "eyebrow": "Who we are",
             "heading": "A logistics partner built around reliability",
             "description": "<p>Northbridge started with four trucks and one promise: deliver when we say we will. Two decades later we run a fleet of 600 vehicles, seven warehouses and a control room that never sleeps.</p><p>Our customers range from FMCG brands to auto-component makers. They stay because we answer the phone, share honest ETAs and fix problems before they reach the shop floor.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2006",
             "experience_label": "Moving freight since",
             "points": [
@@ -211,7 +211,7 @@
             "eyebrow": "Why us",
             "heading": "Why shippers stay with us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-broadcast",
@@ -330,8 +330,8 @@
             "eyebrow": "Who we are",
             "heading": "A logistics partner built around reliability",
             "description": "<p>Northbridge started with four trucks and one promise: deliver when we say we will. Two decades later we run a fleet of 600 vehicles, seven warehouses and a control room that never sleeps.</p><p>Our customers range from FMCG brands to auto-component makers. They stay because we answer the phone, share honest ETAs and fix problems before they reach the shop floor.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2006",
             "experience_label": "Moving freight since",
             "points": [
@@ -391,28 +391,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Vikram Raghavan",
                 "role": "Managing Director",
                 "bio": "Twenty years in road transport and fleet operations.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Anita Joseph",
                 "role": "Head of Warehousing",
                 "bio": "Runs our seven sites and the WMS rollout.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "S. Karthik",
                 "role": "Control Room Lead",
                 "bio": "Keeps 600 trucks moving, day and night.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Meera Pillai",
                 "role": "Key Accounts Director",
                 "bio": "Looks after our largest manufacturing clients.",
@@ -638,27 +638,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Our Oragadam hub"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Container yard"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Night operations"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Warehouse racking"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Fleet on the highway"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Control room"
               }
             ]

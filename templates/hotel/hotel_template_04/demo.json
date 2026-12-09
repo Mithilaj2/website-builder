@@ -30,19 +30,19 @@
         "name": "Rooms",
         "slug": "rooms",
         "description": "Superior and deluxe rooms with work desks.",
-        "image": "theme:images/cat-rooms.svg"
+        "image": "theme:images/cat-rooms.webp"
       },
       {
         "name": "Suites",
         "slug": "suites",
         "description": "Executive and presidential suites.",
-        "image": "theme:images/cat-suites.svg"
+        "image": "theme:images/cat-suites.webp"
       },
       {
         "name": "Serviced apartments",
         "slug": "apartments",
         "description": "One-bedroom apartments for long stays.",
-        "image": "theme:images/cat-apartments.svg"
+        "image": "theme:images/cat-apartments.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Tower A",
         "price": 680000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-superior-room.svg",
+        "image": "theme:images/room-superior-room.webp",
         "gallery": [
-          "theme:images/room-deluxe-twin.svg",
-          "theme:images/amen-lobby.svg",
-          "theme:images/amen-pool.svg"
+          "theme:images/room-deluxe-twin.webp",
+          "theme:images/amen-lobby.webp",
+          "theme:images/amen-pool.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -95,11 +95,11 @@
         "location": "Tower A",
         "price": 740000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-deluxe-twin.svg",
+        "image": "theme:images/room-deluxe-twin.webp",
         "gallery": [
-          "theme:images/room-superior-room.svg",
-          "theme:images/amen-pool.svg",
-          "theme:images/amen-meeting.svg"
+          "theme:images/room-superior-room.webp",
+          "theme:images/amen-pool.webp",
+          "theme:images/amen-meeting.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -135,11 +135,11 @@
         "location": "Club floors",
         "price": 950000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-club-room.svg",
+        "image": "theme:images/room-club-room.webp",
         "gallery": [
-          "theme:images/room-superior-room.svg",
-          "theme:images/amen-meeting.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-superior-room.webp",
+          "theme:images/amen-meeting.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -178,11 +178,11 @@
         "location": "Club floors",
         "price": 1550000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-executive-suite.svg",
+        "image": "theme:images/room-executive-suite.webp",
         "gallery": [
-          "theme:images/room-presidential-suite.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-presidential-suite.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 3,
@@ -220,11 +220,11 @@
         "location": "Top floor",
         "price": 4800000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-presidential-suite.svg",
+        "image": "theme:images/room-presidential-suite.webp",
         "gallery": [
-          "theme:images/room-executive-suite.svg",
-          "theme:images/amen-spa.svg",
-          "theme:images/amen-city.svg"
+          "theme:images/room-executive-suite.webp",
+          "theme:images/amen-spa.webp",
+          "theme:images/amen-city.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -263,11 +263,11 @@
         "location": "Residences",
         "price": 890000,
         "price_note": "per night",
-        "image": "theme:images/room-apartment.svg",
+        "image": "theme:images/room-apartment.webp",
         "gallery": [
-          "theme:images/amen-city.svg",
-          "theme:images/amen-lobby.svg",
-          "theme:images/amen-pool.svg"
+          "theme:images/amen-city.webp",
+          "theme:images/amen-lobby.webp",
+          "theme:images/amen-pool.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -305,11 +305,11 @@
         "location": "Tower B",
         "price": 620000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-corporate-block.svg",
+        "image": "theme:images/room-corporate-block.webp",
         "gallery": [
-          "theme:images/room-superior-room.svg",
-          "theme:images/amen-lobby.svg",
-          "theme:images/amen-pool.svg"
+          "theme:images/room-superior-room.webp",
+          "theme:images/amen-lobby.webp",
+          "theme:images/amen-pool.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -350,7 +350,7 @@
             "eyebrow": "Business hotel · Outer Ring Road",
             "heading": "Work well. Sleep better.",
             "subheading": "180 rooms and suites in the heart of Bengaluru’s tech corridor — with a rooftop pool, a 24-hour gym, eight meeting rooms and the fastest Wi-Fi in town.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -382,8 +382,8 @@
             "eyebrow": "Welcome",
             "heading": "Built for the way you work",
             "description": "<p>Axis Grand opened in 2016 in the middle of Bengaluru’s busiest tech corridor.</p><p>Everything — from the Wi-Fi to the 6 am breakfast — is planned around busy days.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years on the ORR",
             "points": [
@@ -438,7 +438,7 @@
             "items": [
               {
                 "icon": "bi-briefcase",
-                "image": "theme:images/amen-meeting.svg",
+                "image": "theme:images/amen-meeting.webp",
                 "title": "Meeting rooms",
                 "description": "Eight rooms for 10 to 300 people, with video conferencing.",
                 "link": {
@@ -448,7 +448,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "title": "Rooftop pool",
                 "description": "A heated pool on the 18th floor.",
                 "link": {
@@ -458,7 +458,7 @@
               },
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "All-day diner",
                 "description": "Breakfast from 6 am, dinner till midnight.",
                 "link": {
@@ -468,7 +468,7 @@
               },
               {
                 "icon": "bi-heart-pulse",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Gym & spa",
                 "description": "A 24-hour gym and a spa for tired shoulders.",
                 "link": {
@@ -478,7 +478,7 @@
               },
               {
                 "icon": "bi-building",
-                "image": "theme:images/amen-lobby.svg",
+                "image": "theme:images/amen-lobby.webp",
                 "title": "Business centre",
                 "description": "Printing, couriers and quiet workstations.",
                 "link": {
@@ -488,7 +488,7 @@
               },
               {
                 "icon": "bi-moon-stars",
-                "image": "theme:images/amen-city.svg",
+                "image": "theme:images/amen-city.webp",
                 "title": "Sky bar",
                 "description": "Cocktails on the 18th floor.",
                 "link": {
@@ -540,27 +540,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-lobby.svg",
+                "image": "theme:images/amen-lobby.webp",
                 "caption": "The lobby"
               },
               {
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "caption": "Swimming pool"
               },
               {
-                "image": "theme:images/amen-meeting.svg",
+                "image": "theme:images/amen-meeting.webp",
                 "caption": "Meeting room"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-city.svg",
+                "image": "theme:images/amen-city.webp",
                 "caption": "City skyline at dusk"
               }
             ]
@@ -630,7 +630,7 @@
           "data": {
             "heading": "Travelling for work?",
             "description": "Book direct for free breakfast, flexible cancellation and the best corporate rates.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -650,7 +650,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A 180-room business hotel on Bengaluru’s Outer Ring Road with a rooftop pool, an all-day diner and eight meeting rooms.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -659,8 +659,8 @@
             "eyebrow": "Welcome",
             "heading": "Built for the way you work",
             "description": "<p>Axis Grand opened in 2016 in the middle of Bengaluru’s busiest tech corridor.</p><p>Everything — from the Wi-Fi to the 6 am breakfast — is planned around busy days.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years on the ORR",
             "points": [
@@ -722,28 +722,28 @@
                 "name": "Vivek Menon",
                 "role": "General manager",
                 "bio": "Twenty years in business hotels.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Sneha Kulkarni",
                 "role": "Director of sales",
                 "bio": "Looks after corporate accounts.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Chef Rajat Bose",
                 "role": "Executive chef",
                 "bio": "Runs the diner and banquets.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Imran Pasha",
                 "role": "Front office manager",
                 "bio": "Keeps check-in under three minutes.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -786,7 +786,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -799,7 +799,7 @@
             "items": [
               {
                 "icon": "bi-briefcase",
-                "image": "theme:images/amen-meeting.svg",
+                "image": "theme:images/amen-meeting.webp",
                 "title": "Meeting rooms",
                 "description": "Eight rooms for 10 to 300 people, with video conferencing.",
                 "link": {
@@ -809,7 +809,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "title": "Rooftop pool",
                 "description": "A heated pool on the 18th floor.",
                 "link": {
@@ -819,7 +819,7 @@
               },
               {
                 "icon": "bi-cup-hot",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "All-day diner",
                 "description": "Breakfast from 6 am, dinner till midnight.",
                 "link": {
@@ -829,7 +829,7 @@
               },
               {
                 "icon": "bi-heart-pulse",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Gym & spa",
                 "description": "A 24-hour gym and a spa for tired shoulders.",
                 "link": {
@@ -839,7 +839,7 @@
               },
               {
                 "icon": "bi-building",
-                "image": "theme:images/amen-lobby.svg",
+                "image": "theme:images/amen-lobby.webp",
                 "title": "Business centre",
                 "description": "Printing, couriers and quiet workstations.",
                 "link": {
@@ -849,7 +849,7 @@
               },
               {
                 "icon": "bi-moon-stars",
-                "image": "theme:images/amen-city.svg",
+                "image": "theme:images/amen-city.webp",
                 "title": "Sky bar",
                 "description": "Cocktails on the 18th floor.",
                 "link": {
@@ -869,27 +869,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-lobby.svg",
+                "image": "theme:images/amen-lobby.webp",
                 "caption": "The lobby"
               },
               {
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "caption": "Swimming pool"
               },
               {
-                "image": "theme:images/amen-meeting.svg",
+                "image": "theme:images/amen-meeting.webp",
                 "caption": "Meeting room"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-city.svg",
+                "image": "theme:images/amen-city.webp",
                 "caption": "City skyline at dusk"
               }
             ]
@@ -900,7 +900,7 @@
           "data": {
             "heading": "Travelling for work?",
             "description": "Book direct for free breakfast, flexible cancellation and the best corporate rates.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -920,7 +920,7 @@
           "data": {
             "heading": "Meetings & events",
             "subheading": "Meetings that run on time",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -929,7 +929,7 @@
             "eyebrow": "Celebrations",
             "heading": "Meetings that run on time",
             "description": "<p>Eight meeting rooms and a 300-seat ballroom with video conferencing, a dedicated event manager and catering from our kitchen.</p>",
-            "image": "theme:images/amen-dining.svg",
+            "image": "theme:images/amen-dining.webp",
             "image_2": "",
             "experience_number": "300",
             "experience_label": "Guests in the ballroom",
@@ -996,7 +996,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1072,7 +1072,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1093,7 +1093,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

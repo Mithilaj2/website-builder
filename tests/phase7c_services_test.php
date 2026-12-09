@@ -222,7 +222,7 @@ foreach ($ids as $wid) {
 
     $e = enquiryForm($pub, $host, "$path/{$first['slug']}");
     $dp = $e['html'];
-    check("$key listing page: title, image, price with note, facts, what’s included and good to know, booking form, similar services in template cards", str_contains($dp, htmlspecialchars($first['title'], ENT_QUOTES)) && str_contains($dp, "svc-{$first['slug']}.svg") && str_contains($dp, 'wblist-specs') && str_contains($dp, '₹' . inr(intdiv($first['price'], 100)))
+    check("$key listing page: title, image, price with note, facts, what’s included and good to know, booking form, similar services in template cards", str_contains($dp, htmlspecialchars($first['title'], ENT_QUOTES)) && preg_match('#svc-' . preg_quote($first['slug'], '#') . '\.(svg|webp)#', $dp) === 1 && str_contains($dp, 'wblist-specs') && str_contains($dp, '₹' . inr(intdiv($first['price'], 100)))
         && str_contains($dp, htmlspecialchars($lc['enquiry']['heading'], ENT_QUOTES)) && str_contains($dp, "$p-listing $p-listing-$card") && $e['action'] !== ''
         && str_contains($dp, htmlspecialchars($lc['attributes'][3]['label'], ENT_QUOTES)) && str_contains($dp, htmlspecialchars($lc['attributes'][4]['label'], ENT_QUOTES)) && str_contains($dp, htmlspecialchars($first['attributes']['included'][0], ENT_QUOTES)));
     sleep(3);

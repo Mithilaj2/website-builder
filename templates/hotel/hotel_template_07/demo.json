@@ -30,19 +30,19 @@
         "name": "Swiss tents",
         "slug": "swiss-tents",
         "description": "Air-cooled tents with private baths.",
-        "image": "theme:images/cat-swiss-tents.svg"
+        "image": "theme:images/cat-swiss-tents.webp"
       },
       {
         "name": "Royal tents",
         "slug": "royal-tents",
         "description": "Larger tents with a sit-out facing the dunes.",
-        "image": "theme:images/cat-royal-tents.svg"
+        "image": "theme:images/cat-royal-tents.webp"
       },
       {
         "name": "Mud huts",
         "slug": "mud-huts",
         "description": "Traditional round huts, cool in the day.",
-        "image": "theme:images/cat-mud-huts.svg"
+        "image": "theme:images/cat-mud-huts.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Camp courtyard",
         "price": 750000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-swiss-tent.svg",
+        "image": "theme:images/room-swiss-tent.webp",
         "gallery": [
-          "theme:images/room-twin-swiss-tent.svg",
-          "theme:images/amen-desert.svg",
-          "theme:images/amen-bonfire.svg"
+          "theme:images/room-twin-swiss-tent.webp",
+          "theme:images/amen-desert.webp",
+          "theme:images/amen-bonfire.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -95,11 +95,11 @@
         "location": "Camp courtyard",
         "price": 750000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-twin-swiss-tent.svg",
+        "image": "theme:images/room-twin-swiss-tent.webp",
         "gallery": [
-          "theme:images/room-swiss-tent.svg",
-          "theme:images/amen-bonfire.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-swiss-tent.webp",
+          "theme:images/amen-bonfire.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -135,11 +135,11 @@
         "location": "Dune front",
         "price": 1250000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-royal-dune-tent.svg",
+        "image": "theme:images/room-royal-dune-tent.webp",
         "gallery": [
-          "theme:images/room-family-royal-tent.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-camp.svg"
+          "theme:images/room-family-royal-tent.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-camp.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -177,11 +177,11 @@
         "location": "Dune front",
         "price": 1550000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-family-royal-tent.svg",
+        "image": "theme:images/room-family-royal-tent.webp",
         "gallery": [
-          "theme:images/room-royal-dune-tent.svg",
-          "theme:images/amen-camp.svg",
-          "theme:images/amen-palace.svg"
+          "theme:images/room-royal-dune-tent.webp",
+          "theme:images/amen-camp.webp",
+          "theme:images/amen-palace.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -217,11 +217,11 @@
         "location": "Village corner",
         "price": 620000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-mud-hut.svg",
+        "image": "theme:images/room-mud-hut.webp",
         "gallery": [
-          "theme:images/amen-palace.svg",
-          "theme:images/amen-lawn.svg",
-          "theme:images/amen-desert.svg"
+          "theme:images/amen-palace.webp",
+          "theme:images/amen-lawn.webp",
+          "theme:images/amen-desert.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -257,11 +257,11 @@
         "location": "Dune front",
         "price": 2400000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-maharaja-tent.svg",
+        "image": "theme:images/room-maharaja-tent.webp",
         "gallery": [
-          "theme:images/room-royal-dune-tent.svg",
-          "theme:images/amen-lawn.svg",
-          "theme:images/amen-desert.svg"
+          "theme:images/room-royal-dune-tent.webp",
+          "theme:images/amen-lawn.webp",
+          "theme:images/amen-desert.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -300,11 +300,11 @@
         "location": "Camp courtyard",
         "price": 950000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-festival-tent.svg",
+        "image": "theme:images/room-festival-tent.webp",
         "gallery": [
-          "theme:images/room-swiss-tent.svg",
-          "theme:images/amen-desert.svg",
-          "theme:images/amen-bonfire.svg"
+          "theme:images/room-swiss-tent.webp",
+          "theme:images/amen-desert.webp",
+          "theme:images/amen-bonfire.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -345,8 +345,8 @@
             "eyebrow": "Under the desert sky",
             "heading": "A night in the Thar you will never forget",
             "subheading": "Luxury Swiss tents with private baths on the Sam dunes — camel safaris at sunset, Rajasthani folk music by the fire and dinner under a sky full of stars.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "",
               "url": ""
@@ -377,8 +377,8 @@
             "eyebrow": "Welcome",
             "heading": "Thirteen seasons on the dunes",
             "description": "<p>Dune Song began in 2013 with ten tents and a single camel.</p><p>Today it is a 30-tent camp, run by a family from the village next door, with folk musicians from the desert.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "13",
             "experience_label": "seasons in the Thar",
             "points": [
@@ -433,7 +433,7 @@
             "items": [
               {
                 "icon": "bi-sunset",
-                "image": "theme:images/amen-desert.svg",
+                "image": "theme:images/amen-desert.webp",
                 "title": "Camel safari",
                 "description": "Ride into the dunes for sunset.",
                 "link": {
@@ -443,7 +443,7 @@
               },
               {
                 "icon": "bi-fire",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Folk evenings",
                 "description": "Manganiyar musicians and Kalbeliya dancers.",
                 "link": {
@@ -453,7 +453,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Dinner under the stars",
                 "description": "Dal baati, ker sangri and laal maas.",
                 "link": {
@@ -463,7 +463,7 @@
               },
               {
                 "icon": "bi-stars",
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "title": "Stargazing",
                 "description": "Telescopes and a guide on clear nights.",
                 "link": {
@@ -473,7 +473,7 @@
               },
               {
                 "icon": "bi-bank",
-                "image": "theme:images/amen-palace.svg",
+                "image": "theme:images/amen-palace.webp",
                 "title": "Jaisalmer fort tour",
                 "description": "The golden fort and havelis with a guide.",
                 "link": {
@@ -483,7 +483,7 @@
               },
               {
                 "icon": "bi-heart",
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "title": "Desert weddings",
                 "description": "Weddings on the dunes.",
                 "link": {
@@ -535,27 +535,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-desert.svg",
+                "image": "theme:images/amen-desert.webp",
                 "caption": "Desert fort and dunes"
               },
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/amen-palace.svg",
+                "image": "theme:images/amen-palace.webp",
                 "caption": "Lake palace"
               },
               {
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "caption": "Wedding lawn"
               }
             ]
@@ -625,7 +625,7 @@
           "data": {
             "heading": "Spend a night in the Thar",
             "description": "Book direct for pick-up from Jaisalmer, a camel safari and all meals.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See tents & rates",
               "url": "page:listings"
@@ -645,7 +645,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A luxury tented camp on the Sam dunes outside Jaisalmer, with Swiss tents, camel safaris, folk music and dinners under the stars.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -654,8 +654,8 @@
             "eyebrow": "Welcome",
             "heading": "Thirteen seasons on the dunes",
             "description": "<p>Dune Song began in 2013 with ten tents and a single camel.</p><p>Today it is a 30-tent camp, run by a family from the village next door, with folk musicians from the desert.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "13",
             "experience_label": "seasons in the Thar",
             "points": [
@@ -717,28 +717,28 @@
                 "name": "Gaje Singh Bhati",
                 "role": "Founder",
                 "bio": "Grew up in a village near the dunes.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Lalita Bhati",
                 "role": "Camp manager",
                 "bio": "Looks after every guest.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ustad Sadiq Khan",
                 "role": "Musician",
                 "bio": "Leads our Manganiyar evenings.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Chef Ramesh",
                 "role": "Head cook",
                 "bio": "Rajasthani food over coal fires.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -781,7 +781,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -794,7 +794,7 @@
             "items": [
               {
                 "icon": "bi-sunset",
-                "image": "theme:images/amen-desert.svg",
+                "image": "theme:images/amen-desert.webp",
                 "title": "Camel safari",
                 "description": "Ride into the dunes for sunset.",
                 "link": {
@@ -804,7 +804,7 @@
               },
               {
                 "icon": "bi-fire",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Folk evenings",
                 "description": "Manganiyar musicians and Kalbeliya dancers.",
                 "link": {
@@ -814,7 +814,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Dinner under the stars",
                 "description": "Dal baati, ker sangri and laal maas.",
                 "link": {
@@ -824,7 +824,7 @@
               },
               {
                 "icon": "bi-stars",
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "title": "Stargazing",
                 "description": "Telescopes and a guide on clear nights.",
                 "link": {
@@ -834,7 +834,7 @@
               },
               {
                 "icon": "bi-bank",
-                "image": "theme:images/amen-palace.svg",
+                "image": "theme:images/amen-palace.webp",
                 "title": "Jaisalmer fort tour",
                 "description": "The golden fort and havelis with a guide.",
                 "link": {
@@ -844,7 +844,7 @@
               },
               {
                 "icon": "bi-heart",
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "title": "Desert weddings",
                 "description": "Weddings on the dunes.",
                 "link": {
@@ -864,27 +864,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-desert.svg",
+                "image": "theme:images/amen-desert.webp",
                 "caption": "Desert fort and dunes"
               },
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/amen-palace.svg",
+                "image": "theme:images/amen-palace.webp",
                 "caption": "Lake palace"
               },
               {
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "caption": "Wedding lawn"
               }
             ]
@@ -895,7 +895,7 @@
           "data": {
             "heading": "Spend a night in the Thar",
             "description": "Book direct for pick-up from Jaisalmer, a camel safari and all meals.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See tents & rates",
               "url": "page:listings"
@@ -915,7 +915,7 @@
           "data": {
             "heading": "Desert celebrations",
             "subheading": "Celebrate under the stars",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -924,7 +924,7 @@
             "eyebrow": "Celebrations",
             "heading": "Celebrate under the stars",
             "description": "<p>Weddings, sangeets and anniversaries on the dunes, with folk music, camel processions and dinner under the stars.</p>",
-            "image": "theme:images/amen-lawn.svg",
+            "image": "theme:images/amen-lawn.webp",
             "image_2": "",
             "experience_number": "200",
             "experience_label": "Guests on the dunes",
@@ -991,7 +991,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1067,7 +1067,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1088,7 +1088,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

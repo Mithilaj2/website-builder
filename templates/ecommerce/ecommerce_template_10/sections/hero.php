@@ -1,5 +1,5 @@
 <?php
-$img = $view->img($data['image'] ?? '', 'theme:images/hero.svg');
+$img = $view->img($data['image'] ?? '', 'theme:images/hero.webp');
 $highlights = array_values(array_filter((array) ($data['highlights'] ?? []), static fn ($h) => ($h['text'] ?? '') !== ''));
 ?>
 <section <?= $view->attrs($section, 'ppl-hero ppl-hero-editorial') ?>>

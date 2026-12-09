@@ -36,7 +36,7 @@
             "eyebrow": "Admissions 2027 open",
             "heading": "Engineer the future, starting on day one.",
             "subheading": "Industry-designed B.E. and B.Tech. programmes, research labs and a placement record that speaks for itself — on a 60-acre campus off OMR.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Apply for 2027",
@@ -127,8 +127,8 @@
             "eyebrow": "About MIT Chennai",
             "heading": "Thirty years of engineering excellence",
             "description": "<p>Meridian Institute of Technology was founded in 1996 with a simple goal: produce engineers who can build things. Today, 6,000 students study across nine departments on our 60-acre campus.</p><p>Industry partners help design our curriculum, sponsor labs and mentor student projects, so graduates are ready for real work.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1996",
             "experience_label": "Shaping engineers since",
             "points": [
@@ -193,7 +193,7 @@
                 "duration": "4 years",
                 "fee": "₹1,65,000 / year",
                 "description": "Algorithms, AI, systems and software engineering with industry projects.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -205,7 +205,7 @@
                 "duration": "4 years",
                 "fee": "₹1,75,000 / year",
                 "description": "Machine learning, data engineering and applied AI.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -217,7 +217,7 @@
                 "duration": "4 years",
                 "fee": "₹1,45,000 / year",
                 "description": "VLSI, embedded systems, IoT and communication networks.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -308,7 +308,7 @@
                 "title": "TechFest “Meridian Spark 2027”",
                 "location": "Main campus",
                 "description": "Hackathons, robotics battles and talks by industry leaders.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -320,7 +320,7 @@
                 "title": "Campus Open Day",
                 "location": "Admissions block",
                 "description": "Tour the labs, meet faculty and talk to current students.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -332,7 +332,7 @@
                 "title": "National Conference on Sustainable Engineering",
                 "location": "Seminar hall",
                 "description": "Research papers and keynote talks on green technology.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -376,7 +376,7 @@
           "data": {
             "heading": "Visit the campus before you decide",
             "description": "Join our open day or book a guided tour of the labs and hostels.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Apply for 2027",
               "url": "page:admissions"
@@ -405,8 +405,8 @@
             "eyebrow": "About MIT Chennai",
             "heading": "Thirty years of engineering excellence",
             "description": "<p>Meridian Institute of Technology was founded in 1996 with a simple goal: produce engineers who can build things. Today, 6,000 students study across nine departments on our 60-acre campus.</p><p>Industry partners help design our curriculum, sponsor labs and mentor student projects, so graduates are ready for real work.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1996",
             "experience_label": "Shaping engineers since",
             "points": [
@@ -466,28 +466,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. S. Ramanathan",
                 "role": "Principal",
                 "bio": "Thirty years in engineering education and research.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Anitha Krishnan",
                 "role": "Dean, Academics",
                 "bio": "Professor of Computer Science.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Dr. Vivek Iyer",
                 "role": "Head, Centre for EV Research",
                 "bio": "Leads our electric-vehicle lab.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Deepa Raj",
                 "role": "Placement Officer",
                 "bio": "Connects students with 120 recruiters.",
@@ -552,7 +552,7 @@
                 "duration": "4 years",
                 "fee": "₹1,65,000 / year",
                 "description": "Algorithms, AI, systems and software engineering with industry projects.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -564,7 +564,7 @@
                 "duration": "4 years",
                 "fee": "₹1,75,000 / year",
                 "description": "Machine learning, data engineering and applied AI.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -576,7 +576,7 @@
                 "duration": "4 years",
                 "fee": "₹1,45,000 / year",
                 "description": "VLSI, embedded systems, IoT and communication networks.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -588,7 +588,7 @@
                 "duration": "4 years",
                 "fee": "₹1,35,000 / year",
                 "description": "Design, manufacturing, robotics and electric vehicles.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -600,7 +600,7 @@
                 "duration": "4 years",
                 "fee": "₹1,25,000 / year",
                 "description": "Structures, transport and sustainable infrastructure.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -612,7 +612,7 @@
                 "duration": "2 years",
                 "fee": "₹1,10,000 / year",
                 "description": "Advanced study and research with industry-sponsored theses.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -656,7 +656,7 @@
           "data": {
             "heading": "Visit the campus before you decide",
             "description": "Join our open day or book a guided tour of the labs and hostels.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Apply for 2027",
               "url": "page:admissions"
@@ -841,7 +841,7 @@
                 "title": "TechFest “Meridian Spark 2027”",
                 "location": "Main campus",
                 "description": "Hackathons, robotics battles and talks by industry leaders.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -853,7 +853,7 @@
                 "title": "Campus Open Day",
                 "location": "Admissions block",
                 "description": "Tour the labs, meet faculty and talk to current students.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -865,7 +865,7 @@
                 "title": "National Conference on Sustainable Engineering",
                 "location": "Seminar hall",
                 "description": "Research papers and keynote talks on green technology.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -942,15 +942,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Computer lab"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Lecture hall"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]
@@ -977,27 +977,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at Meridian"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Robotics lab"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Computer lab"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Science laboratory"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Library"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]
@@ -1008,7 +1008,7 @@
           "data": {
             "heading": "Visit the campus before you decide",
             "description": "Join our open day or book a guided tour of the labs and hostels.",
-            "background_image": "theme:images/svc-1.svg",
+            "background_image": "theme:images/svc-1.webp",
             "button": {
               "text": "Apply for 2027",
               "url": "page:admissions"

@@ -36,7 +36,7 @@
             "eyebrow": "Advocates & solicitors since 1994",
             "heading": "Clear counsel for decisions that matter.",
             "subheading": "Corporate advisory, commercial litigation, property and family law from a team of 40 advocates in Mumbai and Delhi.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Schedule a consultation",
@@ -68,8 +68,8 @@
             "eyebrow": "The firm",
             "heading": "Three decades of trusted legal advice",
             "description": "<p>Harbor & Co. was founded in 1994 by two advocates who wanted a firm that combined courtroom strength with practical commercial sense.</p><p>Today our partners advise listed companies, family businesses and individuals on transactions, disputes and property — always with partner-level attention.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1994",
             "experience_label": "Practising law since",
             "points": [
@@ -228,7 +228,7 @@
             "eyebrow": "Why us",
             "heading": "What clients value in our practice",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-person-badge",
@@ -313,8 +313,8 @@
             "eyebrow": "The firm",
             "heading": "Three decades of trusted legal advice",
             "description": "<p>Harbor & Co. was founded in 1994 by two advocates who wanted a firm that combined courtroom strength with practical commercial sense.</p><p>Today our partners advise listed companies, family businesses and individuals on transactions, disputes and property — always with partner-level attention.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1994",
             "experience_label": "Practising law since",
             "points": [
@@ -374,28 +374,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Adv. Rohan Harbor",
                 "role": "Founding Partner",
                 "bio": "Corporate and M&A, 32 years at the Bar.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Adv. Meenakshi Iyer",
                 "role": "Senior Partner",
                 "bio": "Commercial litigation and arbitration.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Adv. Kabir Malhotra",
                 "role": "Partner, Delhi",
                 "bio": "Regulatory and competition law.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Adv. Sana Merchant",
                 "role": "Partner",
                 "bio": "Property, trusts and succession.",
@@ -613,27 +613,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Our Nariman Point chambers"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Library"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Conference room"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Bombay High Court"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Team meeting"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Arbitration hearing"
               }
             ]

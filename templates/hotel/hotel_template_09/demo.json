@@ -30,19 +30,19 @@
         "name": "Houseboats",
         "slug": "houseboats",
         "description": "Private houseboats with a crew of three.",
-        "image": "theme:images/cat-houseboats.svg"
+        "image": "theme:images/cat-houseboats.webp"
       },
       {
         "name": "Lake cottages",
         "slug": "cottages",
         "description": "Cottages on the lake shore.",
-        "image": "theme:images/cat-cottages.svg"
+        "image": "theme:images/cat-cottages.webp"
       },
       {
         "name": "Pool villas",
         "slug": "villas",
         "description": "Villas with a private pool.",
-        "image": "theme:images/cat-villas.svg"
+        "image": "theme:images/cat-villas.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Vembanad lake",
         "price": 950000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-one-bedroom-houseboat.svg",
+        "image": "theme:images/room-one-bedroom-houseboat.webp",
         "gallery": [
-          "theme:images/room-two-bedroom-houseboat.svg",
-          "theme:images/amen-backwaters.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-two-bedroom-houseboat.webp",
+          "theme:images/amen-backwaters.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -96,11 +96,11 @@
         "location": "Vembanad lake",
         "price": 1450000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-two-bedroom-houseboat.svg",
+        "image": "theme:images/room-two-bedroom-houseboat.webp",
         "gallery": [
-          "theme:images/room-one-bedroom-houseboat.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-pool.svg"
+          "theme:images/room-one-bedroom-houseboat.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-pool.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -138,11 +138,11 @@
         "location": "Vembanad lake",
         "price": 2200000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-premium-houseboat.svg",
+        "image": "theme:images/room-premium-houseboat.webp",
         "gallery": [
-          "theme:images/room-one-bedroom-houseboat.svg",
-          "theme:images/amen-pool.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-one-bedroom-houseboat.webp",
+          "theme:images/amen-pool.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 6,
@@ -179,11 +179,11 @@
         "location": "Lake shore",
         "price": 850000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-lake-cottage.svg",
+        "image": "theme:images/room-lake-cottage.webp",
         "gallery": [
-          "theme:images/room-paddy-view-twin.svg",
-          "theme:images/amen-spa.svg",
-          "theme:images/amen-tea.svg"
+          "theme:images/room-paddy-view-twin.webp",
+          "theme:images/amen-spa.webp",
+          "theme:images/amen-tea.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -220,11 +220,11 @@
         "location": "Paddy side",
         "price": 720000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-paddy-view-twin.svg",
+        "image": "theme:images/room-paddy-view-twin.webp",
         "gallery": [
-          "theme:images/room-lake-cottage.svg",
-          "theme:images/amen-tea.svg",
-          "theme:images/amen-yoga.svg"
+          "theme:images/room-lake-cottage.webp",
+          "theme:images/amen-tea.webp",
+          "theme:images/amen-yoga.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -260,11 +260,11 @@
         "location": "Garden",
         "price": 1850000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-pool-villa.svg",
+        "image": "theme:images/room-pool-villa.webp",
         "gallery": [
-          "theme:images/amen-yoga.svg",
-          "theme:images/amen-backwaters.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/amen-yoga.webp",
+          "theme:images/amen-backwaters.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -301,11 +301,11 @@
         "location": "Vembanad lake",
         "price": 2800000,
         "price_note": "per night, all meals",
-        "image": "theme:images/room-heritage-kettuvallam.svg",
+        "image": "theme:images/room-heritage-kettuvallam.webp",
         "gallery": [
-          "theme:images/room-one-bedroom-houseboat.svg",
-          "theme:images/amen-backwaters.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-one-bedroom-houseboat.webp",
+          "theme:images/amen-backwaters.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 4,
@@ -346,7 +346,7 @@
             "eyebrow": "On Vembanad lake",
             "heading": "Drift through the backwaters",
             "subheading": "Private houseboats for overnight cruises and lakeside cottages at our resort — with Kerala meals cooked on board and sunsets over the paddy fields.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -378,8 +378,8 @@
             "eyebrow": "Welcome",
             "heading": "Eighteen years on Vembanad lake",
             "description": "<p>Kayal began in 2008 with a single restored rice barge.</p><p>Today we run eight private houseboats and a lakeside resort, with crews from the villages around the lake.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "18",
             "experience_label": "years on the lake",
             "points": [
@@ -434,7 +434,7 @@
             "items": [
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "title": "Overnight cruises",
                 "description": "Cruise from noon to the next morning.",
                 "link": {
@@ -444,7 +444,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Kerala meals on board",
                 "description": "Karimeen pollichathu and appam.",
                 "link": {
@@ -454,7 +454,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "title": "Lakeside pool",
                 "description": "A pool facing the lake at the resort.",
                 "link": {
@@ -464,7 +464,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Ayurveda",
                 "description": "Abhyangam and shirodhara at our spa.",
                 "link": {
@@ -474,7 +474,7 @@
               },
               {
                 "icon": "bi-tree",
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "title": "Village walks",
                 "description": "Coir making, toddy tapping and paddy fields.",
                 "link": {
@@ -484,7 +484,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Canoe at sunrise",
                 "description": "Small canals by country canoe.",
                 "link": {
@@ -536,27 +536,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "caption": "Swimming pool"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "caption": "Tea gardens"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               }
             ]
@@ -626,7 +626,7 @@
           "data": {
             "heading": "Spend a night on the lake",
             "description": "Book direct for the best rate, all meals on board and a sunrise canoe ride.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See stays & rates",
               "url": "page:listings"
@@ -646,7 +646,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A lakeside resort and fleet of eight private houseboats on Vembanad lake, with overnight cruises and Kerala cooking.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -655,8 +655,8 @@
             "eyebrow": "Welcome",
             "heading": "Eighteen years on Vembanad lake",
             "description": "<p>Kayal began in 2008 with a single restored rice barge.</p><p>Today we run eight private houseboats and a lakeside resort, with crews from the villages around the lake.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "18",
             "experience_label": "years on the lake",
             "points": [
@@ -718,28 +718,28 @@
                 "name": "Joseph Varghese",
                 "role": "Founder",
                 "bio": "Grew up on the backwaters.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Mini Joseph",
                 "role": "Resort manager",
                 "bio": "Looks after every guest.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Captain Sasi",
                 "role": "Head of fleet",
                 "bio": "Thirty years on the lake.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Chef Babu",
                 "role": "Head cook",
                 "bio": "Cooks on board and at the resort.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -782,7 +782,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -795,7 +795,7 @@
             "items": [
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "title": "Overnight cruises",
                 "description": "Cruise from noon to the next morning.",
                 "link": {
@@ -805,7 +805,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Kerala meals on board",
                 "description": "Karimeen pollichathu and appam.",
                 "link": {
@@ -815,7 +815,7 @@
               },
               {
                 "icon": "bi-water",
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "title": "Lakeside pool",
                 "description": "A pool facing the lake at the resort.",
                 "link": {
@@ -825,7 +825,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Ayurveda",
                 "description": "Abhyangam and shirodhara at our spa.",
                 "link": {
@@ -835,7 +835,7 @@
               },
               {
                 "icon": "bi-tree",
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "title": "Village walks",
                 "description": "Coir making, toddy tapping and paddy fields.",
                 "link": {
@@ -845,7 +845,7 @@
               },
               {
                 "icon": "bi-sun",
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "title": "Canoe at sunrise",
                 "description": "Small canals by country canoe.",
                 "link": {
@@ -865,27 +865,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-backwaters.svg",
+                "image": "theme:images/amen-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-pool.svg",
+                "image": "theme:images/amen-pool.webp",
                 "caption": "Swimming pool"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-tea.svg",
+                "image": "theme:images/amen-tea.webp",
                 "caption": "Tea gardens"
               },
               {
-                "image": "theme:images/amen-yoga.svg",
+                "image": "theme:images/amen-yoga.webp",
                 "caption": "Sunrise yoga"
               }
             ]
@@ -896,7 +896,7 @@
           "data": {
             "heading": "Spend a night on the lake",
             "description": "Book direct for the best rate, all meals on board and a sunrise canoe ride.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See stays & rates",
               "url": "page:listings"
@@ -916,7 +916,7 @@
           "data": {
             "heading": "Lake celebrations",
             "subheading": "Celebrate on the lake",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -925,7 +925,7 @@
             "eyebrow": "Celebrations",
             "heading": "Celebrate on the lake",
             "description": "<p>Weddings on the lakeside lawn, engagement cruises and anniversary dinners on the deck, with Kerala food and music.</p>",
-            "image": "theme:images/amen-dining.svg",
+            "image": "theme:images/amen-dining.webp",
             "image_2": "",
             "experience_number": "150",
             "experience_label": "Guests on the lawn",
@@ -992,7 +992,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1068,7 +1068,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1089,7 +1089,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

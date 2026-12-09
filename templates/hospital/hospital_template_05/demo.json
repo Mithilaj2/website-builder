@@ -37,7 +37,7 @@
             "eyebrow": "24×7 paediatric emergency",
             "heading": "Gentle, expert care for growing children.",
             "subheading": "Paediatricians, children’s surgeons and a level-III NICU — in a colourful, child-friendly hospital designed for little patients and worried parents.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a paediatrician",
@@ -75,7 +75,7 @@
                 "icon": "bi-emoji-smile",
                 "title": "General paediatrics",
                 "description": "Fever, infections, growth and development checks.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -85,7 +85,7 @@
                 "icon": "bi-shield-check",
                 "title": "Vaccination clinic",
                 "description": "Complete vaccination schedules with reminders.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -95,7 +95,7 @@
                 "icon": "bi-heart",
                 "title": "Neonatology & NICU",
                 "description": "Care for premature and sick newborns, 24×7.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -110,8 +110,8 @@
             "eyebrow": "About us",
             "heading": "A hospital built around children",
             "description": "<p>Little Hearts was founded by paediatricians who believed children deserve their own hospital — with child-sized equipment, play areas and staff trained to calm young patients.</p><p>From premature newborns to teenagers, our specialists care for every stage of childhood, with parents involved at every step.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2009",
             "experience_label": "Caring for children since",
             "points": [
@@ -176,7 +176,7 @@
                 "specialty": "Paediatrics",
                 "experience": "30 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -188,7 +188,7 @@
                 "specialty": "Neonatology",
                 "experience": "15 years",
                 "timings": "Mon–Fri, 10 am – 2 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -200,7 +200,7 @@
                 "specialty": "Paediatric surgery",
                 "experience": "13 years",
                 "timings": "Tue & Thu, 4 – 7 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -212,7 +212,7 @@
                 "specialty": "Allergy & asthma",
                 "experience": "10 years",
                 "timings": "Mon–Sat, 5 – 8 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -322,8 +322,8 @@
             "eyebrow": "About us",
             "heading": "A hospital built around children",
             "description": "<p>Little Hearts was founded by paediatricians who believed children deserve their own hospital — with child-sized equipment, play areas and staff trained to calm young patients.</p><p>From premature newborns to teenagers, our specialists care for every stage of childhood, with parents involved at every step.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2009",
             "experience_label": "Caring for children since",
             "points": [
@@ -414,28 +414,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Suresh Hegde",
                 "role": "Founder & Chief Paediatrician",
                 "bio": "Thirty years caring for children.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Anjali Murthy",
                 "role": "Head, Neonatology",
                 "bio": "Runs our level-III NICU.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ms. Deepa Joseph",
                 "role": "Nursing Superintendent",
                 "bio": "Leads our children’s nursing team.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Mr. Rahul Menon",
                 "role": "Hospital Administrator",
                 "bio": "Keeps the hospital running smoothly.",
@@ -453,27 +453,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Children’s ward"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Vaccination"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Consultation room"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Patient room"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Laboratory"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Emergency and ambulance"
               }
             ]
@@ -503,7 +503,7 @@
                 "icon": "bi-emoji-smile",
                 "title": "General paediatrics",
                 "description": "Fever, infections, growth and development checks.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -513,7 +513,7 @@
                 "icon": "bi-shield-check",
                 "title": "Vaccination clinic",
                 "description": "Complete vaccination schedules with reminders.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -523,7 +523,7 @@
                 "icon": "bi-heart",
                 "title": "Neonatology & NICU",
                 "description": "Care for premature and sick newborns, 24×7.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -533,7 +533,7 @@
                 "icon": "bi-hospital",
                 "title": "Paediatric surgery",
                 "description": "Hernia, appendix and congenital surgeries for children.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -543,7 +543,7 @@
                 "icon": "bi-lungs",
                 "title": "Allergy & asthma",
                 "description": "Testing, inhaler training and long-term asthma care.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -553,7 +553,7 @@
                 "icon": "bi-lightning-charge",
                 "title": "Children’s emergency",
                 "description": "A dedicated emergency team for children, day and night.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -659,7 +659,7 @@
                 "specialty": "Paediatrics",
                 "experience": "30 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -671,7 +671,7 @@
                 "specialty": "Neonatology",
                 "experience": "15 years",
                 "timings": "Mon–Fri, 10 am – 2 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -683,7 +683,7 @@
                 "specialty": "Paediatric surgery",
                 "experience": "13 years",
                 "timings": "Tue & Thu, 4 – 7 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -695,7 +695,7 @@
                 "specialty": "Allergy & asthma",
                 "experience": "10 years",
                 "timings": "Mon–Sat, 5 – 8 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -707,7 +707,7 @@
                 "specialty": "Paediatrics",
                 "experience": "9 years",
                 "timings": "Daily, 8 am – 12 noon",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -719,7 +719,7 @@
                 "specialty": "Critical care",
                 "experience": "11 years",
                 "timings": "On call 24×7",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -731,7 +731,7 @@
                 "specialty": "Neurology",
                 "experience": "12 years",
                 "timings": "Wed & Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -743,7 +743,7 @@
                 "specialty": "Development",
                 "experience": "8 years",
                 "timings": "Mon–Fri, 3 – 7 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

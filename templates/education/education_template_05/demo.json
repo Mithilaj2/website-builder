@@ -36,7 +36,7 @@
             "eyebrow": "Kindergarten to Grade 12",
             "heading": "A world-class education, rooted in curiosity.",
             "subheading": "Inquiry-led learning, small classes and a 25-acre campus that brings together students from 30 nationalities.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Enquire about admission",
@@ -68,8 +68,8 @@
             "eyebrow": "Our school",
             "heading": "Confident, caring global citizens",
             "description": "<p>Cedar International School opened in 2004 with 60 students. Today 1,100 learners from 30 countries study the IB and Cambridge curricula on our green campus in east Bengaluru.</p><p>We believe children learn best when they ask questions, so our classrooms are built around inquiry, projects and conversation.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2004",
             "experience_label": "Inspiring learners since",
             "points": [
@@ -102,7 +102,7 @@
                 "duration": "3 years",
                 "fee": "₹4,80,000 / year",
                 "description": "Play-based inquiry, language and early numeracy.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -114,7 +114,7 @@
                 "duration": "5 years",
                 "fee": "₹6,20,000 / year",
                 "description": "Trans-disciplinary units, arts, sport and a second language.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -126,7 +126,7 @@
                 "duration": "3 years",
                 "fee": "₹6,90,000 / year",
                 "description": "Broad curriculum with design, coding and outdoor education.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -236,7 +236,7 @@
             "eyebrow": "Why us",
             "heading": "Life at Cedar",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-lightbulb",
@@ -275,7 +275,7 @@
                 "title": "Admissions Open Morning",
                 "location": "Main campus",
                 "description": "Tour classrooms, meet teachers and see a student showcase.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -287,7 +287,7 @@
                 "title": "Winter Concert",
                 "location": "Cedar Theatre",
                 "description": "Choirs, orchestra and jazz band perform music from around the world.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -299,7 +299,7 @@
                 "title": "International Day",
                 "location": "Sports field",
                 "description": "Food, dance and flags from our 30 nationalities.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -372,8 +372,8 @@
             "eyebrow": "Our school",
             "heading": "Confident, caring global citizens",
             "description": "<p>Cedar International School opened in 2004 with 60 students. Today 1,100 learners from 30 countries study the IB and Cambridge curricula on our green campus in east Bengaluru.</p><p>We believe children learn best when they ask questions, so our classrooms are built around inquiry, projects and conversation.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2004",
             "experience_label": "Inspiring learners since",
             "points": [
@@ -433,28 +433,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Catherine Moore",
                 "role": "Head of School",
                 "bio": "Twenty-five years leading international schools.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Nikhil Bhat",
                 "role": "IB Diploma Coordinator",
                 "bio": "Physics teacher and university counsellor.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ananya Rao",
                 "role": "Primary Principal",
                 "bio": "PYP specialist and teacher trainer.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "James Okafor",
                 "role": "Director of Sport",
                 "bio": "Former national-level athlete and coach.",
@@ -469,7 +469,7 @@
             "eyebrow": "Why us",
             "heading": "Life at Cedar",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-lightbulb",
@@ -519,7 +519,7 @@
                 "duration": "3 years",
                 "fee": "₹4,80,000 / year",
                 "description": "Play-based inquiry, language and early numeracy.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -531,7 +531,7 @@
                 "duration": "5 years",
                 "fee": "₹6,20,000 / year",
                 "description": "Trans-disciplinary units, arts, sport and a second language.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -543,7 +543,7 @@
                 "duration": "3 years",
                 "fee": "₹6,90,000 / year",
                 "description": "Broad curriculum with design, coding and outdoor education.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -555,7 +555,7 @@
                 "duration": "2 years",
                 "fee": "₹7,60,000 / year",
                 "description": "Choose from 20 subjects with expert subject teachers.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -567,7 +567,7 @@
                 "duration": "2 years",
                 "fee": "₹8,90,000 / year",
                 "description": "Six subjects, theory of knowledge, extended essay and CAS.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -579,7 +579,7 @@
                 "duration": "Termly",
                 "fee": "From ₹18,000",
                 "description": "Music, robotics, swimming, debate and 30 more clubs.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -808,7 +808,7 @@
                 "title": "Admissions Open Morning",
                 "location": "Main campus",
                 "description": "Tour classrooms, meet teachers and see a student showcase.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -820,7 +820,7 @@
                 "title": "Winter Concert",
                 "location": "Cedar Theatre",
                 "description": "Choirs, orchestra and jazz band perform music from around the world.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -832,7 +832,7 @@
                 "title": "International Day",
                 "location": "Sports field",
                 "description": "Food, dance and flags from our 30 nationalities.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -909,15 +909,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Science laboratory"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Art studio"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Music room"
               }
             ]
@@ -944,27 +944,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at Cedar"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Classroom"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Science laboratory"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Library"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Sports field"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Music room"
               }
             ]

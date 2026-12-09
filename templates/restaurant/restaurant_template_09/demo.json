@@ -34,8 +34,8 @@
             "eyebrow": "Rooftop · grill · cocktails",
             "heading": "Sunsets, smoke and good company",
             "subheading": "Charcoal-grilled plates, craft cocktails and live sets every weekend — twenty floors above Cyber Hub.",
-            "image": "theme:images/hero.svg",
-            "background_image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
+            "background_image": "theme:images/hero.webp",
             "primary_button": {
               "text": "Reserve a table",
               "url": "page:reservations"
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "Twenty floors above the city",
             "description": "<p>Skyline Social opened on the roof of Tower B in 2020, with a charcoal grill and a view of the sunset.</p><p>Today it is where Cyber Hub comes to unwind, with live music four nights a week.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "6",
             "experience_label": "years on the roof",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-kebab.svg"
+                "image": "theme:images/dish-kebab.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "For two",
-                "image": "theme:images/dish-kebab.svg"
+                "image": "theme:images/dish-kebab.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-burger.svg"
+                "image": "theme:images/dish-burger.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "nonveg",
                 "spice": "0",
                 "tag": "Chef’s special",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "",
                 "spice": "0",
                 "tag": "Signature",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "Zero-proof",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "caption": "The terrace"
               },
               {
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "caption": "The bar"
               },
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-kebab.svg",
+                "image": "theme:images/dish-kebab.webp",
                 "caption": "Kebab skewers"
               },
               {
-                "image": "theme:images/dish-burger.svg",
+                "image": "theme:images/dish-burger.webp",
                 "caption": "A burger"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will confirm your table on WhatsApp within 30 minutes.",
-            "image": "theme:images/room-terrace.svg",
+            "image": "theme:images/room-terrace.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "Host your party on the roof",
             "description": "Birthdays, office parties and launches — the private deck seats 40, the whole roof 180.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Charcoal grill, bar bites and craft cocktails.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-tacos.svg"
+                "image": "theme:images/dish-tacos.webp"
               },
               {
                 "course": "Bar bites",
@@ -353,7 +353,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "Bestseller",
-                "image": "theme:images/dish-kebab.svg"
+                "image": "theme:images/dish-kebab.webp"
               },
               {
                 "course": "Bar bites",
@@ -363,7 +363,7 @@
                 "diet": "vegan",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-naan.svg"
+                "image": "theme:images/dish-naan.webp"
               },
               {
                 "course": "From the grill",
@@ -373,7 +373,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "For two",
-                "image": "theme:images/dish-kebab.svg"
+                "image": "theme:images/dish-kebab.webp"
               },
               {
                 "course": "From the grill",
@@ -383,7 +383,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-burger.svg"
+                "image": "theme:images/dish-burger.webp"
               },
               {
                 "course": "From the grill",
@@ -393,7 +393,7 @@
                 "diet": "veg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "From the grill",
@@ -403,7 +403,7 @@
                 "diet": "nonveg",
                 "spice": "0",
                 "tag": "Chef’s special",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "Cocktails",
@@ -413,7 +413,7 @@
                 "diet": "",
                 "spice": "0",
                 "tag": "Signature",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               },
               {
                 "course": "Cocktails",
@@ -423,7 +423,7 @@
                 "diet": "",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               },
               {
                 "course": "Cocktails",
@@ -433,7 +433,7 @@
                 "diet": "vegan",
                 "spice": "0",
                 "tag": "Zero-proof",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               },
               {
                 "course": "Desserts",
@@ -443,7 +443,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               },
               {
                 "course": "Desserts",
@@ -453,7 +453,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-waffle.svg"
+                "image": "theme:images/dish-waffle.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -468,7 +468,7 @@
           "data": {
             "heading": "Host your party on the roof",
             "description": "Birthdays, office parties and launches — the private deck seats 40, the whole roof 180.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -488,7 +488,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A rooftop bar and grill above Cyber Hub with sunset views, a charcoal grill, craft cocktails and live music.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -497,8 +497,8 @@
             "eyebrow": "Our story",
             "heading": "Twenty floors above the city",
             "description": "<p>Skyline Social opened on the roof of Tower B in 2020, with a charcoal grill and a view of the sunset.</p><p>Today it is where Cyber Hub comes to unwind, with live music four nights a week.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "6",
             "experience_label": "years on the roof",
             "points": [
@@ -561,21 +561,21 @@
                 "name": "Varun Khanna",
                 "role": "Founder",
                 "bio": "Opened Skyline Social in 2020.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Chef Aman Grewal",
                 "role": "Grill chef",
                 "bio": "Runs the charcoal grill.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Leah Thomas",
                 "role": "Head mixologist",
                 "bio": "Builds our house infusions.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -618,7 +618,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -631,7 +631,7 @@
             "items": [
               {
                 "icon": "bi-people",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "title": "Private deck",
                 "description": "A deck for up to 40 guests with its own bar.",
                 "link": {
@@ -641,7 +641,7 @@
               },
               {
                 "icon": "bi-building",
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "title": "Full buyouts",
                 "description": "The whole roof for up to 180 guests.",
                 "link": {
@@ -651,7 +651,7 @@
               },
               {
                 "icon": "bi-briefcase",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Corporate evenings",
                 "description": "Packages for team parties and launches.",
                 "link": {
@@ -676,7 +676,7 @@
                 "title": "Retro Bollywood night",
                 "location": "Main deck",
                 "description": "A live band plays the hits of the 70s and 80s.",
-                "image": "theme:images/room-terrace.svg",
+                "image": "theme:images/room-terrace.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -688,7 +688,7 @@
                 "title": "New Year’s Eve on the roof",
                 "location": "Whole roof",
                 "description": "DJ, unlimited grill buffet and a midnight countdown. ₹5,500 per guest.",
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "link": {
                   "text": "Get passes",
                   "url": "page:reservations"
@@ -700,7 +700,7 @@
                 "title": "Acoustic sunset sessions",
                 "location": "Main deck",
                 "description": "Singer-songwriters at sunset.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Book a table",
                   "url": "page:reservations"
@@ -714,7 +714,7 @@
           "data": {
             "heading": "Host your party on the roof",
             "description": "Birthdays, office parties and launches — the private deck seats 40, the whole roof 180.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -734,7 +734,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Book for sunset or live-music nights; a cover charge applies after 9 pm on weekends.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -754,7 +754,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you! We will confirm your table on WhatsApp within 30 minutes.",
-            "image": "theme:images/room-terrace.svg",
+            "image": "theme:images/room-terrace.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -834,7 +834,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -884,7 +884,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -905,7 +905,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

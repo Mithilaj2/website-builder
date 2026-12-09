@@ -36,7 +36,7 @@
             "eyebrow": "People partner since 2012",
             "heading": "The right people, in the right roles, faster.",
             "subheading": "Specialist recruiters, HR outsourcing and leadership training for companies scaling from 20 to 2,000 people.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Talk to a consultant",
@@ -101,8 +101,8 @@
             "eyebrow": "About us",
             "heading": "We treat every hire like it is our own team",
             "description": "<p>Brightpath was founded by HR leaders who believed recruitment could be faster and more human. Our consultants specialise by industry, so they understand the roles they fill.</p><p>Alongside hiring, we run payroll, compliance and training for companies that would rather focus on their customers than on paperwork.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2012",
             "experience_label": "Building teams since",
             "points": [
@@ -241,7 +241,7 @@
             "eyebrow": "Why us",
             "heading": "Why companies hire with Brightpath",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-bullseye",
@@ -326,8 +326,8 @@
             "eyebrow": "About us",
             "heading": "We treat every hire like it is our own team",
             "description": "<p>Brightpath was founded by HR leaders who believed recruitment could be faster and more human. Our consultants specialise by industry, so they understand the roles they fill.</p><p>Alongside hiring, we run payroll, compliance and training for companies that would rather focus on their customers than on paperwork.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2012",
             "experience_label": "Building teams since",
             "points": [
@@ -387,28 +387,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Lakshmi Narayan",
                 "role": "Founder & CEO",
                 "bio": "Former CHRO with 22 years in people leadership.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Ravi Teja",
                 "role": "Head of Recruitment",
                 "bio": "Leads our technology and engineering practice.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Shalini Gupta",
                 "role": "Head of Training",
                 "bio": "Certified coach and leadership facilitator.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Arjun Rao",
                 "role": "Payroll & Compliance",
                 "bio": "Keeps 18,000 payslips accurate every month.",
@@ -626,27 +626,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Our Hyderabad office"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Leadership workshop"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Campus hiring drive"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Interview day"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Team offsite"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Training session"
               }
             ]

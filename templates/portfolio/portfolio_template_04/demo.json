@@ -29,25 +29,25 @@
         "name": "Homes",
         "slug": "homes",
         "description": "Apartments, villas and second homes.",
-        "image": "theme:images/cat-homes.svg"
+        "image": "theme:images/cat-homes.webp"
       },
       {
         "name": "Offices",
         "slug": "offices",
         "description": "Studios and workplaces people enjoy.",
-        "image": "theme:images/cat-offices.svg"
+        "image": "theme:images/cat-offices.webp"
       },
       {
         "name": "Cafés & restaurants",
         "slug": "cafes",
         "description": "Spaces that make people stay for another cup.",
-        "image": "theme:images/cat-cafes.svg"
+        "image": "theme:images/cat-cafes.webp"
       },
       {
         "name": "Retail",
         "slug": "retail",
         "description": "Boutiques and showrooms.",
-        "image": "theme:images/cat-retail.svg"
+        "image": "theme:images/cat-retail.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "homes",
         "location": "Koregaon Park, Pune",
         "price": null,
-        "image": "theme:images/work-kp-apartment.svg",
+        "image": "theme:images/work-kp-apartment.webp",
         "gallery": [
           "theme:images/work-kp-apartment-2.svg",
           "theme:images/work-kp-apartment-3.svg"
@@ -91,7 +91,7 @@
         "category": "cafes",
         "location": "Baner, Pune",
         "price": null,
-        "image": "theme:images/work-bean-theory.svg",
+        "image": "theme:images/work-bean-theory.webp",
         "gallery": [
           "theme:images/work-bean-theory-2.svg",
           "theme:images/work-bean-theory-3.svg"
@@ -124,7 +124,7 @@
         "category": "offices",
         "location": "Kalyani Nagar, Pune",
         "price": null,
-        "image": "theme:images/work-fernweh-office.svg",
+        "image": "theme:images/work-fernweh-office.webp",
         "gallery": [
           "theme:images/work-fernweh-office-2.svg",
           "theme:images/work-fernweh-office-3.svg"
@@ -157,7 +157,7 @@
         "category": "homes",
         "location": "Lonavala",
         "price": null,
-        "image": "theme:images/work-lonavala-home.svg",
+        "image": "theme:images/work-lonavala-home.webp",
         "gallery": [
           "theme:images/work-lonavala-home-2.svg",
           "theme:images/work-lonavala-home-3.svg"
@@ -190,7 +190,7 @@
         "category": "retail",
         "location": "FC Road, Pune",
         "price": null,
-        "image": "theme:images/work-saree-house.svg",
+        "image": "theme:images/work-saree-house.webp",
         "gallery": [
           "theme:images/work-saree-house-2.svg",
           "theme:images/work-saree-house-3.svg"
@@ -223,7 +223,7 @@
         "category": "homes",
         "location": "Aundh, Pune",
         "price": null,
-        "image": "theme:images/work-aundh-bungalow.svg",
+        "image": "theme:images/work-aundh-bungalow.webp",
         "gallery": [
           "theme:images/work-aundh-bungalow-2.svg",
           "theme:images/work-aundh-bungalow-3.svg"
@@ -256,7 +256,7 @@
         "category": "cafes",
         "location": "Bandra, Mumbai",
         "price": null,
-        "image": "theme:images/work-masala-library.svg",
+        "image": "theme:images/work-masala-library.webp",
         "gallery": [
           "theme:images/work-masala-library-2.svg",
           "theme:images/work-masala-library-3.svg"
@@ -288,7 +288,7 @@
         "category": "retail",
         "location": "Camp, Pune",
         "price": null,
-        "image": "theme:images/work-popup-gallery-2022.svg",
+        "image": "theme:images/work-popup-gallery-2022.webp",
         "gallery": [
           "theme:images/work-popup-gallery-2022-2.svg",
           "theme:images/work-popup-gallery-2022-3.svg"
@@ -326,7 +326,7 @@
             "eyebrow": "Interior design · Pune & Mumbai",
             "heading": "Homes that feel like you, only calmer",
             "subheading": "We design warm, liveable interiors for homes, offices and cafés — natural materials, honest craft and plenty of room to breathe.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See our projects",
@@ -383,8 +383,8 @@
             "eyebrow": "About",
             "heading": "Warm, honest interiors since 2016",
             "description": "<p>Mitti & Moss started in a corner of a furniture workshop in Pune.</p><p>Today we are a team of designers and craftspeople who still build most of what we design.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of interiors",
             "points": [
@@ -576,7 +576,7 @@
           "data": {
             "heading": "Ready for a calmer home?",
             "description": "Book a free first consultation at your space.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -596,7 +596,7 @@
           "data": {
             "heading": "About",
             "subheading": "Warm, liveable interiors for homes, offices and cafés in Pune and Mumbai.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -605,8 +605,8 @@
             "eyebrow": "About",
             "heading": "Warm, honest interiors since 2016",
             "description": "<p>Mitti & Moss started in a corner of a furniture workshop in Pune.</p><p>Today we are a team of designers and craftspeople who still build most of what we design.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of interiors",
             "points": [
@@ -669,28 +669,28 @@
                 "name": "Anjali Kulkarni",
                 "role": "Founder & principal designer",
                 "bio": "Trained in Ahmedabad; started the studio in 2016.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Siddharth Joshi",
                 "role": "Design lead",
                 "bio": "Leads our homes team.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Farah Shaikh",
                 "role": "Hospitality designer",
                 "bio": "Has designed more than thirty cafés and restaurants.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ganesh More",
                 "role": "Workshop head",
                 "bio": "Runs our furniture workshop in Hadapsar.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -735,7 +735,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -850,7 +850,7 @@
           "data": {
             "heading": "Ready for a calmer home?",
             "description": "Book a free first consultation at your space.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get in touch",
               "url": "page:contact"
@@ -870,7 +870,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book a free first consultation at your space.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -895,7 +895,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

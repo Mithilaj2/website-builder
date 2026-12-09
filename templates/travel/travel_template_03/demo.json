@@ -30,25 +30,25 @@
         "name": "Uttarakhand",
         "slug": "uttarakhand",
         "description": "Meadows, glaciers and the Garhwal peaks.",
-        "image": "theme:images/dest-uttarakhand.svg"
+        "image": "theme:images/dest-uttarakhand.webp"
       },
       {
         "name": "Himachal",
         "slug": "himachal",
         "description": "Pine valleys, high passes and starry camps.",
-        "image": "theme:images/dest-himachal.svg"
+        "image": "theme:images/dest-himachal.webp"
       },
       {
         "name": "Ladakh",
         "slug": "ladakh",
         "description": "Frozen rivers, monasteries and high deserts.",
-        "image": "theme:images/dest-ladakh.svg"
+        "image": "theme:images/dest-ladakh.webp"
       },
       {
         "name": "Sikkim",
         "slug": "sikkim",
         "description": "Rhododendron forests and Kanchenjunga views.",
-        "image": "theme:images/dest-sikkim.svg"
+        "image": "theme:images/dest-sikkim.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Dehradun → Sankri → Kedarkantha",
         "price": 1150000,
         "price_note": "per person",
-        "image": "theme:images/trip-kedarkantha.svg",
+        "image": "theme:images/trip-kedarkantha.webp",
         "gallery": [
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-monastery.svg"
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-monastery.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -108,12 +108,12 @@
         "location": "Rishikesh → Govindghat → Ghangaria",
         "price": 1390000,
         "price_note": "per person",
-        "image": "theme:images/trip-valley-of-flowers.svg",
+        "image": "theme:images/trip-valley-of-flowers.webp",
         "gallery": [
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -156,12 +156,12 @@
         "location": "Manali → Hampta Pass → Chandratal",
         "price": 1280000,
         "price_note": "per person",
-        "image": "theme:images/trip-hampta-pass.svg",
+        "image": "theme:images/trip-hampta-pass.webp",
         "gallery": [
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-monastery.svg"
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-monastery.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -203,12 +203,12 @@
         "location": "Leh → Zanskar river",
         "price": 3250000,
         "price_note": "per person",
-        "image": "theme:images/trip-chadar-trek.svg",
+        "image": "theme:images/trip-chadar-trek.webp",
         "gallery": [
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 9,
@@ -251,12 +251,12 @@
         "location": "Yuksom → Dzongri → Goechala",
         "price": 2150000,
         "price_note": "per person",
-        "image": "theme:images/trip-goechala.svg",
+        "image": "theme:images/trip-goechala.webp",
         "gallery": [
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-monastery.svg"
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-monastery.webp"
         ],
         "attributes": {
           "duration": 10,
@@ -298,12 +298,12 @@
         "location": "Leh → Chilling → Markha → Hemis",
         "price": 2490000,
         "price_note": "per person",
-        "image": "theme:images/trip-markha-valley.svg",
+        "image": "theme:images/trip-markha-valley.webp",
         "gallery": [
-          "theme:images/scene-monastery.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-monastery.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -345,12 +345,12 @@
         "location": "Kathgodam → Lohajung → Roopkund",
         "price": 1650000,
         "price_note": "per person",
-        "image": "theme:images/trip-roopkund.svg",
+        "image": "theme:images/trip-roopkund.webp",
         "gallery": [
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-monastery.svg"
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-monastery.webp"
         ],
         "attributes": {
           "duration": 8,
@@ -396,7 +396,7 @@
             "eyebrow": "Small groups · certified trek leaders",
             "heading": "Walk into the high Himalaya",
             "subheading": "Fixed-departure treks from easy meadows to high passes, with expert leaders, safe gear and a ratio of one leader to eight trekkers.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -534,23 +534,23 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-mountains.svg",
+                "image": "theme:images/scene-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/scene-camp.svg",
+                "image": "theme:images/scene-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/scene-lake.svg",
+                "image": "theme:images/scene-lake.webp",
                 "caption": "Shikara on a mountain lake"
               },
               {
-                "image": "theme:images/scene-monastery.svg",
+                "image": "theme:images/scene-monastery.webp",
                 "caption": "Mountain monastery"
               },
               {
-                "image": "theme:images/scene-waterfall.svg",
+                "image": "theme:images/scene-waterfall.webp",
                 "caption": "Waterfall in the forest"
               }
             ]
@@ -592,7 +592,7 @@
           "data": {
             "heading": "Your first summit is closer than you think",
             "description": "Join a batch this season — we will send a fitness plan as soon as you book.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to a trek leader",
               "url": "page:contact"
@@ -612,7 +612,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Summit Trails runs small-group treks and adventure trips across the Indian Himalayas, led by certified mountain guides.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -621,8 +621,8 @@
             "eyebrow": "Our story",
             "heading": "Sixteen years on the trail",
             "description": "<p>Summit Trails started in 2010 with one route and a borrowed tent. Today we lead more than 3,000 trekkers a year on 45 routes.</p><p>Our leaders grew up in these mountains, and they bring everyone home safely.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "16",
             "experience_label": "years on the trail",
             "points": [
@@ -685,28 +685,28 @@
                 "name": "Manish Rawat",
                 "role": "Founder & lead guide",
                 "bio": "20 years in the Garhwal Himalaya; basic and advanced mountaineering courses.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Pema Lhamo",
                 "role": "Ladakh & Sikkim",
                 "bio": "Leads the Chadar and Goechala treks.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Arjun Bisht",
                 "role": "Safety officer",
                 "bio": "Wilderness first responder and rescue trainer.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Kavya Iyer",
                 "role": "Trekker support",
                 "bio": "Fitness plans and pre-trek briefings.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -749,7 +749,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -884,7 +884,7 @@
           "data": {
             "heading": "Your first summit is closer than you think",
             "description": "Join a batch this season — we will send a fitness plan as soon as you book.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to a trek leader",
               "url": "page:contact"
@@ -904,7 +904,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -929,7 +929,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -950,7 +950,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -971,7 +971,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

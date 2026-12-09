@@ -29,19 +29,19 @@
     "name": "Heritage rooms",
     "slug": "rooms",
     "description": "Heritage rooms in the original haveli.",
-    "image": "theme:images/room-lake-view.svg"
+    "image": "theme:images/room-lake-view.webp"
    },
    {
     "name": "Suites",
     "slug": "suites",
     "description": "Spacious suites with separate living areas.",
-    "image": "theme:images/suite-royal.svg"
+    "image": "theme:images/suite-royal.webp"
    },
    {
     "name": "Villas",
     "slug": "villas",
     "description": "Private garden villas with plunge pools.",
-    "image": "theme:images/villa-pool.svg"
+    "image": "theme:images/villa-pool.webp"
    }
   ],
   "items": [
@@ -52,11 +52,11 @@
     "location": "Lake wing",
     "price": 1350000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/room-lake-view.svg",
+    "image": "theme:images/room-lake-view.webp",
     "gallery": [
      "theme:images/suite-living.svg",
-     "theme:images/pool-infinity.svg",
-     "theme:images/courtyard.svg"
+     "theme:images/pool-infinity.webp",
+     "theme:images/courtyard.webp"
     ],
     "attributes": {
      "guests": 2,
@@ -95,10 +95,10 @@
     "location": "Garden wing",
     "price": 950000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/room-deluxe.svg",
+    "image": "theme:images/room-deluxe.webp",
     "gallery": [
-     "theme:images/courtyard.svg",
-     "theme:images/spa.svg"
+     "theme:images/courtyard.webp",
+     "theme:images/spa.webp"
     ],
     "attributes": {
      "guests": 2,
@@ -135,9 +135,9 @@
     "location": "Garden wing",
     "price": 880000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/room-twin.svg",
+    "image": "theme:images/room-twin.webp",
     "gallery": [
-     "theme:images/courtyard.svg"
+     "theme:images/courtyard.webp"
     ],
     "attributes": {
      "guests": 2,
@@ -174,10 +174,10 @@
     "location": "Lake wing",
     "price": 2100000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/suite-heritage.svg",
+    "image": "theme:images/suite-heritage.webp",
     "gallery": [
      "theme:images/suite-living.svg",
-     "theme:images/room-lake-view.svg"
+     "theme:images/room-lake-view.webp"
     ],
     "attributes": {
      "guests": 3,
@@ -218,11 +218,11 @@
     "location": "Palace wing",
     "price": 3800000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/suite-royal.svg",
+    "image": "theme:images/suite-royal.webp",
     "gallery": [
      "theme:images/suite-living.svg",
-     "theme:images/rooftop-dining.svg",
-     "theme:images/lake-cruise.svg"
+     "theme:images/rooftop-dining.webp",
+     "theme:images/lake-cruise.webp"
     ],
     "attributes": {
      "guests": 4,
@@ -264,10 +264,10 @@
     "location": "Garden villas",
     "price": 2900000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/villa-pool.svg",
+    "image": "theme:images/villa-pool.webp",
     "gallery": [
-     "theme:images/pool-infinity.svg",
-     "theme:images/spa.svg"
+     "theme:images/pool-infinity.webp",
+     "theme:images/spa.webp"
     ],
     "attributes": {
      "guests": 3,
@@ -307,10 +307,10 @@
     "location": "Garden wing",
     "price": 1850000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/room-twin.svg",
+    "image": "theme:images/room-twin.webp",
     "gallery": [
-     "theme:images/room-deluxe.svg",
-     "theme:images/courtyard.svg"
+     "theme:images/room-deluxe.webp",
+     "theme:images/courtyard.webp"
     ],
     "attributes": {
      "guests": 4,
@@ -349,7 +349,7 @@
     "location": "Lake wing",
     "price": 1100000,
     "price_note": "per night, with breakfast",
-    "image": "theme:images/room-lake-view.svg",
+    "image": "theme:images/room-lake-view.webp",
     "gallery": [],
     "attributes": {
      "guests": 2,
@@ -391,7 +391,7 @@
       "heading": "A palace of quiet on Lake Pichola",
       "subheading": "Thirty-two rooms, suites and pool villas in a restored 1884 haveli, a boat ride from the City Palace.",
       "image": "",
-      "background_image": "theme:images/hero-lake-palace.svg",
+      "background_image": "theme:images/hero-lake-palace.webp",
       "primary_button": {
        "text": "See rooms & rates",
        "url": "page:listings"
@@ -422,7 +422,7 @@
       "eyebrow": "Welcome",
       "heading": "A 19th-century haveli on the shore of Lake Pichola",
       "description": "<p>Built in 1884 as the lakeside home of a family of royal jewellers, the haveli has been lovingly restored by their descendants. Its arched corridors, frescoed walls and courtyards now welcome travellers from around the world.</p><p>We have 32 rooms, suites and villas, a spa, a rooftop restaurant and three acres of gardens — all a short boat ride from the City Palace.</p>",
-      "image": "theme:images/about-gate.svg",
+      "image": "theme:images/about-gate.webp",
       "image_2": "",
       "experience_number": "1884",
       "experience_label": "Our story begins",
@@ -471,7 +471,7 @@
       "items": [
        {
         "icon": "bi-flower3",
-        "image": "theme:images/spa.svg",
+        "image": "theme:images/spa.webp",
         "title": "Ayurvedic spa",
         "description": "Traditional therapies in four treatment rooms set around a quiet courtyard.",
         "link": {
@@ -481,7 +481,7 @@
        },
        {
         "icon": "bi-cup-hot",
-        "image": "theme:images/rooftop-dining.svg",
+        "image": "theme:images/rooftop-dining.webp",
         "title": "Rooftop dining",
         "description": "Rajasthani thalis and candle-lit dinners with the palace lit up across the water.",
         "link": {
@@ -491,7 +491,7 @@
        },
        {
         "icon": "bi-water",
-        "image": "theme:images/lake-cruise.svg",
+        "image": "theme:images/lake-cruise.webp",
         "title": "Sunset lake cruise",
         "description": "A private boat to the island palaces, with tea and snacks on board.",
         "link": {
@@ -543,19 +543,19 @@
       "columns": "4",
       "images": [
        {
-        "image": "theme:images/courtyard.svg",
+        "image": "theme:images/courtyard.webp",
         "caption": "The fountain courtyard"
        },
        {
-        "image": "theme:images/pool-infinity.svg",
+        "image": "theme:images/pool-infinity.webp",
         "caption": "Infinity pool"
        },
        {
-        "image": "theme:images/rooftop-dining.svg",
+        "image": "theme:images/rooftop-dining.webp",
         "caption": "Rooftop dining"
        },
        {
-        "image": "theme:images/yoga-terrace.svg",
+        "image": "theme:images/yoga-terrace.webp",
         "caption": "Yoga terrace"
        }
       ]
@@ -598,22 +598,22 @@
       "heading": "Awards & recognition",
       "items": [
        {
-        "image": "theme:images/award-1.svg",
+        "image": "theme:images/award-1.webp",
         "name": "Heritage Hotel Award 2025",
         "url": ""
        },
        {
-        "image": "theme:images/award-2.svg",
+        "image": "theme:images/award-2.webp",
         "name": "Guest score 9.4",
         "url": ""
        },
        {
-        "image": "theme:images/award-3.svg",
+        "image": "theme:images/award-3.webp",
         "name": "Best Spa in Rajasthan",
         "url": ""
        },
        {
-        "image": "theme:images/award-4.svg",
+        "image": "theme:images/award-4.webp",
         "name": "Green Leaf certified",
         "url": ""
        }
@@ -625,7 +625,7 @@
      "data": {
       "heading": "Your room by the lake is waiting",
       "description": "Book directly with us for the best rate, a welcome drink and late check-out when available.",
-      "background_image": "theme:images/hero-lake-palace.svg",
+      "background_image": "theme:images/hero-lake-palace.webp",
       "button": {
        "text": "See rooms & rates",
        "url": "page:listings"
@@ -646,7 +646,7 @@
      "data": {
       "heading": "Our story",
       "subheading": "Five generations, one haveli, and a lake that changes colour every hour.",
-      "background_image": "theme:images/banner-arches.svg"
+      "background_image": "theme:images/banner-arches.webp"
      }
     },
     {
@@ -655,7 +655,7 @@
       "eyebrow": "Welcome",
       "heading": "A 19th-century haveli on the shore of Lake Pichola",
       "description": "<p>Built in 1884 as the lakeside home of a family of royal jewellers, the haveli has been lovingly restored by their descendants. Its arched corridors, frescoed walls and courtyards now welcome travellers from around the world.</p><p>We have 32 rooms, suites and villas, a spa, a rooftop restaurant and three acres of gardens — all a short boat ride from the City Palace.</p>",
-      "image": "theme:images/about-gate.svg",
+      "image": "theme:images/about-gate.webp",
       "image_2": "",
       "experience_number": "1884",
       "experience_label": "Our story begins",
@@ -718,21 +718,21 @@
       "description": "",
       "members": [
        {
-        "photo": "theme:images/staff-1.svg",
+        "photo": "theme:images/staff-1.webp",
         "name": "Raghav Singh Ranawat",
         "role": "Owner & host",
         "bio": "The fifth generation of the family to live in the haveli; ask him for the stories behind the frescoes.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/staff-2.svg",
+        "photo": "theme:images/staff-2.webp",
         "name": "Devika Sharma",
         "role": "Guest relations",
         "bio": "Plans your days in Udaipur, from hidden step-wells to the best kachori in the old city.",
         "linkedin": ""
        },
        {
-        "photo": "theme:images/staff-3.svg",
+        "photo": "theme:images/staff-3.webp",
         "name": "Govind Lal",
         "role": "Head butler",
         "bio": "Has welcomed guests to the haveli for over thirty years.",
@@ -747,22 +747,22 @@
       "heading": "Awards & recognition",
       "items": [
        {
-        "image": "theme:images/award-1.svg",
+        "image": "theme:images/award-1.webp",
         "name": "Heritage Hotel Award 2025",
         "url": ""
        },
        {
-        "image": "theme:images/award-2.svg",
+        "image": "theme:images/award-2.webp",
         "name": "Guest score 9.4",
         "url": ""
        },
        {
-        "image": "theme:images/award-3.svg",
+        "image": "theme:images/award-3.webp",
         "name": "Best Spa in Rajasthan",
         "url": ""
        },
        {
-        "image": "theme:images/award-4.svg",
+        "image": "theme:images/award-4.webp",
         "name": "Green Leaf certified",
         "url": ""
        }
@@ -779,7 +779,7 @@
      "data": {
       "heading": "Experiences",
       "subheading": "Spa, dining, sunset cruises and sunrise yoga.",
-      "background_image": "theme:images/banner-arches.svg"
+      "background_image": "theme:images/banner-arches.webp"
      }
     },
     {
@@ -792,7 +792,7 @@
       "items": [
        {
         "icon": "bi-flower3",
-        "image": "theme:images/spa.svg",
+        "image": "theme:images/spa.webp",
         "title": "Ayurvedic spa",
         "description": "Traditional therapies in four treatment rooms set around a quiet courtyard.",
         "link": {
@@ -802,7 +802,7 @@
        },
        {
         "icon": "bi-cup-hot",
-        "image": "theme:images/rooftop-dining.svg",
+        "image": "theme:images/rooftop-dining.webp",
         "title": "Rooftop dining",
         "description": "Rajasthani thalis and candle-lit dinners with the palace lit up across the water.",
         "link": {
@@ -812,7 +812,7 @@
        },
        {
         "icon": "bi-water",
-        "image": "theme:images/lake-cruise.svg",
+        "image": "theme:images/lake-cruise.webp",
         "title": "Sunset lake cruise",
         "description": "A private boat to the island palaces, with tea and snacks on board.",
         "link": {
@@ -822,7 +822,7 @@
        },
        {
         "icon": "bi-sun",
-        "image": "theme:images/yoga-terrace.svg",
+        "image": "theme:images/yoga-terrace.webp",
         "title": "Sunrise yoga",
         "description": "Daily guided yoga on the lake terrace, complimentary for guests.",
         "link": {
@@ -832,7 +832,7 @@
        },
        {
         "icon": "bi-water",
-        "image": "theme:images/pool-infinity.svg",
+        "image": "theme:images/pool-infinity.webp",
         "title": "Infinity pool",
         "description": "A heated pool that seems to spill into the lake. Open 7 am to 8 pm.",
         "link": {
@@ -842,7 +842,7 @@
        },
        {
         "icon": "bi-heart",
-        "image": "theme:images/wedding-lawn.svg",
+        "image": "theme:images/wedding-lawn.webp",
         "title": "Weddings & celebrations",
         "description": "Lakeside lawns and courtyards for 50 to 400 guests.",
         "link": {
@@ -862,19 +862,19 @@
       "columns": "4",
       "images": [
        {
-        "image": "theme:images/courtyard.svg",
+        "image": "theme:images/courtyard.webp",
         "caption": "The fountain courtyard"
        },
        {
-        "image": "theme:images/pool-infinity.svg",
+        "image": "theme:images/pool-infinity.webp",
         "caption": "Infinity pool"
        },
        {
-        "image": "theme:images/rooftop-dining.svg",
+        "image": "theme:images/rooftop-dining.webp",
         "caption": "Rooftop dining"
        },
        {
-        "image": "theme:images/yoga-terrace.svg",
+        "image": "theme:images/yoga-terrace.webp",
         "caption": "Yoga terrace"
        }
       ]
@@ -885,7 +885,7 @@
      "data": {
       "heading": "Your room by the lake is waiting",
       "description": "Book directly with us for the best rate, a welcome drink and late check-out when available.",
-      "background_image": "theme:images/hero-lake-palace.svg",
+      "background_image": "theme:images/hero-lake-palace.webp",
       "button": {
        "text": "See rooms & rates",
        "url": "page:listings"
@@ -906,7 +906,7 @@
      "data": {
       "heading": "Weddings & events",
       "subheading": "Celebrations by the lake for 50 to 400 guests.",
-      "background_image": "theme:images/banner-arches.svg"
+      "background_image": "theme:images/banner-arches.webp"
      }
     },
     {
@@ -915,7 +915,7 @@
       "eyebrow": "Celebrations",
       "heading": "Say “I do” by the lake",
       "description": "<p>From an intimate engagement dinner in the courtyard to a three-day wedding with the whole haveli to yourselves, our events team takes care of décor, catering, music and guest stays.</p>",
-      "image": "theme:images/wedding-lawn.svg",
+      "image": "theme:images/wedding-lawn.webp",
       "image_2": "",
       "experience_number": "400",
       "experience_label": "Guests on the lawn",
@@ -956,7 +956,7 @@
       "email_required": true,
       "button_text": "Send enquiry",
       "success_message": "Thank you! Our events team will be in touch within one working day.",
-      "image": "theme:images/wedding-lawn.svg",
+      "image": "theme:images/wedding-lawn.webp",
       "points": [
        {
         "icon": "bi-people",
@@ -981,7 +981,7 @@
      "data": {
       "heading": "Contact & directions",
       "subheading": "We are a 30-minute drive from Udaipur airport.",
-      "background_image": "theme:images/banner-arches.svg"
+      "background_image": "theme:images/banner-arches.webp"
      }
     },
     {
@@ -1032,7 +1032,7 @@
      "data": {
       "heading": "Privacy Policy",
       "subheading": "",
-      "background_image": "theme:images/banner-arches.svg"
+      "background_image": "theme:images/banner-arches.webp"
      }
     },
     {
@@ -1053,7 +1053,7 @@
      "data": {
       "heading": "Booking & Cancellation Policy",
       "subheading": "",
-      "background_image": "theme:images/banner-arches.svg"
+      "background_image": "theme:images/banner-arches.webp"
      }
     },
     {

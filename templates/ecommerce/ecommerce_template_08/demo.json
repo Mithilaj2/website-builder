@@ -50,25 +50,25 @@
         "name": "Coffee",
         "slug": "coffee",
         "description": "Single-estate and blended coffees.",
-        "image": "theme:images/cat-coffee.svg"
+        "image": "theme:images/cat-coffee.webp"
       },
       {
         "name": "Tea",
         "slug": "tea",
         "description": "Darjeeling, Assam and Nilgiri teas.",
-        "image": "theme:images/cat-tea.svg"
+        "image": "theme:images/cat-tea.webp"
       },
       {
         "name": "Brewing Gear",
         "slug": "gear",
         "description": "French presses, pour-overs and grinders.",
-        "image": "theme:images/cat-gear.svg"
+        "image": "theme:images/cat-gear.webp"
       },
       {
         "name": "Mugs & Cups",
         "slug": "mugs",
         "description": "Handmade ceramic mugs and cups.",
-        "image": "theme:images/cat-mugs.svg"
+        "image": "theme:images/cat-mugs.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "baba-budan-estate-coffee",
         "category": "coffee",
         "price": 59900,
-        "image": "theme:images/product-baba-budan-estate-coffee.svg",
+        "image": "theme:images/product-baba-budan-estate-coffee.webp",
         "gallery": [
           "theme:images/product-baba-budan-estate-coffee-2.svg"
         ],
@@ -122,7 +122,7 @@
         "slug": "coorg-dark-roast",
         "category": "coffee",
         "price": 54900,
-        "image": "theme:images/product-coorg-dark-roast.svg",
+        "image": "theme:images/product-coorg-dark-roast.webp",
         "gallery": [
           "theme:images/product-coorg-dark-roast-2.svg"
         ],
@@ -139,7 +139,7 @@
         "slug": "monsooned-malabar",
         "category": "coffee",
         "price": 64900,
-        "image": "theme:images/product-monsooned-malabar.svg",
+        "image": "theme:images/product-monsooned-malabar.webp",
         "gallery": [
           "theme:images/product-monsooned-malabar-2.svg"
         ],
@@ -157,7 +157,7 @@
         "slug": "south-indian-filter-blend",
         "category": "coffee",
         "price": 44900,
-        "image": "theme:images/product-south-indian-filter-blend.svg",
+        "image": "theme:images/product-south-indian-filter-blend.webp",
         "gallery": [
           "theme:images/product-south-indian-filter-blend-2.svg"
         ],
@@ -175,7 +175,7 @@
         "slug": "darjeeling-first-flush",
         "category": "tea",
         "price": 79900,
-        "image": "theme:images/product-darjeeling-first-flush.svg",
+        "image": "theme:images/product-darjeeling-first-flush.webp",
         "gallery": [
           "theme:images/product-darjeeling-first-flush-2.svg"
         ],
@@ -194,7 +194,7 @@
         "slug": "assam-breakfast-tea",
         "category": "tea",
         "price": 44900,
-        "image": "theme:images/product-assam-breakfast-tea.svg",
+        "image": "theme:images/product-assam-breakfast-tea.webp",
         "gallery": [
           "theme:images/product-assam-breakfast-tea-2.svg"
         ],
@@ -211,7 +211,7 @@
         "slug": "nilgiri-frost-tea",
         "category": "tea",
         "price": 54900,
-        "image": "theme:images/product-nilgiri-frost-tea.svg",
+        "image": "theme:images/product-nilgiri-frost-tea.webp",
         "gallery": [
           "theme:images/product-nilgiri-frost-tea-2.svg"
         ],
@@ -228,7 +228,7 @@
         "slug": "glass-french-press",
         "category": "gear",
         "price": 129900,
-        "image": "theme:images/product-glass-french-press.svg",
+        "image": "theme:images/product-glass-french-press.webp",
         "gallery": [
           "theme:images/product-glass-french-press-2.svg"
         ],
@@ -246,7 +246,7 @@
         "slug": "copper-french-press",
         "category": "gear",
         "price": 179900,
-        "image": "theme:images/product-copper-french-press.svg",
+        "image": "theme:images/product-copper-french-press.webp",
         "gallery": [
           "theme:images/product-copper-french-press-2.svg"
         ],
@@ -263,7 +263,7 @@
         "slug": "speckled-mug",
         "category": "mugs",
         "price": 49900,
-        "image": "theme:images/product-speckled-mug.svg",
+        "image": "theme:images/product-speckled-mug.webp",
         "gallery": [
           "theme:images/product-speckled-mug-2.svg"
         ],
@@ -280,7 +280,7 @@
         "slug": "terracotta-mug",
         "category": "mugs",
         "price": 54900,
-        "image": "theme:images/product-terracotta-mug.svg",
+        "image": "theme:images/product-terracotta-mug.webp",
         "gallery": [
           "theme:images/product-terracotta-mug-2.svg"
         ],
@@ -297,7 +297,7 @@
         "slug": "davara-tumbler-set",
         "category": "mugs",
         "price": 89900,
-        "image": "theme:images/product-davara-tumbler-set.svg",
+        "image": "theme:images/product-davara-tumbler-set.webp",
         "gallery": [
           "theme:images/product-davara-tumbler-set-2.svg"
         ],
@@ -339,7 +339,7 @@
             "eyebrow": "Roasted this week",
             "heading": "Fresh coffee, from estate to cup.",
             "subheading": "Single-estate beans from the hills of Chikmagalur and Coorg, roasted weekly and shipped within 48 hours of roasting.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -397,8 +397,8 @@
             "eyebrow": "Our story",
             "heading": "From our family estate to your kitchen",
             "description": "<p>Estate Roast began on our family’s coffee estate in Chikmagalur. We roast small batches every week and work directly with neighbouring estates and Himalayan tea gardens.</p><p>Every bag carries the roast date, so you always know how fresh it is.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2018",
             "experience_label": "Roasting since",
             "points": [
@@ -501,7 +501,7 @@
           "data": {
             "heading": "Brew better, save 10%",
             "description": "Use BREW10 on orders above ₹799.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -530,8 +530,8 @@
             "eyebrow": "Our story",
             "heading": "From our family estate to your kitchen",
             "description": "<p>Estate Roast began on our family’s coffee estate in Chikmagalur. We roast small batches every week and work directly with neighbouring estates and Himalayan tea gardens.</p><p>Every bag carries the roast date, so you always know how fresh it is.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2018",
             "experience_label": "Roasting since",
             "points": [
@@ -592,15 +592,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-coffee.svg",
+                "image": "theme:images/cat-coffee.webp",
                 "caption": "Coffee"
               },
               {
-                "image": "theme:images/cat-tea.svg",
+                "image": "theme:images/cat-tea.webp",
                 "caption": "Tea"
               },
               {
-                "image": "theme:images/cat-gear.svg",
+                "image": "theme:images/cat-gear.webp",
                 "caption": "Brewing Gear"
               }
             ]
@@ -657,7 +657,7 @@
           "data": {
             "heading": "Brew better, save 10%",
             "description": "Use BREW10 on orders above ₹799.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

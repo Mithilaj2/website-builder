@@ -1,6 +1,6 @@
 <?php
-$img1 = $view->img($data['image'] ?? '', 'theme:images/about-1.svg');
-$img2 = $view->img($data['image_2'] ?? '', 'theme:images/about-2.svg');
+$img1 = $view->img($data['image'] ?? '', 'theme:images/about-1.webp');
+$img2 = $view->img($data['image_2'] ?? '', 'theme:images/about-2.webp');
 $points = array_filter((array) ($data['points'] ?? []), static fn ($p) => ($p['text'] ?? '') !== '');
 ?>
 <section <?= $view->attrs($section, 'mrd-about') ?>>

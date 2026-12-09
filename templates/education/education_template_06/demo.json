@@ -36,7 +36,7 @@
             "eyebrow": "Next cohort starts 12 January",
             "heading": "Learn to code. Get hired. Grow fast.",
             "subheading": "Live, mentor-led bootcamps with real projects, mock interviews and placement support — no computer-science degree needed.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a free career call",
@@ -167,7 +167,7 @@
                 "duration": "24 weeks",
                 "fee": "₹1,49,000",
                 "description": "HTML to React, Node.js, databases and deployment.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -179,7 +179,7 @@
                 "duration": "28 weeks",
                 "fee": "₹1,79,000",
                 "description": "Python, statistics, ML models and real datasets.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -191,7 +191,7 @@
                 "duration": "16 weeks",
                 "fee": "₹1,29,000",
                 "description": "AWS, Docker, Kubernetes and CI/CD pipelines.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -203,7 +203,7 @@
                 "duration": "16 weeks",
                 "fee": "₹89,000",
                 "description": "Excel, SQL, Power BI and storytelling with data.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -254,8 +254,8 @@
             "eyebrow": "Why we exist",
             "heading": "Skills over degrees, projects over theory",
             "description": "<p>CodeForge started in 2018 to give career-switchers a fair shot at tech jobs. Our bootcamps are taught live by engineers who work at product companies.</p><p>Every student builds a portfolio of real projects, practises interviews with mentors and gets introductions to 300 hiring partners.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2018",
             "experience_label": "Training developers since",
             "points": [
@@ -349,7 +349,7 @@
                 "title": "Free workshop: Your first React app",
                 "location": "Online (Zoom)",
                 "description": "Build and deploy a small app with our lead instructor.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -361,7 +361,7 @@
                 "title": "Hiring Partners Demo Day",
                 "location": "Residency Road campus",
                 "description": "Graduating students present projects to 40 hiring companies.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -373,7 +373,7 @@
                 "title": "January cohort kick-off",
                 "location": "Online & campus",
                 "description": "Welcome session, mentor matching and your first live class.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -416,8 +416,8 @@
             "eyebrow": "Why we exist",
             "heading": "Skills over degrees, projects over theory",
             "description": "<p>CodeForge started in 2018 to give career-switchers a fair shot at tech jobs. Our bootcamps are taught live by engineers who work at product companies.</p><p>Every student builds a portfolio of real projects, practises interviews with mentors and gets introductions to 300 hiring partners.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2018",
             "experience_label": "Training developers since",
             "points": [
@@ -477,28 +477,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Kiran Rao",
                 "role": "Co-founder & CEO",
                 "bio": "Former engineering manager at a fintech unicorn.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Divya Menon",
                 "role": "Head of Curriculum",
                 "bio": "Full-stack engineer and teacher.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Rohan Gupta",
                 "role": "Lead Instructor, Data",
                 "bio": "Machine-learning engineer, 10 years in industry.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Fatima Sheikh",
                 "role": "Head of Careers",
                 "bio": "Runs our hiring-partner network.",
@@ -563,7 +563,7 @@
                 "duration": "24 weeks",
                 "fee": "₹1,49,000",
                 "description": "HTML to React, Node.js, databases and deployment.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -575,7 +575,7 @@
                 "duration": "28 weeks",
                 "fee": "₹1,79,000",
                 "description": "Python, statistics, ML models and real datasets.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -587,7 +587,7 @@
                 "duration": "16 weeks",
                 "fee": "₹1,29,000",
                 "description": "AWS, Docker, Kubernetes and CI/CD pipelines.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -599,7 +599,7 @@
                 "duration": "16 weeks",
                 "fee": "₹89,000",
                 "description": "Excel, SQL, Power BI and storytelling with data.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -611,7 +611,7 @@
                 "duration": "12 weeks",
                 "fee": "₹24,000",
                 "description": "Python, games and web projects in weekend classes.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -623,7 +623,7 @@
                 "duration": "6 weeks",
                 "fee": "₹35,000",
                 "description": "Data structures, system design and mock interviews.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -852,7 +852,7 @@
                 "title": "Free workshop: Your first React app",
                 "location": "Online (Zoom)",
                 "description": "Build and deploy a small app with our lead instructor.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -864,7 +864,7 @@
                 "title": "Hiring Partners Demo Day",
                 "location": "Residency Road campus",
                 "description": "Graduating students present projects to 40 hiring companies.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -876,7 +876,7 @@
                 "title": "January cohort kick-off",
                 "location": "Online & campus",
                 "description": "Welcome session, mentor matching and your first live class.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -953,15 +953,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Live online class"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Business analytics"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]
@@ -988,27 +988,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at CodeForge"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Computer lab"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Live online class"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Robotics lab"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Lecture hall"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]

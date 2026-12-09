@@ -50,25 +50,25 @@
         "name": "Grains & Flours",
         "slug": "grains",
         "description": "Millets, rice and stone-ground flours.",
-        "image": "theme:images/cat-grains.svg"
+        "image": "theme:images/cat-grains.webp"
       },
       {
         "name": "Oils & Ghee",
         "slug": "oils",
         "description": "Cold-pressed oils and A2 cow ghee.",
-        "image": "theme:images/cat-oils.svg"
+        "image": "theme:images/cat-oils.webp"
       },
       {
         "name": "Honey & Sweeteners",
         "slug": "honey",
         "description": "Raw honey, jaggery and natural sweeteners.",
-        "image": "theme:images/cat-honey.svg"
+        "image": "theme:images/cat-honey.webp"
       },
       {
         "name": "Spices",
         "slug": "spices",
         "description": "Single-origin turmeric, chilli and masalas.",
-        "image": "theme:images/cat-spices.svg"
+        "image": "theme:images/cat-spices.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "stone-ground-whole-wheat-atta",
         "category": "grains",
         "price": 34900,
-        "image": "theme:images/product-stone-ground-whole-wheat-atta.svg",
+        "image": "theme:images/product-stone-ground-whole-wheat-atta.webp",
         "gallery": [
           "theme:images/product-stone-ground-whole-wheat-atta-2.svg"
         ],
@@ -96,7 +96,7 @@
         "slug": "foxtail-millet",
         "category": "grains",
         "price": 18900,
-        "image": "theme:images/product-foxtail-millet.svg",
+        "image": "theme:images/product-foxtail-millet.webp",
         "gallery": [
           "theme:images/product-foxtail-millet-2.svg"
         ],
@@ -113,7 +113,7 @@
         "slug": "indrayani-rice",
         "category": "grains",
         "price": 24900,
-        "image": "theme:images/product-indrayani-rice.svg",
+        "image": "theme:images/product-indrayani-rice.webp",
         "gallery": [
           "theme:images/product-indrayani-rice-2.svg"
         ],
@@ -130,7 +130,7 @@
         "slug": "cold-pressed-groundnut-oil",
         "category": "oils",
         "price": 39900,
-        "image": "theme:images/product-cold-pressed-groundnut-oil.svg",
+        "image": "theme:images/product-cold-pressed-groundnut-oil.webp",
         "gallery": [
           "theme:images/product-cold-pressed-groundnut-oil-2.svg"
         ],
@@ -163,7 +163,7 @@
         "slug": "cold-pressed-coconut-oil",
         "category": "oils",
         "price": 44900,
-        "image": "theme:images/product-cold-pressed-coconut-oil.svg",
+        "image": "theme:images/product-cold-pressed-coconut-oil.webp",
         "gallery": [
           "theme:images/product-cold-pressed-coconut-oil-2.svg"
         ],
@@ -180,7 +180,7 @@
         "slug": "a2-cow-ghee",
         "category": "oils",
         "price": 119900,
-        "image": "theme:images/product-a2-cow-ghee.svg",
+        "image": "theme:images/product-a2-cow-ghee.webp",
         "gallery": [
           "theme:images/product-a2-cow-ghee-2.svg"
         ],
@@ -199,7 +199,7 @@
         "slug": "raw-forest-honey",
         "category": "honey",
         "price": 54900,
-        "image": "theme:images/product-raw-forest-honey.svg",
+        "image": "theme:images/product-raw-forest-honey.webp",
         "gallery": [
           "theme:images/product-raw-forest-honey-2.svg"
         ],
@@ -216,7 +216,7 @@
         "slug": "organic-jaggery-powder",
         "category": "honey",
         "price": 19900,
-        "image": "theme:images/product-organic-jaggery-powder.svg",
+        "image": "theme:images/product-organic-jaggery-powder.webp",
         "gallery": [
           "theme:images/product-organic-jaggery-powder-2.svg"
         ],
@@ -233,7 +233,7 @@
         "slug": "lakadong-turmeric",
         "category": "spices",
         "price": 24900,
-        "image": "theme:images/product-lakadong-turmeric.svg",
+        "image": "theme:images/product-lakadong-turmeric.webp",
         "gallery": [
           "theme:images/product-lakadong-turmeric-2.svg"
         ],
@@ -252,7 +252,7 @@
         "slug": "kashmiri-chilli-powder",
         "category": "spices",
         "price": 22900,
-        "image": "theme:images/product-kashmiri-chilli-powder.svg",
+        "image": "theme:images/product-kashmiri-chilli-powder.webp",
         "gallery": [
           "theme:images/product-kashmiri-chilli-powder-2.svg"
         ],
@@ -269,7 +269,7 @@
         "slug": "goda-masala",
         "category": "spices",
         "price": 17900,
-        "image": "theme:images/product-goda-masala.svg",
+        "image": "theme:images/product-goda-masala.webp",
         "gallery": [
           "theme:images/product-goda-masala-2.svg"
         ],
@@ -286,7 +286,7 @@
         "slug": "himalayan-pink-salt",
         "category": "spices",
         "price": 14900,
-        "image": "theme:images/product-himalayan-pink-salt.svg",
+        "image": "theme:images/product-himalayan-pink-salt.webp",
         "gallery": [
           "theme:images/product-himalayan-pink-salt-2.svg"
         ],
@@ -328,7 +328,7 @@
             "eyebrow": "Farm-direct, certified organic",
             "heading": "Real food, straight from the farm.",
             "subheading": "Stone-ground atta, cold-pressed oils, raw forest honey and single-origin spices — tested for purity and delivered fresh.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -417,8 +417,8 @@
             "eyebrow": "Our story",
             "heading": "From 60 farms to your kitchen",
             "description": "<p>Green Basket began with a weekly farmers’ market in Pune. We now source from 60 certified organic farms across Maharashtra, Karnataka and the Himalayas.</p><p>Every batch is tested for pesticides and adulteration before it is packed in our Pune facility.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2015",
             "experience_label": "Sourcing organic since",
             "points": [
@@ -554,7 +554,7 @@
           "data": {
             "heading": "First order? Save 10%",
             "description": "Use FRESH10 on orders above ₹999.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -583,8 +583,8 @@
             "eyebrow": "Our story",
             "heading": "From 60 farms to your kitchen",
             "description": "<p>Green Basket began with a weekly farmers’ market in Pune. We now source from 60 certified organic farms across Maharashtra, Karnataka and the Himalayas.</p><p>Every batch is tested for pesticides and adulteration before it is packed in our Pune facility.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2015",
             "experience_label": "Sourcing organic since",
             "points": [
@@ -645,15 +645,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-grains.svg",
+                "image": "theme:images/cat-grains.webp",
                 "caption": "Grains & Flours"
               },
               {
-                "image": "theme:images/cat-oils.svg",
+                "image": "theme:images/cat-oils.webp",
                 "caption": "Oils & Ghee"
               },
               {
-                "image": "theme:images/cat-honey.svg",
+                "image": "theme:images/cat-honey.webp",
                 "caption": "Honey & Sweeteners"
               }
             ]
@@ -710,7 +710,7 @@
           "data": {
             "heading": "First order? Save 10%",
             "description": "Use FRESH10 on orders above ₹999.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

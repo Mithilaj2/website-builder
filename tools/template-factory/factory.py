@@ -121,6 +121,9 @@ def build(spec_path):
     dest = os.path.join(ROOT, 'templates', CATEGORY_DIRS[cat], spec['id'])
     preview = os.path.join(dest, 'preview.jpg')
     keep = read_bytes(preview) if os.path.exists(preview) else None
+    # Photos that replace drawn images (see photos.py) survive a rebuild
+    photos = {os.path.basename(p): read_bytes(p) for p in glob.glob(os.path.join(dest, 'assets/images/*.webp'))
+              + glob.glob(os.path.join(dest, 'assets/images/photo-credits.csv'))}
     if os.path.isdir(dest):
         shutil.rmtree(dest)
     for d in ('layouts', 'partials', 'sections', 'assets/css', 'assets/js', 'assets/images'):
@@ -174,6 +177,12 @@ def build(spec_path):
     if keep:
         with open(preview, 'wb') as fh:
             fh.write(keep)
+    for name, data in photos.items():
+        with open(os.path.join(dest, 'assets/images', name), 'wb') as fh:
+            fh.write(data)
+    if photos:
+        import photos as template_photos
+        template_photos.apply(dest)
     print(f'built {spec["id"]:<24} {spec["name"]:<28} prefix={spec["prefix"]}  {os.path.relpath(dest, ROOT)}')
 
 

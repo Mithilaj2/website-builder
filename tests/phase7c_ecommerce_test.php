@@ -171,7 +171,7 @@ foreach ($ids as $wid) {
     check("$key category page lists its $inCat products", $cc['code'] === 200 && substr_count($cc['body'], "class=\"$p-product $p-product-$card") === $inCat);
     $simple = array_values(array_filter($demo['shop']['products'], static fn ($x) => empty($x['variants']) && ($x['stock'] ?? 0) > 0))[0];
     $pp = $pub->req('GET', 'shop/product/' . $simple['slug'], [], false);
-    check("$key product page: gallery of two images, price, add to cart and buy now, related products in template cards", $pp['code'] === 200 && str_contains($pp['body'], 'product-' . $simple['slug'] . '-2.svg') && str_contains($pp['body'], 'value="checkout"') && str_contains($pp['body'], "$p-product-$card"));
+    check("$key product page: gallery of two images, price, add to cart and buy now, related products in template cards", $pp['code'] === 200 && preg_match('#product-' . preg_quote($simple['slug'], '#') . '-2\.(svg|webp)#', $pp['body']) === 1 && str_contains($pp['body'], 'value="checkout"') && str_contains($pp['body'], "$p-product-$card"));
     preg_match('/name="_t" value="([^"]+)"/', $pp['body'], $t);
     preg_match('/name="product_id" value="(\d+)"/', $pp['body'], $pid);
     $r = $pub->req('POST', 'shop/cart', ['_t' => $t[1] ?? '', 'action' => 'add', 'product_id' => $pid[1] ?? '', 'qty' => 2], false);

@@ -36,7 +36,7 @@
             "eyebrow": "Admissions open for 2027–28",
             "heading": "Where little ones grow big ideas.",
             "subheading": "Playgroup, nursery and kindergarten in a safe, joyful campus with small classes, caring teachers and a nutritious meal plan.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a school tour",
@@ -127,8 +127,8 @@
             "eyebrow": "About us",
             "heading": "A second home for your child’s first school years",
             "description": "<p>Little Acorns was started by two early-childhood educators who wanted preschool to feel like a warm family home. Our classrooms are bright, our routines gentle and our teachers trained in Montessori and play-based methods.</p><p>Children explore art, music, stories, numbers and nature every day, and parents get photos and updates through our app.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2012",
             "experience_label": "Caring for children since",
             "points": [
@@ -161,7 +161,7 @@
                 "duration": "Half day",
                 "fee": "₹6,500 / month",
                 "description": "Gentle settling-in, sensory play, songs and first friendships.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -173,7 +173,7 @@
                 "duration": "Half day",
                 "fee": "₹7,500 / month",
                 "description": "Language, early numbers, art and outdoor play in small groups.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -185,7 +185,7 @@
                 "duration": "Full morning",
                 "fee": "₹8,500 / month",
                 "description": "Phonics, pre-writing, number sense and show-and-tell.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -275,7 +275,7 @@
                 "title": "Republic Day Celebration",
                 "location": "School courtyard",
                 "description": "Flag hoisting, songs and a little parade by our youngest citizens.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -287,7 +287,7 @@
                 "title": "Grandparents’ Day",
                 "location": "Activity hall",
                 "description": "Stories, crafts and a special performance for grandparents.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -299,7 +299,7 @@
                 "title": "Annual Day: “Our Big Green World”",
                 "location": "Community auditorium",
                 "description": "Songs, dances and skits about nature, performed by every class.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -372,8 +372,8 @@
             "eyebrow": "About us",
             "heading": "A second home for your child’s first school years",
             "description": "<p>Little Acorns was started by two early-childhood educators who wanted preschool to feel like a warm family home. Our classrooms are bright, our routines gentle and our teachers trained in Montessori and play-based methods.</p><p>Children explore art, music, stories, numbers and nature every day, and parents get photos and updates through our app.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2012",
             "experience_label": "Caring for children since",
             "points": [
@@ -433,28 +433,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Meera Deshpande",
                 "role": "Founder & Director",
                 "bio": "Early-years educator with 20 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Anjali Rao",
                 "role": "Head Teacher",
                 "bio": "Montessori-certified, leads our curriculum.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Sarah Thomas",
                 "role": "Nursery Teacher",
                 "bio": "Brings stories and music to every lesson.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Kavya Patil",
                 "role": "Day-care Lead",
                 "bio": "Keeps afternoons calm, safe and fun.",
@@ -519,7 +519,7 @@
                 "duration": "Half day",
                 "fee": "₹6,500 / month",
                 "description": "Gentle settling-in, sensory play, songs and first friendships.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -531,7 +531,7 @@
                 "duration": "Half day",
                 "fee": "₹7,500 / month",
                 "description": "Language, early numbers, art and outdoor play in small groups.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -543,7 +543,7 @@
                 "duration": "Full morning",
                 "fee": "₹8,500 / month",
                 "description": "Phonics, pre-writing, number sense and show-and-tell.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -555,7 +555,7 @@
                 "duration": "Full morning",
                 "fee": "₹9,000 / month",
                 "description": "Reading, writing and maths readiness for Grade 1.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -567,7 +567,7 @@
                 "duration": "Till 6:30 pm",
                 "fee": "₹5,500 / month",
                 "description": "Homework help, naps, meals and supervised play after school.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -579,7 +579,7 @@
                 "duration": "4 weeks",
                 "fee": "₹9,500",
                 "description": "Art, dance, science experiments and splash play every summer.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -808,7 +808,7 @@
                 "title": "Republic Day Celebration",
                 "location": "School courtyard",
                 "description": "Flag hoisting, songs and a little parade by our youngest citizens.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -820,7 +820,7 @@
                 "title": "Grandparents’ Day",
                 "location": "Activity hall",
                 "description": "Stories, crafts and a special performance for grandparents.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -832,7 +832,7 @@
                 "title": "Annual Day: “Our Big Green World”",
                 "location": "Community auditorium",
                 "description": "Songs, dances and skits about nature, performed by every class.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -909,15 +909,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Art studio"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Classroom"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Library"
               }
             ]
@@ -944,27 +944,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at Little"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Play area"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Art studio"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Music room"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Sports field"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Library"
               }
             ]

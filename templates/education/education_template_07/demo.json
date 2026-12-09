@@ -36,7 +36,7 @@
             "eyebrow": "Music · Dance · Theatre",
             "heading": "Find your voice. Find your rhythm.",
             "subheading": "Carnatic and Western music, Bharatanatyam, contemporary dance and drama — for ages 5 to 75, taught by working artists.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a trial class",
@@ -68,8 +68,8 @@
             "eyebrow": "About Raga",
             "heading": "Where tradition meets the stage",
             "description": "<p>Raga was founded in 1999 by a Carnatic vocalist and a Bharatanatyam dancer who wanted a home for the arts in Kochi. Today 1,200 students learn from 35 teachers in our studios.</p><p>Every student performs on stage at least once a year, and our graded exam results are among the best in the state.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1999",
             "experience_label": "Teaching the arts since",
             "points": [
@@ -102,7 +102,7 @@
                 "duration": "Weekly",
                 "fee": "₹1,800 / month",
                 "description": "Swarams, varnams and kritis with voice culture.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -114,7 +114,7 @@
                 "duration": "Twice a week",
                 "fee": "₹2,200 / month",
                 "description": "Adavus, expressions and repertoire leading to arangetram.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -126,7 +126,7 @@
                 "duration": "Weekly",
                 "fee": "₹2,000 / month",
                 "description": "Western notation, chords and graded exam preparation.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -138,7 +138,7 @@
                 "duration": "Weekly",
                 "fee": "₹2,000 / month",
                 "description": "Acoustic and electric guitar, from strumming to solos.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -150,7 +150,7 @@
                 "duration": "Twice a week",
                 "fee": "₹2,400 / month",
                 "description": "Modern technique, choreography and stage work.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -162,7 +162,7 @@
                 "duration": "Weekends",
                 "fee": "₹1,600 / month",
                 "description": "Voice, movement, improvisation and an annual production.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -221,7 +221,7 @@
                 "title": "Thyagaraja Aradhana concert",
                 "location": "Raga Theatre",
                 "description": "Students and teachers present the Pancharatna kritis.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -233,7 +233,7 @@
                 "title": "Student showcase: Rhythm & Rhyme",
                 "location": "Raga Theatre",
                 "description": "Western music and contemporary dance performances.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -245,7 +245,7 @@
                 "title": "Annual Day 2027",
                 "location": "JT Pac, Kochi",
                 "description": "Our grand annual production with 400 performers.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -348,7 +348,7 @@
           "data": {
             "heading": "The stage is waiting",
             "description": "Book a ₹200 trial class and meet our teachers.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Book a trial class",
               "url": "page:admissions"
@@ -377,8 +377,8 @@
             "eyebrow": "About Raga",
             "heading": "Where tradition meets the stage",
             "description": "<p>Raga was founded in 1999 by a Carnatic vocalist and a Bharatanatyam dancer who wanted a home for the arts in Kochi. Today 1,200 students learn from 35 teachers in our studios.</p><p>Every student performs on stage at least once a year, and our graded exam results are among the best in the state.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1999",
             "experience_label": "Teaching the arts since",
             "points": [
@@ -438,28 +438,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Smt. Radha Krishnan",
                 "role": "Founder, Carnatic Vocal",
                 "bio": "A-grade artiste with 40 years on stage.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Kalamandalam Priya",
                 "role": "Bharatanatyam Guru",
                 "bio": "Has guided 60 students to arangetram.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Joel D’Cruz",
                 "role": "Head of Western Music",
                 "bio": "Pianist and session musician.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Neha Pillai",
                 "role": "Contemporary Dance",
                 "bio": "Choreographer and performer.",
@@ -524,7 +524,7 @@
                 "duration": "Weekly",
                 "fee": "₹1,800 / month",
                 "description": "Swarams, varnams and kritis with voice culture.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -536,7 +536,7 @@
                 "duration": "Twice a week",
                 "fee": "₹2,200 / month",
                 "description": "Adavus, expressions and repertoire leading to arangetram.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -548,7 +548,7 @@
                 "duration": "Weekly",
                 "fee": "₹2,000 / month",
                 "description": "Western notation, chords and graded exam preparation.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -560,7 +560,7 @@
                 "duration": "Weekly",
                 "fee": "₹2,000 / month",
                 "description": "Acoustic and electric guitar, from strumming to solos.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -572,7 +572,7 @@
                 "duration": "Twice a week",
                 "fee": "₹2,400 / month",
                 "description": "Modern technique, choreography and stage work.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -584,7 +584,7 @@
                 "duration": "Weekends",
                 "fee": "₹1,600 / month",
                 "description": "Voice, movement, improvisation and an annual production.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -628,7 +628,7 @@
           "data": {
             "heading": "The stage is waiting",
             "description": "Book a ₹200 trial class and meet our teachers.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Book a trial class",
               "url": "page:admissions"
@@ -813,7 +813,7 @@
                 "title": "Thyagaraja Aradhana concert",
                 "location": "Raga Theatre",
                 "description": "Students and teachers present the Pancharatna kritis.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -825,7 +825,7 @@
                 "title": "Student showcase: Rhythm & Rhyme",
                 "location": "Raga Theatre",
                 "description": "Western music and contemporary dance performances.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -837,7 +837,7 @@
                 "title": "Annual Day 2027",
                 "location": "JT Pac, Kochi",
                 "description": "Our grand annual production with 400 performers.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -914,15 +914,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Stage performance"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Classroom"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]
@@ -949,27 +949,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at Raga"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Music room"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Stage performance"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Art studio"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Live online class"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Graduation day"
               }
             ]
@@ -980,7 +980,7 @@
           "data": {
             "heading": "The stage is waiting",
             "description": "Book a ₹200 trial class and meet our teachers.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Book a trial class",
               "url": "page:admissions"

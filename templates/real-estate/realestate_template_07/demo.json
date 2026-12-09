@@ -31,25 +31,25 @@
         "name": "Waterfront apartments",
         "slug": "waterfront",
         "description": "Apartments facing Vembanad lake and the harbour.",
-        "image": "theme:images/cat-waterfront.svg"
+        "image": "theme:images/cat-waterfront.webp"
       },
       {
         "name": "Sky residences",
         "slug": "sky-residences",
         "description": "Duplexes and penthouses on the top floors.",
-        "image": "theme:images/cat-sky-residences.svg"
+        "image": "theme:images/cat-sky-residences.webp"
       },
       {
         "name": "Villas",
         "slug": "villas",
         "description": "Gated villa communities in Kakkanad and Aluva.",
-        "image": "theme:images/cat-villas.svg"
+        "image": "theme:images/cat-villas.webp"
       },
       {
         "name": "Ready to rent",
         "slug": "ready-to-rent",
         "description": "Furnished homes already earning rent.",
-        "image": "theme:images/cat-ready-to-rent.svg"
+        "image": "theme:images/cat-ready-to-rent.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "waterfront",
         "location": "Marine Drive",
         "price": 1850000000,
-        "image": "theme:images/prop-marina-bay-3bhk.svg",
+        "image": "theme:images/prop-marina-bay-3bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -106,7 +106,7 @@
         "category": "sky-residences",
         "location": "Marine Drive",
         "price": 4500000000,
-        "image": "theme:images/prop-marina-bay-duplex.svg",
+        "image": "theme:images/prop-marina-bay-duplex.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-balcony.svg",
@@ -154,7 +154,7 @@
         "category": "villas",
         "location": "Kakkanad",
         "price": 3200000000,
-        "image": "theme:images/prop-palm-grove-villa.svg",
+        "image": "theme:images/prop-palm-grove-villa.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -201,7 +201,7 @@
         "category": "waterfront",
         "location": "Willingdon Island",
         "price": 980000000,
-        "image": "theme:images/prop-harbour-lights-2bhk.svg",
+        "image": "theme:images/prop-harbour-lights-2bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -249,7 +249,7 @@
         "category": "ready-to-rent",
         "location": "Panampilly Nagar",
         "price": 6500000,
-        "image": "theme:images/prop-panampilly-3bhk-rent.svg",
+        "image": "theme:images/prop-panampilly-3bhk-rent.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-bedroom.svg",
@@ -295,7 +295,7 @@
         "category": "villas",
         "location": "Kakkanad",
         "price": 2450000000,
-        "image": "theme:images/prop-palm-grove-3bhk.svg",
+        "image": "theme:images/prop-palm-grove-3bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -341,7 +341,7 @@
         "category": "waterfront",
         "location": "Vyttila",
         "price": 1280000000,
-        "image": "theme:images/prop-backwater-bay-3bhk.svg",
+        "image": "theme:images/prop-backwater-bay-3bhk.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-kitchen.svg",
@@ -392,7 +392,7 @@
             "eyebrow": "Waterfront homes for Keralites everywhere",
             "heading": "Come home to the backwaters",
             "subheading": "Premium 2, 3 and 4 BHK apartments and villas on the Kochi waterfront — with an NRI desk that handles everything from video tours to rental management.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -449,8 +449,8 @@
             "eyebrow": "About Backwater",
             "heading": "Homes for Keralites, wherever they live",
             "description": "<p>Backwater Residences has built waterfront homes in Kochi since 2007. More than a third of our owners live outside India.</p><p>Our NRI desk makes buying, owning and renting out a home from abroad simple.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "19",
             "experience_label": "years in Kochi",
             "points": [
@@ -652,7 +652,7 @@
           "data": {
             "heading": "Planning a home back in Kochi?",
             "description": "Book a video tour at a time that suits you. Our NRI desk is happy to answer every question.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -672,7 +672,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Backwater Residences builds waterfront apartments and villas in Kochi, with dedicated services for buyers living abroad.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -681,8 +681,8 @@
             "eyebrow": "About Backwater",
             "heading": "Homes for Keralites, wherever they live",
             "description": "<p>Backwater Residences has built waterfront homes in Kochi since 2007. More than a third of our owners live outside India.</p><p>Our NRI desk makes buying, owning and renting out a home from abroad simple.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "19",
             "experience_label": "years in Kochi",
             "points": [
@@ -776,28 +776,28 @@
                 "name": "Thomas Kurian",
                 "role": "Managing Director",
                 "bio": "19 years building homes in Kochi.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Reshma Nair",
                 "role": "Head, NRI desk",
                 "bio": "Has helped 1,100 buyers living abroad.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "George Varghese",
                 "role": "Projects",
                 "bio": "Construction and handovers across all sites.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Lekha Menon",
                 "role": "Rental management",
                 "bio": "Looks after 300 owners’ homes.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -812,7 +812,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -947,7 +947,7 @@
           "data": {
             "heading": "Planning a home back in Kochi?",
             "description": "Book a video tour at a time that suits you. Our NRI desk is happy to answer every question.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -967,7 +967,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "Projects registered with K-RERA, Kerala (demo numbers).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -981,28 +981,28 @@
                 "name": "Thomas Kurian",
                 "role": "Managing Director",
                 "bio": "19 years building homes in Kochi.",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Reshma Nair",
                 "role": "Head, NRI desk",
                 "bio": "Has helped 1,100 buyers living abroad.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "George Varghese",
                 "role": "Projects",
                 "bio": "Construction and handovers across all sites.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Lekha Menon",
                 "role": "Rental management",
                 "bio": "Looks after 300 owners’ homes.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1044,7 +1044,7 @@
           "data": {
             "heading": "Planning a home back in Kochi?",
             "description": "Book a video tour at a time that suits you. Our NRI desk is happy to answer every question.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1064,7 +1064,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Kochi office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1089,7 +1089,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1110,7 +1110,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1131,7 +1131,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

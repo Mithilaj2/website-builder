@@ -36,7 +36,7 @@
             "eyebrow": "Clean power since 2013",
             "heading": "Cut your power bill with sunlight you already have.",
             "subheading": "Rooftop and ground-mount solar, battery storage and maintenance for homes, factories and campuses across South India.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Get a free site survey",
@@ -68,8 +68,8 @@
             "eyebrow": "About Suncrest",
             "heading": "Engineering-led solar you can rely on for 25 years",
             "description": "<p>Suncrest was founded by electrical engineers who saw too many poorly built solar plants. We design every system for local weather, shading and load, and we monitor them long after installation.</p><p>From a 3 kW home rooftop to a 20 MW solar park, the same engineering standards apply — and the same team answers when you call.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2013",
             "experience_label": "Installing solar since",
             "points": [
@@ -101,7 +101,7 @@
                 "icon": "bi-house",
                 "title": "Rooftop solar",
                 "description": "Grid-tied systems for homes, offices and factories with net-metering support.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -111,7 +111,7 @@
                 "icon": "bi-grid-3x3",
                 "title": "Solar parks",
                 "description": "Utility-scale and open-access ground-mount plants built on turnkey EPC terms.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -121,7 +121,7 @@
                 "icon": "bi-battery-charging",
                 "title": "Battery storage",
                 "description": "Lithium storage that keeps critical loads running through outages.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -131,7 +131,7 @@
                 "icon": "bi-wind",
                 "title": "Wind & hybrid",
                 "description": "Wind-solar hybrid projects for industries chasing round-the-clock green power.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:services"
@@ -301,7 +301,7 @@
           "data": {
             "heading": "Ready to see how much you could save?",
             "description": "Book a free site survey and get a savings report within a week.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Get a free site survey",
               "url": "page:contact"
@@ -317,7 +317,7 @@
           "data": {
             "heading": "About Suncrest Energy",
             "subheading": "Clean energy for homes, factories and campuses — designed, installed and maintained by one accountable team.",
-            "background_image": "theme:images/about-2.svg"
+            "background_image": "theme:images/about-2.webp"
           }
         },
         {
@@ -326,8 +326,8 @@
             "eyebrow": "About Suncrest",
             "heading": "Engineering-led solar you can rely on for 25 years",
             "description": "<p>Suncrest was founded by electrical engineers who saw too many poorly built solar plants. We design every system for local weather, shading and load, and we monitor them long after installation.</p><p>From a 3 kW home rooftop to a 20 MW solar park, the same engineering standards apply — and the same team answers when you call.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2013",
             "experience_label": "Installing solar since",
             "points": [
@@ -387,28 +387,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Balaji Subramanian",
                 "role": "Founder & CEO",
                 "bio": "Electrical engineer, 20 years in power systems.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Divya Prakash",
                 "role": "Head of Design",
                 "bio": "Leads system design and energy modelling.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Kumar Velu",
                 "role": "EPC Projects Head",
                 "bio": "Delivered 11 solar parks across three states.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ayesha Begum",
                 "role": "Customer Success",
                 "bio": "Runs monitoring and O&M for 2,400 plants.",
@@ -422,7 +422,7 @@
           "data": {
             "heading": "Ready to see how much you could save?",
             "description": "Book a free site survey and get a savings report within a week.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Get a free site survey",
               "url": "page:contact"
@@ -438,7 +438,7 @@
           "data": {
             "heading": "Services",
             "subheading": "Clean energy for homes, factories and campuses — designed, installed and maintained by one accountable team.",
-            "background_image": "theme:images/about-2.svg"
+            "background_image": "theme:images/about-2.webp"
           }
         },
         {
@@ -598,7 +598,7 @@
           "data": {
             "heading": "Ready to see how much you could save?",
             "description": "Book a free site survey and get a savings report within a week.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Get a free site survey",
               "url": "page:contact"
@@ -614,7 +614,7 @@
           "data": {
             "heading": "Gallery",
             "subheading": "A look inside Suncrest Energy — our people, places and projects.",
-            "background_image": "theme:images/about-2.svg"
+            "background_image": "theme:images/about-2.webp"
           }
         },
         {
@@ -626,27 +626,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Rooftop plant in Tiruppur"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Solar park, Karur"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Battery room"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Installation crew"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Wind-solar hybrid site"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Monitoring centre"
               }
             ]
@@ -657,7 +657,7 @@
           "data": {
             "heading": "Ready to see how much you could save?",
             "description": "Book a free site survey and get a savings report within a week.",
-            "background_image": "theme:images/svc-2.svg",
+            "background_image": "theme:images/svc-2.webp",
             "button": {
               "text": "Get a free site survey",
               "url": "page:contact"
@@ -673,7 +673,7 @@
           "data": {
             "heading": "Contact Us",
             "subheading": "Tell us what you need and we will get back to you within one working day.",
-            "background_image": "theme:images/about-2.svg"
+            "background_image": "theme:images/about-2.webp"
           }
         },
         {

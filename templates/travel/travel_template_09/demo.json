@@ -30,25 +30,25 @@
         "name": "Andaman",
         "slug": "andaman",
         "description": "Havelock, Neil island and coral reefs.",
-        "image": "theme:images/dest-andaman.svg"
+        "image": "theme:images/dest-andaman.webp"
       },
       {
         "name": "Lakshadweep",
         "slug": "lakshadweep",
         "description": "Lagoons and coral atolls.",
-        "image": "theme:images/dest-lakshadweep.svg"
+        "image": "theme:images/dest-lakshadweep.webp"
       },
       {
         "name": "Goa",
         "slug": "goa",
         "description": "Beaches, forts and cafés.",
-        "image": "theme:images/dest-goa.svg"
+        "image": "theme:images/dest-goa.webp"
       },
       {
         "name": "Abroad",
         "slug": "abroad",
         "description": "Sri Lanka, Mauritius and Thailand.",
-        "image": "theme:images/dest-abroad.svg"
+        "image": "theme:images/dest-abroad.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Port Blair → Havelock → Neil",
         "price": 3250000,
         "price_note": "per person",
-        "image": "theme:images/trip-andaman-island-hopper.svg",
+        "image": "theme:images/trip-andaman-island-hopper.webp",
         "gallery": [
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -107,12 +107,12 @@
         "location": "Kochi → Agatti → Bangaram",
         "price": 4850000,
         "price_note": "per person",
-        "image": "theme:images/trip-lakshadweep-lagoon.svg",
+        "image": "theme:images/trip-lakshadweep-lagoon.webp",
         "gallery": [
-          "theme:images/scene-island.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-island.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -155,12 +155,12 @@
         "location": "North Goa → Old Goa → South Goa",
         "price": 1850000,
         "price_note": "per person",
-        "image": "theme:images/trip-goa-beach-heritage.svg",
+        "image": "theme:images/trip-goa-beach-heritage.webp",
         "gallery": [
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -202,12 +202,12 @@
         "location": "Colombo → Kandy → Nuwara Eliya → Bentota",
         "price": 5850000,
         "price_note": "per person",
-        "image": "theme:images/trip-sri-lanka-beaches.svg",
+        "image": "theme:images/trip-sri-lanka-beaches.webp",
         "gallery": [
           "theme:images/scene-tea.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -249,12 +249,12 @@
         "location": "North coast → Île aux Cerfs",
         "price": 9650000,
         "price_note": "per person",
-        "image": "theme:images/trip-mauritius-family.svg",
+        "image": "theme:images/trip-mauritius-family.webp",
         "gallery": [
-          "theme:images/scene-island.svg",
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-island.webp",
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -296,12 +296,12 @@
         "location": "Phuket → Phi Phi → Krabi",
         "price": 5450000,
         "price_note": "per person",
-        "image": "theme:images/trip-phuket-krabi.svg",
+        "image": "theme:images/trip-phuket-krabi.webp",
         "gallery": [
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -343,12 +343,12 @@
         "location": "Havelock",
         "price": 4450000,
         "price_note": "per person",
-        "image": "theme:images/trip-andaman-scuba.svg",
+        "image": "theme:images/trip-andaman-scuba.webp",
         "gallery": [
-          "theme:images/scene-beach.svg",
-          "theme:images/scene-island.svg",
-          "theme:images/scene-terraces.svg",
-          "theme:images/scene-backwaters.svg"
+          "theme:images/scene-beach.webp",
+          "theme:images/scene-island.webp",
+          "theme:images/scene-terraces.webp",
+          "theme:images/scene-backwaters.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -396,7 +396,7 @@
             "eyebrow": "Sun, sea and nothing to plan",
             "heading": "Find your island",
             "subheading": "Beach holidays in the Andamans, Lakshadweep, Goa, Sri Lanka, Mauritius and Thailand — with ferries, scuba dives and beach-front stays sorted.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -534,19 +534,19 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-beach.svg",
+                "image": "theme:images/scene-beach.webp",
                 "caption": "Palm-lined beach"
               },
               {
-                "image": "theme:images/scene-island.svg",
+                "image": "theme:images/scene-island.webp",
                 "caption": "Overwater villas"
               },
               {
-                "image": "theme:images/scene-terraces.svg",
+                "image": "theme:images/scene-terraces.webp",
                 "caption": "Rice terraces"
               },
               {
-                "image": "theme:images/scene-backwaters.svg",
+                "image": "theme:images/scene-backwaters.webp",
                 "caption": "Houseboat on the backwaters"
               }
             ]
@@ -588,7 +588,7 @@
           "data": {
             "heading": "Your island is waiting",
             "description": "Tell us your dates — we will send three holiday options today.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan my holiday",
               "url": "page:contact"
@@ -608,7 +608,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Island Hop plans beach and island holidays — the Andamans, Lakshadweep, Goa, Sri Lanka, Mauritius and Thailand.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -617,8 +617,8 @@
             "eyebrow": "Our story",
             "heading": "Fifteen years of sunshine",
             "description": "<p>Island Hop began in 2011 with Andaman holidays for Chennai families.</p><p>Today we plan beach holidays across fourteen islands in India and abroad.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15",
             "experience_label": "years of island holidays",
             "points": [
@@ -681,28 +681,28 @@
                 "name": "Lakshmi Sundaram",
                 "role": "Founder",
                 "bio": "Has visited every island we sell.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Joel D’Souza",
                 "role": "Scuba lead",
                 "bio": "PADI instructor (demo).",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Asha Pillai",
                 "role": "Andaman specialist",
                 "bio": "Ferries and permits.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Rahul Verma",
                 "role": "International holidays",
                 "bio": "Sri Lanka, Mauritius and Thailand.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -745,7 +745,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -880,7 +880,7 @@
           "data": {
             "heading": "Your island is waiting",
             "description": "Tell us your dates — we will send three holiday options today.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan my holiday",
               "url": "page:contact"
@@ -900,7 +900,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -925,7 +925,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -946,7 +946,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -967,7 +967,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

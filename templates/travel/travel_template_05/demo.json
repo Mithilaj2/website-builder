@@ -30,25 +30,25 @@
         "name": "Europe",
         "slug": "europe",
         "description": "Classic capitals, the Alps and the Mediterranean.",
-        "image": "theme:images/dest-europe.svg"
+        "image": "theme:images/dest-europe.webp"
       },
       {
         "name": "East Asia",
         "slug": "east-asia",
         "description": "Japan, Korea and Singapore.",
-        "image": "theme:images/dest-east-asia.svg"
+        "image": "theme:images/dest-east-asia.webp"
       },
       {
         "name": "Middle East",
         "slug": "middle-east",
         "description": "Dubai, Abu Dhabi and Oman.",
-        "image": "theme:images/dest-middle-east.svg"
+        "image": "theme:images/dest-middle-east.webp"
       },
       {
         "name": "Island holidays",
         "slug": "islands",
         "description": "Bali, Mauritius and the Maldives.",
-        "image": "theme:images/dest-islands.svg"
+        "image": "theme:images/dest-islands.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "London → Paris → Swiss Alps → Venice → Rome",
         "price": 28900000,
         "price_note": "per person",
-        "image": "theme:images/trip-best-of-europe.svg",
+        "image": "theme:images/trip-best-of-europe.webp",
         "gallery": [
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-city.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-island.svg"
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-city.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-island.webp"
         ],
         "attributes": {
           "duration": 15,
@@ -108,12 +108,12 @@
         "location": "Tokyo → Mt Fuji → Kyoto → Osaka",
         "price": 24500000,
         "price_note": "per person",
-        "image": "theme:images/trip-japan-cherry-blossom.svg",
+        "image": "theme:images/trip-japan-cherry-blossom.webp",
         "gallery": [
-          "theme:images/scene-city.svg",
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-island.svg"
+          "theme:images/scene-city.webp",
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-island.webp"
         ],
         "attributes": {
           "duration": 9,
@@ -156,12 +156,12 @@
         "location": "Dubai → Abu Dhabi",
         "price": 7800000,
         "price_note": "per person",
-        "image": "theme:images/trip-dubai-abu-dhabi.svg",
+        "image": "theme:images/trip-dubai-abu-dhabi.webp",
         "gallery": [
-          "theme:images/scene-desert.svg",
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-city.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-desert.webp",
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-city.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -203,12 +203,12 @@
         "location": "Singapore → Genting → Kuala Lumpur",
         "price": 8900000,
         "price_note": "per person",
-        "image": "theme:images/trip-singapore-malaysia.svg",
+        "image": "theme:images/trip-singapore-malaysia.webp",
         "gallery": [
-          "theme:images/scene-city.svg",
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-island.svg"
+          "theme:images/scene-city.webp",
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-island.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -250,12 +250,12 @@
         "location": "Paris → Swiss Alps → Venice",
         "price": 21500000,
         "price_note": "per person",
-        "image": "theme:images/trip-women-only-europe.svg",
+        "image": "theme:images/trip-women-only-europe.webp",
         "gallery": [
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-city.svg",
-          "theme:images/scene-island.svg"
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-city.webp",
+          "theme:images/scene-island.webp"
         ],
         "attributes": {
           "duration": 10,
@@ -298,12 +298,12 @@
         "location": "Kuta → Ubud → Nusa Penida",
         "price": 5800000,
         "price_note": "per person",
-        "image": "theme:images/trip-bali-group.svg",
+        "image": "theme:images/trip-bali-group.webp",
         "gallery": [
           "theme:images/scene-terraces.svg",
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-city.svg",
-          "theme:images/scene-lake.svg"
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-city.webp",
+          "theme:images/scene-lake.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -345,12 +345,12 @@
         "location": "Oslo → Tromsø → Stockholm",
         "price": 36500000,
         "price_note": "per person",
-        "image": "theme:images/trip-scandinavia-northern-lights.svg",
+        "image": "theme:images/trip-scandinavia-northern-lights.webp",
         "gallery": [
-          "theme:images/scene-lake.svg",
-          "theme:images/scene-oldtown.svg",
-          "theme:images/scene-city.svg",
-          "theme:images/scene-island.svg"
+          "theme:images/scene-lake.webp",
+          "theme:images/scene-oldtown.webp",
+          "theme:images/scene-city.webp",
+          "theme:images/scene-island.webp"
         ],
         "attributes": {
           "duration": 10,
@@ -396,7 +396,7 @@
             "eyebrow": "Escorted group tours from India",
             "heading": "See the world, with friends you haven’t met yet",
             "subheading": "Europe, Japan, Dubai, Singapore and more — with Indian meals, a tour manager from India and visa help included.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -534,23 +534,23 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-oldtown.svg",
+                "image": "theme:images/scene-oldtown.webp",
                 "caption": "Old town square"
               },
               {
-                "image": "theme:images/scene-city.svg",
+                "image": "theme:images/scene-city.webp",
                 "caption": "City skyline at dusk"
               },
               {
-                "image": "theme:images/scene-lake.svg",
+                "image": "theme:images/scene-lake.webp",
                 "caption": "Shikara on a mountain lake"
               },
               {
-                "image": "theme:images/scene-island.svg",
+                "image": "theme:images/scene-island.webp",
                 "caption": "Overwater villas"
               },
               {
-                "image": "theme:images/scene-desert.svg",
+                "image": "theme:images/scene-desert.webp",
                 "caption": "Desert fort and dunes"
               }
             ]
@@ -592,7 +592,7 @@
           "data": {
             "heading": "New departures every month",
             "description": "Reserve your seats early — the best departures fill up three months ahead.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Reserve seats",
               "url": "page:contact"
@@ -612,7 +612,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Wanderwise runs escorted group tours to Europe, Asia and beyond, with Indian meals and a tour manager from India.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -621,8 +621,8 @@
             "eyebrow": "Our story",
             "heading": "Twenty-two years of group tours",
             "description": "<p>Wanderwise began in 2004 with a single Europe departure of 32 travellers from Ahmedabad.</p><p>Today we take more than 10,000 Indians abroad every year, with a tour manager from India on every tour.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "22",
             "experience_label": "years of group tours",
             "points": [
@@ -685,28 +685,28 @@
                 "name": "Rajesh Desai",
                 "role": "Founder",
                 "bio": "Has led 300 group departures himself.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Shruti Joshi",
                 "role": "Head of tours",
                 "bio": "Europe and Scandinavia.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Faisal Qureshi",
                 "role": "Visa desk",
                 "bio": "98% visa success rate.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Priya Nair",
                 "role": "Women-only tours",
                 "bio": "Lead tour manager.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -749,7 +749,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -884,7 +884,7 @@
           "data": {
             "heading": "New departures every month",
             "description": "Reserve your seats early — the best departures fill up three months ahead.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Reserve seats",
               "url": "page:contact"
@@ -904,7 +904,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -929,7 +929,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -950,7 +950,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -971,7 +971,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

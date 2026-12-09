@@ -37,7 +37,7 @@
             "eyebrow": "24×7 labour room & NICU",
             "heading": "Caring for mothers, welcoming new life.",
             "subheading": "Pregnancy care, natural and painless births, high-risk obstetrics and a level-III NICU — with warm, private family suites.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a consultation",
@@ -140,8 +140,8 @@
             "eyebrow": "About us",
             "heading": "Where every mother feels at home",
             "description": "<p>Mother’s Nest was founded by obstetricians who wanted childbirth to be safe, respectful and joyful. Our 80-bed hospital has welcomed over 12,000 babies.</p><p>From first scan to first steps, our doctors, midwives and paediatricians care for mother and baby as one team.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2007",
             "experience_label": "Welcoming babies since",
             "points": [
@@ -206,7 +206,7 @@
                 "specialty": "Obstetrics",
                 "experience": "28 years",
                 "timings": "Mon–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -218,7 +218,7 @@
                 "specialty": "Gynaecology",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 4 – 8 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -230,7 +230,7 @@
                 "specialty": "Neonatology",
                 "experience": "16 years",
                 "timings": "Daily, 9 am – 1 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -242,7 +242,7 @@
                 "specialty": "Foetal medicine",
                 "experience": "11 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -385,8 +385,8 @@
             "eyebrow": "About us",
             "heading": "Where every mother feels at home",
             "description": "<p>Mother’s Nest was founded by obstetricians who wanted childbirth to be safe, respectful and joyful. Our 80-bed hospital has welcomed over 12,000 babies.</p><p>From first scan to first steps, our doctors, midwives and paediatricians care for mother and baby as one team.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2007",
             "experience_label": "Welcoming babies since",
             "points": [
@@ -477,28 +477,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Hetal Desai",
                 "role": "Founder & Medical Director",
                 "bio": "Obstetrician, 28 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Nirav Shah",
                 "role": "Head, Neonatology",
                 "bio": "Leads our level-III NICU.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Ms. Sister Mary",
                 "role": "Chief Midwife",
                 "bio": "Has assisted thousands of births.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Mr. Kunal Trivedi",
                 "role": "Administrator",
                 "bio": "Runs hospital operations.",
@@ -516,27 +516,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Maternity care"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Children’s ward"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Imaging suite"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Patient room"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Vaccination"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Consultation room"
               }
             ]
@@ -722,7 +722,7 @@
                 "specialty": "Obstetrics",
                 "experience": "28 years",
                 "timings": "Mon–Sat, 10 am – 2 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -734,7 +734,7 @@
                 "specialty": "Gynaecology",
                 "experience": "14 years",
                 "timings": "Mon–Fri, 4 – 8 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -746,7 +746,7 @@
                 "specialty": "Neonatology",
                 "experience": "16 years",
                 "timings": "Daily, 9 am – 1 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -758,7 +758,7 @@
                 "specialty": "Foetal medicine",
                 "experience": "11 years",
                 "timings": "Mon–Sat, 9 am – 1 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -770,7 +770,7 @@
                 "specialty": "Fertility",
                 "experience": "13 years",
                 "timings": "Tue–Sat, 11 am – 4 pm",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -782,7 +782,7 @@
                 "specialty": "Painless delivery",
                 "experience": "15 years",
                 "timings": "On call 24×7",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -794,7 +794,7 @@
                 "specialty": "Newborn care",
                 "experience": "9 years",
                 "timings": "Mon–Sat, 5 – 8 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -806,7 +806,7 @@
                 "specialty": "High-risk pregnancy",
                 "experience": "10 years",
                 "timings": "Mon–Fri, 9 am – 12 noon",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

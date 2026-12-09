@@ -50,25 +50,25 @@
         "name": "Books",
         "slug": "books",
         "description": "Fiction, non-fiction and Indian classics.",
-        "image": "theme:images/cat-books.svg"
+        "image": "theme:images/cat-books.webp"
       },
       {
         "name": "Notebooks",
         "slug": "notebooks",
         "description": "Handmade-paper journals and notebooks.",
-        "image": "theme:images/cat-notebooks.svg"
+        "image": "theme:images/cat-notebooks.webp"
       },
       {
         "name": "Planners",
         "slug": "planners",
         "description": "Undated and 2027 planners.",
-        "image": "theme:images/cat-planners.svg"
+        "image": "theme:images/cat-planners.webp"
       },
       {
         "name": "Pens",
         "slug": "pens",
         "description": "Fountain pens, gel pens and sets.",
-        "image": "theme:images/cat-pens.svg"
+        "image": "theme:images/cat-pens.webp"
       }
     ],
     "products": [
@@ -77,7 +77,7 @@
         "slug": "the-monsoon-letters",
         "category": "books",
         "price": 39900,
-        "image": "theme:images/product-the-monsoon-letters.svg",
+        "image": "theme:images/product-the-monsoon-letters.webp",
         "gallery": [
           "theme:images/product-the-monsoon-letters-2.svg"
         ],
@@ -96,7 +96,7 @@
         "slug": "rivers-of-the-delta",
         "category": "books",
         "price": 49900,
-        "image": "theme:images/product-rivers-of-the-delta.svg",
+        "image": "theme:images/product-rivers-of-the-delta.webp",
         "gallery": [
           "theme:images/product-rivers-of-the-delta-2.svg"
         ],
@@ -113,7 +113,7 @@
         "slug": "a-kitchen-in-calcutta",
         "category": "books",
         "price": 59900,
-        "image": "theme:images/product-a-kitchen-in-calcutta.svg",
+        "image": "theme:images/product-a-kitchen-in-calcutta.webp",
         "gallery": [
           "theme:images/product-a-kitchen-in-calcutta-2.svg"
         ],
@@ -130,7 +130,7 @@
         "slug": "poems-for-the-long-night",
         "category": "books",
         "price": 29900,
-        "image": "theme:images/product-poems-for-the-long-night.svg",
+        "image": "theme:images/product-poems-for-the-long-night.webp",
         "gallery": [
           "theme:images/product-poems-for-the-long-night-2.svg"
         ],
@@ -147,7 +147,7 @@
         "slug": "handmade-paper-journal",
         "category": "notebooks",
         "price": 54900,
-        "image": "theme:images/product-handmade-paper-journal.svg",
+        "image": "theme:images/product-handmade-paper-journal.webp",
         "gallery": [
           "theme:images/product-handmade-paper-journal-2.svg"
         ],
@@ -166,7 +166,7 @@
         "slug": "dot-grid-notebook-trio",
         "category": "notebooks",
         "price": 49900,
-        "image": "theme:images/product-dot-grid-notebook-trio.svg",
+        "image": "theme:images/product-dot-grid-notebook-trio.webp",
         "gallery": [
           "theme:images/product-dot-grid-notebook-trio-2.svg"
         ],
@@ -183,7 +183,7 @@
         "slug": "sketchbook-a4",
         "category": "notebooks",
         "price": 44900,
-        "image": "theme:images/product-sketchbook-a4.svg",
+        "image": "theme:images/product-sketchbook-a4.webp",
         "gallery": [
           "theme:images/product-sketchbook-a4-2.svg"
         ],
@@ -200,7 +200,7 @@
         "slug": "2027-weekly-planner",
         "category": "planners",
         "price": 79900,
-        "image": "theme:images/product-2027-weekly-planner.svg",
+        "image": "theme:images/product-2027-weekly-planner.webp",
         "gallery": [
           "theme:images/product-2027-weekly-planner-2.svg"
         ],
@@ -240,7 +240,7 @@
         "slug": "undated-daily-planner",
         "category": "planners",
         "price": 69900,
-        "image": "theme:images/product-undated-daily-planner.svg",
+        "image": "theme:images/product-undated-daily-planner.webp",
         "gallery": [
           "theme:images/product-undated-daily-planner-2.svg"
         ],
@@ -257,7 +257,7 @@
         "slug": "fountain-pen-gift-set",
         "category": "pens",
         "price": 129900,
-        "image": "theme:images/product-fountain-pen-gift-set.svg",
+        "image": "theme:images/product-fountain-pen-gift-set.webp",
         "gallery": [
           "theme:images/product-fountain-pen-gift-set-2.svg"
         ],
@@ -274,7 +274,7 @@
         "slug": "gel-pen-set-of-12",
         "category": "pens",
         "price": 39900,
-        "image": "theme:images/product-gel-pen-set-of-12.svg",
+        "image": "theme:images/product-gel-pen-set-of-12.webp",
         "gallery": [
           "theme:images/product-gel-pen-set-of-12-2.svg"
         ],
@@ -291,7 +291,7 @@
         "slug": "calligraphy-starter-kit",
         "category": "pens",
         "price": 89900,
-        "image": "theme:images/product-calligraphy-starter-kit.svg",
+        "image": "theme:images/product-calligraphy-starter-kit.webp",
         "gallery": [
           "theme:images/product-calligraphy-starter-kit-2.svg"
         ],
@@ -333,7 +333,7 @@
             "eyebrow": "This month’s picks",
             "heading": "Stories, notebooks and the joy of paper.",
             "subheading": "New and classic books from Indian writers, handmade notebooks and planners, and pens chosen by our team of readers.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Shop now",
@@ -391,8 +391,8 @@
             "eyebrow": "Our story",
             "heading": "A College Street bookshop, now online",
             "description": "<p>Paper Lane opened on Kolkata’s College Street in 2009. We still hand-pick every book and work with paper-makers in Sanganer and Pondicherry for our notebooks.</p><p>Our readers write a note for every book they recommend, so you know why it made our shelves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2009",
             "experience_label": "Selling books since",
             "points": [
@@ -494,7 +494,7 @@
           "data": {
             "heading": "Find your next favourite book",
             "description": "Use READ10 on orders above ₹699.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"
@@ -523,8 +523,8 @@
             "eyebrow": "Our story",
             "heading": "A College Street bookshop, now online",
             "description": "<p>Paper Lane opened on Kolkata’s College Street in 2009. We still hand-pick every book and work with paper-makers in Sanganer and Pondicherry for our notebooks.</p><p>Our readers write a note for every book they recommend, so you know why it made our shelves.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2009",
             "experience_label": "Selling books since",
             "points": [
@@ -585,15 +585,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/cat-books.svg",
+                "image": "theme:images/cat-books.webp",
                 "caption": "Books"
               },
               {
-                "image": "theme:images/cat-notebooks.svg",
+                "image": "theme:images/cat-notebooks.webp",
                 "caption": "Notebooks"
               },
               {
-                "image": "theme:images/cat-planners.svg",
+                "image": "theme:images/cat-planners.webp",
                 "caption": "Planners"
               }
             ]
@@ -650,7 +650,7 @@
           "data": {
             "heading": "Find your next favourite book",
             "description": "Use READ10 on orders above ₹699.",
-            "background_image": "theme:images/promo.svg",
+            "background_image": "theme:images/promo.webp",
             "button": {
               "text": "Start shopping",
               "url": "page:shop"

@@ -36,7 +36,7 @@
             "eyebrow": "Admissions for 2027–28",
             "heading": "Character, curiosity and the mountains.",
             "subheading": "A residential school on a 90-acre hillside campus, where academics, sport, music and outdoor adventure shape confident young people.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Request a prospectus",
@@ -127,8 +127,8 @@
             "eyebrow": "Our heritage",
             "heading": "Six decades of shaping young lives",
             "description": "<p>Pinecrest was founded in 1962 on a pine-covered hillside above Dehradun. Today 650 boys and girls live and learn here, in eight houses looked after by resident housemasters.</p><p>Alongside a strong CBSE curriculum, every student plays sport, learns music or art, and goes on Himalayan treks every year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1962",
             "experience_label": "Educating since",
             "points": [
@@ -193,7 +193,7 @@
                 "duration": "3 years",
                 "fee": "₹6,40,000 / year",
                 "description": "Foundation academics with a gentle introduction to boarding life.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -205,7 +205,7 @@
                 "duration": "2 years",
                 "fee": "₹6,90,000 / year",
                 "description": "Broad curriculum, clubs and leadership in the house system.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -217,7 +217,7 @@
                 "duration": "2 years",
                 "fee": "₹7,40,000 / year",
                 "description": "CBSE board preparation with small sections and supervised study.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -229,7 +229,7 @@
                 "duration": "2 years",
                 "fee": "₹7,90,000 / year",
                 "description": "PCM / PCB with entrance-exam guidance.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -287,7 +287,7 @@
                 "title": "Entrance test for 2027–28",
                 "location": "School campus & Delhi centre",
                 "description": "Tests for Classes 4 to 9 and Class 11.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -299,7 +299,7 @@
                 "title": "Inter-School Debating Championship",
                 "location": "Assembly hall",
                 "description": "Twenty schools compete in the Doon valley’s oldest debate.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -311,7 +311,7 @@
                 "title": "Himalayan Trek Week",
                 "location": "Har Ki Dun valley",
                 "description": "Class 8–11 students trek with our outdoor education team.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -384,8 +384,8 @@
             "eyebrow": "Our heritage",
             "heading": "Six decades of shaping young lives",
             "description": "<p>Pinecrest was founded in 1962 on a pine-covered hillside above Dehradun. Today 650 boys and girls live and learn here, in eight houses looked after by resident housemasters.</p><p>Alongside a strong CBSE curriculum, every student plays sport, learns music or art, and goes on Himalayan treks every year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1962",
             "experience_label": "Educating since",
             "points": [
@@ -445,28 +445,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Mr. Arvind Negi",
                 "role": "Headmaster",
                 "bio": "Thirty years in residential education.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Mrs. Shalini Bisht",
                 "role": "Deputy Head (Pastoral)",
                 "bio": "Oversees houses and wellbeing.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Mr. Thomas George",
                 "role": "Director of Music",
                 "bio": "Leads the orchestra and choir.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Capt. Raj Thapa",
                 "role": "Head of Outdoor Education",
                 "bio": "Mountaineer and adventure instructor.",
@@ -531,7 +531,7 @@
                 "duration": "3 years",
                 "fee": "₹6,40,000 / year",
                 "description": "Foundation academics with a gentle introduction to boarding life.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -543,7 +543,7 @@
                 "duration": "2 years",
                 "fee": "₹6,90,000 / year",
                 "description": "Broad curriculum, clubs and leadership in the house system.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -555,7 +555,7 @@
                 "duration": "2 years",
                 "fee": "₹7,40,000 / year",
                 "description": "CBSE board preparation with small sections and supervised study.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -567,7 +567,7 @@
                 "duration": "2 years",
                 "fee": "₹7,90,000 / year",
                 "description": "PCM / PCB with entrance-exam guidance.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -579,7 +579,7 @@
                 "duration": "2 years",
                 "fee": "₹7,90,000 / year",
                 "description": "Economics, business, psychology and more.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -591,7 +591,7 @@
                 "duration": "3 weeks",
                 "fee": "₹68,000",
                 "description": "Treks, rock climbing, camping and a taste of boarding life.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Details & fees",
                   "url": "page:admissions"
@@ -820,7 +820,7 @@
                 "title": "Entrance test for 2027–28",
                 "location": "School campus & Delhi centre",
                 "description": "Tests for Classes 4 to 9 and Class 11.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -832,7 +832,7 @@
                 "title": "Inter-School Debating Championship",
                 "location": "Assembly hall",
                 "description": "Twenty schools compete in the Doon valley’s oldest debate.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -844,7 +844,7 @@
                 "title": "Himalayan Trek Week",
                 "location": "Har Ki Dun valley",
                 "description": "Class 8–11 students trek with our outdoor education team.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "",
                   "url": ""
@@ -921,15 +921,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Sports field"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Science laboratory"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Library"
               }
             ]
@@ -956,27 +956,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Life at Pinecrest"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Classroom"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Sports field"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Residential campus"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Music room"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Library"
               }
             ]

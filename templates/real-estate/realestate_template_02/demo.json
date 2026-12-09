@@ -31,25 +31,25 @@
         "name": "Pool villas",
         "slug": "pool-villas",
         "description": "Contemporary three- to five-bedroom villas, each with its own pool.",
-        "image": "theme:images/cat-pool-villas.svg"
+        "image": "theme:images/cat-pool-villas.webp"
       },
       {
         "name": "Heritage homes",
         "slug": "heritage-homes",
         "description": "Restored Portuguese-era homes with balcãos and red-oxide floors.",
-        "image": "theme:images/cat-heritage-homes.svg"
+        "image": "theme:images/cat-heritage-homes.webp"
       },
       {
         "name": "Holiday cottages",
         "slug": "cottages",
         "description": "Compact one- and two-bedroom cottages in gated communities.",
-        "image": "theme:images/cat-cottages.svg"
+        "image": "theme:images/cat-cottages.webp"
       },
       {
         "name": "Villa plots",
         "slug": "villa-plots",
         "description": "Settlement-zone plots ready for your own villa design.",
-        "image": "theme:images/cat-villa-plots.svg"
+        "image": "theme:images/cat-villa-plots.webp"
       }
     ],
     "items": [
@@ -59,7 +59,7 @@
         "category": "pool-villas",
         "location": "Assagao",
         "price": 7250000000,
-        "image": "theme:images/prop-casa-aurora.svg",
+        "image": "theme:images/prop-casa-aurora.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -108,7 +108,7 @@
         "category": "pool-villas",
         "location": "Siolim",
         "price": 4200000000,
-        "image": "theme:images/prop-villa-saudade.svg",
+        "image": "theme:images/prop-villa-saudade.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -158,7 +158,7 @@
         "category": "heritage-homes",
         "location": "Moira",
         "price": 5600000000,
-        "image": "theme:images/prop-casa-da-ribeira.svg",
+        "image": "theme:images/prop-casa-da-ribeira.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-garden.svg",
@@ -205,7 +205,7 @@
         "category": "cottages",
         "location": "Assagao",
         "price": 1650000000,
-        "image": "theme:images/prop-monsoon-cottage.svg",
+        "image": "theme:images/prop-monsoon-cottage.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-bedroom.svg",
@@ -251,7 +251,7 @@
         "category": "pool-villas",
         "location": "Anjuna",
         "price": 45000000,
-        "image": "theme:images/prop-villa-mareia-rental.svg",
+        "image": "theme:images/prop-villa-mareia-rental.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -300,7 +300,7 @@
         "category": "villa-plots",
         "location": "Siolim",
         "price": 1850000000,
-        "image": "theme:images/prop-siolim-plot.svg",
+        "image": "theme:images/prop-siolim-plot.webp",
         "gallery": [
           "theme:images/room-garden.svg",
           "theme:images/room-living.svg",
@@ -340,7 +340,7 @@
         "category": "pool-villas",
         "location": "Moira",
         "price": 3400000000,
-        "image": "theme:images/prop-casa-verde.svg",
+        "image": "theme:images/prop-casa-verde.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-pool.svg",
@@ -390,7 +390,7 @@
         "category": "cottages",
         "location": "Siolim",
         "price": 1950000000,
-        "image": "theme:images/prop-siolim-riverside.svg",
+        "image": "theme:images/prop-siolim-riverside.webp",
         "gallery": [
           "theme:images/room-living.svg",
           "theme:images/room-bedroom.svg",
@@ -441,7 +441,7 @@
             "eyebrow": "Private pool villas in North Goa",
             "heading": "Your own villa by the Goan coast",
             "subheading": "Four-bedroom pool villas, Portuguese-style homes and holiday cottages in Assagao, Siolim and Moira — with full management when you are away.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -498,8 +498,8 @@
             "eyebrow": "About Coastline",
             "heading": "Fourteen years of villas in North Goa",
             "description": "<p>Coastline Villas started in Assagao in 2012, building four villas on a single lane. Today we sell, design and manage villas across Bardez.</p><p>We list only homes whose titles we have checked, and we tell you what a villa will really cost to run.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years in Goa",
             "points": [
@@ -701,7 +701,7 @@
           "data": {
             "heading": "Thinking of a home in Goa?",
             "description": "Tell us what you have in mind. We will share a shortlist and set up video tours or visits this week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -721,7 +721,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Coastline Villas builds and sells private pool villas and holiday homes in the quieter villages of North Goa.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -730,8 +730,8 @@
             "eyebrow": "About Coastline",
             "heading": "Fourteen years of villas in North Goa",
             "description": "<p>Coastline Villas started in Assagao in 2012, building four villas on a single lane. Today we sell, design and manage villas across Bardez.</p><p>We list only homes whose titles we have checked, and we tell you what a villa will really cost to run.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years in Goa",
             "points": [
@@ -825,28 +825,28 @@
                 "name": "Anika Rebello",
                 "role": "Founder & Director",
                 "bio": "20 years in Goa real estate; Goa RERA agent (demo).",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Kunal Shirodkar",
                 "role": "Head of sales",
                 "bio": "Villas and heritage homes across Bardez.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Sara D’Souza",
                 "role": "NRI relations",
                 "bio": "Helps overseas buyers from first call to handover.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Vikram Naik",
                 "role": "Rental management",
                 "bio": "Runs bookings and upkeep for 38 villas.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -861,7 +861,7 @@
           "data": {
             "heading": "Services",
             "subheading": "How we help you buy, sell, rent and invest.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -996,7 +996,7 @@
           "data": {
             "heading": "Thinking of a home in Goa?",
             "description": "Tell us what you have in mind. We will share a shortlist and set up video tours or visits this week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1016,7 +1016,7 @@
           "data": {
             "heading": "Our team",
             "subheading": "Goa RERA Agent Reg. No. AGGOA00321 (demo).",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1030,28 +1030,28 @@
                 "name": "Anika Rebello",
                 "role": "Founder & Director",
                 "bio": "20 years in Goa real estate; Goa RERA agent (demo).",
-                "photo": "theme:images/agent-1.svg",
+                "photo": "theme:images/agent-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Kunal Shirodkar",
                 "role": "Head of sales",
                 "bio": "Villas and heritage homes across Bardez.",
-                "photo": "theme:images/agent-2.svg",
+                "photo": "theme:images/agent-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Sara D’Souza",
                 "role": "NRI relations",
                 "bio": "Helps overseas buyers from first call to handover.",
-                "photo": "theme:images/agent-3.svg",
+                "photo": "theme:images/agent-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Vikram Naik",
                 "role": "Rental management",
                 "bio": "Runs bookings and upkeep for 38 villas.",
-                "photo": "theme:images/agent-4.svg",
+                "photo": "theme:images/agent-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -1093,7 +1093,7 @@
           "data": {
             "heading": "Thinking of a home in Goa?",
             "description": "Tell us what you have in mind. We will share a shortlist and set up video tours or visits this week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Talk to us",
               "url": "page:contact"
@@ -1113,7 +1113,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Visit our Goa office or send us a message.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1138,7 +1138,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1159,7 +1159,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1180,7 +1180,7 @@
           "data": {
             "heading": "Disclaimer",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

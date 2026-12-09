@@ -30,25 +30,25 @@
         "name": "Kanha & Bandhavgarh",
         "slug": "kanha-bandhavgarh",
         "description": "Sal forests, meadows and the best tiger sightings.",
-        "image": "theme:images/dest-kanha-bandhavgarh.svg"
+        "image": "theme:images/dest-kanha-bandhavgarh.webp"
       },
       {
         "name": "Ranthambore",
         "slug": "ranthambore",
         "description": "Tigers among fort ruins and lakes.",
-        "image": "theme:images/dest-ranthambore.svg"
+        "image": "theme:images/dest-ranthambore.webp"
       },
       {
         "name": "Corbett",
         "slug": "corbett",
         "description": "India’s oldest national park in the Himalayan foothills.",
-        "image": "theme:images/dest-corbett.svg"
+        "image": "theme:images/dest-corbett.webp"
       },
       {
         "name": "Kaziranga",
         "slug": "kaziranga",
         "description": "One-horned rhinos, elephants and wild buffalo.",
-        "image": "theme:images/dest-kaziranga.svg"
+        "image": "theme:images/dest-kaziranga.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Jabalpur → Kanha",
         "price": 3450000,
         "price_note": "per person",
-        "image": "theme:images/trip-kanha-tiger.svg",
+        "image": "theme:images/trip-kanha-tiger.webp",
         "gallery": [
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 4,
@@ -107,12 +107,12 @@
         "location": "Jabalpur → Bandhavgarh → Kanha",
         "price": 6200000,
         "price_note": "per person",
-        "image": "theme:images/trip-bandhavgarh-kanha.svg",
+        "image": "theme:images/trip-bandhavgarh-kanha.webp",
         "gallery": [
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 7,
@@ -154,12 +154,12 @@
         "location": "Sawai Madhopur → Ranthambore",
         "price": 1950000,
         "price_note": "per person",
-        "image": "theme:images/trip-ranthambore-weekend.svg",
+        "image": "theme:images/trip-ranthambore-weekend.webp",
         "gallery": [
           "theme:images/scene-desert.svg",
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-waterfall.svg"
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-waterfall.webp"
         ],
         "attributes": {
           "duration": 3,
@@ -202,12 +202,12 @@
         "location": "Delhi → Corbett (Dhikala)",
         "price": 2450000,
         "price_note": "per person",
-        "image": "theme:images/trip-corbett-lodge.svg",
+        "image": "theme:images/trip-corbett-lodge.webp",
         "gallery": [
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 4,
@@ -249,12 +249,12 @@
         "location": "Guwahati → Kaziranga",
         "price": 2950000,
         "price_note": "per person",
-        "image": "theme:images/trip-kaziranga-rhinos.svg",
+        "image": "theme:images/trip-kaziranga-rhinos.webp",
         "gallery": [
           "theme:images/scene-tea.svg",
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-waterfall.svg"
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-waterfall.webp"
         ],
         "attributes": {
           "duration": 4,
@@ -296,12 +296,12 @@
         "location": "Bandhavgarh",
         "price": 7800000,
         "price_note": "per person",
-        "image": "theme:images/trip-photography-expedition.svg",
+        "image": "theme:images/trip-photography-expedition.webp",
         "gallery": [
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -344,12 +344,12 @@
         "location": "Bhopal → Satpura",
         "price": 3200000,
         "price_note": "per person",
-        "image": "theme:images/trip-satpura-walking.svg",
+        "image": "theme:images/trip-satpura-walking.webp",
         "gallery": [
-          "theme:images/scene-waterfall.svg",
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-waterfall.webp",
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 4,
@@ -395,7 +395,7 @@
             "eyebrow": "Tiger reserves & national parks",
             "heading": "Into the wild, with people who know it",
             "subheading": "Safaris in Kanha, Bandhavgarh, Ranthambore, Corbett and Kaziranga — with zone-wise permits, expert naturalists and lodges at the park gate.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -533,19 +533,19 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-safari.svg",
+                "image": "theme:images/scene-safari.webp",
                 "caption": "Jungle safari"
               },
               {
-                "image": "theme:images/scene-camp.svg",
+                "image": "theme:images/scene-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/scene-waterfall.svg",
+                "image": "theme:images/scene-waterfall.webp",
                 "caption": "Waterfall in the forest"
               },
               {
-                "image": "theme:images/scene-mountains.svg",
+                "image": "theme:images/scene-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               }
             ]
@@ -587,7 +587,7 @@
           "data": {
             "heading": "This season’s permits are opening",
             "description": "Tell us your dates now and we will book the best zones as soon as permits open.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan my safari",
               "url": "page:contact"
@@ -607,7 +607,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Jungle Tales plans wildlife safaris in India’s tiger reserves and national parks, with expert naturalists and handpicked lodges.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -616,8 +616,8 @@
             "eyebrow": "Our story",
             "heading": "Eighteen years in the forest",
             "description": "<p>Jungle Tales started in 2008 when a group of naturalists began taking friends into Kanha. Today we run safaris in twelve national parks.</p><p>We believe a good safari is about the whole forest, not only the tiger.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "18",
             "experience_label": "years in the wild",
             "points": [
@@ -680,28 +680,28 @@
                 "name": "Vivek Tiwari",
                 "role": "Founder & naturalist",
                 "bio": "18 years tracking tigers in Kanha.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Meera Dhurve",
                 "role": "Senior naturalist",
                 "bio": "Birds and butterflies of Central India.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Rohan Sinha",
                 "role": "Photography lead",
                 "bio": "Wildlife photographer and mentor.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Ayesha Khan",
                 "role": "Guest relations",
                 "bio": "Permits, lodges and every detail.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -744,7 +744,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -879,7 +879,7 @@
           "data": {
             "heading": "This season’s permits are opening",
             "description": "Tell us your dates now and we will book the best zones as soon as permits open.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan my safari",
               "url": "page:contact"
@@ -899,7 +899,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -924,7 +924,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -945,7 +945,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -966,7 +966,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

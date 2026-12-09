@@ -11,6 +11,38 @@
 | 6 Export & deployment | ✅ Complete (PR #6) | See below. Final check on a real second cPanel account to be run by Channel Softech |
 | 7 Template library | ✅ Complete | 10 templates in each of the 10 categories. 7a and 7b: template 01 for every category (PRs #7–#11). 7c: templates 02–10, one category per PR — Business (#12), Education (#13), Hospital (#14), E-commerce (#15), Real Estate (#16), Travel (#17), Restaurant (#18, also runtime 1.7.1), Hotel (#19), Portfolio (#20), Services (#21) |
 
+## Template photos: 1,939 photos replace drawn images
+
+Channel Softech chose photos for the drawn images in all 100 templates, following `template-photo-list.xlsx`. All are from Unsplash (free commercial use), with the photo page and photographer recorded.
+
+### What changed
+- **1,939 photos**, as WebP next to the drawing they replace (e.g. `assets/images/hero.webp` beside `hero.svg`): 100 heroes, 315 About, header-strip and call-to-action photos, 1,114 photos of dishes, rooms, products, trips, properties, projects and services, and 410 staff portraits.
+  - Each template's demo content, sections and styles now point at the photos.
+  - The drawings stay in the folder, so websites created before this change keep their images.
+- **Kept as drawings:**
+  - logos of invented partner, client and press brands (they must stay invented);
+  - reviewer avatars next to demo testimonials (real faces on made-up reviews would look like fake testimonials).
+- **Size:** each photo is resized to the largest size the template shows it at and saved as WebP (quality 75), which takes the photos from 418 MB to 186 MB. Every template folder now holds 1–3 MB of photos.
+- **Credits:** each template has `assets/images/photo-credits.csv` (file, source, photo page, photographer, licence). It travels with the template, so it is also inside each generated website and export.
+- **Template pictures:** all 100 `preview.jpg` files were captured again with the photos. The builder now **refreshes a template's picture** when the folder's `preview.jpg` is newer than its copy, so pictures update after template files are replaced on the server. A picture uploaded in the builder afterwards is kept.
+- **Tool:** `tools/template-factory/photos.py` imports a folder of photos (`<template>/<image>.jpg` plus `sources.csv`) and points templates at them. The template factory keeps the photos and credits when it rebuilds a template.
+
+### Photos worth swapping
+45 photos don't match their subject, for example "Suites" showing men's suits, or "Rava kesari" showing an ice-cream cone. The list is in `photos-to-swap.xlsx`, sent to Channel Softech. To swap one, put the new photo under the same name and run `photos.py import` again.
+
+### Tests
+- New `tests/template_photos_test.php` (9 checks):
+  - every photo is WebP, sits beside its drawing, and is used;
+  - no reference is broken;
+  - every photo is credited and none is wider than the template shows it;
+  - the factory keeps the photos.
+- One website per category was generated and crawled: 134 pages and 371 images, none broken.
+- All 90 factory templates (02–10) were generated as websites, and every category suite passed:
+  - Business 126, E-commerce 216, Education 153, Hospital 162, Hotel 243;
+  - Portfolio 225, Real Estate 213, Restaurant 199, Services 234, Travel 225.
+- Template registration and validation passed (99 checks), and so did the PHP 8.5 test (25).
+- Two checks that looked for `.svg` in a page now accept a photo or a drawing.
+
 ## PHP 8.5 and fixes from the first cPanel test (runtime 1.8.1)
 
 Channel Softech's first test on cPanel (PHP 8.5) found that website generation failed at **Run website checks** and every image upload returned a server error.

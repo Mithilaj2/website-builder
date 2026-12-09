@@ -30,19 +30,19 @@
         "name": "Log rooms",
         "slug": "log-rooms",
         "description": "Cedar-panelled rooms with valley views.",
-        "image": "theme:images/cat-log-rooms.svg"
+        "image": "theme:images/cat-log-rooms.webp"
       },
       {
         "name": "Cottages",
         "slug": "cottages",
         "description": "Two-bedroom cottages for families.",
-        "image": "theme:images/cat-cottages.svg"
+        "image": "theme:images/cat-cottages.webp"
       },
       {
         "name": "Suites",
         "slug": "suites",
         "description": "Attic suites with a fireplace.",
-        "image": "theme:images/cat-suites.svg"
+        "image": "theme:images/cat-suites.webp"
       }
     ],
     "items": [
@@ -53,11 +53,11 @@
         "location": "Main lodge",
         "price": 580000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-cedar-room.svg",
+        "image": "theme:images/room-cedar-room.webp",
         "gallery": [
-          "theme:images/room-peak-view-room.svg",
-          "theme:images/amen-bonfire.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-peak-view-room.webp",
+          "theme:images/amen-bonfire.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -95,11 +95,11 @@
         "location": "Main lodge",
         "price": 740000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-peak-view-room.svg",
+        "image": "theme:images/room-peak-view-room.webp",
         "gallery": [
-          "theme:images/room-cedar-room.svg",
-          "theme:images/amen-dining.svg",
-          "theme:images/amen-mountains.svg"
+          "theme:images/room-cedar-room.webp",
+          "theme:images/amen-dining.webp",
+          "theme:images/amen-mountains.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -137,11 +137,11 @@
         "location": "Annexe",
         "price": 620000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-twin-log-room.svg",
+        "image": "theme:images/room-twin-log-room.webp",
         "gallery": [
-          "theme:images/room-cedar-room.svg",
-          "theme:images/amen-mountains.svg",
-          "theme:images/amen-spa.svg"
+          "theme:images/room-cedar-room.webp",
+          "theme:images/amen-mountains.webp",
+          "theme:images/amen-spa.webp"
         ],
         "attributes": {
           "guests": 2,
@@ -177,11 +177,11 @@
         "location": "Main lodge",
         "price": 1180000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-attic-suite.svg",
+        "image": "theme:images/room-attic-suite.webp",
         "gallery": [
-          "theme:images/amen-spa.svg",
-          "theme:images/amen-camp.svg",
-          "theme:images/amen-lawn.svg"
+          "theme:images/amen-spa.webp",
+          "theme:images/amen-camp.webp",
+          "theme:images/amen-lawn.webp"
         ],
         "attributes": {
           "guests": 3,
@@ -220,11 +220,11 @@
         "location": "Orchard",
         "price": 1350000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-family-cottage.svg",
+        "image": "theme:images/room-family-cottage.webp",
         "gallery": [
-          "theme:images/room-orchard-cottage.svg",
-          "theme:images/amen-camp.svg",
-          "theme:images/amen-lawn.svg"
+          "theme:images/room-orchard-cottage.webp",
+          "theme:images/amen-camp.webp",
+          "theme:images/amen-lawn.webp"
         ],
         "attributes": {
           "guests": 5,
@@ -262,11 +262,11 @@
         "location": "Orchard",
         "price": 980000,
         "price_note": "per night, with breakfast",
-        "image": "theme:images/room-orchard-cottage.svg",
+        "image": "theme:images/room-orchard-cottage.webp",
         "gallery": [
-          "theme:images/room-family-cottage.svg",
-          "theme:images/amen-lawn.svg",
-          "theme:images/amen-bonfire.svg"
+          "theme:images/room-family-cottage.webp",
+          "theme:images/amen-lawn.webp",
+          "theme:images/amen-bonfire.webp"
         ],
         "attributes": {
           "guests": 3,
@@ -302,11 +302,11 @@
         "location": "Annexe",
         "price": 140000,
         "price_note": "per bed",
-        "image": "theme:images/room-lodge-dorm.svg",
+        "image": "theme:images/room-lodge-dorm.webp",
         "gallery": [
-          "theme:images/room-cedar-room.svg",
-          "theme:images/amen-bonfire.svg",
-          "theme:images/amen-dining.svg"
+          "theme:images/room-cedar-room.webp",
+          "theme:images/amen-bonfire.webp",
+          "theme:images/amen-dining.webp"
         ],
         "attributes": {
           "guests": 1,
@@ -347,7 +347,7 @@
             "eyebrow": "Among the deodars of Old Manali",
             "heading": "Snow peaks outside, a fire inside",
             "subheading": "Timber rooms and family cottages with balconies facing the Pir Panjal range — plus guided walks, a fireplace lounge and Himachali home cooking.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -379,8 +379,8 @@
             "eyebrow": "Welcome",
             "heading": "Twenty years among the deodars",
             "description": "<p>Pinecrest started in 2006 as a six-room family guesthouse in Old Manali.</p><p>Today it is a 22-room timber lodge, still run by the same family, still cooking from the orchard.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "20",
             "experience_label": "years in the mountains",
             "points": [
@@ -435,7 +435,7 @@
             "items": [
               {
                 "icon": "bi-fire",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Bonfire evenings",
                 "description": "Music and hot chocolate around the fire.",
                 "link": {
@@ -445,7 +445,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Himachali kitchen",
                 "description": "Siddu, trout and apple pie from the orchard.",
                 "link": {
@@ -455,7 +455,7 @@
               },
               {
                 "icon": "bi-signpost-2",
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "title": "Guided walks",
                 "description": "Morning walks to Vashisht, Jogini falls and beyond.",
                 "link": {
@@ -465,7 +465,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Massage room",
                 "description": "Deep-tissue massages after a day on the trail.",
                 "link": {
@@ -475,7 +475,7 @@
               },
               {
                 "icon": "bi-tree",
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "title": "Overnight camping",
                 "description": "A night in tents at Lama Dugh meadow.",
                 "link": {
@@ -485,7 +485,7 @@
               },
               {
                 "icon": "bi-snow",
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "title": "Snow days",
                 "description": "Sledging and snowmen on the lawn in January.",
                 "link": {
@@ -537,27 +537,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "caption": "Wedding lawn"
               }
             ]
@@ -627,7 +627,7 @@
           "data": {
             "heading": "The mountains are calling",
             "description": "Book direct for the best rate, breakfast and a guided walk on your first morning.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -647,7 +647,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A timber mountain lodge among the deodars of Old Manali, with log rooms, family cottages, a fireplace lounge and guided treks.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -656,8 +656,8 @@
             "eyebrow": "Welcome",
             "heading": "Twenty years among the deodars",
             "description": "<p>Pinecrest started in 2006 as a six-room family guesthouse in Old Manali.</p><p>Today it is a 22-room timber lodge, still run by the same family, still cooking from the orchard.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "20",
             "experience_label": "years in the mountains",
             "points": [
@@ -719,28 +719,28 @@
                 "name": "Karan Thakur",
                 "role": "Owner & host",
                 "bio": "Grew up in Old Manali.",
-                "photo": "theme:images/host-1.svg",
+                "photo": "theme:images/host-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Meena Thakur",
                 "role": "Head of kitchen",
                 "bio": "Cooks from her mother’s recipes.",
-                "photo": "theme:images/host-2.svg",
+                "photo": "theme:images/host-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Dorje Negi",
                 "role": "Mountain guide",
                 "bio": "Leads every morning walk.",
-                "photo": "theme:images/host-3.svg",
+                "photo": "theme:images/host-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ankita Rana",
                 "role": "Front office",
                 "bio": "Looks after every booking.",
-                "photo": "theme:images/host-4.svg",
+                "photo": "theme:images/host-4.webp",
                 "linkedin": ""
               }
             ]
@@ -783,7 +783,7 @@
           "data": {
             "heading": "Experiences",
             "subheading": "Ways to spend your days with us.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -796,7 +796,7 @@
             "items": [
               {
                 "icon": "bi-fire",
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "title": "Bonfire evenings",
                 "description": "Music and hot chocolate around the fire.",
                 "link": {
@@ -806,7 +806,7 @@
               },
               {
                 "icon": "bi-egg-fried",
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "title": "Himachali kitchen",
                 "description": "Siddu, trout and apple pie from the orchard.",
                 "link": {
@@ -816,7 +816,7 @@
               },
               {
                 "icon": "bi-signpost-2",
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "title": "Guided walks",
                 "description": "Morning walks to Vashisht, Jogini falls and beyond.",
                 "link": {
@@ -826,7 +826,7 @@
               },
               {
                 "icon": "bi-flower3",
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "title": "Massage room",
                 "description": "Deep-tissue massages after a day on the trail.",
                 "link": {
@@ -836,7 +836,7 @@
               },
               {
                 "icon": "bi-tree",
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "title": "Overnight camping",
                 "description": "A night in tents at Lama Dugh meadow.",
                 "link": {
@@ -846,7 +846,7 @@
               },
               {
                 "icon": "bi-snow",
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "title": "Snow days",
                 "description": "Sledging and snowmen on the lawn in January.",
                 "link": {
@@ -866,27 +866,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/amen-bonfire.svg",
+                "image": "theme:images/amen-bonfire.webp",
                 "caption": "Bonfire under the stars"
               },
               {
-                "image": "theme:images/amen-dining.svg",
+                "image": "theme:images/amen-dining.webp",
                 "caption": "The restaurant"
               },
               {
-                "image": "theme:images/amen-mountains.svg",
+                "image": "theme:images/amen-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/amen-spa.svg",
+                "image": "theme:images/amen-spa.webp",
                 "caption": "The spa"
               },
               {
-                "image": "theme:images/amen-camp.svg",
+                "image": "theme:images/amen-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/amen-lawn.svg",
+                "image": "theme:images/amen-lawn.webp",
                 "caption": "Wedding lawn"
               }
             ]
@@ -897,7 +897,7 @@
           "data": {
             "heading": "The mountains are calling",
             "description": "Book direct for the best rate, breakfast and a guided walk on your first morning.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "See rooms & rates",
               "url": "page:listings"
@@ -917,7 +917,7 @@
           "data": {
             "heading": "Mountain celebrations",
             "subheading": "Celebrate among the pines",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -926,7 +926,7 @@
             "eyebrow": "Celebrations",
             "heading": "Celebrate among the pines",
             "description": "<p>Intimate weddings and family gatherings on the orchard lawn, with the snow peaks as your backdrop.</p>",
-            "image": "theme:images/amen-lawn.svg",
+            "image": "theme:images/amen-lawn.webp",
             "image_2": "",
             "experience_number": "80",
             "experience_label": "Guests on the lawn",
@@ -993,7 +993,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We are here to help you plan your stay.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1069,7 +1069,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -1090,7 +1090,7 @@
           "data": {
             "heading": "Booking & Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

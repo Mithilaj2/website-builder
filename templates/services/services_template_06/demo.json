@@ -29,19 +29,19 @@
         "name": "Support",
         "slug": "support",
         "description": "Helpdesk and on-site support.",
-        "image": "theme:images/cat-support.svg"
+        "image": "theme:images/cat-support.webp"
       },
       {
         "name": "Cloud & email",
         "slug": "cloud",
         "description": "Microsoft 365, Google Workspace and backups.",
-        "image": "theme:images/cat-cloud.svg"
+        "image": "theme:images/cat-cloud.webp"
       },
       {
         "name": "Security & networks",
         "slug": "security",
         "description": "Firewalls, Wi-Fi and CCTV.",
-        "image": "theme:images/cat-security.svg"
+        "image": "theme:images/cat-security.webp"
       }
     ],
     "items": [
@@ -52,7 +52,7 @@
         "location": "Offices without an IT team",
         "price": 149900,
         "price_note": "per user / month",
-        "image": "theme:images/svc-managed-support.svg",
+        "image": "theme:images/svc-managed-support.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 week",
@@ -82,7 +82,7 @@
         "location": "Offices with occasional IT needs",
         "price": 150000,
         "price_note": "per visit",
-        "image": "theme:images/svc-onsite-visits.svg",
+        "image": "theme:images/svc-onsite-visits.webp",
         "gallery": [],
         "attributes": {
           "duration": "Same or next day",
@@ -109,7 +109,7 @@
         "location": "New offices and moves",
         "price": 2500000,
         "price_note": "onwards",
-        "image": "theme:images/svc-office-setup.svg",
+        "image": "theme:images/svc-office-setup.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 weeks",
@@ -137,7 +137,7 @@
         "location": "Teams moving from old email",
         "price": 800000,
         "price_note": "one-time",
-        "image": "theme:images/svc-m365-migration.svg",
+        "image": "theme:images/svc-m365-migration.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 weeks",
@@ -165,7 +165,7 @@
         "location": "Every business with important files",
         "price": 49900,
         "price_note": "per device / month",
-        "image": "theme:images/svc-cloud-backup.svg",
+        "image": "theme:images/svc-cloud-backup.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 day",
@@ -192,7 +192,7 @@
         "location": "Teams on Google Workspace",
         "price": 300000,
         "price_note": "per month",
-        "image": "theme:images/svc-workspace-admin.svg",
+        "image": "theme:images/svc-workspace-admin.webp",
         "gallery": [],
         "attributes": {
           "duration": "1 week",
@@ -219,7 +219,7 @@
         "location": "Offices handling customer data",
         "price": 450000,
         "price_note": "per month",
-        "image": "theme:images/svc-cybersecurity.svg",
+        "image": "theme:images/svc-cybersecurity.webp",
         "gallery": [],
         "attributes": {
           "duration": "1–2 weeks",
@@ -247,7 +247,7 @@
         "location": "Offices with patchy Wi-Fi",
         "price": 1500000,
         "price_note": "onwards",
-        "image": "theme:images/svc-wifi-networking.svg",
+        "image": "theme:images/svc-wifi-networking.webp",
         "gallery": [],
         "attributes": {
           "duration": "3–5 days",
@@ -275,7 +275,7 @@
         "location": "Offices and warehouses",
         "price": 1800000,
         "price_note": "onwards",
-        "image": "theme:images/svc-cctv.svg",
+        "image": "theme:images/svc-cctv.webp",
         "gallery": [],
         "attributes": {
           "duration": "2–3 days",
@@ -306,7 +306,7 @@
             "eyebrow": "IT support for offices of 5 to 500",
             "heading": "IT that just works, so your team can too",
             "subheading": "Helpdesk, networks, Microsoft 365, backups and cybersecurity for offices across Delhi NCR — for a fixed monthly fee.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See our services",
@@ -363,7 +363,7 @@
             "eyebrow": "Why CoreShield",
             "heading": "Why customers choose us",
             "description": "",
-            "image": "theme:images/about-2.svg",
+            "image": "theme:images/about-2.webp",
             "items": [
               {
                 "icon": "bi-stopwatch",
@@ -523,7 +523,7 @@
           "data": {
             "heading": "Tired of IT problems?",
             "description": "Book a free IT health check and get a short report within a week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a free IT check",
               "url": "page:contact"
@@ -543,7 +543,7 @@
           "data": {
             "heading": "About us",
             "subheading": "IT support, networks, cloud and security for small and mid-sized offices in Delhi NCR.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -552,8 +552,8 @@
             "eyebrow": "About us",
             "heading": "Engineers who answer the phone",
             "description": "<p>CoreShield started in 2012 in a small office in Sector 18.</p><p>Today forty engineers look after more than 180 offices across Delhi NCR.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "14",
             "experience_label": "years of IT support",
             "points": [
@@ -616,28 +616,28 @@
                 "name": "Amit Khanna",
                 "role": "Founder & CEO",
                 "bio": "Ran IT for a large hospital group before starting CoreShield.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Neha Verma",
                 "role": "Head of service",
                 "bio": "Runs our helpdesk and engineers.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Saurabh Gupta",
                 "role": "Security lead",
                 "bio": "Certified security professional.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Pooja Malhotra",
                 "role": "Cloud lead",
                 "bio": "Has migrated more than 200 offices to the cloud.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -685,7 +685,7 @@
           "data": {
             "heading": "Pricing",
             "subheading": "Per user, per month. Minimum five users. GST extra.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -762,7 +762,7 @@
           "data": {
             "heading": "Tired of IT problems?",
             "description": "Book a free IT health check and get a short report within a week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Book a free IT check",
               "url": "page:contact"
@@ -782,7 +782,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Book a free IT health check and get a short report within a week.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -843,7 +843,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -863,7 +863,7 @@
           "data": {
             "heading": "Terms of Service",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

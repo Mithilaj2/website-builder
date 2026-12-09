@@ -29,25 +29,25 @@
         "name": "Online shops",
         "slug": "shops",
         "description": "Shops that load fast and sell more.",
-        "image": "theme:images/cat-shops.svg"
+        "image": "theme:images/cat-shops.webp"
       },
       {
         "name": "Web apps",
         "slug": "web-apps",
         "description": "Portals, dashboards and internal tools.",
-        "image": "theme:images/cat-web-apps.svg"
+        "image": "theme:images/cat-web-apps.webp"
       },
       {
         "name": "Websites",
         "slug": "websites",
         "description": "Company and marketing websites.",
-        "image": "theme:images/cat-websites.svg"
+        "image": "theme:images/cat-websites.webp"
       },
       {
         "name": "Mobile apps",
         "slug": "mobile",
         "description": "iOS and Android apps.",
-        "image": "theme:images/cat-mobile.svg"
+        "image": "theme:images/cat-mobile.webp"
       }
     ],
     "items": [
@@ -57,7 +57,7 @@
         "category": "shops",
         "location": "Handloom Haat",
         "price": null,
-        "image": "theme:images/work-handloom-haat.svg",
+        "image": "theme:images/work-handloom-haat.webp",
         "gallery": [
           "theme:images/work-handloom-haat-2.svg",
           "theme:images/work-handloom-haat-3.svg"
@@ -91,7 +91,7 @@
         "category": "web-apps",
         "location": "ClinicDesk",
         "price": null,
-        "image": "theme:images/work-clinicdesk.svg",
+        "image": "theme:images/work-clinicdesk.webp",
         "gallery": [
           "theme:images/work-clinicdesk-2.svg",
           "theme:images/work-clinicdesk-3.svg"
@@ -124,7 +124,7 @@
         "category": "websites",
         "location": "Deccan Tourism Board",
         "price": null,
-        "image": "theme:images/work-telangana-trails.svg",
+        "image": "theme:images/work-telangana-trails.webp",
         "gallery": [
           "theme:images/work-telangana-trails-2.svg",
           "theme:images/work-telangana-trails-3.svg"
@@ -157,7 +157,7 @@
         "category": "mobile",
         "location": "FitBharat",
         "price": null,
-        "image": "theme:images/work-fitbharat.svg",
+        "image": "theme:images/work-fitbharat.webp",
         "gallery": [
           "theme:images/work-fitbharat-2.svg",
           "theme:images/work-fitbharat-3.svg"
@@ -189,7 +189,7 @@
         "category": "web-apps",
         "location": "Swift Logistics",
         "price": null,
-        "image": "theme:images/work-logitrack.svg",
+        "image": "theme:images/work-logitrack.webp",
         "gallery": [
           "theme:images/work-logitrack-2.svg",
           "theme:images/work-logitrack-3.svg"
@@ -220,7 +220,7 @@
         "category": "shops",
         "location": "Pearl City Jewellers",
         "price": null,
-        "image": "theme:images/work-pearl-city.svg",
+        "image": "theme:images/work-pearl-city.webp",
         "gallery": [
           "theme:images/work-pearl-city-2.svg",
           "theme:images/work-pearl-city-3.svg"
@@ -251,7 +251,7 @@
         "category": "mobile",
         "location": "Krishi Connect",
         "price": null,
-        "image": "theme:images/work-krishi-connect.svg",
+        "image": "theme:images/work-krishi-connect.webp",
         "gallery": [
           "theme:images/work-krishi-connect-2.svg",
           "theme:images/work-krishi-connect-3.svg"
@@ -281,7 +281,7 @@
         "category": "web-apps",
         "location": "City Events",
         "price": null,
-        "image": "theme:images/work-ticketing-2020.svg",
+        "image": "theme:images/work-ticketing-2020.webp",
         "gallery": [
           "theme:images/work-ticketing-2020-2.svg",
           "theme:images/work-ticketing-2020-3.svg"
@@ -316,7 +316,7 @@
             "eyebrow": "Websites · Online shops · Apps",
             "heading": "Fast, reliable software for growing businesses",
             "subheading": "We design and build websites, online shops, web apps and mobile apps — and keep them running long after launch.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "See our work",
@@ -373,8 +373,8 @@
             "eyebrow": "About",
             "heading": "Engineers who care about the people using it",
             "description": "<p>Byteforge started in 2016 in a shared office in Madhapur.</p><p>Today we are thirty-five developers and designers in Jubilee Hills, still shipping every Friday.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of building software",
             "points": [
@@ -566,7 +566,7 @@
           "data": {
             "heading": "Have something to build?",
             "description": "Tell us what you need and get a written estimate within a week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get an estimate",
               "url": "page:contact"
@@ -586,7 +586,7 @@
           "data": {
             "heading": "About",
             "subheading": "A development studio building fast websites, online shops and apps for growing businesses.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -595,8 +595,8 @@
             "eyebrow": "About",
             "heading": "Engineers who care about the people using it",
             "description": "<p>Byteforge started in 2016 in a shared office in Madhapur.</p><p>Today we are thirty-five developers and designers in Jubilee Hills, still shipping every Friday.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "10",
             "experience_label": "years of building software",
             "points": [
@@ -659,28 +659,28 @@
                 "name": "Srinivas Reddy",
                 "role": "Founder & CTO",
                 "bio": "Writing code since 2006; started Byteforge in 2016.",
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Ayesha Khan",
                 "role": "Head of delivery",
                 "bio": "Keeps every project on time.",
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Vikram Rao",
                 "role": "Lead mobile developer",
                 "bio": "Has shipped more than twenty apps.",
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "linkedin": ""
               },
               {
                 "name": "Lakshmi Prasad",
                 "role": "Design lead",
                 "bio": "Designs the screens our developers build.",
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "linkedin": ""
               }
             ]
@@ -725,7 +725,7 @@
           "data": {
             "heading": "Services",
             "subheading": "What we can do for you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -840,7 +840,7 @@
           "data": {
             "heading": "Have something to build?",
             "description": "Tell us what you need and get a written estimate within a week.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Get an estimate",
               "url": "page:contact"
@@ -860,7 +860,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us what you need and get a written estimate within a week.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -885,7 +885,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

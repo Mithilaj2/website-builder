@@ -34,7 +34,7 @@
             "eyebrow": "Modern Indian, cooked over fire",
             "heading": "Twelve courses. One fire. Your evening.",
             "subheading": "A seasonal tasting menu built around a wood fire, heritage grains and produce from fourteen small farms — with views of the Qutub at sunset.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Reserve your evening",
@@ -66,8 +66,8 @@
             "eyebrow": "Our story",
             "heading": "A restaurant built around a fire",
             "description": "<p>Ember & Oak opened in 2019 in a restored stone house in Mehrauli, with an oak-fired hearth at its centre.</p><p>Our menus change four times a year with the farms we work with.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "7",
             "experience_label": "years of fire",
             "points": [
@@ -104,7 +104,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Signatures",
@@ -114,7 +114,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "Signature",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "Signatures",
@@ -124,7 +124,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-fish.svg"
+                "image": "theme:images/dish-fish.webp"
               },
               {
                 "course": "Signatures",
@@ -134,7 +134,7 @@
                 "diet": "vegan",
                 "spice": "1",
                 "tag": "Vegetarian menu",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Signatures",
@@ -144,7 +144,7 @@
                 "diet": "",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "Signatures",
@@ -154,7 +154,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               }
             ],
             "note": "",
@@ -204,27 +204,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "caption": "The dining room"
               },
               {
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "caption": "The bar"
               },
               {
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "caption": "Our kitchen"
               },
               {
-                "image": "theme:images/room-private.svg",
+                "image": "theme:images/room-private.webp",
                 "caption": "Private dining"
               },
               {
-                "image": "theme:images/dish-salad.svg",
+                "image": "theme:images/dish-salad.webp",
                 "caption": "A salad bowl"
               },
               {
-                "image": "theme:images/dish-steak.svg",
+                "image": "theme:images/dish-steak.webp",
                 "caption": "A grilled steak"
               }
             ]
@@ -278,7 +278,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you. Our reservations team will confirm your table by email within a day.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -303,7 +303,7 @@
           "data": {
             "heading": "The private dining room",
             "description": "Host fourteen guests with a menu written for your evening.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -323,7 +323,7 @@
           "data": {
             "heading": "Our menu",
             "subheading": "Seasonal tasting menus, cooked over fire.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -343,7 +343,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Snacks",
@@ -353,7 +353,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "",
-                "image": "theme:images/dish-kebab.svg"
+                "image": "theme:images/dish-kebab.webp"
               },
               {
                 "course": "From the fire",
@@ -363,7 +363,7 @@
                 "diet": "nonveg",
                 "spice": "1",
                 "tag": "Signature",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "From the fire",
@@ -373,7 +373,7 @@
                 "diet": "nonveg",
                 "spice": "2",
                 "tag": "",
-                "image": "theme:images/dish-fish.svg"
+                "image": "theme:images/dish-fish.webp"
               },
               {
                 "course": "From the fire",
@@ -383,7 +383,7 @@
                 "diet": "vegan",
                 "spice": "1",
                 "tag": "Vegetarian menu",
-                "image": "theme:images/dish-curry.svg"
+                "image": "theme:images/dish-curry.webp"
               },
               {
                 "course": "Menus",
@@ -393,7 +393,7 @@
                 "diet": "",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-steak.svg"
+                "image": "theme:images/dish-steak.webp"
               },
               {
                 "course": "Menus",
@@ -403,7 +403,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-salad.svg"
+                "image": "theme:images/dish-salad.webp"
               },
               {
                 "course": "Menus",
@@ -413,7 +413,7 @@
                 "diet": "",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cocktail.svg"
+                "image": "theme:images/dish-cocktail.webp"
               },
               {
                 "course": "Sweet",
@@ -423,7 +423,7 @@
                 "diet": "veg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-icecream.svg"
+                "image": "theme:images/dish-icecream.webp"
               },
               {
                 "course": "Sweet",
@@ -433,7 +433,7 @@
                 "diet": "egg",
                 "spice": "0",
                 "tag": "",
-                "image": "theme:images/dish-cake.svg"
+                "image": "theme:images/dish-cake.webp"
               }
             ],
             "note": "Prices include taxes. Please tell us about any allergies before you order.",
@@ -448,7 +448,7 @@
           "data": {
             "heading": "The private dining room",
             "description": "Host fourteen guests with a menu written for your evening.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -468,7 +468,7 @@
           "data": {
             "heading": "About us",
             "subheading": "A modern Indian tasting-menu restaurant in Mehrauli, cooking over fire with produce from small farms.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -477,8 +477,8 @@
             "eyebrow": "Our story",
             "heading": "A restaurant built around a fire",
             "description": "<p>Ember & Oak opened in 2019 in a restored stone house in Mehrauli, with an oak-fired hearth at its centre.</p><p>Our menus change four times a year with the farms we work with.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "7",
             "experience_label": "years of fire",
             "points": [
@@ -541,21 +541,21 @@
                 "name": "Chef Kabir Sethi",
                 "role": "Chef-owner",
                 "bio": "Cooked in Copenhagen and Mumbai before opening Ember & Oak.",
-                "photo": "theme:images/chef-1.svg",
+                "photo": "theme:images/chef-1.webp",
                 "linkedin": ""
               },
               {
                 "name": "Naina Varma",
                 "role": "Sommelier",
                 "bio": "Builds our Indian and natural wine pairings.",
-                "photo": "theme:images/chef-2.svg",
+                "photo": "theme:images/chef-2.webp",
                 "linkedin": ""
               },
               {
                 "name": "Tenzin Norbu",
                 "role": "Pastry chef",
                 "bio": "Turns jaggery, millets and chai into desserts.",
-                "photo": "theme:images/chef-3.svg",
+                "photo": "theme:images/chef-3.webp",
                 "linkedin": ""
               }
             ]
@@ -598,7 +598,7 @@
           "data": {
             "heading": "Events & private dining",
             "subheading": "Celebrations, gatherings and evenings to remember.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -611,7 +611,7 @@
             "items": [
               {
                 "icon": "bi-door-closed",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "title": "Private dining room",
                 "description": "A room for 14 with its own menu and sommelier.",
                 "link": {
@@ -621,7 +621,7 @@
               },
               {
                 "icon": "bi-gift",
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "title": "Gift vouchers",
                 "description": "Tasting-menu vouchers for two, valid for a year.",
                 "link": {
@@ -631,7 +631,7 @@
               },
               {
                 "icon": "bi-easel",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "title": "Chef’s table",
                 "description": "The six-seat counter facing the hearth.",
                 "link": {
@@ -656,7 +656,7 @@
                 "title": "Winter menu launch",
                 "location": "Dining room",
                 "description": "The first night of our winter tasting menu, with the farmers who grew it.",
-                "image": "theme:images/room-dining.svg",
+                "image": "theme:images/room-dining.webp",
                 "link": {
                   "text": "Reserve",
                   "url": "page:reservations"
@@ -668,7 +668,7 @@
                 "title": "New Year’s Eve tasting",
                 "location": "Whole restaurant",
                 "description": "Fifteen courses and a midnight toast. ₹14,000 per guest.",
-                "image": "theme:images/room-bar.svg",
+                "image": "theme:images/room-bar.webp",
                 "link": {
                   "text": "Reserve",
                   "url": "page:reservations"
@@ -680,7 +680,7 @@
                 "title": "Guest chef series: coastal fire",
                 "location": "Chef’s counter",
                 "description": "A guest chef from Kerala cooks with us for one night.",
-                "image": "theme:images/room-kitchen.svg",
+                "image": "theme:images/room-kitchen.webp",
                 "link": {
                   "text": "Reserve",
                   "url": "page:reservations"
@@ -694,7 +694,7 @@
           "data": {
             "heading": "The private dining room",
             "description": "Host fourteen guests with a menu written for your evening.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Plan an event",
               "url": "page:events"
@@ -714,7 +714,7 @@
           "data": {
             "heading": "Reservations",
             "subheading": "Tables are released 30 days ahead. Please tell us about allergies when you book.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -734,7 +734,7 @@
             "email_required": false,
             "button_text": "Request booking",
             "success_message": "Thank you. Our reservations team will confirm your table by email within a day.",
-            "image": "theme:images/room-dining.svg",
+            "image": "theme:images/room-dining.webp",
             "points": [
               {
                 "icon": "bi-clock",
@@ -814,7 +814,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "We would love to hear from you.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -864,7 +864,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -885,7 +885,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

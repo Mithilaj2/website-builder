@@ -1,4 +1,4 @@
-<?php $bg = $view->img($data['background_image'] ?? '', 'theme:images/banner.svg'); ?>
+<?php $bg = $view->img($data['background_image'] ?? '', 'theme:images/banner.webp'); ?>
 <section <?= $view->attrs($section, 'smt-banner smt-banner-image') ?>>
   <div class="smt-banner-bg" style="background-image:url('<?= $bg ?>')" aria-hidden="true"></div>
   <div class="container position-relative">

@@ -37,7 +37,7 @@
             "eyebrow": "Reports in hours, not days",
             "heading": "Accurate tests. Fast reports.",
             "subheading": "Blood tests, MRI, CT, ultrasound and full-body check-ups — with free home sample collection and reports on your phone.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a test",
@@ -107,7 +107,7 @@
                 "icon": "bi-droplet",
                 "title": "Blood tests",
                 "description": "Over 1,200 tests from routine blood counts to hormone panels.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -117,7 +117,7 @@
                 "icon": "bi-magnet",
                 "title": "MRI scan",
                 "description": "Quiet, wide-bore 3T MRI for brain, spine and joints.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -127,7 +127,7 @@
                 "icon": "bi-radioactive",
                 "title": "Digital X-ray",
                 "description": "Low-dose digital X-ray with same-hour reports.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -137,7 +137,7 @@
                 "icon": "bi-heart-pulse",
                 "title": "Cardiac tests",
                 "description": "ECG, echo, TMT and Holter monitoring.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -147,7 +147,7 @@
                 "icon": "bi-shield-check",
                 "title": "Vaccinations",
                 "description": "Adult vaccines including flu, HPV and hepatitis.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -157,7 +157,7 @@
                 "icon": "bi-house-heart",
                 "title": "Home collection",
                 "description": "Trained phlebotomists at your door from 6:30 am.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -172,8 +172,8 @@
             "eyebrow": "About PrimeScan",
             "heading": "Precision diagnostics you can rely on",
             "description": "<p>PrimeScan was set up by radiologists and pathologists to give Delhi fast, accurate diagnostics at fair prices. Our lab runs over 2,500 tests a day on fully automated analysers.</p><p>Every report is checked by a qualified doctor, and most results reach your phone the same day.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2010",
             "experience_label": "Diagnosing since",
             "points": [
@@ -236,7 +236,7 @@
                 "specialty": "MRI & CT",
                 "experience": "25 years",
                 "timings": "Mon–Sat, 9 am – 5 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -248,7 +248,7 @@
                 "specialty": "Pathology",
                 "experience": "18 years",
                 "timings": "Daily, 7 am – 3 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -260,7 +260,7 @@
                 "specialty": "Ultrasound",
                 "experience": "12 years",
                 "timings": "Mon–Sat, 10 am – 6 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -272,7 +272,7 @@
                 "specialty": "Microbiology",
                 "experience": "10 years",
                 "timings": "Mon–Fri, 9 am – 4 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -378,8 +378,8 @@
             "eyebrow": "About PrimeScan",
             "heading": "Precision diagnostics you can rely on",
             "description": "<p>PrimeScan was set up by radiologists and pathologists to give Delhi fast, accurate diagnostics at fair prices. Our lab runs over 2,500 tests a day on fully automated analysers.</p><p>Every report is checked by a qualified doctor, and most results reach your phone the same day.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2010",
             "experience_label": "Diagnosing since",
             "points": [
@@ -470,28 +470,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Dr. Alok Verma",
                 "role": "Founder & Chief Radiologist",
                 "bio": "MD Radiology, 25 years’ experience.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Shalini Bajaj",
                 "role": "Lab Director",
                 "bio": "MD Pathology, quality lead.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Mr. Vivek Sharma",
                 "role": "Operations Head",
                 "bio": "Runs 15 collection centres.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Ruchi Arora",
                 "role": "Customer Care Lead",
                 "bio": "Keeps reports and bookings on track.",
@@ -509,27 +509,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Laboratory"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Imaging suite"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "X-ray and radiology"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Cardiac care"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Vaccination"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Reception and help desk"
               }
             ]
@@ -559,7 +559,7 @@
                 "icon": "bi-droplet",
                 "title": "Blood tests",
                 "description": "Over 1,200 tests from routine blood counts to hormone panels.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -569,7 +569,7 @@
                 "icon": "bi-magnet",
                 "title": "MRI scan",
                 "description": "Quiet, wide-bore 3T MRI for brain, spine and joints.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -579,7 +579,7 @@
                 "icon": "bi-radioactive",
                 "title": "Digital X-ray",
                 "description": "Low-dose digital X-ray with same-hour reports.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -589,7 +589,7 @@
                 "icon": "bi-heart-pulse",
                 "title": "Cardiac tests",
                 "description": "ECG, echo, TMT and Holter monitoring.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -599,7 +599,7 @@
                 "icon": "bi-shield-check",
                 "title": "Vaccinations",
                 "description": "Adult vaccines including flu, HPV and hepatitis.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -609,7 +609,7 @@
                 "icon": "bi-house-heart",
                 "title": "Home collection",
                 "description": "Trained phlebotomists at your door from 6:30 am.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -715,7 +715,7 @@
                 "specialty": "MRI & CT",
                 "experience": "25 years",
                 "timings": "Mon–Sat, 9 am – 5 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -727,7 +727,7 @@
                 "specialty": "Pathology",
                 "experience": "18 years",
                 "timings": "Daily, 7 am – 3 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -739,7 +739,7 @@
                 "specialty": "Ultrasound",
                 "experience": "12 years",
                 "timings": "Mon–Sat, 10 am – 6 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -751,7 +751,7 @@
                 "specialty": "Microbiology",
                 "experience": "10 years",
                 "timings": "Mon–Fri, 9 am – 4 pm",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -763,7 +763,7 @@
                 "specialty": "Cardiac tests",
                 "experience": "15 years",
                 "timings": "Tue & Fri, 10 am – 1 pm",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -775,7 +775,7 @@
                 "specialty": "Biochemistry",
                 "experience": "9 years",
                 "timings": "Daily, 7 am – 3 pm",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -787,7 +787,7 @@
                 "specialty": "X-ray & mammography",
                 "experience": "11 years",
                 "timings": "Mon–Sat, 2 – 9 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -799,7 +799,7 @@
                 "specialty": "Histopathology",
                 "experience": "8 years",
                 "timings": "Mon–Fri, 9 am – 5 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

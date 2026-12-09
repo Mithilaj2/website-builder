@@ -30,25 +30,25 @@
         "name": "Science & space",
         "slug": "science",
         "description": "Space centres, science cities and observatories.",
-        "image": "theme:images/dest-science.svg"
+        "image": "theme:images/dest-science.webp"
       },
       {
         "name": "History & heritage",
         "slug": "history",
         "description": "Forts, museums and UNESCO sites.",
-        "image": "theme:images/dest-history.svg"
+        "image": "theme:images/dest-history.webp"
       },
       {
         "name": "Nature camps",
         "slug": "nature",
         "description": "Forest camps, treks and wildlife.",
-        "image": "theme:images/dest-nature.svg"
+        "image": "theme:images/dest-nature.webp"
       },
       {
         "name": "International",
         "slug": "international",
         "description": "Space camps and STEM tours abroad.",
-        "image": "theme:images/dest-international.svg"
+        "image": "theme:images/dest-international.webp"
       }
     ],
     "items": [
@@ -59,12 +59,12 @@
         "location": "Pune → Hampi → Badami",
         "price": 1280000,
         "price_note": "per person",
-        "image": "theme:images/trip-hampi-history.svg",
+        "image": "theme:images/trip-hampi-history.webp",
         "gallery": [
           "theme:images/scene-temple.svg",
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 4,
@@ -107,12 +107,12 @@
         "location": "Pune → Ahmedabad → Sriharikota (view gallery)",
         "price": 1650000,
         "price_note": "per person",
-        "image": "theme:images/trip-science-space-tour.svg",
+        "image": "theme:images/trip-science-space-tour.webp",
         "gallery": [
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-city.svg"
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-city.webp"
         ],
         "attributes": {
           "duration": 4,
@@ -155,12 +155,12 @@
         "location": "Pune → Bhandardara",
         "price": 690000,
         "price_note": "per person",
-        "image": "theme:images/trip-western-ghats-camp.svg",
+        "image": "theme:images/trip-western-ghats-camp.webp",
         "gallery": [
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-mountains.svg",
-          "theme:images/scene-city.svg"
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-mountains.webp",
+          "theme:images/scene-city.webp"
         ],
         "attributes": {
           "duration": 3,
@@ -202,12 +202,12 @@
         "location": "Delhi → Corbett",
         "price": 1850000,
         "price_note": "per person",
-        "image": "theme:images/trip-corbett-wildlife-camp.svg",
+        "image": "theme:images/trip-corbett-wildlife-camp.webp",
         "gallery": [
-          "theme:images/scene-safari.svg",
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-safari.webp",
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -249,12 +249,12 @@
         "location": "Jaipur → Jodhpur",
         "price": 1950000,
         "price_note": "per person",
-        "image": "theme:images/trip-rajasthan-forts.svg",
+        "image": "theme:images/trip-rajasthan-forts.webp",
         "gallery": [
           "theme:images/scene-palace.svg",
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 5,
@@ -296,12 +296,12 @@
         "location": "Orlando, USA",
         "price": 28500000,
         "price_note": "per person",
-        "image": "theme:images/trip-international-space-camp.svg",
+        "image": "theme:images/trip-international-space-camp.webp",
         "gallery": [
-          "theme:images/scene-city.svg",
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-city.webp",
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 9,
@@ -344,12 +344,12 @@
         "location": "Port Blair → Havelock",
         "price": 3250000,
         "price_note": "per person",
-        "image": "theme:images/trip-andaman-marine-camp.svg",
+        "image": "theme:images/trip-andaman-marine-camp.webp",
         "gallery": [
           "theme:images/scene-beach.svg",
-          "theme:images/scene-museum.svg",
-          "theme:images/scene-camp.svg",
-          "theme:images/scene-mountains.svg"
+          "theme:images/scene-museum.webp",
+          "theme:images/scene-camp.webp",
+          "theme:images/scene-mountains.webp"
         ],
         "attributes": {
           "duration": 6,
@@ -395,7 +395,7 @@
             "eyebrow": "Learning beyond the classroom",
             "heading": "School trips that teachers love too",
             "subheading": "Curriculum-linked educational tours, science trips and nature camps — with trained escorts, a doctor on call and 24×7 updates for parents.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "",
@@ -533,23 +533,23 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/scene-museum.svg",
+                "image": "theme:images/scene-museum.webp",
                 "caption": "Museum visit with a school bus"
               },
               {
-                "image": "theme:images/scene-camp.svg",
+                "image": "theme:images/scene-camp.webp",
                 "caption": "Camping under the stars"
               },
               {
-                "image": "theme:images/scene-mountains.svg",
+                "image": "theme:images/scene-mountains.webp",
                 "caption": "Snow peaks and pine valley"
               },
               {
-                "image": "theme:images/scene-city.svg",
+                "image": "theme:images/scene-city.webp",
                 "caption": "City skyline at dusk"
               },
               {
-                "image": "theme:images/scene-safari.svg",
+                "image": "theme:images/scene-safari.webp",
                 "caption": "Jungle safari"
               }
             ]
@@ -591,7 +591,7 @@
           "data": {
             "heading": "Planning this year’s school trip?",
             "description": "Send us your grades and dates — we will prepare a proposal and safety plan for your school.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Request a proposal",
               "url": "page:contact"
@@ -611,7 +611,7 @@
           "data": {
             "heading": "About us",
             "subheading": "Campus Trails runs safe, curriculum-linked educational tours and nature camps for schools across India.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -620,8 +620,8 @@
             "eyebrow": "Our story",
             "heading": "Seventeen years of learning journeys",
             "description": "<p>Campus Trails was founded in 2009 by a teacher who wanted school trips to teach as much as the classroom.</p><p>Today we take more than 15,000 students on safe, curriculum-linked tours every year.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "17",
             "experience_label": "years of school tours",
             "points": [
@@ -684,28 +684,28 @@
                 "name": "Sunil Gokhale",
                 "role": "Founder",
                 "bio": "Former teacher; 17 years of school tours.",
-                "photo": "theme:images/guide-1.svg",
+                "photo": "theme:images/guide-1.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Dr. Neha Patwardhan",
                 "role": "Medical lead",
                 "bio": "Briefs every group before travel.",
-                "photo": "theme:images/guide-2.svg",
+                "photo": "theme:images/guide-2.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Amol Deshmukh",
                 "role": "Operations",
                 "bio": "Transport, stays and escorts.",
-                "photo": "theme:images/guide-3.svg",
+                "photo": "theme:images/guide-3.webp",
                 "linkedin": "https://www.linkedin.com/"
               },
               {
                 "name": "Rina Mathew",
                 "role": "School relations",
                 "bio": "Works with 650 schools.",
-                "photo": "theme:images/guide-4.svg",
+                "photo": "theme:images/guide-4.webp",
                 "linkedin": "https://www.linkedin.com/"
               }
             ]
@@ -748,7 +748,7 @@
           "data": {
             "heading": "Services",
             "subheading": "From the first idea to the trip home.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -883,7 +883,7 @@
           "data": {
             "heading": "Planning this year’s school trip?",
             "description": "Send us your grades and dates — we will prepare a proposal and safety plan for your school.",
-            "background_image": "theme:images/cta.svg",
+            "background_image": "theme:images/cta.webp",
             "button": {
               "text": "Request a proposal",
               "url": "page:contact"
@@ -903,7 +903,7 @@
           "data": {
             "heading": "Contact",
             "subheading": "Tell us where, when and who is travelling.",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -928,7 +928,7 @@
           "data": {
             "heading": "Privacy Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -949,7 +949,7 @@
           "data": {
             "heading": "Terms and Conditions",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {
@@ -970,7 +970,7 @@
           "data": {
             "heading": "Cancellation Policy",
             "subheading": "",
-            "background_image": "theme:images/banner.svg"
+            "background_image": "theme:images/banner.webp"
           }
         },
         {

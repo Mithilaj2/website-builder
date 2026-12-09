@@ -36,7 +36,7 @@
             "eyebrow": "Business advisory since 2009",
             "heading": "Clear strategy. Stronger operations. Lasting growth.",
             "subheading": "We partner with founders and leadership teams to solve their toughest business challenges — from market entry to process redesign.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "primary_button": {
               "text": "Book a consultation",
               "url": "page:contact"
@@ -100,8 +100,8 @@
             "eyebrow": "About Meridian",
             "heading": "A partner that understands how business really works",
             "description": "<p>For over fifteen years we have helped manufacturers, retailers and service firms turn ambition into a clear plan — and the plan into results. Our consultants have run businesses themselves, so our advice is practical, specific and built to be implemented.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "15+",
             "experience_label": "Years of advisory experience",
             "points": [
@@ -342,8 +342,8 @@
             "eyebrow": "Our story",
             "heading": "Founded by operators, built for growing companies",
             "description": "<p>Meridian was founded in 2009 by a group of former operations and finance leaders who saw that growing companies needed advice that was senior, practical and affordable.</p><p>Today our team of consultants works with businesses across manufacturing, retail, healthcare and services — always with the same promise: clear thinking, honest advice and real results.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2009",
             "experience_label": "Advising businesses since",
             "points": [
@@ -601,15 +601,15 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Our Kochi office"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Strategy workshop"
               },
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Client offsite"
               }
             ]

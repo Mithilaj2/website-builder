@@ -37,7 +37,7 @@
             "eyebrow": "Classical Kerala Ayurveda",
             "heading": "Restore balance, naturally.",
             "subheading": "Doctor-led Panchakarma, rejuvenation and pain-relief programmes in a peaceful garden setting, with medicines prepared in our own pharmacy.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a consultation",
@@ -69,8 +69,8 @@
             "eyebrow": "Our tradition",
             "heading": "Three generations of healing",
             "description": "<p>Vaidyagram was founded in 1987 by Vaidya Raman Nair, continuing a family tradition of Ayurveda. Today his children and grandchildren lead a team of doctors and therapists in a 4-acre garden campus.</p><p>Every programme starts with a consultation and is supervised daily by a qualified Ayurveda doctor.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1987",
             "experience_label": "Practising Ayurveda since",
             "points": [
@@ -102,7 +102,7 @@
                 "icon": "bi-droplet",
                 "title": "Panchakarma",
                 "description": "Classical five-step detoxification under daily supervision.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -112,7 +112,7 @@
                 "icon": "bi-flower2",
                 "title": "Rejuvenation",
                 "description": "Rasayana therapies for energy, sleep and wellbeing.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -122,7 +122,7 @@
                 "icon": "bi-chat-heart",
                 "title": "Doctor consultation",
                 "description": "Pulse diagnosis, diet advice and personalised medicines.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -207,7 +207,7 @@
                 "specialty": "Panchakarma",
                 "experience": "24 years",
                 "timings": "Daily, 8 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -219,7 +219,7 @@
                 "specialty": "Internal medicine",
                 "experience": "15 years",
                 "timings": "Mon–Sat, 2 – 6 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -231,7 +231,7 @@
                 "specialty": "Women’s health",
                 "experience": "12 years",
                 "timings": "Mon–Fri, 9 am – 1 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -243,7 +243,7 @@
                 "specialty": "Pain & arthritis",
                 "experience": "14 years",
                 "timings": "Mon–Sat, 9 am – 12 noon",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -349,8 +349,8 @@
             "eyebrow": "Our tradition",
             "heading": "Three generations of healing",
             "description": "<p>Vaidyagram was founded in 1987 by Vaidya Raman Nair, continuing a family tradition of Ayurveda. Today his children and grandchildren lead a team of doctors and therapists in a 4-acre garden campus.</p><p>Every programme starts with a consultation and is supervised daily by a qualified Ayurveda doctor.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "1987",
             "experience_label": "Practising Ayurveda since",
             "points": [
@@ -441,28 +441,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Vaidya K. Raman Nair",
                 "role": "Founder",
                 "bio": "Fifty years of Ayurvedic practice.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Dr. Sreedevi Nair",
                 "role": "Chief Physician",
                 "bio": "MD (Ayurveda), Panchakarma specialist.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Mr. Unnikrishnan",
                 "role": "Head Therapist",
                 "bio": "Trains our therapy team.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Ms. Anjali Raman",
                 "role": "Guest Relations",
                 "bio": "Looks after residential guests.",
@@ -480,27 +480,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Ayurveda therapy"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Wellness and yoga"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Consultation room"
               },
               {
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "caption": "Pharmacy"
               },
               {
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "caption": "Patient room"
               },
               {
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "caption": "Physiotherapy gym"
               }
             ]
@@ -530,7 +530,7 @@
                 "icon": "bi-droplet",
                 "title": "Panchakarma",
                 "description": "Classical five-step detoxification under daily supervision.",
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -540,7 +540,7 @@
                 "icon": "bi-flower2",
                 "title": "Rejuvenation",
                 "description": "Rasayana therapies for energy, sleep and wellbeing.",
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -550,7 +550,7 @@
                 "icon": "bi-chat-heart",
                 "title": "Doctor consultation",
                 "description": "Pulse diagnosis, diet advice and personalised medicines.",
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -560,7 +560,7 @@
                 "icon": "bi-capsule",
                 "title": "Herbal pharmacy",
                 "description": "Classical medicines prepared in our own pharmacy.",
-                "image": "theme:images/svc-4.svg",
+                "image": "theme:images/svc-4.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -570,7 +570,7 @@
                 "icon": "bi-hospital",
                 "title": "Residential care",
                 "description": "Stays of 7 to 28 days with diet, therapy and rest.",
-                "image": "theme:images/svc-5.svg",
+                "image": "theme:images/svc-5.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -580,7 +580,7 @@
                 "icon": "bi-person-arms-up",
                 "title": "Pain relief",
                 "description": "Treatments for back pain, arthritis and joint stiffness.",
-                "image": "theme:images/svc-6.svg",
+                "image": "theme:images/svc-6.webp",
                 "link": {
                   "text": "Learn more",
                   "url": "page:departments"
@@ -686,7 +686,7 @@
                 "specialty": "Panchakarma",
                 "experience": "24 years",
                 "timings": "Daily, 8 am – 1 pm",
-                "photo": "theme:images/doctor-1.svg",
+                "photo": "theme:images/doctor-1.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -698,7 +698,7 @@
                 "specialty": "Internal medicine",
                 "experience": "15 years",
                 "timings": "Mon–Sat, 2 – 6 pm",
-                "photo": "theme:images/doctor-2.svg",
+                "photo": "theme:images/doctor-2.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -710,7 +710,7 @@
                 "specialty": "Women’s health",
                 "experience": "12 years",
                 "timings": "Mon–Fri, 9 am – 1 pm",
-                "photo": "theme:images/doctor-3.svg",
+                "photo": "theme:images/doctor-3.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -722,7 +722,7 @@
                 "specialty": "Pain & arthritis",
                 "experience": "14 years",
                 "timings": "Mon–Sat, 9 am – 12 noon",
-                "photo": "theme:images/doctor-4.svg",
+                "photo": "theme:images/doctor-4.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -734,7 +734,7 @@
                 "specialty": "Skin & hair",
                 "experience": "9 years",
                 "timings": "Tue–Sat, 3 – 7 pm",
-                "photo": "theme:images/doctor-5.svg",
+                "photo": "theme:images/doctor-5.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -746,7 +746,7 @@
                 "specialty": "Rejuvenation",
                 "experience": "11 years",
                 "timings": "Daily, 7 – 11 am",
-                "photo": "theme:images/doctor-6.svg",
+                "photo": "theme:images/doctor-6.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -758,7 +758,7 @@
                 "specialty": "Diet & lifestyle",
                 "experience": "8 years",
                 "timings": "Mon–Sat, 11 am – 3 pm",
-                "photo": "theme:images/doctor-7.svg",
+                "photo": "theme:images/doctor-7.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"
@@ -770,7 +770,7 @@
                 "specialty": "Residential care",
                 "experience": "10 years",
                 "timings": "Daily, 4 – 7 pm",
-                "photo": "theme:images/doctor-8.svg",
+                "photo": "theme:images/doctor-8.webp",
                 "link": {
                   "text": "Book appointment",
                   "url": "page:appointment"

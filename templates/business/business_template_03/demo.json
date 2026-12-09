@@ -36,7 +36,7 @@
             "eyebrow": "Product engineering & cloud",
             "heading": "Software that ships on time and scales without drama.",
             "subheading": "Product teams, cloud platforms and security operations for startups and enterprises that need reliable engineering.",
-            "image": "theme:images/hero.svg",
+            "image": "theme:images/hero.webp",
             "background_image": "",
             "primary_button": {
               "text": "Book a discovery call",
@@ -204,8 +204,8 @@
             "eyebrow": "About Vertex",
             "heading": "Senior engineers, small teams, real ownership",
             "description": "<p>Vertex Labs was founded by engineers who were tired of handovers and hand-waving. We put small, senior teams on each product and keep them there for the long run.</p><p>Today 180 engineers, designers and SREs help fintech, health and commerce companies ship faster — and sleep better once their systems are live.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2014",
             "experience_label": "Building software since",
             "points": [
@@ -346,8 +346,8 @@
             "eyebrow": "About Vertex",
             "heading": "Senior engineers, small teams, real ownership",
             "description": "<p>Vertex Labs was founded by engineers who were tired of handovers and hand-waving. We put small, senior teams on each product and keep them there for the long run.</p><p>Today 180 engineers, designers and SREs help fintech, health and commerce companies ship faster — and sleep better once their systems are live.</p>",
-            "image": "theme:images/about-1.svg",
-            "image_2": "theme:images/about-2.svg",
+            "image": "theme:images/about-1.webp",
+            "image_2": "theme:images/about-2.webp",
             "experience_number": "2014",
             "experience_label": "Building software since",
             "points": [
@@ -407,28 +407,28 @@
             "description": "",
             "members": [
               {
-                "photo": "theme:images/team-1.svg",
+                "photo": "theme:images/team-1.webp",
                 "name": "Arvind Krishnan",
                 "role": "Co-founder & CEO",
                 "bio": "Former engineering lead at two unicorn startups.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-2.svg",
+                "photo": "theme:images/team-2.webp",
                 "name": "Sneha Kulkarni",
                 "role": "Co-founder & CTO",
                 "bio": "Architect behind our cloud and SRE practice.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-3.svg",
+                "photo": "theme:images/team-3.webp",
                 "name": "Joel Mathew",
                 "role": "Head of Security",
                 "bio": "CISSP, leads audits and the managed SOC.",
                 "linkedin": ""
               },
               {
-                "photo": "theme:images/team-4.svg",
+                "photo": "theme:images/team-4.webp",
                 "name": "Farah Ali",
                 "role": "Head of Design",
                 "bio": "Builds research-led products and design systems.",
@@ -646,27 +646,27 @@
             "columns": "3",
             "images": [
               {
-                "image": "theme:images/hero.svg",
+                "image": "theme:images/hero.webp",
                 "caption": "Our Bengaluru studio"
               },
               {
-                "image": "theme:images/about-1.svg",
+                "image": "theme:images/about-1.webp",
                 "caption": "Sprint demo day"
               },
               {
-                "image": "theme:images/svc-1.svg",
+                "image": "theme:images/svc-1.webp",
                 "caption": "Design review"
               },
               {
-                "image": "theme:images/svc-2.svg",
+                "image": "theme:images/svc-2.webp",
                 "caption": "Engineering floor"
               },
               {
-                "image": "theme:images/about-2.svg",
+                "image": "theme:images/about-2.webp",
                 "caption": "Cloud war room"
               },
               {
-                "image": "theme:images/svc-3.svg",
+                "image": "theme:images/svc-3.webp",
                 "caption": "Hackathon weekend"
               }
             ]
