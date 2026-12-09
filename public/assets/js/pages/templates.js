@@ -185,3 +185,13 @@ $(function () {
   // Reload the show page after edits / duplicate / screenshots
   $('#editModal form, #screensModal form').on('wb:saved', () => setTimeout(() => window.location.reload(), 500));
 });
+
+/* "Share with client" opens the share form with the category filtered here */
+$(function () {
+  const $b = $('#btnShareDesigns');
+  if (!$b.length) return;
+  const base = $b.attr('href');
+  $(document).on('change', '#tplFilters [name=category], #tplFilters [name=category_id]', function () {
+    $b.attr('href', base + ($(this).val() ? '&category=' + encodeURIComponent($(this).val()) : ''));
+  });
+});

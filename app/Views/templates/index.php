@@ -12,10 +12,15 @@
         <option value="">All statuses</option><option value="active">Active</option><option value="inactive">Inactive</option>
       </select>
     </form>
-    <?php if (can('templates.manage')): ?>
+    <?php if (can('templates.manage') || can('clients.manage')): ?>
       <div class="ms-auto d-flex gap-2">
-        <button class="btn btn-outline-primary btn-sm" id="btnScan"><i class="bi bi-folder2-open me-1"></i>Scan folders</button>
-        <button class="btn btn-primary btn-sm" id="btnUpload"><i class="bi bi-upload me-1"></i>Upload template</button>
+        <?php if (can('clients.manage')): ?>
+          <a class="btn btn-outline-success btn-sm" id="btnShareDesigns" href="<?= e(url('template-shares?new=1')) ?>"><i class="bi bi-share me-1"></i>Share with client</a>
+        <?php endif; ?>
+        <?php if (can('templates.manage')): ?>
+          <button class="btn btn-outline-primary btn-sm" id="btnScan"><i class="bi bi-folder2-open me-1"></i>Scan folders</button>
+          <button class="btn btn-primary btn-sm" id="btnUpload"><i class="bi bi-upload me-1"></i>Upload template</button>
+        <?php endif; ?>
       </div>
     <?php endif; ?>
   </div>

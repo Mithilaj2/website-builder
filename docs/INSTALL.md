@@ -68,6 +68,30 @@ Each website has its own admin at `<website address>/admin`. In the builder, ope
 
 For enquiry emails, the client (or you) should set **Settings → Email → SMTP** in the website admin, with a mailbox on the client's domain (cPanel → Email Accounts → Connect Devices shows the SMTP server and port).
 
+## Sharing designs with a client
+
+When a client asks to see what you offer, send them a link instead of a builder login.
+
+1. Go to **Templates → Share with client**, or **Shared designs → Share with client**.
+2. Fill in the link's settings:
+   - **Designs to show:** one category, such as Tours and Travel (10 designs), or all categories.
+   - **Client:** optional. Links the link to an existing client.
+   - **Title:** what the client sees, such as "Travel website designs for Sunrise Tours".
+   - **Link works for:** 7, 30 or 90 days, or no end date.
+   - **Client can choose designs:** whether the client can send you the designs they like.
+3. Click **Create link**, then **Copy**, **Send on WhatsApp** or **Email** it.
+
+**What the client sees:**
+- The client opens the link without logging in and sees the designs of that category, with pictures.
+- **Live demo** opens the full demo website of a design, so they can click through all its pages.
+- **I like this one** sends you their name, mobile number and a note. They can choose more than one design.
+
+**What you see:** each choice appears under **Shared designs → Designs clients chose**. It is also emailed to whoever created the link, if the builder can send email, and recorded in the Activity Log.
+
+**What the link can't reach:** the link shows active templates only, and nothing else from the builder: no clients, websites or settings. Demo forms send nothing.
+
+**Switching a link off:** click the switch-off button. Expired and switched-off links show "This link has expired".
+
 ## Delivering a website to a client
 
 Website → **Export & deploy** → *Full package* → download the ZIP. Give the client the ZIP and the **installation key** shown next to it; the steps are in the package's `INSTALLATION.md`:

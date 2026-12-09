@@ -26,8 +26,9 @@ final class Router
 
     private function add(string $method, string $path, array $handler, ?string $permission, bool $public): void
     {
-        // {id} matches digits; {path*} matches the rest of the URL (used for asset paths).
+        // {id} matches digits; {token~} letters and digits (share links); {path*} the rest of the URL (asset paths).
         $pattern = preg_replace('#\{([a-z_]+)\*\}#', '(?P<$1>.+)', trim($path, '/'));
+        $pattern = preg_replace('#\{([a-z_]+)~\}#', '(?P<$1>[A-Za-z0-9]{1,64})', (string) $pattern);
         $regex = '#^' . preg_replace('#\{([a-z_]+)\}#', '(?P<$1>\d+)', (string) $pattern) . '$#';
         $this->routes[] = compact('method', 'regex', 'handler', 'permission', 'public');
     }

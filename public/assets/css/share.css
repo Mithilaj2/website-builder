@@ -1,0 +1,15 @@
+/* Pages a client opens through a template share link */
+.share-body { background: #f6f7fb; min-height: 100vh; display: flex; flex-direction: column; }
+.share-body main { flex: 1 0 auto; }
+.share-header { background: #fff; border-bottom: 1px solid #e5e7eb; }
+.share-logo { max-height: 56px; max-width: 260px; width: auto; }
+.share-intro { max-width: 760px; }
+.share-card { border: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(16,24,40,.08), 0 6px 18px rgba(16,24,40,.06); transition: transform .15s ease, box-shadow .15s ease; }
+.share-card:hover { transform: translateY(-2px); box-shadow: 0 2px 6px rgba(16,24,40,.1), 0 12px 28px rgba(16,24,40,.1); }
+.share-shot { display: block; aspect-ratio: 16 / 10; background: #e9ecf2; overflow: hidden; }
+.share-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.share-noshot { display: flex; align-items: center; justify-content: center; height: 100%; color: #9aa3b2; font-size: 2rem; }
+.share-desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.share-footer { background: #fff; border-top: 1px solid #e5e7eb; }
+.share-closed { max-width: 520px; }
+@media (prefers-reduced-motion: reduce) { .share-card { transition: none; } .share-card:hover { transform: none; } }
