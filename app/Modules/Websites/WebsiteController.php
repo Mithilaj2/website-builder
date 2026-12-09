@@ -11,6 +11,7 @@ use App\Core\Request;
 use App\Core\Response;
 use App\Core\Validator;
 use App\Core\View;
+use App\Modules\Generator\QaAccess;
 use SiteRuntime\Theme;
 
 final class WebsiteController extends SiteController
@@ -153,10 +154,13 @@ final class WebsiteController extends SiteController
         if ($step < 1 || $step > 8) {
             $step = in_array($w['status'], ['draft'], true) ? max(1, min(8, (int) $w['wizard_step'])) : 8;
         }
+        QaAccess::ensureCurrent(); // after an upgrade: move QA protection into each website's .htaccess
         View::render('websites/show', [
             'title' => $w['name'],
             'active' => 'websites',
             'w' => $w,
+            'access' => QaAccess::access((int) $w['id']),
+            'siteUrl' => QaAccess::siteUrl($w),
             'currentStep' => $step,
             'client' => Database::fetch('SELECT * FROM wb_clients WHERE id = ?', [$w['client_id']]) ?? [],
             'templates' => Database::fetchAll("SELECT * FROM wb_templates WHERE category_id = ? AND (status = 'active' OR id = ?) ORDER BY name", [$w['category_id'], $w['template_id']]),
@@ -254,9 +258,38 @@ final class WebsiteController extends SiteController
             $data['hosting_info'] = mb_substr($request->str('hosting_info'), 0, 2000) ?: null;
         }
         Database::update('wb_websites', $data, $svc->id());
+        if ($to === 'archived' || $w['status'] === 'archived') {
+            QaAccess::writeFiles(); // an archived website is never public; a restored one is public again if it was
+        }
         Activity::log('website.status_' . $to, 'website', $svc->id(), $w['name']);
         $labels = ['testing' => 'Testing', 'ready' => 'Ready for deployment', 'deployed' => 'Deployed', 'generated' => 'Generated', 'archived' => 'Archived', 'draft' => 'Draft'];
         Response::ok('Status changed to ' . $labels[$to] . '.', ['redirect' => url('websites/' . $svc->id() . '?step=8')]);
+    }
+
+    /**
+     * Who can open the generated website on the builder server: the team (QA password) or everyone
+     * with the link. Search engines are kept out unless allowed.
+     */
+    public function access(Request $request): void
+    {
+        $svc = SiteService::load($request->params['id']) ?? Response::abort(404, 'Website not found.');
+        $w = $svc->website();
+        $public = $request->str('public') === '1';
+        $indexing = $public && $request->str('indexing') === '1';
+        if ($public && (!is_file(BASE_PATH . '/' . $w['folder_path'] . '/generation.json') || $w['status'] === 'archived')) {
+            Response::fail('Generate the website first. Archived websites cannot be made public.');
+        }
+        Database::query(
+            'REPLACE INTO wb_website_access (website_id, is_public, allow_indexing, updated_by, updated_at) VALUES (?, ?, ?, ?, ?)',
+            [$svc->id(), $public ? 1 : 0, $indexing ? 1 : 0, Auth::id(), now()]
+        );
+        QaAccess::writeFiles();
+        $check = QaAccess::check($w);
+        Activity::log($public ? 'website.made_public' : 'website.made_private', 'website', $svc->id(), $w['name'] . ($public ? ($indexing ? ' (search engines allowed)' : ' (hidden from search engines)') : ''));
+        Response::ok(
+            $public ? 'Anyone with the link can now open the website' . ($indexing ? ', and search engines may list it.' : '.') : 'Only the team can open the website now (QA password).',
+            ['public' => $public, 'indexing' => $indexing, 'url' => QaAccess::siteUrl($w), 'check' => $check]
+        );
     }
 
     /** Step 2: switch template (re-seeds content; keeps media and site details; backup first). */
@@ -312,6 +345,8 @@ final class WebsiteController extends SiteController
             }
         }
         Database::delete('wb_websites', $svc->id());
+        Database::query('DELETE FROM wb_website_access WHERE website_id = ?', [$svc->id()]);
+        QaAccess::writeFiles();
         Activity::log('website.deleted', 'website', $svc->id(), $w['name'] . ($backup ? ' (backup: ' . basename($backup) . ')' : ''));
         Response::ok('Website deleted. A backup was saved in storage/backups/websites.', ['redirect' => url('websites')]);
     }

@@ -72,7 +72,7 @@ final class GeneratorController
              FROM wb_generation_runs r LEFT JOIN wb_users u ON u.id = r.triggered_by WHERE r.website_id = ? ORDER BY r.id DESC LIMIT 20',
             [$site->id()]
         );
-        Response::json(['ok' => true, 'runs' => $runs, 'site_url' => QaAccess::siteUrl($site->website()), 'qa_user' => QaAccess::USER, 'qa_password' => can('websites.manage') ? QaAccess::password() : null]);
+        Response::json(['ok' => true, 'runs' => $runs, 'site_url' => QaAccess::siteUrl($site->website()), 'qa_user' => QaAccess::USER, 'qa_password' => can('websites.manage') ? QaAccess::password() : null, 'public' => QaAccess::access($site->id())['public']]);
     }
 
     private function run(Request $request): Generator

@@ -205,6 +205,8 @@ final class Generator
         foreach (['index.php', '.htaccess', 'robots.txt'] as $f) {
             copy(RUNTIME_PATH . '/skeleton/' . $f, "$st/$f");
         }
+        // QA protection goes in before the swap, so a team-only website is never briefly open.
+        QaAccess::protect($st, QaAccess::publicSites()[basename((string) $this->site->website()['folder_path'])] ?? null);
         $count = iterator_count(new \RecursiveIteratorIterator(new \RecursiveDirectoryIterator("$st/core", \FilesystemIterator::SKIP_DOTS)));
         $this->log[] = "Copied the runtime and website admin ($count files), section types, schema and PHP libraries (runtime v" . $this->runtimeVersion() . ').';
     }
